@@ -1508,7 +1508,30 @@
       const root = document.getElementById('france-mirror-root');
       if (!root || typeof FRANCE_MIRROR === 'undefined') return;
       const fm = FRANCE_MIRROR;
+      const navItems = [
+        { id: 'fr-sec-summary', num: '01', label: 'Synthèse Silicon Valley ↔ France' },
+        { id: 'fr-sec-usage', num: '02', label: 'Usages & adoption (2025–2026)' },
+        { id: 'fr-sec-invest', num: '03', label: 'Investissements, compute & souveraineté' },
+        { id: 'fr-sec-startups', num: '04', label: 'Startups & laboratoires IA' },
+        { id: 'fr-sec-geo', num: '05', label: 'Géographie académique & IA-Clusters' },
+        { id: 'fr-sec-law', num: '06', label: 'Cadre réglementaire : EU AI Act & CNIL' }
+      ];
+      const navPillsHtml = navItems.map((it, idx) => `
+        <a class="br-subnav-pill${idx === 0 ? ' is-active' : ''}" href="#${it.id}" data-fr-target="${it.id}"${idx === 0 ? ' aria-current="true"' : ''} onclick="event.preventDefault(); jumpToFranceSection('${it.id}');">
+          <span class="br-subnav-num" aria-hidden="true">${it.num}</span>
+          <span>${it.label}</span>
+        </a>
+      `).join('');
+
       root.innerHTML = `
+        <nav id="fr-subnav" class="br-subnav" aria-label="Sommaire et navigation interne Miroir France">
+          <div class="br-subnav-head">
+            <span class="br-subnav-label">Sommaire · Miroir France</span>
+            <span class="br-subnav-count">${navItems.length} sections · accès direct</span>
+          </div>
+          <div class="br-subnav-list">${navPillsHtml}</div>
+        </nav>
+
         <article class="br-hero-card fr-hero-card">
           <div class="section-kicker is-petrol">${fm.kicker}</div>
           <h2 class="section-title" style="margin:0;">${fm.title}</h2>
@@ -1524,21 +1547,58 @@
           </div>
         </article>
 
+        <!-- 1. SYNTHÈSE -->
+        <section id="fr-sec-summary" class="br-section">
+          <div class="br-section-head">
+            <div>
+              <div class="section-kicker is-terracotta">Forces structurelles &amp; défis</div>
+              <h3 class="br-section-title">Silicon Valley ↔ France : synthèse et pont France–Brésil</h3>
+            </div>
+          </div>
+          ${renderHtmlTable(fm.summary)}
+          <div class="br-note-box">${fm.bridgeNote}</div>
+        </section>
+
+        <!-- 2. USAGES -->
+        <section id="fr-sec-usage" class="br-section">
+          <div class="br-section-head">
+            <div>
+              <div class="section-kicker is-sage">Entreprises, tailles &amp; secteurs · INSEE 2026</div>
+              <h3 class="br-section-title">Usages &amp; adoption de l'IA en France (2025–2026)</h3>
+            </div>
+          </div>
+          ${renderHtmlTable(fm.usage)}
+          <div class="br-note-box">${fm.usage.note}</div>
+        </section>
+
+        <!-- 3. INVESTISSEMENTS -->
+        <section id="fr-sec-invest" class="br-section">
+          <div class="br-section-head">
+            <div>
+              <div class="section-kicker is-petrol">Sommet de Paris, supercalculateurs, Bpifrance &amp; data centers</div>
+              <h3 class="br-section-title">Investissements, compute &amp; souveraineté</h3>
+            </div>
+          </div>
+          ${renderHtmlTable(fm.investments)}
+        </section>
+
+        <!-- 4. STARTUPS -->
         <section id="fr-sec-startups" class="br-section">
           <div class="br-section-head">
             <div>
-              <div class="section-kicker is-terracotta">Champions &amp; laboratoires IA · Données vérifiées 2025–2026</div>
-              <h3 class="br-section-title">Startups &amp; laboratoires IA français emblématiques</h3>
+              <div class="section-kicker is-terracotta">Données et levées vérifiées 2025–2026</div>
+              <h3 class="br-section-title">Startups &amp; laboratoires IA français vérifiés</h3>
             </div>
           </div>
           ${renderHtmlTable(fm.startupsTable)}
         </section>
 
-        <section id="fr-sec-institutions" class="br-section">
+        <!-- 5. GÉOGRAPHIE -->
+        <section id="fr-sec-geo" class="br-section">
           <div class="br-section-head">
             <div>
-              <div class="section-kicker is-sage">Recherche, formation &amp; campus startups</div>
-              <h3 class="br-section-title">Institutions académiques &amp; pôles IA majeurs en France</h3>
+              <div class="section-kicker is-amber">Recherche, formation &amp; campus startups</div>
+              <h3 class="br-section-title">Géographie académique &amp; clusters IA France 2030</h3>
             </div>
           </div>
           <div class="br-cards-grid">
@@ -1551,10 +1611,70 @@
               </article>
             `).join('')}
           </div>
+          ${renderHtmlTable(fm.geography)}
+          <div class="br-note-box">${fm.geography.note}</div>
         </section>
 
-        <div class="br-note-box">${fm.bridgeNote}</div>
+        <!-- 6. RÉGLEMENTATION -->
+        <section id="fr-sec-law" class="br-section">
+          <div class="br-section-head">
+            <div>
+              <div class="section-kicker is-slate">Fin décembre 2026</div>
+              <h3 class="br-section-title">Cadre réglementaire : EU AI Act &amp; CNIL, face aux États-Unis et au Brésil</h3>
+            </div>
+          </div>
+          ${renderHtmlTable(fm.regulation)}
+        </section>
       `;
+
+      setupFranceScrollSpy();
+    }
+
+    function setActiveFranceSubnav(sectionId) {
+      document.querySelectorAll('#fr-subnav .br-subnav-pill').forEach(link => {
+        const active = link.getAttribute('data-fr-target') === sectionId;
+        link.classList.toggle('is-active', active);
+        if (active) link.setAttribute('aria-current', 'true');
+        else link.removeAttribute('aria-current');
+      });
+    }
+
+    function jumpToFranceSection(sectionId) {
+      if (state.activeTab !== 'france') {
+        switchMainTab('france', { scrollToTabs: false });
+      }
+      setActiveFranceSubnav(sectionId);
+      setTimeout(() => {
+        const el = document.getElementById(sectionId);
+        if (!el) return;
+        const topbar = document.querySelector('.site-topbar');
+        const subnav = document.getElementById('fr-subnav');
+        const topbarH = topbar ? Math.ceil(topbar.getBoundingClientRect().height) : 60;
+        const subnavSticky = subnav && window.getComputedStyle(subnav).position === 'sticky';
+        const subnavH = subnavSticky ? Math.ceil(subnav.getBoundingClientRect().height) : 0;
+        const offset = topbarH + subnavH + 16;
+        const top = el.getBoundingClientRect().top + window.scrollY - offset;
+        const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        window.scrollTo({ top: Math.max(0, top), behavior: reduce ? 'auto' : 'smooth' });
+      }, 50);
+    }
+
+    function setupFranceScrollSpy() {
+      if (window._frScrollSpyObserver) {
+        window._frScrollSpyObserver.disconnect();
+      }
+      if (typeof IntersectionObserver === 'undefined') return;
+      const sections = document.querySelectorAll('#france-mirror-root .br-section[id]');
+      if (!sections.length) return;
+      const observer = new IntersectionObserver(entries => {
+        if (state.activeTab !== 'france') return;
+        const visible = entries.filter(en => en.isIntersecting).sort((x, y) => x.boundingClientRect.top - y.boundingClientRect.top);
+        if (visible.length > 0) {
+          setActiveFranceSubnav(visible[0].target.id);
+        }
+      }, { rootMargin: '-22% 0px -65% 0px', threshold: 0 });
+      sections.forEach(sec => observer.observe(sec));
+      window._frScrollSpyObserver = observer;
     }
 
     function renderBrazilMirror() {
