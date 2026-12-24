@@ -2900,3 +2900,11 @@
   cursor: help;
   letter-spacing: -0.05em;
 }
+.fr-hero-card {
+  border-left: 4px solid #0055a4;
+  margin-bottom: var(--space-xl);
+}
+
+#france-mirror-root > .br-note-box {
+  margin-top: var(--space-md);
+}

@@ -9,7 +9,7 @@
       6: { id: 'jRnnzd_s3d0', url: 'https://www.youtube.com/watch?v=jRnnzd_s3d0&list=PLWOBH7lXDKns&index=1' }
     };
 
-    const MAIN_TABS = ['overview', 'explorer', 'brazil', 'factcheck', 'directory', 'glossary'];
+    const MAIN_TABS = ['overview', 'explorer', 'brazil', 'france', 'factcheck', 'directory', 'glossary'];
 
     const state = {
       activeTab: 'overview',
@@ -1455,6 +1455,63 @@
       window._brScrollSpyObserver = observer;
     }
 
+
+    // =========================================================================
+    // BONUS : MIROIR FRANCE (onglet principal dédié, juste après Miroir Brésil)
+    // =========================================================================
+    function renderFranceMirror() {
+      const root = document.getElementById('france-mirror-root');
+      if (!root || typeof FRANCE_MIRROR === 'undefined') return;
+      const fm = FRANCE_MIRROR;
+      root.innerHTML = `
+        <article class="br-hero-card fr-hero-card">
+          <div class="section-kicker is-petrol">${fm.kicker}</div>
+          <h2 class="section-title" style="margin:0;">${fm.title}</h2>
+          <p class="br-hero-lead">${fm.lead}</p>
+          <div class="br-kpi-grid">
+            ${fm.kpis.map(k => `
+              <div class="br-kpi-card">
+                <div class="br-kpi-value">${k.value}</div>
+                <div class="br-kpi-label">${k.label}</div>
+                <div class="br-kpi-sub">${k.sub}</div>
+              </div>
+            `).join('')}
+          </div>
+        </article>
+
+        <section id="fr-sec-startups" class="br-section">
+          <div class="br-section-head">
+            <div>
+              <div class="section-kicker is-terracotta">Champions &amp; laboratoires IA · Données vérifiées 2025–2026</div>
+              <h3 class="br-section-title">Startups &amp; laboratoires IA français emblématiques</h3>
+            </div>
+          </div>
+          ${renderHtmlTable(fm.startupsTable)}
+        </section>
+
+        <section id="fr-sec-institutions" class="br-section">
+          <div class="br-section-head">
+            <div>
+              <div class="section-kicker is-sage">Recherche, formation &amp; campus startups</div>
+              <h3 class="br-section-title">Institutions académiques &amp; pôles IA majeurs en France</h3>
+            </div>
+          </div>
+          <div class="br-cards-grid">
+            ${fm.institutions.map(u => `
+              <article class="br-edu-card">
+                <span class="br-edu-region">${u.region}</span>
+                <h4 class="br-edu-title">${u.name}</h4>
+                <div><span class="badge badge-petrol">${u.badge}</span></div>
+                <ul class="br-edu-list">${u.points.map(p => `<li>${p}</li>`).join('')}</ul>
+              </article>
+            `).join('')}
+          </div>
+        </section>
+
+        <div class="br-note-box">${fm.bridgeNote}</div>
+      `;
+    }
+
     function renderBrazilMirror() {
       const root = document.getElementById('brazil-mirror-root');
       if (!root || typeof BRAZIL_MIRROR === 'undefined') return;
@@ -1494,58 +1551,15 @@
         { id: 'br-sec-startups', num: '05', label: 'Startups IA vérifiées' },
         { id: 'br-sec-unis', num: '06', label: 'Universités & CEIA-UFG' },
         { id: 'br-sec-eco', num: '07', label: 'Coworkings, VC & YC' },
-        { id: 'br-sec-law', num: '08', label: 'Législation IA' },
-        { id: 'br-sec-france', num: '🇫🇷', label: 'Bonus : Miroir France', isFrance: true }
+        { id: 'br-sec-law', num: '08', label: 'Législation IA' }
       ];
       const navPillsHtml = navItems.map((it, idx) => `
-        <a class="br-subnav-pill${idx === 0 ? ' is-active' : ''}${it.isFrance ? ' is-france' : ''}" href="#${it.id}" data-br-target="${it.id}"${idx === 0 ? ' aria-current="true"' : ''} onclick="event.preventDefault(); jumpToBrazilSection('${it.id}');">
+        <a class="br-subnav-pill${idx === 0 ? ' is-active' : ''}" href="#${it.id}" data-br-target="${it.id}"${idx === 0 ? ' aria-current="true"' : ''} onclick="event.preventDefault(); jumpToBrazilSection('${it.id}');">
           <span class="br-subnav-num" aria-hidden="true">${it.num}</span>
           <span>${it.label}</span>
         </a>
       `).join('');
 
-      const fm = typeof FRANCE_MIRROR !== 'undefined' ? FRANCE_MIRROR : null;
-      const franceSectionHtml = fm ? `
-        <!-- 8. BONUS : MIROIR FRANCE -->
-        <section id="br-sec-france" class="br-section fr-bonus-section">
-          <div class="fr-bonus-header">
-            <div class="br-section-head">
-              <div>
-                <div class="section-kicker is-petrol">${fm.kicker}</div>
-                <h3 class="br-section-title">${fm.title}</h3>
-              </div>
-              <a href="#br-subnav" class="br-back-top" onclick="event.preventDefault(); jumpToBrazilSection('br-sec-summary');">↑ Sommaire</a>
-            </div>
-            <p class="br-hero-lead" style="margin-top:0.5rem;">${fm.lead}</p>
-            <div class="br-kpi-grid">
-              ${fm.kpis.map(k => `
-                <div class="br-kpi-card">
-                  <div class="br-kpi-value">${k.value}</div>
-                  <div class="br-kpi-label">${k.label}</div>
-                  <div class="br-kpi-sub">${k.sub}</div>
-                </div>
-              `).join('')}
-            </div>
-          </div>
-
-          <h4 class="fr-sub-heading">Startups &amp; laboratoires IA français emblématiques (vérifiés 2025–2026)</h4>
-          ${renderHtmlTable(fm.startupsTable)}
-
-          <h4 class="fr-sub-heading">Institutions académiques &amp; pôles IA majeurs en France</h4>
-          <div class="br-cards-grid">
-            ${fm.institutions.map(u => `
-              <article class="br-edu-card">
-                <span class="br-edu-region">${u.region}</span>
-                <h4 class="br-edu-title">${u.name}</h4>
-                <div><span class="badge badge-petrol">${u.badge}</span></div>
-                <ul class="br-edu-list">${u.points.map(p => `<li>${p}</li>`).join('')}</ul>
-              </article>
-            `).join('')}
-          </div>
-
-          <div class="br-note-box">${fm.bridgeNote}</div>
-        </section>
-      ` : '';
 
       root.innerHTML = `
         <nav id="br-subnav" class="br-subnav" aria-label="Sommaire et navigation interne Miroir Brésil">
@@ -1678,7 +1692,6 @@
           ${renderHtmlTable(bm.tables.legislation)}
         </section>
 
-        ${franceSectionHtml}
       `;
 
       renderBrazilStartupsBlock();
@@ -1698,6 +1711,7 @@
       renderGlossaryTabs();
       renderGlossary();
       renderBrazilMirror();
+      renderFranceMirror();
       switchMainTab('overview', { scrollToTabs: false });
       refreshIcons();
     });

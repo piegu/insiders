@@ -76,6 +76,7 @@
           <li><button type="button" class="drawer-link" data-drawer-tab="overview" onclick="navigateFromDrawer('overview')"><span>Vue d'ensemble &amp; Épisodes</span><span aria-hidden="true">→</span></button></li>
           <li><button type="button" class="drawer-link" data-drawer-tab="explorer" onclick="navigateFromDrawer('explorer')"><span>Explorateur &amp; Vidéos</span><span aria-hidden="true">→</span></button></li>
           <li><button type="button" class="drawer-link" data-drawer-tab="brazil" onclick="navigateFromDrawer('brazil')"><span>Miroir Brésil (Brasília)</span><span aria-hidden="true">→</span></button></li>
+          <li><button type="button" class="drawer-link" data-drawer-tab="france" onclick="navigateFromDrawer('france')"><span>Bonus : Miroir France</span><span aria-hidden="true">→</span></button></li>
           <li><button type="button" class="drawer-link" data-drawer-tab="factcheck" onclick="navigateFromDrawer('factcheck')"><span>Fact-Checking (Tout)</span><span aria-hidden="true">→</span></button></li>
           <li><button type="button" class="drawer-link" data-drawer-tab="directory" onclick="navigateFromDrawer('directory')"><span>Annuaire vérifié</span><span aria-hidden="true">→</span></button></li>
           <li><button type="button" class="drawer-link" data-drawer-tab="glossary" onclick="navigateFromDrawer('glossary')"><span>Glossaire IA</span><span aria-hidden="true">→</span></button></li>
@@ -235,6 +236,10 @@
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
           <span>Miroir Brésil</span>
         </button>
+        <button type="button" role="tab" id="tab-france" class="main-tab-btn" data-tab="france" aria-selected="false" aria-controls="panel-france" tabindex="-1" onclick="switchMainTab('france', { scrollToTabs: false })">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+          <span>Miroir France</span>
+        </button>
         <button type="button" role="tab" id="tab-factcheck" class="main-tab-btn" data-tab="factcheck" aria-selected="false" aria-controls="panel-factcheck" tabindex="-1" onclick="switchMainTab('factcheck', { resetFactCheck: true, scrollToTabs: false })">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
           <span>Fact-Checking</span>
@@ -389,6 +394,13 @@
       <div id="panel-brazil" class="tab-panel" role="tabpanel" aria-labelledby="tab-brazil" hidden>
         <section id="sec-brazil" class="section-block">
           <div id="brazil-mirror-root"></div>
+        </section>
+      </div>
+
+      <!-- ONGLET BONUS : MIROIR FRANCE (SECTION À PART ENTIÈRE) -->
+      <div id="panel-france" class="tab-panel" role="tabpanel" aria-labelledby="tab-france" hidden>
+        <section id="sec-france" class="section-block">
+          <div id="france-mirror-root"></div>
         </section>
       </div>
 
