@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <meta name="artifact-type" content="dashboard">
+  <meta name="design-style" content="showroom">
+  <title>INSIDERS — Dans les coulisses de la Silicon Valley</title>
+  <meta name="description" content="INSIDERS V2 — Exploration, fact-checking sourcé et Miroir Brésil (depuis Brasília) des 6 épisodes de la série documentaire Silicon Carne par Pierre Guillou.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <link rel="canonical" href="https://piegu.github.io/insiders/">
+  <meta property="og:url" content="https://piegu.github.io/insiders/">
+  <meta property="og:title" content="INSIDERS — Dans les coulisses de la Silicon Valley">
+  <meta property="og:description" content="Exploration chaleureuse et critique des 6 épisodes de Silicon Carne (Carlos Diaz et Chloé Roumengas), confrontée aux études du MIT, de Stanford et du NBER.">
+  <meta property="og:image" content="https://piegu.github.io/insiders/assets/images/insiders-hero-v2.jpg">
+  <meta property="og:image:width" content="1376">
+  <meta property="og:image:height" content="768">
+  <meta property="og:image:alt" content="Crédit Image : Silicon Carne (https://siliconcarne.substack.com/)">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="INSIDERS — Dans les coulisses de la Silicon Valley">
+  <meta name="twitter:description" content="Les 6 épisodes de Silicon Carne appréciés et fact-checkés depuis le Brésil par Pierre Guillou.">
+  <meta name="twitter:image" content="https://piegu.github.io/insiders/assets/images/insiders-hero-v2.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js" defer></script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+  <!-- BARRE SUPÉRIEURE + MENU HAMBURGER 3 LIGNES -->
+  <nav class="site-topbar" aria-label="Barre de navigation principale">
+    <div class="site-topbar-inner">
+      <button type="button" class="topbar-brand" onclick="switchMainTab('overview', { scrollToTabs: false }); window.scrollTo({ top: 0, behavior: 'smooth' });" aria-label="Retour à l'accueil INSIDERS">
+        <span class="topbar-brand-badge">INSIDERS</span>
+        <span class="topbar-brand-sub">Dans les coulisses de la Silicon Valley</span>
+      </button>
+      <div class="topbar-actions">
+        <button
+          type="button"
+          id="menu-toggle"
+          class="menu-toggle-btn"
+          aria-expanded="false"
+          aria-controls="nav-drawer"
+          aria-label="Ouvrir le menu de navigation"
+          onclick="toggleDrawer()"
+        >
+          <span class="hamburger-icon" aria-hidden="true">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </span>
+          <span>Menu</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- TIROIR DE NAVIGATION (MOBILE & DESKTOP) -->
+  <div id="drawer-backdrop" class="drawer-backdrop" onclick="closeDrawer()" aria-hidden="true"></div>
+  <aside id="nav-drawer" class="nav-drawer" role="dialog" aria-modal="true" aria-label="Menu principal de navigation" aria-hidden="true">
+    <div class="nav-drawer-head">
+      <span class="nav-drawer-title">Navigation · INSIDERS</span>
+      <button type="button" id="drawer-close-btn" class="drawer-close-btn" onclick="closeDrawer()" aria-label="Fermer le menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="nav-drawer-body">
+      <div>
+        <div class="drawer-group-label">Sections du dossier</div>
+        <ul class="drawer-list">
+          <li><button type="button" class="drawer-link" data-drawer-tab="overview" onclick="navigateFromDrawer('overview')"><span>Vue d'ensemble &amp; Épisodes</span><span aria-hidden="true">→</span></button></li>
+          <li><button type="button" class="drawer-link" data-drawer-tab="explorer" onclick="navigateFromDrawer('explorer')"><span>Explorateur &amp; Vidéos</span><span aria-hidden="true">→</span></button></li>
+          <li><button type="button" class="drawer-link" data-drawer-tab="brazil" onclick="navigateFromDrawer('brazil')"><span>Miroir Brésil (Brasília)</span><span aria-hidden="true">→</span></button></li>
+          <li><button type="button" class="drawer-link" data-drawer-tab="factcheck" onclick="navigateFromDrawer('factcheck')"><span>Fact-Checking (Tout)</span><span aria-hidden="true">→</span></button></li>
+          <li><button type="button" class="drawer-link" data-drawer-tab="directory" onclick="navigateFromDrawer('directory')"><span>Annuaire vérifié</span><span aria-hidden="true">→</span></button></li>
+          <li><button type="button" class="drawer-link" data-drawer-tab="glossary" onclick="navigateFromDrawer('glossary')"><span>Glossaire IA</span><span aria-hidden="true">→</span></button></li>
+          <li><button type="button" class="drawer-link" onclick="closeDrawer(); scrollToElement('sec-colophon')"><span>Crédits &amp; Contact</span><span aria-hidden="true">↓</span></button></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="drawer-group-label">Accès direct par épisode</div>
+        <div class="drawer-ep-grid">
+          <button type="button" class="drawer-ep-btn" data-drawer-ep="1" onclick="openEpisodeFromDrawer(1)">Ép. 1</button>
+          <button type="button" class="drawer-ep-btn" data-drawer-ep="2" onclick="openEpisodeFromDrawer(2)">Ép. 2</button>
+          <button type="button" class="drawer-ep-btn" data-drawer-ep="3" onclick="openEpisodeFromDrawer(3)">Ép. 3</button>
+          <button type="button" class="drawer-ep-btn" data-drawer-ep="4" onclick="openEpisodeFromDrawer(4)">Ép. 4</button>
+          <button type="button" class="drawer-ep-btn" data-drawer-ep="5" onclick="openEpisodeFromDrawer(5)">Ép. 5</button>
+          <button type="button" class="drawer-ep-btn" data-drawer-ep="6" onclick="openEpisodeFromDrawer(6)">Ép. 6</button>
+        </div>
+      </div>
+
+      <div>
+        <div class="drawer-group-label">Liens externes</div>
+        <ul class="drawer-list">
+          <li>
+            <a class="drawer-link" href="https://www.youtube.com/watch?v=9OEw0ULrODo&amp;list=PLWOBH7lXDKns" target="_blank" rel="noopener noreferrer">
+              <span style="display:inline-flex;align-items:center;gap:0.5rem;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="4" fill="#d70100"/><path d="M10 9.2L15.6 12L10 14.8V9.2Z" fill="#FFFFFF"/></svg><span>Playlist officielle YouTube</span></span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link" href="https://siliconcarne.substack.com/" target="_blank" rel="noopener noreferrer">
+              <span>Silicon Carne · Substack</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link" href="https://www.linkedin.com/in/pierreguillou/" target="_blank" rel="noopener noreferrer">
+              <span style="display:inline-flex;align-items:center;gap:0.5rem;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#0A66C2" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg><span>Pierre Guillou · LinkedIn</span></span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <div class="shell">
+    <!-- 1. HEADER EDITORIAL + LIENS SOCIAUX + PLAYLIST + PHOTO + SPOTLIGHT -->
+    <header class="hero-header">
+      <div class="eyebrow-row">
+        <span class="eyebrow-dot" aria-hidden="true"></span>
+        <span>Dossier d'Investigation &amp; Vérification Scientifique · Édition V3</span>
+      </div>
+
+      <h1 class="hero-title">
+        <span class="hero-title-line1">INSIDERS</span>
+        <span class="hero-title-line2">Dans les coulisses de la Silicon Valley</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Apprécié et fact-checké depuis le Brésil par
+        <a class="pierre-link" href="https://www.linkedin.com/in/pierreguillou/" target="_blank" rel="noopener noreferrer">Pierre</a>
+      </p>
+
+      <p class="hero-lede">
+        Une exploration chaleureuse et critique des 6 épisodes de la série documentaire de Silicon Carne tournée à San Francisco par Carlos Diaz et Chloé Roumengas : ce que disent les startupeurs, investisseurs et chercheurs sur place, confronté aux études du MIT, de Stanford et du NBER.
+      </p>
+
+      <!-- Icônes sociales cliquables -->
+      <div class="hero-social-bar" aria-label="Profils et chaînes officiels de la série">
+        <a class="social-chip" href="https://www.youtube.com/@siliconcarnepod" target="_blank" rel="noopener noreferrer" title="Chaîne YouTube Silicon Carne (nouvel onglet)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="4" fill="#d70100"/><path d="M10 9.2L15.6 12L10 14.8V9.2Z" fill="#FFFFFF"/></svg>
+          <span>Silicon Carne · YouTube</span>
+        </a>
+        <a class="social-chip" href="https://x.com/siliconcarnesf" target="_blank" rel="noopener noreferrer" title="Compte X Silicon Carne (nouvel onglet)">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          <span>Silicon Carne · X</span>
+        </a>
+        <a class="social-chip" href="https://www.linkedin.com/in/carlosdiazprofile/" target="_blank" rel="noopener noreferrer" title="Profil LinkedIn de Carlos Diaz (nouvel onglet)">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#0A66C2" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          <span>Carlos Diaz</span>
+        </a>
+        <a class="social-chip" href="https://www.linkedin.com/in/chlo%C3%A9-roumengas-2227491a9" target="_blank" rel="noopener noreferrer" title="Profil LinkedIn de Chloé Roumengas (nouvel onglet)">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#0A66C2" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          <span>Chloé Roumengas</span>
+        </a>
+      </div>
+
+      <!-- Lien Playlist avec icône Silicon Carne + icône YouTube -->
+      <div class="playlist-cta-row">
+        <a class="playlist-cta-link" href="https://www.youtube.com/watch?v=9OEw0ULrODo&amp;list=PLWOBH7lXDKns" target="_blank" rel="noopener noreferrer">
+          <span class="sc-badge-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M16.5 4.5C15.5 3 13.5 2.5 12 3.5C13 4.5 13 6 12 7C9 8.5 5.5 12 5 16.5C4.8 18.8 6.5 20.5 8.8 20.2C13.5 19.6 18.5 15 19 9.5C19.2 7.2 18 5.5 16.5 4.5Z" fill="#FFFFFF"/><path d="M14.5 5.2C15.2 3.8 16.5 3 18 2.8" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="4" fill="#d70100"/><path d="M10 9.2L15.6 12L10 14.8V9.2Z" fill="#FFFFFF"/></svg>
+          <span>Playlist de tous les épisodes de la série</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </a>
+      </div>
+
+      <!-- Grande photo Silicon Carne (Point 4) -->
+      <figure id="hero-photo-figure" class="hero-photo-figure">
+        <div class="hero-photo-frame">
+          <img
+            src="assets/images/insiders-hero-v2.jpg"
+            alt="INSIDERS — Dans les coulisses de la Silicon Valley, avec Pierre Guillou (t-shirt PIERRE INSIDER AU BRÉSIL), Chloé Roumengas et Carlos Diaz. Crédit Image : Silicon Carne (https://siliconcarne.substack.com/)"
+            class="hero-photo-img"
+            width="1376"
+            height="768"
+            decoding="async"
+          >
+        </div>
+        <figcaption class="hero-photo-caption">
+          Crédit Image : Silicon Carne (<a href="https://siliconcarne.substack.com/" target="_blank" rel="noopener noreferrer">https://siliconcarne.substack.com/</a>)
+        </figcaption>
+      </figure>
+
+      <!-- Recherche Spotlight -->
+      <div class="spotlight-wrap">
+        <label class="spotlight-label" for="spotlight-search">
+          <span>Recherche instantanée Spotlight (épisodes, intervenants, fact-checks, concepts)</span>
+          <span class="kbd-hint">Raccourci : /</span>
+        </label>
+        <div class="spotlight-box">
+          <span class="spotlight-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </span>
+          <input
+            type="search"
+            id="spotlight-search"
+            class="spotlight-input"
+            placeholder="Ex. CoreWeave, Acemoglu, pDO, Jennifer Prenky, Anduril, Moravec…"
+            oninput="handleSpotlightInput(this.value)"
+            autocomplete="off"
+          >
+          <button type="button" id="spotlight-clear-btn" class="spotlight-clear" onclick="clearSpotlight()">
+            Effacer
+          </button>
+        </div>
+        <div id="spotlight-results" class="spotlight-results" role="region" aria-live="polite"></div>
+      </div>
+    </header>
+
+    <!-- NAVIGATION PAR ONGLETS PRINCIPAUX (Point 5) -->
+    <nav id="main-tabs-nav" class="main-tabs-nav" aria-label="Sections principales du dossier">
+      <div class="main-tablist" role="tablist" aria-label="Onglets du dossier INSIDERS">
+        <button type="button" role="tab" id="tab-overview" class="main-tab-btn" data-tab="overview" aria-selected="true" aria-controls="panel-overview" tabindex="0" onclick="switchMainTab('overview', { scrollToTabs: false })">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
+          <span>Vue d'ensemble</span>
+        </button>
+        <button type="button" role="tab" id="tab-explorer" class="main-tab-btn" data-tab="explorer" aria-selected="false" aria-controls="panel-explorer" tabindex="-1" onclick="switchMainTab('explorer', { scrollToTabs: false })">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+          <span>Épisodes &amp; Vidéos</span>
+        </button>
+        <button type="button" role="tab" id="tab-brazil" class="main-tab-btn" data-tab="brazil" aria-selected="false" aria-controls="panel-brazil" tabindex="-1" onclick="switchMainTab('brazil', { scrollToTabs: false })">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>Miroir Brésil</span>
+        </button>
+        <button type="button" role="tab" id="tab-factcheck" class="main-tab-btn" data-tab="factcheck" aria-selected="false" aria-controls="panel-factcheck" tabindex="-1" onclick="switchMainTab('factcheck', { resetFactCheck: true, scrollToTabs: false })">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+          <span>Fact-Checking</span>
+        </button>
+        <button type="button" role="tab" id="tab-directory" class="main-tab-btn" data-tab="directory" aria-selected="false" aria-controls="panel-directory" tabindex="-1" onclick="switchMainTab('directory', { scrollToTabs: false })">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <span>Annuaire</span>
+        </button>
+        <button type="button" role="tab" id="tab-glossary" class="main-tab-btn" data-tab="glossary" aria-selected="false" aria-controls="panel-glossary" tabindex="-1" onclick="switchMainTab('glossary', { scrollToTabs: false })">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          <span>Glossaire IA</span>
+        </button>
+      </div>
+    </nav>
+
+    <main id="main-content" tabindex="-1">
+      <!-- ONGLET 1 : VUE D'ENSEMBLE & CARROUSEL DES ÉPISODES -->
+      <div id="panel-overview" class="tab-panel" role="tabpanel" aria-labelledby="tab-overview">
+        <!-- Légende sémantique claire -->
+        <section aria-label="Code couleur éditorial" class="semantic-legend">
+          <div class="legend-card">
+            <span class="legend-swatch swatch-terracotta" aria-hidden="true"></span>
+            <div>
+              <div class="legend-title">Terracotta — Propos du documentaire</div>
+              <div class="legend-desc">Thèses, anecdotes et citations directes des intervenants.</div>
+            </div>
+          </div>
+          <div class="legend-card">
+            <span class="legend-swatch swatch-sage" aria-hidden="true"></span>
+            <div>
+              <div class="legend-title">Vert Sauge &amp; Pétrole — Fact-Checking</div>
+              <div class="legend-desc">Études MIT, Stanford, NBER, PitchBook &amp; CSIS.</div>
+            </div>
+          </div>
+          <div class="legend-card">
+            <span class="legend-swatch swatch-amber" aria-hidden="true"></span>
+            <div>
+              <div class="legend-title">Ambre — Opportunités Business</div>
+              <div class="legend-desc">Idées de startups, modèles et marchés émergents.</div>
+            </div>
+          </div>
+          <div class="legend-card">
+            <span class="legend-swatch swatch-slate" aria-hidden="true"></span>
+            <div>
+              <div class="legend-title">Ardoise — Lois, Géopolitique &amp; Éthique</div>
+              <div class="legend-desc">Régulations, semi-conducteurs et souveraineté.</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Chiffres clés d'ouverture -->
+        <section class="kpi-grid" aria-label="Repères chiffrés de la série">
+          <article class="kpi-card">
+            <span class="kpi-label">Série analysée</span>
+            <span class="kpi-value">6 / 6 épisodes</span>
+            <span class="kpi-note">2 h 21 min d'enquête complète à San Francisco (série intégrale, Ép. 1–6).</span>
+          </article>
+          <article class="kpi-card">
+            <span class="kpi-label">Capital déployé (Ép. 2)</span>
+            <span class="kpi-value">600 Md$</span>
+            <span class="kpi-note">Investis par les VC en 6 mois, avec 70 % réinvestis autour de SF.</span>
+          </article>
+          <article class="kpi-card">
+            <span class="kpi-label">Mur de rentabilité (Ép. 2)</span>
+            <span class="kpi-value">2 500 Md$</span>
+            <span class="kpi-note">Revenus annuels requis dans 5 ans pour amortir le CapEx IA (×16).</span>
+          </article>
+          <article class="kpi-card">
+            <span class="kpi-label">Budget Sécurité (Ép. 5)</span>
+            <span class="kpi-value">&lt; 2 %</span>
+            <span class="kpi-note">Part du compute allouée historiquement à l'alignement selon Jan Leike.</span>
+          </article>
+        </section>
+
+        <!-- Carrousel visuel des épisodes -->
+        <section id="sec-carousel" class="section-block">
+          <div class="section-head">
+            <div>
+              <div class="section-kicker">Série documentaire · 6 volets (Intégrale)</div>
+              <h2 class="section-title">Parcours des épisodes</h2>
+              <p class="section-sub">Faites défiler les 6 épisodes analysés et ouvrez un épisode pour regarder la vidéo directement ici, lire sa fiche complète et accéder à son fact-checking dédié.</p>
+            </div>
+            <div class="carousel-controls">
+              <button type="button" class="icon-btn" onclick="scrollCarousel(-1)" aria-label="Épisode précédent">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+              </button>
+              <button type="button" class="icon-btn" onclick="scrollCarousel(1)" aria-label="Épisode suivant">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div id="carousel-track" class="carousel-track" role="region" aria-label="Carrousel des épisodes"></div>
+        </section>
+
+        <!-- Encadré éditorial : Démarche & Remerciements (Point 10) -->
+        <section id="sec-demarche" class="demarche-card" aria-labelledby="demarche-heading">
+          <div class="demarche-header">
+            <h2 id="demarche-heading" class="demarche-title">Démarche &amp; Remerciements</h2>
+            <span class="badge badge-petrol">Note éditoriale</span>
+          </div>
+          <div class="demarche-body">
+            <p>
+              <strong>Pierre Guillou</strong> a étudié l'ensemble des épisodes de la série documentaire à l'aide de <strong>Notebook Gemini</strong> afin de structurer les thèses exposées et d'y associer, pour chaque affirmation majeure, une évaluation critique : vérification des faits, détection d'éventuelles imprécisions ou risques de désinformation, et fact-checking sourcé à partir d'études académiques et de rapports économiques de référence.
+            </p>
+            <p>
+              La conception et la réalisation finale de cette page web ont été finalisées avec <strong>Grok Bot</strong>.
+            </p>
+            <p>
+              Pierre Guillou tient à remercier chaleureusement <strong>Carlos Diaz</strong> et <strong>Chloé Roumengas</strong> pour cette série remarquablement riche en témoignages et en données de terrain. Elle offre à un large public, en particulier francophone, des clés concrètes pour comprendre comment l'intelligence artificielle a déjà commencé à transformer notre époque et ce qui se prépare dès aujourd'hui dans la Silicon Valley pour les évolutions de 2027.
+            </p>
+          </div>
+        </section>
+      </div>
+
+      <!-- ONGLET 2 : EXPLORATEUR D'ÉPISODES (1 à 6) + EMBED YOUTUBE + GRAPHIQUE MACRO -->
+      <div id="panel-explorer" class="tab-panel" role="tabpanel" aria-labelledby="tab-explorer" hidden>
+        <section id="sec-explorer" class="section-block">
+          <div class="section-head">
+            <div>
+              <div class="section-kicker">Exploration guidée · Épisodes 1 à 6</div>
+              <h2 class="section-title">Explorateur détaillé d'épisode &amp; Vidéo</h2>
+              <p class="section-sub">Sélectionnez un épisode pour visionner la vidéo sans quitter la page, consulter ses 5 thèses majeures, les opportunités business, les enjeux réglementaires, les citations exactes et son fact-checking ciblé.</p>
+            </div>
+          </div>
+
+          <div id="episode-tabs" class="ep-tabs" role="tablist" aria-label="Choisir un épisode"></div>
+
+          <div id="episode-explorer-body" class="explorer-grid"></div>
+
+          <!-- Visualisation interactive des ordres de grandeur financiers -->
+          <div class="chart-panel">
+            <div class="explorer-header-row">
+              <div>
+                <span class="badge badge-petrol">Mise en perspective chiffrée</span>
+                <h3 id="chart-title" class="explorer-title" style="margin-top: var(--space-xs);">L'équation économique de l'IA : Revenus réels vs Attentes (Md$)</h3>
+              </div>
+              <div class="ep-tabs" role="group" aria-label="Choisir la vue graphique">
+                <button type="button" id="chart-btn-rev" class="pill-tab is-petrol is-active" onclick="switchChartMode('revenue')">Revenus vs CapEx (Ép. 2)</button>
+                <button type="button" id="chart-btn-val" class="pill-tab is-petrol" onclick="switchChartMode('valuation')">Vitesse de valorisation (Ép. 4)</button>
+              </div>
+            </div>
+            <p id="chart-caption" class="section-sub" style="margin: 0;">Comparaison issue de l'Épisode 2 (Frédéric Rombaut &amp; Carlos Diaz) : l'ensemble des labos d'IA génère moins de chiffre d'affaires que les traitements anti-obésité GLP-1, loin des 2 500 Md$ requis d'ici 5 ans.</p>
+            <div class="chart-box">
+              <canvas id="macro-chart" aria-label="Graphique comparatif économique de la série INSIDERS"></canvas>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ONGLET V2 : MIROIR BRÉSIL (LE REGARD DE PIERRE GUILLOU DEPUIS BRASÍLIA) -->
+      <div id="panel-brazil" class="tab-panel" role="tabpanel" aria-labelledby="tab-brazil" hidden>
+        <section id="sec-brazil" class="section-block">
+          <div id="brazil-mirror-root"></div>
+        </section>
+      </div>
+
+      <!-- ONGLET 3 : ESPACE FACT-CHECKING & ESPRIT CRITIQUE -->
+      <div id="panel-factcheck" class="tab-panel" role="tabpanel" aria-labelledby="tab-factcheck" hidden>
+        <section id="sec-factcheck" class="section-block">
+          <div class="section-head">
+            <div>
+              <div class="section-kicker is-sage">Esprit critique · Vérification indépendante</div>
+              <h2 class="section-title">Fact-Checking : Récit vidéo vs Données scientifiques</h2>
+              <p class="section-sub">Confrontation directe entre les affirmations entendues dans la Silicon Valley (à gauche, en terracotta) et les études académiques ou rapports économiques externes (à droite, en vert sauge).</p>
+            </div>
+          </div>
+
+          <div id="fc-context-banner" class="fc-context-banner" hidden></div>
+
+          <div class="filter-bar">
+            <div class="filter-group" id="fc-ep-filters" role="group" aria-label="Filtrer les fact-checks par épisode"></div>
+            <div class="filter-group" id="fc-topic-filters" role="group" aria-label="Filtrer les fact-checks par thème"></div>
+          </div>
+
+          <div id="factcheck-list" class="fc-list"></div>
+        </section>
+      </div>
+
+      <!-- ONGLET 4 : ANNUAIRE COMPLET DES ENTITÉS -->
+      <div id="panel-directory" class="tab-panel" role="tabpanel" aria-labelledby="tab-directory" hidden>
+        <section id="sec-directory" class="section-block">
+          <div class="section-head">
+            <div>
+              <div class="section-kicker is-petrol">Répertoire vérifié · 0 % Wikipédia pour les personnes</div>
+              <h2 class="section-title">Annuaire des intervenants, entreprises &amp; institutions</h2>
+              <p class="section-sub">Toutes les personnalités citées avec leur adresse LinkedIn officielle exclusive (ou compte X / page universitaire lorsqu'aucun LinkedIn n'existe) et les sites web officiels des entreprises et laboratoires.</p>
+            </div>
+          </div>
+
+          <div class="directory-controls">
+            <div class="field-stack">
+              <label class="field-label" for="dir-search">Rechercher une personne, entreprise ou institution</label>
+              <input
+                type="search"
+                id="dir-search"
+                class="text-input"
+                placeholder="Filtrer par nom, rôle ou secteur…"
+                oninput="renderDirectory()"
+              >
+            </div>
+            <div class="field-stack">
+              <label class="field-label" for="dir-ep-select">Épisode d'apparition</label>
+              <select id="dir-ep-select" class="select-input" onchange="renderDirectory()">
+                <option value="all">Tous les épisodes (1–6)</option>
+                <option value="1">Épisode 1 — Cœur de la Valley</option>
+                <option value="2">Épisode 2 — Bulle de l'IA</option>
+                <option value="3">Épisode 3 — Tech &amp; Pouvoir</option>
+                <option value="4">Épisode 4 — Fabrique des géants</option>
+                <option value="5">Épisode 5 — Dangers de l'IA</option>
+                <option value="6">Épisode 6 — La Silicon Valley nous veut-elle du bien ? (Final)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="ep-tabs" id="dir-type-tabs" role="group" aria-label="Filtrer par catégorie d'entité"></div>
+          <div id="directory-grid" class="entity-grid"></div>
+        </section>
+      </div>
+
+      <!-- ONGLET 5 : GLOSSAIRE DES CONCEPTS IA -->
+      <div id="panel-glossary" class="tab-panel" role="tabpanel" aria-labelledby="tab-glossary" hidden>
+        <section id="sec-glossary" class="section-block">
+          <div class="section-head">
+            <div>
+              <div class="section-kicker is-slate">Pédagogie grand public · Comprendre sans jargon</div>
+              <h2 class="section-title">Glossaire des concepts clés de l'IA</h2>
+              <p class="section-sub">Les notions incontournables pour décrypter les débats de la Silicon Valley, expliquées en langage simple avec des exemples tirés du documentaire.</p>
+            </div>
+          </div>
+
+          <div class="ep-tabs" id="glossary-cat-tabs" role="group" aria-label="Filtrer le glossaire par thème"></div>
+          <div id="glossary-grid" class="glossary-grid"></div>
+        </section>
+      </div>
+    </main>
+
+    <!-- PIED DE PAGE ÉDITORIAL STRUCTURÉ : CRÉDITS, RESPONSABILITÉS & CONTACT (Point 11) -->
+    <footer id="sec-colophon" class="colophon-footer" aria-labelledby="colophon-heading">
+      <div class="colophon-head">
+        <span class="section-kicker is-petrol">Colophon &amp; Transparence éditoriale</span>
+        <h2 id="colophon-heading" class="colophon-title">Crédits, Responsabilités &amp; Contact</h2>
+      </div>
+
+      <div class="colophon-grid">
+        <div class="colophon-info">
+          <div class="colophon-block">
+            <h3>Crédits intégraux à Silicon Carne</h3>
+            <p>
+              Tout le crédit du travail journalistique, de terrain, de réalisation et d'interviews revient intégralement à <strong>Silicon Carne</strong> — <strong>Carlos Diaz</strong> et <strong>Chloé Roumengas</strong> — ainsi qu'aux équipes de production de la série <em>INSIDERS</em>.
+            </p>
+            <div class="colophon-links">
+              <a class="social-chip" href="https://www.youtube.com/@siliconcarnepod" target="_blank" rel="noopener noreferrer">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="4" fill="#d70100"/><path d="M10 9.2L15.6 12L10 14.8V9.2Z" fill="#FFFFFF"/></svg><span>YouTube Silicon Carne</span>
+              </a>
+              <a class="social-chip" href="https://x.com/siliconcarnesf" target="_blank" rel="noopener noreferrer">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X @siliconcarnesf</span>
+              </a>
+              <a class="social-chip" href="https://siliconcarne.substack.com/" target="_blank" rel="noopener noreferrer">
+                <span>Substack Silicon Carne</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="colophon-block">
+            <h3>Contexte &amp; Esprit de la démarche</h3>
+            <p>
+              Ce dossier de lecture a été réalisé par <a class="pierre-link" href="https://www.linkedin.com/in/pierreguillou/" target="_blank" rel="noopener noreferrer">Pierre Guillou</a> à l'aide de <strong>Notebook Gemini</strong> pour l'analyse et le fact-checking sourcé, puis finalisé avec <strong>Grok Bot</strong>. Un grand merci à Carlos Diaz et Chloé Roumengas pour cette série passionnante et utile.
+            </p>
+            <div class="colophon-callout">
+              <strong>Mise au point importante :</strong> l'esprit critique apporté sur cette page n'est en aucune manière une critique de la série <em>INSIDERS</em>. Son seul objectif est d'enrichir le visionnage en apportant encore plus d'informations, de sources vérifiées et de recul grâce au fact-checking.
+            </div>
+          </div>
+
+          <div class="colophon-block">
+            <h3>Responsabilités &amp; Signalement d'erreur</h3>
+            <p>
+              Cette page web est une initiative personnelle, indépendante et non affiliée à Silicon Carne. Malgré le soin apporté aux vérifications, si une information inexacte, un lien brisé ou une imprécision s'était glissé sur ce site, n'hésitez pas à le signaler via le formulaire ci-contre afin qu'il soit corrigé rapidement.
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-panel">
+          <h3>Écrire à Pierre / Signaler une erreur</h3>
+          <p class="contact-panel-sub">Une remarque, une source complémentaire ou une erreur à corriger ? Utilisez ce formulaire.</p>
+
+          <form id="contact-form" class="contact-form" data-contact-endpoint="" novalidate onsubmit="handleContactSubmit(event)">
+            <div class="form-field">
+              <label for="contact-name">Nom <span aria-hidden="true">*</span></label>
+              <input type="text" id="contact-name" name="name" class="form-control" required autocomplete="name" placeholder="Votre nom ou prénom">
+            </div>
+
+            <div class="form-field">
+              <label for="contact-email">E-mail <span aria-hidden="true">*</span></label>
+              <input type="email" id="contact-email" name="email" class="form-control" required autocomplete="email" placeholder="vous@exemple.com">
+            </div>
+
+            <div class="form-field">
+              <label for="contact-topic">Section / Épisode concerné</label>
+              <select id="contact-topic" name="topic" class="form-control">
+                <option value="Général / Remarque">Général / Remarque</option>
+                <option value="Épisode 1 — Au cœur de la Silicon Valley">Épisode 1 — Au cœur de la Silicon Valley</option>
+                <option value="Épisode 2 — La bulle de l'IA">Épisode 2 — La bulle de l'IA</option>
+                <option value="Épisode 3 — Tech &amp; Pouvoir">Épisode 3 — Tech &amp; Pouvoir</option>
+                <option value="Épisode 4 — Fabrique des géants">Épisode 4 — Fabrique des géants</option>
+                <option value="Épisode 5 — Dangers de l'IA">Épisode 5 — Dangers de l'IA</option>
+                <option value="Fact-Checking">Fact-Checking</option>
+                <option value="Annuaire / Glossaire">Annuaire / Glossaire</option>
+                <option value="Signaler une erreur">Signaler une erreur sur la page</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="contact-message">Message <span aria-hidden="true">*</span></label>
+              <textarea id="contact-message" name="message" class="form-control" required placeholder="Votre message ou la précision à apporter…"></textarea>
+            </div>
+
+            <button type="submit" class="contact-submit-btn">
+              <span>Envoyer le message</span>
+            </button>
+
+            <div id="contact-feedback" class="contact-feedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+
+      <div class="colophon-bottom-bar">
+        <div>
+          <strong>INSIDERS — Dans les coulisses de la Silicon Valley</strong> · Apprécié et fact-checké depuis le Brésil par
+          <a class="pierre-link" href="https://www.linkedin.com/in/pierreguillou/" target="_blank" rel="noopener noreferrer">Pierre</a>.
+        </div>
+        <div>
+          Sources documentaires : série INSIDERS (Silicon Carne &amp; The Roum, Ép. 1–6) · Références croisées : MIT, Stanford HAI, NBER, PitchBook, CSIS, Brookings, Sequoia Capital, Gartner, Goldman Sachs, FTC.
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
