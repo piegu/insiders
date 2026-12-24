@@ -789,7 +789,6 @@
       const parts = clean.split(/\s+/);
       if (parts.length < 2) return clean;
       let idx = parts.length - 1;
-      // « Nicolas de Seigne » : la particule n'est pas prise en compte, classement sous S
       while (idx > 1 && DIR_PARTICLES.has(dirStripAccents(parts[idx - 1]).toLowerCase())) idx--;
       return parts.slice(idx).join(' ');
     }

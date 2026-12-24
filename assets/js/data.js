@@ -118,7 +118,7 @@ const EPISODES = [
         ytRef: `youtube.com/watch?v=g-Q29MjfSzI`,
         hosts: `Chloé Roumengas & Carlos Diaz`,
         hook: `Immersion chez Y Combinator et la Hacker House The Bridge, essor de la robotique et remise en cause des LLM par Jennifer Prenky.`,
-        pitch: `Ce quatrième épisode pénètre dans les incubateurs et laboratoires de la Silicon Valley pour comprendre comment naissent les géants de l'IA et de la robotique. Visite chez Y Combinator avec Nicolas de Seigne, immersion dans la Hacker House The Bridge avec de jeunes fondateurs européens, puis échange décisif avec Jennifer Prenky (ex-Google DeepMind) sur les limites des modèles de langage face au monde physique.`,
+        pitch: `Ce quatrième épisode pénètre dans les incubateurs et laboratoires de la Silicon Valley pour comprendre comment naissent les géants de l'IA et de la robotique. Visite chez Y Combinator avec Nicolas Dessaigne, immersion dans la Hacker House The Bridge avec de jeunes fondateurs européens, puis échange décisif avec Jennifer Prenky (ex-Google DeepMind) sur les limites des modèles de langage face au monde physique.`,
         theses: [
           { title: `Y Combinator comme matrice de l'IA mondiale`, desc: `Avec 250 startups par batch (90 % en IA) et des chèques de 500 000 $, YC a vu naître OpenAI puis Anthropic.` },
           { title: `La culture d'immersion des Hacker Houses`, desc: `À The Bridge, 50 jeunes fondateurs vivent et travaillent en tunnel intensif pendant 8 semaines à San Francisco pour passer de 0 à 1.` },
@@ -138,7 +138,7 @@ const EPISODES = [
           { title: `Intégrité scientifique vs pression financière`, desc: `Départ de chercheurs seniors refusant l'enfermement stratégique imposé par des levées pré-produit (Thinking Machines à 2 Md$).` }
         ],
         verbatims: [
-          { quote: `Ce n'est pas nous qui décidons de ce que les fondateurs construisent. Nous sommes observateurs du futur et nous sommes là pour aider les fondateurs à le créer.`, author: `Nicolas de Seigne`, context: `Partner chez Y Combinator sur la philosophie de sélection de l'accélérateur.` },
+          { quote: `Ce n'est pas nous qui décidons de ce que les fondateurs construisent. Nous sommes observateurs du futur et nous sommes là pour aider les fondateurs à le créer.`, author: `Nicolas Dessaigne`, context: `Partner chez Y Combinator sur la philosophie de sélection de l'accélérateur.` },
           { quote: `Si je lâche un œuf sur la moquette, les lois de la physique ne sont pas représentées par du langage. On ne peut pas tout résoudre avec des mots et des LLMs.`, author: `Jennifer Prenky`, context: `Chercheuse ex-Google DeepMind expliquant l'essor des World Models.` },
           { quote: `Quand tu as mis 10 milliards dans les LLM, tu ne veux pas entendre qu'il y a une alternative plus puissante. Les investisseurs s'enferment dans leur déni.`, author: `Jennifer Prenky`, context: `Critique de la dépendance financière des capitaux-risqueurs aux architectures textuelles.` },
           { quote: `Anthropic a atteint 1 500 milliards de valorisation en 5 ans. Apple avait mis 42 ans. Ce n'est plus seulement l'histoire de la Tech, c'est l'histoire de l'économie.`, author: `Chloé Roumengas`, context: `Synthèse de l'accélération historique des valorisations IA.` }
@@ -382,7 +382,7 @@ const EPISODES = [
       { name: `Joe Lonsdale`, sortKey: `Lonsdale`, type: `person`, episodes: [3], role: `Co-fondateur de Palantir et Managing Partner chez 8VC`, url: `linkedin.com/in/joelonsdale`, platform: `LinkedIn` },
       { name: `Lina Khan`, sortKey: `Khan`, type: `person`, episodes: [1,2,3], role: `Présidente de la Federal Trade Commission (FTC)`, url: `linkedin.com/in/lina-khan-b2034057`, platform: `LinkedIn` },
       { name: `Guillaume Verdon`, sortKey: `Verdon`, type: `person`, episodes: [1,3], role: `Physicien et fondateur du mouvement e/acc (Beff Jezos)`, url: `linkedin.com/in/gverdon`, platform: `LinkedIn` },
-      { name: `Nicolas de Seigne`, sortKey: `Seigne`, type: `person`, episodes: [4], role: `Partner chez Y Combinator, co-fondateur d'Algolia`, url: `linkedin.com/in/nicolasdeseigne`, platform: `LinkedIn` },
+      { name: `Nicolas Dessaigne`, sortKey: `Dessaigne`, type: `person`, episodes: [4], role: `Partner chez Y Combinator, co-fondateur d'Algolia`, url: `linkedin.com/in/nicolasdeseigne`, platform: `LinkedIn` },
       { name: `Jennifer Prenky`, sortKey: `Prenky`, type: `person`, episodes: [4], role: `Chercheuse en IA, fondatrice de labo, ex-Google DeepMind`, url: `linkedin.com/in/jenniferprenky`, platform: `LinkedIn` },
       { name: `Mira Murati`, sortKey: `Murati`, type: `person`, episodes: [4], role: `Fondatrice de Thinking Machines, ex-CTO d'OpenAI`, url: `linkedin.com/in/miramurati`, platform: `LinkedIn` },
       { name: `Sam Altman`, sortKey: `Altman`, type: `person`, episodes: [2,4,5,6], role: `Co-fondateur et PDG d'OpenAI`, url: `linkedin.com/in/samaltman`, platform: `LinkedIn` },
