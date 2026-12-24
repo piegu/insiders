@@ -1066,48 +1066,38 @@
         return;
       }
 
-      const formatted = [
-        'Objet : [INSIDERS Silicon Valley] ' + topic,
-        'De : ' + name + ' (' + email + ')',
-        'Section : ' + topic,
-        '---',
-        message
-      ].join('\n');
-      state.lastFormattedContactMsg = formatted;
-
       const endpoint = (form.getAttribute('data-contact-endpoint') || '').trim();
-      if (endpoint) {
-        try {
-          const resp = await fetch(endpoint, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-            body: JSON.stringify({ name, email, topic, message })
-          });
-          if (resp.ok) {
-            feedback.className = 'contact-feedback is-success';
-            feedback.textContent = 'Merci ' + name + ', votre message a bien été transmis à Pierre.';
-            form.reset();
-            return;
-          }
-        } catch (_) {
-          // Fallback to client-side confirmation below
-        }
-      }
+      const submitBtn = form.querySelector('button[type="submit"]');
+      const submitLabel = submitBtn ? submitBtn.querySelector('span') : null;
+      const originalLabel = submitLabel ? submitLabel.textContent : '';
+      if (submitBtn) submitBtn.disabled = true;
+      if (submitLabel) submitLabel.textContent = 'Envoi en cours...';
+      feedback.className = 'contact-feedback';
+      feedback.textContent = 'Envoi de votre message en cours…';
 
-      feedback.className = 'contact-feedback is-success';
-      feedback.innerHTML = `
-        <div><strong>Message prêt pour Pierre :</strong> merci ${name.replace(/</g, '&lt;')} ! Cette page étant autonome (sans serveur), vous pouvez copier votre message formaté en un clic et l'envoyer directement à Pierre sur LinkedIn.</div>
-        <div class="contact-success-actions">
-          <button type="button" class="copy-btn" onclick="copyText(state.lastFormattedContactMsg, this)">
-            <span>Copier le message formaté</span>
-          </button>
-          <a class="social-chip" href="https://www.linkedin.com/in/pierreguillou/" target="_blank" rel="noopener noreferrer" style="min-height: 40px;">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="#0A66C2" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-            <span>Écrire à Pierre sur LinkedIn</span>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-          </a>
-        </div>
-      `;
+      try {
+        if (!endpoint) throw new Error('no_endpoint');
+        const res = await fetch(endpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          redirect: 'follow',
+          body: JSON.stringify({ name, email, topic, message })
+        });
+        const data = await res.json().catch(() => null);
+        if (!res.ok || !data || !data.ok) {
+          throw new Error((data && data.error) || 'Erreur serveur');
+        }
+        const safeName = name.replace(/</g, '&lt;');
+        feedback.className = 'contact-feedback is-success';
+        feedback.innerHTML = '<strong>Merci ' + safeName + ' !</strong> Votre message a bien été transmis à Pierre. Il vous répondra à l\'adresse e-mail indiquée.';
+        form.reset();
+      } catch (_) {
+        feedback.className = 'contact-feedback is-error';
+        feedback.innerHTML = 'Désolé, votre message n\'a pas pu être envoyé pour le moment. Merci de réessayer dans quelques instants, ou d\'écrire à Pierre via <a href="https://www.linkedin.com/in/pierreguillou/" target="_blank" rel="noopener noreferrer">LinkedIn</a>.';
+      } finally {
+        if (submitBtn) submitBtn.disabled = false;
+        if (submitLabel) submitLabel.textContent = originalLabel;
+      }
     }
 
     // =========================================================================
