@@ -1284,6 +1284,7 @@
         btn.setAttribute('aria-pressed', active ? 'true' : 'false');
       });
       renderBrazilStartupsBlock();
+      setupBrazilScrollSpy();
     }
 
     function renderBrazilUsageChart() {
@@ -1355,12 +1356,51 @@
       renderBrazilUsageChart();
     }
 
+    function setActiveBrazilSubnav(sectionId) {
+      document.querySelectorAll('#br-subnav .br-subnav-pill').forEach(link => {
+        const active = link.getAttribute('data-br-target') === sectionId;
+        link.classList.toggle('is-active', active);
+        if (active) link.setAttribute('aria-current', 'true');
+        else link.removeAttribute('aria-current');
+      });
+    }
+
     function jumpToBrazilSection(sectionId) {
-      switchMainTab('brazil', { scrollToTabs: false });
+      if (state.activeTab !== 'brazil') {
+        switchMainTab('brazil', { scrollToTabs: false });
+      }
+      setActiveBrazilSubnav(sectionId);
       setTimeout(() => {
         const el = document.getElementById(sectionId);
-        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }, 60);
+        if (!el) return;
+        const topbar = document.querySelector('.site-topbar');
+        const subnav = document.getElementById('br-subnav');
+        const topbarH = topbar ? Math.ceil(topbar.getBoundingClientRect().height) : 60;
+        const subnavSticky = subnav && window.getComputedStyle(subnav).position === 'sticky';
+        const subnavH = subnavSticky ? Math.ceil(subnav.getBoundingClientRect().height) : 0;
+        const offset = topbarH + subnavH + 16;
+        const top = el.getBoundingClientRect().top + window.scrollY - offset;
+        const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        window.scrollTo({ top: Math.max(0, top), behavior: reduce ? 'auto' : 'smooth' });
+      }, 50);
+    }
+
+    function setupBrazilScrollSpy() {
+      if (window._brScrollSpyObserver) {
+        window._brScrollSpyObserver.disconnect();
+      }
+      if (typeof IntersectionObserver === 'undefined') return;
+      const sections = document.querySelectorAll('#brazil-mirror-root .br-section[id]');
+      if (!sections.length) return;
+      const observer = new IntersectionObserver(entries => {
+        if (state.activeTab !== 'brazil') return;
+        const visible = entries.filter(e => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (visible.length > 0) {
+          setActiveBrazilSubnav(visible[0].target.id);
+        }
+      }, { rootMargin: '-22% 0px -65% 0px', threshold: 0 });
+      sections.forEach(sec => observer.observe(sec));
+      window._brScrollSpyObserver = observer;
     }
 
     function renderBrazilMirror() {
@@ -1394,24 +1434,38 @@
         </article>
       `).join('');
 
+      const navItems = [
+        { id: 'br-sec-summary', num: '01', label: 'Synthèse 6 épisodes' },
+        { id: 'br-sec-usage', num: '02', label: 'Usages IA (2025–2026)' },
+        { id: 'br-sec-invest', num: '03', label: 'Investissements IA' },
+        { id: 'br-sec-geo', num: '04', label: 'Géographie multipolaire' },
+        { id: 'br-sec-startups', num: '05', label: 'Startups IA vérifiées' },
+        { id: 'br-sec-unis', num: '06', label: 'Universités & CEIA-UFG' },
+        { id: 'br-sec-eco', num: '07', label: 'Coworkings, VC & YC' },
+        { id: 'br-sec-law', num: '08', label: 'Législation IA' }
+      ];
+      const navPillsHtml = navItems.map((it, idx) => `
+        <a class="br-subnav-pill${idx === 0 ? ' is-active' : ''}" href="#${it.id}" data-br-target="${it.id}"${idx === 0 ? ' aria-current="true"' : ''} onclick="event.preventDefault(); jumpToBrazilSection('${it.id}');">
+          <span class="br-subnav-num" aria-hidden="true">${it.num}</span>
+          <span>${it.label}</span>
+        </a>
+      `).join('');
+
       root.innerHTML = `
+        <nav id="br-subnav" class="br-subnav" aria-label="Sommaire et navigation interne Miroir Brésil">
+          <div class="br-subnav-head">
+            <span class="br-subnav-label">Sommaire · Miroir Brésil</span>
+            <span class="br-subnav-count">${navItems.length} sections · accès direct</span>
+          </div>
+          <div class="br-subnav-list">${navPillsHtml}</div>
+        </nav>
+
         <article class="br-hero-card">
           <div class="section-kicker is-sage">${bm.positioning.kicker}</div>
           <h2 class="section-title" style="margin:0;">${bm.positioning.title}</h2>
           <p class="br-hero-lead">${bm.positioning.lead}</p>
           <div class="br-kpi-grid">${kpisHtml}</div>
         </article>
-
-        <nav class="br-subnav" aria-label="Navigation interne Miroir Brésil">
-          <a class="br-subnav-pill" href="#br-sec-summary">Synthèse 6 épisodes</a>
-          <a class="br-subnav-pill" href="#br-sec-usage">Usages IA (2025–2026)</a>
-          <a class="br-subnav-pill" href="#br-sec-invest">Investissements IA</a>
-          <a class="br-subnav-pill" href="#br-sec-geo">Géographie multipolaire</a>
-          <a class="br-subnav-pill" href="#br-sec-startups">Startups IA vérifiées</a>
-          <a class="br-subnav-pill" href="#br-sec-unis">Universités &amp; CEIA-UFG</a>
-          <a class="br-subnav-pill" href="#br-sec-eco">Coworkings, VC &amp; YC</a>
-          <a class="br-subnav-pill" href="#br-sec-law">Législation IA</a>
-        </nav>
 
         <!-- 0. SYNTHÈSE 6 ÉPISODES -->
         <section id="br-sec-summary" class="br-section">
