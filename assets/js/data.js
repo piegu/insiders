@@ -428,7 +428,7 @@ const EPISODES = [
       { name: `Sequoia Capital`, type: `company`, episodes: [1,2], role: `Fonds de capital-risque historique de la Silicon Valley`, url: `sequoiacap.com`, platform: `Site officiel` },
       { name: `TSMC`, type: `company`, episodes: [1], role: `Premier fondeur mondial de semi-conducteurs basé à Taïwan`, url: `tsmc.com`, platform: `Site officiel` },
       { name: `ASML`, type: `company`, episodes: [3], role: `Équipementier néerlandais unique pour la lithographie extrême UV`, url: `asml.com`, platform: `Site officiel` },
-      { name: `The Roum`, type: `company`, episodes: [1,2,3,4,5,6], role: `Organisme de formation et d'acculturation à l'IA co-fondé par Chloé Roumengas`, url: `linkedin.com/in/chlo%C3%A9-roumengas-2227491a9`, platform: `LinkedIn` },
+      { name: `The Roum`, type: `company`, episodes: [1,2,3,4,5,6], role: `Organisme de formation et d'acculturation à l'IA co-fondé par Chloé Roumengas`, url: `theroum.com`, platform: `Site officiel` },
       { name: `Waymo`, type: `company`, episodes: [6], role: `Entreprise spécialisée dans les véhicules autonomes et flottes de robotaxis`, url: `waymo.com`, platform: `Site officiel` },
       { name: `Goldman Sachs`, type: `company`, episodes: [6], role: `Banque d'investissement évaluant l'impact des agents IA sur la productivité sectorielle`, url: `goldmansachs.com`, platform: `Site officiel` },
 

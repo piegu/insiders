@@ -194,7 +194,7 @@
         const isSelected = ep.id === state.selectedEpisode;
         const yt = getYoutubeInfo(ep);
         return `
-          <article class="ep-slide ep-slide-card ${isSelected ? 'is-selected' : ''}">
+          <article class="ep-slide ep-slide-card ${isSelected ? 'is-selected' : ''}" data-ep="${ep.id}" tabindex="0" aria-label="Ouvrir l'épisode ${ep.id} : ${ep.shortTitle}" aria-current="${isSelected ? 'true' : 'false'}">
             <div class="ep-visual">
               <span class="ep-num-big">${ep.code}</span>
               ${getEpisodeSvg(ep.id)}
@@ -220,6 +220,27 @@
       }).join('');
 
       track.innerHTML = cardsHtml;
+    }
+
+    // Toute la carte d'épisode (« Parcours des épisodes ») est cliquable à la souris et au clavier.
+    function setupCarouselCardSelection() {
+      const track = document.getElementById('carousel-track');
+      if (!track || track.dataset.cardSelection === '1') return;
+      track.dataset.cardSelection = '1';
+      track.addEventListener('click', function (e) {
+        if (e.target.closest('a, button')) return; // le bouton et le lien YouTube gardent leur propre action
+        const card = e.target.closest('.ep-slide[data-ep]');
+        if (!card || !track.contains(card)) return;
+        if (window.getSelection && String(window.getSelection()).length > 0) return; // sélection de texte
+        selectEpisode(Number(card.getAttribute('data-ep')), true);
+      });
+      track.addEventListener('keydown', function (e) {
+        if (e.key !== 'Enter' && e.key !== ' ') return;
+        const card = e.target.closest('.ep-slide[data-ep]');
+        if (!card || e.target !== card) return;
+        e.preventDefault();
+        selectEpisode(Number(card.getAttribute('data-ep')), true);
+      });
     }
 
     function scrollCarousel(direction) {
@@ -1410,6 +1431,7 @@
     document.addEventListener('DOMContentLoaded', function () {
       setupTablistKeyboard();
       renderCarousel();
+      setupCarouselCardSelection();
       renderEpisodeTabs();
       renderEpisodeExplorer();
       renderFactCheckFilters();
