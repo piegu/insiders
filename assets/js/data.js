@@ -1515,3 +1515,73 @@ const BRAZIL_MIRROR = {
     }
   ]
 };
+
+const FRANCE_MIRROR = {
+  kicker: "Bonus éditorial · 🇫🇷 Regard d'un Français installé à Brasília",
+  title: "Bonus : Miroir France — le pôle IA européen entre Silicon Valley et Brésil",
+  lead: "Parce que ce dossier est rédigé par un Français vivant à Brasília, impossible d'observer la Silicon Valley et le Brésil sans un clin d'œil analytique à la France. Paris s'est imposé comme le premier pôle IA d'Europe continentale grâce à son école de mathématiques, à une diaspora française omniprésente dans la Silicon Valley (Yann LeCun, Nicolas Dessaigne, Julien Chaumond, Clément Delangue, Carlos Diaz) et à une stratégie assumée de modèles open-weight et d'infrastructures souveraines.",
+  kpis: [
+    { value: "109 Md €", label: "Engagements IA annoncés", sub: "Sommet pour l'action sur l'IA de Paris (fév. 2025)" },
+    { value: "> 21 Md €", label: "Valorisation Mistral AI", sub: "Série D de 3 Md € (sept. 2026) après ASML (2025)" },
+    { value: "1er pôle", label: "IA d'Europe continentale", sub: "Concentration de chercheurs, laboratoires & startups IA" },
+    { value: "EU AI Act", label: "Cadre réglementaire", sub: "Approche par risques, référence face au PL 2338 brésilien" }
+  ],
+  startupsTable: {
+    headers: ["Startup / Labo", "Domaine IA", "Fondateurs clés", "Repères vérifiés (2025–2026)"],
+    rows: [
+      ["<strong>Mistral AI</strong> (Paris)", "Modèles frontière & open-weight", "Arthur Mensch, Guillaume Lample, Timothée Lacroix", "Série C de 1,7 Md € menée par ASML (sept. 2025), puis Série D de 3 Md € valorisant l'entreprise à plus de 21 Md € (sept. 2026)."],
+      ["<strong>Photoroom</strong> (Paris)", "Studio visuel IA générative", "Matthieu Rouif, Eliot Andres", "Application mondiale d'édition photo IA pour e-commerce et créateurs ; 43 M$ levés à 500 M$ de valorisation."],
+      ["<strong>Dust</strong> (Paris)", "Agents IA d'entreprise multi-modèles", "Stanislas Polu, Gabriel Hubert", "Plateforme collaborative d'agents IA connectés aux connaissances internes ; Série B de 40 M$ (Abstract & Sequoia)."],
+      ["<strong>Kyutai</strong> (Paris)", "Laboratoire IA open-science", "Xavier Niel, Rodolphe Saadé, Eric Schmidt (dir. Patrick Pérez)", "Labo à but non lucratif doté d'environ 300 M€ ; créateur du modèle vocal temps réel Moshi et de la spin-off Gradium (70 M$ seed, déc. 2025)."],
+      ["<strong>Poolside</strong> (Paris / US)", "IA dédiée au génie logiciel", "Jason Warner, Eiso Kant", "Modèles de programmation par renforcement ; 500 M$ levés en Série B (eBay, Nvidia…) avec un hub R&D majeur à Paris."]
+    ]
+  },
+  institutions: [
+    {
+      region: "🇫🇷 National · Recherche numérique",
+      name: "Inria",
+      badge: "Pilote recherche IA",
+      points: [
+        "Institut national de recherche en sciences et technologies du numérique, au cœur de la stratégie nationale IA.",
+        "Joue un rôle moteur dans le transfert technologique et l'essaimage de startups deep tech IA en France."
+      ]
+    },
+    {
+      region: "🇫🇷 National · Recherche fondamentale",
+      name: "CNRS",
+      badge: "PEPR IA · France 2030",
+      points: [
+        "Centre national de la recherche scientifique, co-pilote du programme prioritaire de recherche (PEPR IA) France 2030.",
+        "Irrigue l'ensemble des laboratoires d'apprentissage automatique, mathématiques appliquées et robotique."
+      ]
+    },
+    {
+      region: "🇫🇷 Paris · IA-Cluster France 2030",
+      name: "Institut PR[AI]RIE-PSAI",
+      badge: "75 M€ France 2030",
+      points: [
+        "Porté par l'ENS-PSL, le CNRS, Inria et l'Université Paris Cité, avec des partenaires industriels internationaux.",
+        "Devenu PR[AI]RIE-PSAI (dotation 75 M€) pour former et retenir les chercheurs IA de rang mondial à Paris."
+      ]
+    },
+    {
+      region: "🇫🇷 Saclay · Grandes Écoles",
+      name: "Institut Polytechnique de Paris (X) & Hi! PARIS",
+      badge: "Vivier de fondateurs",
+      points: [
+        "École polytechnique, ENSAE, Télécom Paris et centre interdisciplinaire Hi! PARIS (avec HEC Paris).",
+        "Fournit une part majeure des chercheurs et co-fondateurs des licornes IA françaises et franco-américaines."
+      ]
+    },
+    {
+      region: "🇫🇷 Paris 13e · Campus startups",
+      name: "Station F",
+      badge: "Plus grand campus mondial",
+      points: [
+        "Fondé par Xavier Niel et dirigé par Roxanne Varza, rassemblant plus de 1 000 startups au cœur de Paris.",
+        "Accueille des programmes dédiés à l'IA (Meta, Microsoft, Mistral AI…) et fait le pont avec les VC internationaux."
+      ]
+    }
+  ],
+  bridgeNote: "<strong>Le pont Silicon Valley ↔ France ↔ Brésil :</strong> la France brille par ses modèles fondamentaux et ses talents mathématiques ; la Silicon Valley par son capital-risque démesuré et sa vitesse d'exécution ; le Brésil par l'échelle de son marché intérieur (212 M d'habitants), son adoption mobile massive (WhatsApp, Pix) et ses champions verticaux. Trois modèles complémentaires, aucun n'étant la simple copie d'un autre."
+};
