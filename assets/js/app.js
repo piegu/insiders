@@ -194,7 +194,7 @@
         const isSelected = ep.id === state.selectedEpisode;
         const yt = getYoutubeInfo(ep);
         return `
-          <article class="ep-slide ep-slide-card ${isSelected ? 'is-selected' : ''}" data-ep="${ep.id}" tabindex="0" aria-label="Ouvrir l'épisode ${ep.id} : ${ep.shortTitle}" aria-current="${isSelected ? 'true' : 'false'}">
+          <article class="ep-slide ep-slide-card ${isSelected ? 'is-selected' : ''}" data-ep="${ep.id}" tabindex="0" aria-label="Sélectionner l'épisode ${ep.id} : ${ep.shortTitle}" aria-current="${isSelected ? 'true' : 'false'}">
             <div class="ep-visual">
               <span class="ep-num-big">${ep.code}</span>
               ${getEpisodeSvg(ep.id)}
@@ -232,14 +232,14 @@
         const card = e.target.closest('.ep-slide[data-ep]');
         if (!card || !track.contains(card)) return;
         if (window.getSelection && String(window.getSelection()).length > 0) return; // sélection de texte
-        selectEpisode(Number(card.getAttribute('data-ep')), true);
+        selectCarouselEpisode(Number(card.getAttribute('data-ep')));
       });
       track.addEventListener('keydown', function (e) {
         if (e.key !== 'Enter' && e.key !== ' ') return;
         const card = e.target.closest('.ep-slide[data-ep]');
         if (!card || e.target !== card) return;
         e.preventDefault();
-        selectEpisode(Number(card.getAttribute('data-ep')), true);
+        selectCarouselEpisode(Number(card.getAttribute('data-ep')));
       });
     }
 
@@ -477,6 +477,20 @@
       state.episodeViewMode = mode;
       renderEpisodeExplorer();
       refreshIcons();
+    }
+
+    // « Parcours des épisodes » : cliquer sur le volet (hors lien ou bouton) le sélectionne
+    // (liseré rouge) et reste sur la page ; seuls les liens et boutons du volet naviguent.
+    function selectCarouselEpisode(epId) {
+      state.selectedEpisode = epId;
+      renderCarousel();
+      renderEpisodeTabs();
+      renderEpisodeExplorer();
+      refreshIcons();
+      const card = document.querySelector('#carousel-track .ep-slide[data-ep="' + epId + '"]');
+      if (card && document.activeElement && document.activeElement !== document.body && card.parentElement.contains(document.activeElement)) {
+        card.focus({ preventScroll: true });
+      }
     }
 
     function selectEpisode(epId, shouldSwitchAndScroll) {
