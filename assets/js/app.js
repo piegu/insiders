@@ -18,6 +18,7 @@
       fcEpisode: 'all',
       fcTopic: 'all',
       dirType: 'all',
+      dirLetter: null,
       glossaryCat: 'all',
       lastFormattedContactMsg: ''
     };
@@ -770,6 +771,96 @@
       renderDirectory();
     }
 
+    // Tri alphabétique de l'annuaire (fr, insensible aux accents) :
+    // personnes = nom de famille (sortKey explicite dans data.js), organisations = nom.
+    const DIR_COLLATOR = new Intl.Collator('fr', { sensitivity: 'base', ignorePunctuation: true });
+    const DIR_TITLES = /^(?:(?:prof|pr|dr|m|mme|mlle|sir|me)\.?\s+)+/i;
+    const DIR_PARTICLES = new Set(['de', 'du', 'da', 'das', 'dos', 'von', 'van', 'di', 'del', 'della']);
+
+    function dirStripAccents(str) {
+      return String(str || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    }
+
+    function dirSortKey(item) {
+      if (item.sortKey) return String(item.sortKey).trim();
+      const name = String(item.name || '').trim();
+      if (item.type !== 'person') return name;
+      const clean = name.replace(DIR_TITLES, '').trim();
+      const parts = clean.split(/\s+/);
+      if (parts.length < 2) return clean;
+      let idx = parts.length - 1;
+      // « Nicolas de Seigne » : la particule n'est pas prise en compte, classement sous S
+      while (idx > 1 && DIR_PARTICLES.has(dirStripAccents(parts[idx - 1]).toLowerCase())) idx--;
+      return parts.slice(idx).join(' ');
+    }
+
+    function dirFirstName(item) {
+      if (item.type !== 'person') return '';
+      const name = String(item.name || '').trim().replace(DIR_TITLES, '');
+      const key = dirSortKey(item);
+      const pos = name.lastIndexOf(key);
+      return (pos > 0 ? name.slice(0, pos) : name).trim();
+    }
+
+    function dirLetterOf(item) {
+      const k = dirStripAccents(dirSortKey(item)).replace(/^[^A-Za-z0-9]+/, '');
+      const c = k.charAt(0).toUpperCase();
+      if (c >= 'A' && c <= 'Z') return c;
+      return '#';
+    }
+
+    function compareDirEntities(a, b) {
+      const ka = dirSortKey(a), kb = dirSortKey(b);
+      let c = DIR_COLLATOR.compare(dirStripAccents(ka), dirStripAccents(kb));
+      if (c === 0) c = DIR_COLLATOR.compare(ka, kb);
+      if (c === 0) c = DIR_COLLATOR.compare(dirStripAccents(dirFirstName(a)), dirStripAccents(dirFirstName(b)));
+      if (c === 0) c = DIR_COLLATOR.compare(dirStripAccents(a.name), dirStripAccents(b.name));
+      return c;
+    }
+
+    function dirSortedEntities() {
+      return ENTITIES.slice().sort(compareDirEntities);
+    }
+
+    function renderDirAlphaBar(lettersPresent, hasDigit) {
+      const bar = document.getElementById('dir-az');
+      if (!bar) return;
+      const letters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+      if (hasDigit || lettersPresent.has('#')) letters.push('#');
+      if (state.dirLetter && !lettersPresent.has(state.dirLetter)) state.dirLetter = null;
+      bar.innerHTML = '<span class="dir-az-label" aria-hidden="true">Index A–Z</span>' + letters.map(l => {
+        const enabled = lettersPresent.has(l);
+        const active = enabled && state.dirLetter === l;
+        const label = l === '#' ? 'Noms commençant par un chiffre' : 'Aller à la lettre ' + l;
+        return '<button type="button" class="dir-az-btn' + (active ? ' is-active' : '') + '" data-letter="' + l + '"' +
+          (enabled ? '' : ' disabled') + ' aria-label="' + label + '"' + (active ? ' aria-current="true"' : '') +
+          (enabled ? ' onclick="jumpToDirLetter(\'' + l + '\')"' : '') + '>' + l + '</button>';
+      }).join('');
+    }
+
+    function jumpToDirLetter(letter) {
+      const grid = document.getElementById('directory-grid');
+      if (!grid) return;
+      const target = grid.querySelector('.entity-card[data-letter="' + letter + '"]');
+      if (!target) return;
+      state.dirLetter = letter;
+      document.querySelectorAll('#dir-az .dir-az-btn').forEach(b => {
+        const on = b.getAttribute('data-letter') === letter;
+        b.classList.toggle('is-active', on);
+        if (on) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
+      });
+      const topbar = document.querySelector('.site-topbar');
+      const offset = (topbar ? Math.ceil(topbar.getBoundingClientRect().height) : 64) + 16;
+      target.style.scrollMarginTop = offset + 'px';
+      const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+      grid.querySelectorAll('.entity-card.is-letter-target').forEach(c => c.classList.remove('is-letter-target'));
+      void target.offsetWidth;
+      target.classList.add('is-letter-target');
+      clearTimeout(jumpToDirLetter._t);
+      jumpToDirLetter._t = setTimeout(() => target.classList.remove('is-letter-target'), 1600);
+    }
+
     function renderDirectory() {
       const grid = document.getElementById('directory-grid');
       if (!grid) return;
@@ -779,12 +870,16 @@
       const query = (queryEl ? queryEl.value : '').trim().toLowerCase();
       const epFilter = epEl ? epEl.value : 'all';
 
-      const filtered = ENTITIES.filter(item => {
+      const filtered = dirSortedEntities().filter(item => {
         const matchType = state.dirType === 'all' || item.type === state.dirType;
         const matchEp = epFilter === 'all' || item.episodes.includes(Number(epFilter));
         const matchText = !query || item.name.toLowerCase().includes(query) || item.role.toLowerCase().includes(query) || item.url.toLowerCase().includes(query);
         return matchType && matchEp && matchText;
       });
+
+      const lettersPresent = new Set(filtered.map(dirLetterOf));
+      const hasDigit = ENTITIES.some(e => dirLetterOf(e) === '#');
+      renderDirAlphaBar(lettersPresent, hasDigit);
 
       if (filtered.length === 0) {
         grid.innerHTML = `
@@ -797,7 +892,11 @@
         return;
       }
 
+      const seenLetters = new Set();
       grid.innerHTML = filtered.map(item => {
+        const letter = dirLetterOf(item);
+        const isFirstOfLetter = !seenLetters.has(letter);
+        seenLetters.add(letter);
         const typeBadge = item.type === 'person'
           ? '<span class="badge badge-terracotta">' + item.platform + '</span>'
           : item.type === 'company'
@@ -805,9 +904,12 @@
             : '<span class="badge badge-slate">' + item.platform + '</span>';
         const epBadge = 'Ép. ' + item.episodes.join(', ');
         const href = /^https?:\/\//.test(item.url) ? item.url : 'https://' + item.url;
+        const letterAttr = isFirstOfLetter ? ' data-letter="' + letter + '"' : '';
+        const letterBadge = isFirstOfLetter ? '<span class="entity-letter" aria-hidden="true">' + letter + '</span>' : '';
 
         return `
-          <article class="entity-card">
+          <article class="entity-card${isFirstOfLetter ? ' is-letter-start' : ''}"${letterAttr} data-sort-letter="${letter}">
+            ${letterBadge}
             <div>
               <div style="display: flex; align-items: center; justify-content: space-between; gap: var(--space-sm); margin-bottom: var(--space-sm);">
                 ${typeBadge}
