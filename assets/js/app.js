@@ -751,6 +751,44 @@
     // =========================================================================
     // ANNUAIRE DES ENTITÉS (PERSONNES = LINKEDIN/X EXCLUSIF, 0% WIKIPÉDIA)
     // =========================================================================
+    const COUNTRY_META = {
+      'US': { flag: '🇺🇸', label: 'États-Unis' },
+      'BR': { flag: '🇧🇷', label: 'Brésil' },
+      'FR': { flag: '🇫🇷', label: 'France' },
+      'GB': { flag: '🇬🇧', label: 'Royaume-Uni' },
+      'CA': { flag: '🇨🇦', label: 'Canada' },
+      'DE': { flag: '🇩🇪', label: 'Allemagne' },
+      'NL': { flag: '🇳🇱', label: 'Pays-Bas' },
+      'TW': { flag: '🇹🇼', label: 'Taïwan' },
+      'IT': { flag: '🇮🇹', label: 'Italie' },
+      'SE': { flag: '🇸🇪', label: 'Suède' },
+      'CH': { flag: '🇨🇭', label: 'Suisse' },
+      'EU': { flag: '🇪🇺', label: 'Union européenne' },
+      'FR-US': { flag: '🇫🇷🇺🇸', label: 'France / États-Unis' },
+      'BR-US': { flag: '🇧🇷🇺🇸', label: 'Brésil / États-Unis' },
+      'BR-DE': { flag: '🇧🇷🇩🇪', label: 'Brésil / Allemagne' },
+      'GB-US': { flag: '🇬🇧🇺🇸', label: 'Royaume-Uni / États-Unis' },
+      'GB-CA': { flag: '🇬🇧🇨🇦', label: 'Royaume-Uni / Canada' },
+      'CA-US': { flag: '🇨🇦🇺🇸', label: 'Canada / États-Unis' },
+      'DE-US': { flag: '🇩🇪🇺🇸', label: 'Allemagne / États-Unis' },
+      'SE-US': { flag: '🇸🇪🇺🇸', label: 'Suède / États-Unis' }
+    };
+
+    function getCountryMeta(code) {
+      return COUNTRY_META[code] || { flag: '🌐', label: 'International' };
+    }
+
+    function formatEntityContextBadge(item) {
+      const parts = [];
+      if (item.episodes && item.episodes.length > 0) {
+        parts.push('Ép. ' + item.episodes.join(', '));
+      }
+      if (item.section) {
+        parts.push(item.section);
+      }
+      return parts.join(' · ') || 'Dossier INSIDERS';
+    }
+
     function renderDirectoryTabs() {
       const tabsEl = document.getElementById('dir-type-tabs');
       if (!tabsEl) return;
@@ -871,8 +909,20 @@
 
       const filtered = dirSortedEntities().filter(item => {
         const matchType = state.dirType === 'all' || item.type === state.dirType;
-        const matchEp = epFilter === 'all' || item.episodes.includes(Number(epFilter));
-        const matchText = !query || item.name.toLowerCase().includes(query) || item.role.toLowerCase().includes(query) || item.url.toLowerCase().includes(query);
+        const matchEp = epFilter === 'all'
+          ? true
+          : epFilter === 'br'
+            ? item.section === 'Miroir Brésil' || item.country === 'BR' || (item.country || '').startsWith('BR-')
+            : epFilter === 'fr'
+              ? item.section === 'Miroir France' || item.country === 'FR' || (item.country || '').startsWith('FR-')
+              : (item.episodes || []).includes(Number(epFilter));
+        const cMeta = getCountryMeta(item.country);
+        const matchText = !query
+          || item.name.toLowerCase().includes(query)
+          || item.role.toLowerCase().includes(query)
+          || (item.url || '').toLowerCase().includes(query)
+          || cMeta.label.toLowerCase().includes(query)
+          || (item.section || '').toLowerCase().includes(query);
         return matchType && matchEp && matchText;
       });
 
@@ -901,20 +951,22 @@
           : item.type === 'company'
             ? '<span class="badge badge-amber">' + item.platform + '</span>'
             : '<span class="badge badge-slate">' + item.platform + '</span>';
-        const epBadge = 'Ép. ' + item.episodes.join(', ');
+        const epBadge = formatEntityContextBadge(item);
+        const cMeta = getCountryMeta(item.country);
         const href = /^https?:\/\//.test(item.url) ? item.url : 'https://' + item.url;
         const letterAttr = isFirstOfLetter ? ' data-letter="' + letter + '"' : '';
         const letterBadge = isFirstOfLetter ? '<span class="entity-letter" aria-hidden="true">' + letter + '</span>' : '';
+        const flagHtml = '<span class="entity-flag" title="' + cMeta.label + '" aria-label="' + cMeta.label + '">' + cMeta.flag + '</span>';
 
         return `
           <article class="entity-card${isFirstOfLetter ? ' is-letter-start' : ''}"${letterAttr} data-sort-letter="${letter}">
             ${letterBadge}
             <div>
-              <div style="display: flex; align-items: center; justify-content: space-between; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: var(--space-sm); margin-bottom: var(--space-sm); flex-wrap: wrap;">
                 ${typeBadge}
                 <span style="font-family: var(--font-label); font-size: 0.72rem; color: var(--on-surface-variant);">${epBadge}</span>
               </div>
-              <h3 class="entity-name">${item.name}</h3>
+              <h3 class="entity-name">${flagHtml}<span>${item.name}</span></h3>
               <p class="entity-role">${item.role}</p>
             </div>
             ${item.url ? `<div class="entity-link-bar">
