@@ -778,6 +778,37 @@
       return COUNTRY_META[code] || { flag: '🌐', label: 'International' };
     }
 
+    // Filtre par pays : une entrée multi-pays (ex. FR-US) compte pour chacun de ses pays.
+    const DIR_COUNTRY_ORDER = ['US', 'BR', 'FR', 'DE', 'GB', 'CA', 'NL', 'IT', 'SE', 'TW', 'CH', 'EU'];
+
+    function dirCountriesOf(item) {
+      return String(item.country || '').split('-').filter(Boolean);
+    }
+
+    function dirCountryFilter() {
+      const el = document.getElementById('dir-country-select');
+      return el ? el.value : 'all';
+    }
+
+    function dirMatchesCountry(item, code) {
+      return code === 'all' || dirCountriesOf(item).includes(code);
+    }
+
+    function renderDirCountrySelect() {
+      const el = document.getElementById('dir-country-select');
+      if (!el) return;
+      const present = new Set();
+      ENTITIES.forEach(e => dirCountriesOf(e).forEach(c => present.add(c)));
+      const codes = DIR_COUNTRY_ORDER.filter(c => present.has(c)).concat([...present].filter(c => !DIR_COUNTRY_ORDER.includes(c)).sort());
+      const current = el.value || 'all';
+      el.innerHTML = '<option value="all">Tous les pays (' + ENTITIES.length + ')</option>' + codes.map(c => {
+        const m = getCountryMeta(c);
+        const n = ENTITIES.filter(e => dirCountriesOf(e).includes(c)).length;
+        return '<option value="' + c + '">' + m.flag + ' ' + m.label + ' (' + n + ')</option>';
+      }).join('');
+      el.value = codes.includes(current) ? current : 'all';
+    }
+
     function formatEntityContextBadge(item) {
       const parts = [];
       if (item.episodes && item.episodes.length > 0) {
@@ -792,11 +823,16 @@
     function renderDirectoryTabs() {
       const tabsEl = document.getElementById('dir-type-tabs');
       if (!tabsEl) return;
+      // Compteurs dynamiques : tiennent compte du pays et de l'épisode / Miroir sélectionnés.
+      const cc = dirCountryFilter();
+      const epEl0 = document.getElementById('dir-ep-select');
+      const ep0 = epEl0 ? epEl0.value : 'all';
+      const base = ENTITIES.filter(item => dirMatchesCountry(item, cc) && dirMatchesEpisode(item, ep0));
       const types = [
-        { val: 'all', label: 'Tout voir (' + ENTITIES.length + ')' },
-        { val: 'person', label: 'Personnes (' + ENTITIES.filter(e => e.type === 'person').length + ')' },
-        { val: 'company', label: 'Entreprises & Startups (' + ENTITIES.filter(e => e.type === 'company').length + ')' },
-        { val: 'org', label: 'Universités & Institutions (' + ENTITIES.filter(e => e.type === 'org').length + ')' }
+        { val: 'all', label: 'Tout voir (' + base.length + ')' },
+        { val: 'person', label: 'Personnes (' + base.filter(e => e.type === 'person').length + ')' },
+        { val: 'company', label: 'Entreprises & Startups (' + base.filter(e => e.type === 'company').length + ')' },
+        { val: 'org', label: 'Universités & Institutions (' + base.filter(e => e.type === 'org').length + ')' }
       ];
       tabsEl.innerHTML = types.map(t => `
         <button type="button" class="pill-tab is-petrol ${state.dirType === t.val ? 'is-active' : ''}" onclick="setDirType('${t.val}')">${t.label}</button>
@@ -898,6 +934,16 @@
       jumpToDirLetter._t = setTimeout(() => target.classList.remove('is-letter-target'), 1600);
     }
 
+    function dirMatchesEpisode(item, epFilter) {
+      return epFilter === 'all'
+        ? true
+        : epFilter === 'br'
+          ? item.section === 'Miroir Brésil' || item.country === 'BR' || (item.country || '').startsWith('BR-')
+          : epFilter === 'fr'
+            ? item.section === 'Miroir France' || item.country === 'FR' || (item.country || '').startsWith('FR-')
+            : (item.episodes || []).includes(Number(epFilter));
+    }
+
     function renderDirectory() {
       const grid = document.getElementById('directory-grid');
       if (!grid) return;
@@ -909,13 +955,8 @@
 
       const filtered = dirSortedEntities().filter(item => {
         const matchType = state.dirType === 'all' || item.type === state.dirType;
-        const matchEp = epFilter === 'all'
-          ? true
-          : epFilter === 'br'
-            ? item.section === 'Miroir Brésil' || item.country === 'BR' || (item.country || '').startsWith('BR-')
-            : epFilter === 'fr'
-              ? item.section === 'Miroir France' || item.country === 'FR' || (item.country || '').startsWith('FR-')
-              : (item.episodes || []).includes(Number(epFilter));
+        const matchEp = dirMatchesEpisode(item, epFilter);
+        const matchCountry = dirMatchesCountry(item, dirCountryFilter());
         const cMeta = getCountryMeta(item.country);
         const matchText = !query
           || item.name.toLowerCase().includes(query)
@@ -923,7 +964,7 @@
           || (item.url || '').toLowerCase().includes(query)
           || cMeta.label.toLowerCase().includes(query)
           || (item.section || '').toLowerCase().includes(query);
-        return matchType && matchEp && matchText;
+        return matchType && matchEp && matchCountry && matchText;
       });
 
       const lettersPresent = new Set(filtered.map(dirLetterOf));
@@ -988,6 +1029,8 @@
       const ep = document.getElementById('dir-ep-select');
       if (q) q.value = '';
       if (ep) ep.value = 'all';
+      const cs = document.getElementById('dir-country-select');
+      if (cs) cs.value = 'all';
       renderDirectoryTabs();
       renderDirectory();
     }
@@ -1178,6 +1221,8 @@
       const dirInput = document.getElementById('dir-search');
       const dirEp = document.getElementById('dir-ep-select');
       if (dirEp) dirEp.value = 'all';
+      const dirCountry = document.getElementById('dir-country-select');
+      if (dirCountry) dirCountry.value = 'all';
       if (dirInput) dirInput.value = name;
       renderDirectory();
       switchMainTab('directory', { scrollToTabs: true });
@@ -1706,6 +1751,7 @@
       renderEpisodeExplorer();
       renderFactCheckFilters();
       renderFactChecks();
+      renderDirCountrySelect();
       renderDirectoryTabs();
       renderDirectory();
       renderGlossaryTabs();

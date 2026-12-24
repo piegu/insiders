@@ -1016,7 +1016,7 @@
     /* Annuaire des Entités */
     .directory-controls {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) auto;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) minmax(190px, 0.7fr);
       gap: var(--space-md);
       align-items: end;
       background: var(--surface-card);
@@ -2907,4 +2907,19 @@
 
 #france-mirror-root > .br-note-box {
   margin-top: var(--space-md);
+}
+.directory-controls .select-input,
+.directory-controls .text-input {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+}
+
+@media (max-width: 1100px) and (min-width: 901px) {
+  .directory-controls {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .directory-controls .field-stack:first-child {
+    grid-column: 1 / -1;
+  }
 }
