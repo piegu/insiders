@@ -1276,10 +1276,10 @@
       `).join('');
 
       const unisHtml = bm.universities.map(u => `
-        <article class="br-edu-card ${u.highlight ? 'is-highlight' : ''}">
+        <article class="br-edu-card">
           <span class="br-edu-region">${u.region}</span>
           <h4 class="br-edu-title">${u.name}</h4>
-          <div><span class="badge ${u.highlight ? 'badge-sage' : 'badge-petrol'}">${u.badge}</span></div>
+          <div><span class="badge badge-petrol">${u.badge}</span></div>
           <ul class="br-edu-list">${u.points.map(p => `<li>${p}</li>`).join('')}</ul>
         </article>
       `).join('');

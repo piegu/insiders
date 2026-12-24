@@ -1457,7 +1457,6 @@ const BRAZIL_MIRROR = {
       "region": "Goiânia (GO) · Pôle pionnier",
       "name": "UFG & CEIA — Prof. Anderson Soares",
       "badge": "Centre académique IA + Incubateur & rampe de lancement de startups",
-      "highlight": true,
       "points": [
         "<strong>Double rôle unique au Brésil :</strong> à la fois <strong>centre universitaire de pointe</strong> et <strong>véritable incubateur / pépinière / rampe de lancement de startups et spin-offs IA</strong> issues directement des étudiants et chercheurs (et non un simple laboratoire de recherche académique).",
         "Dirigé par le <strong>Prof. Anderson Soares</strong> (docteur ITA à 26 ans), désigné <strong>Brésilien le plus influent en IA</strong> (<a href=\"https://g1.globo.com/go/goias/noticia/2026/08/27/professor-da-ufg-e-o-brasileiro-mais-influente-em-inteligencia-artificial-diz-estudo.ghtml\" target=\"_blank\" rel=\"noopener noreferrer\">G1, août 2026</a>), qui a lancé dès 2020 le <strong>premier <em>Bacharelado em Inteligência Artificial</em></strong> du pays.",
@@ -1468,7 +1467,6 @@ const BRAZIL_MIRROR = {
       "region": "État de São Paulo · Pôle le plus dense d'Am. latine",
       "name": "USP (C4AI), Unicamp (Abaporu), ITA, Insper & FGV",
       "badge": "Recherche, supercalcul & formation massive",
-      "highlight": false,
       "points": [
         "<strong>USP :</strong> héberge le <strong>C4AI</strong> (USP / IBM / FAPESP), l'IME, la Poli et l'ICMC (São Carlos). En décembre 2026, l'USP a ouvert <strong>10 000 places gratuites certifiantes en IA</strong> (<a href=\"https://www.horabrasil.com.br/2026/12/21/usp-oferece-10-mil-vagas-em-cursos-gratuitos-online-de-inteligencia-artificial-com-certificado/\" target=\"_blank\" rel=\"noopener noreferrer\">Hora Brasil, déc. 2026</a>).",
         "<strong>Unicamp (Campinas) :</strong> nouvelle <a href=\"https://www.estadao.com.br/educacao/unicamp-aprova-graduacao-de-ia-com-enfase-em-tres-areas-saiba-quais/\" target=\"_blank\" rel=\"noopener noreferrer\">licence (Graduação) en IA</a>, labo <strong>Recod.ai</strong>, supercalculateur IA <strong>Abaporu</strong> (<a href=\"https://www.inova.unicamp.br/2025/12/unicamp-inaugura-supercomputador-para-pesquisa-em-inteligencia-artificial/\" target=\"_blank\" rel=\"noopener noreferrer\">Inova Unicamp</a>) et berceau naturel de <strong>Maritaca AI</strong>.",
@@ -1479,7 +1477,6 @@ const BRAZIL_MIRROR = {
       "region": "Recife, Belo Horizonte, Rio & Porto Alegre",
       "name": "CIn-UFPE, UFMG, IMPA Tech, PUC-Rio & UFRGS",
       "badge": "Excellence multipolaire",
-      "highlight": false,
       "points": [
         "<strong>CIn-UFPE (Recife) :</strong> <a href=\"https://portal.cin.ufpe.br/graduacao/inteligencia-artificial/\" target=\"_blank\" rel=\"noopener noreferrer\">Bacharelado em Inteligência Artificial</a> (50 places/an, Sisu 2026), adossé à <strong>Porto Digital</strong> et au nouvel <strong>INIA</strong> (R$ 120,65 M).",
         "<strong>UFMG (Belo Horizonte) :</strong> l'un des meilleurs départements d'informatique (DCC) du pays en machine learning, moteur de l'écosystème de Blip.",
