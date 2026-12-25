@@ -2923,3 +2923,335 @@
     grid-column: 1 / -1;
   }
 }
+
+
+/* =========================================================================
+   MULTI-PAGES SEO — EXTENSIONS ACCESSIBLES (liens <a>, fil d'Ariane, nav)
+   ========================================================================= */
+a.topbar-brand,
+a.main-tab-btn,
+a.drawer-link,
+a.ep-open-btn,
+a.ep-fc-cta-btn,
+a.pill-tab {
+  text-decoration: none;
+}
+
+.main-tab-btn[aria-current="page"] {
+  background: var(--terracotta);
+  color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(196, 61, 31, 0.24);
+}
+.main-tab-btn[data-tab="factcheck"][aria-current="page"] {
+  background: var(--sage);
+  box-shadow: 0 4px 12px rgba(45, 106, 79, 0.24);
+}
+.main-tab-btn[data-tab="directory"][aria-current="page"],
+.main-tab-btn[data-tab="glossary"][aria-current="page"],
+.main-tab-btn[data-tab="demarche"][aria-current="page"] {
+  background: var(--petrol);
+  box-shadow: 0 4px 12px rgba(29, 53, 87, 0.24);
+}
+.main-tab-btn[data-tab="brazil"][aria-current="page"] {
+  background: var(--sage);
+  box-shadow: 0 4px 12px rgba(45, 106, 79, 0.24);
+}
+.main-tab-btn[data-tab="france"][aria-current="page"] {
+  background: var(--petrol);
+  box-shadow: 0 4px 12px rgba(29, 53, 87, 0.24);
+}
+
+.drawer-link[aria-current="page"] {
+  background: var(--terracotta-container);
+  color: var(--terracotta);
+  font-weight: 700;
+}
+
+.pill-tab[aria-current="page"] {
+  background: var(--terracotta);
+  color: #FFFFFF;
+  border-color: var(--terracotta);
+}
+
+/* Fil d'Ariane */
+.breadcrumb {
+  margin: 0 0 var(--space-md);
+  font-size: 0.85rem;
+  color: var(--on-surface-variant);
+}
+.breadcrumb-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+.breadcrumb-list li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.breadcrumb-list a {
+  color: var(--petrol);
+  text-decoration: none;
+  font-weight: 500;
+}
+.breadcrumb-list a:hover {
+  text-decoration: underline;
+}
+.breadcrumb-sep {
+  color: var(--outline);
+  user-select: none;
+}
+
+/* En-tête compact des sous-pages (conserve Spotlight) */
+.subpage-header {
+  padding: var(--space-lg) 0 var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+.subpage-title {
+  font-family: var(--font-headline);
+  font-size: clamp(1.75rem, 3.2vw, 2.55rem);
+  line-height: 1.15;
+  margin: 0;
+  color: var(--on-surface);
+  letter-spacing: -0.02em;
+}
+.subpage-lede {
+  margin: 0;
+  max-width: 72ch;
+  color: var(--on-surface-variant);
+  font-size: 1.02rem;
+  line-height: 1.6;
+}
+
+/* Grille d'accès aux dossiers (Accueil) */
+.dossier-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--space-md);
+}
+.dossier-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  padding: var(--space-lg);
+  background: var(--surface-card);
+  border: 1px solid var(--outline-variant);
+  border-radius: var(--radius-lg);
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+.dossier-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--terracotta);
+  box-shadow: var(--shadow-md);
+}
+.dossier-card h3 {
+  margin: 0;
+  font-family: var(--font-headline);
+  font-size: 1.15rem;
+  color: var(--on-surface);
+}
+.dossier-card p {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--on-surface-variant);
+  line-height: 1.5;
+  flex: 1;
+}
+.dossier-card-cta {
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: var(--terracotta);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+/* Grille Hub Épisodes */
+.hub-episodes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--space-lg);
+}
+.hub-episodes-grid .ep-slide {
+  flex: initial;
+  min-width: 0;
+  width: 100%;
+}
+
+/* Navigation Précédent / Suivant entre épisodes */
+.ep-prev-next {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-md);
+  margin-top: var(--space-xl);
+}
+.ep-nav-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: var(--space-md) var(--space-lg);
+  background: var(--surface-card);
+  border: 1px solid var(--outline-variant);
+  border-radius: var(--radius-lg);
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+.ep-nav-card:hover {
+  border-color: var(--terracotta);
+  box-shadow: var(--shadow-sm);
+}
+.ep-nav-card.is-next {
+  text-align: right;
+  align-items: flex-end;
+}
+.ep-nav-dir {
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--terracotta);
+  font-weight: 600;
+}
+.ep-nav-title {
+  font-family: var(--font-headline);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--on-surface);
+}
+
+/* Mode d'affichage SV / Brésil sur page épisode */
+.is-ep-hidden {
+  display: none !important;
+}
+
+/* Liens internes dans le footer */
+.footer-nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.1rem;
+  margin-top: var(--space-sm);
+  font-size: 0.88rem;
+}
+.footer-nav-links a {
+  color: var(--petrol);
+  text-decoration: none;
+  font-weight: 500;
+}
+.footer-nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* Page Démarche & Sources */
+.demarche-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--space-lg);
+}
+.sources-list {
+  margin: 0.5rem 0 0;
+  padding-left: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  color: var(--on-surface-variant);
+}
+
+/* Page 404 */
+.error-404-card {
+  max-width: 680px;
+  margin: var(--space-xl) auto;
+  padding: var(--space-xl);
+  background: var(--surface-card);
+  border: 1px solid var(--outline-variant);
+  border-radius: var(--radius-lg);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+@media (max-width: 640px) {
+  .ep-prev-next {
+    grid-template-columns: 1fr;
+  }
+  .ep-nav-card.is-next {
+    text-align: left;
+    align-items: flex-start;
+  }
+  .dossier-cards-grid,
+  .hub-episodes-grid,
+  .demarche-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.subpage-header .eyebrow-row {
+  align-self: flex-start;
+}
+.spotlight-label .kbd-hint {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+
+/* Encadré GEO « En bref » */
+.en-bref {
+  margin: 0 0 var(--space-lg);
+  padding: var(--space-md) var(--space-lg);
+  background: var(--surface-card);
+  border: 1px solid var(--outline-variant);
+  border-left: 4px solid var(--petrol);
+  border-radius: var(--radius-lg);
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.en-bref-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.4rem 1rem;
+  margin-bottom: 0.55rem;
+}
+.en-bref-title {
+  margin: 0;
+  font-family: var(--font-headline);
+  font-size: 1.05rem;
+  color: var(--on-surface);
+}
+.en-bref-date {
+  margin: 0;
+  font-family: var(--font-label);
+  font-size: 0.78rem;
+  color: var(--on-surface-variant);
+}
+.en-bref-list {
+  margin: 0;
+  padding-left: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  color: var(--on-surface);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+.en-bref-attr {
+  margin: 0.7rem 0 0;
+  font-size: 0.86rem;
+  color: var(--on-surface-variant);
+}
+@media (max-width: 640px) {
+  .en-bref {
+    padding: var(--space-md);
+  }
+}

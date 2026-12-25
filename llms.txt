@@ -1,0 +1,26 @@
+# INSIDERS — Silicon Valley, Brésil & France
+
+> Dossier d'exploration, de fact-checking et de mise en miroir (Brésil et France) des 6 épisodes de la série documentaire INSIDERS de Silicon Carne (Carlos Diaz et Chloé Roumengas), réalisé par Pierre Guillou, Français vivant à Brasília.
+
+Les 14 pages sont pré-rendues en HTML statique. La version intégrale du contenu éditorial est disponible dans llms-full.txt.
+
+## Pages
+
+- [INSIDERS Silicon Valley : fact-checking & Miroir Brésil](https://piegu.github.io/insiders/): Exploration, fact-checking sourcé et Miroir Brésil-France des 6 épisodes d'INSIDERS (Silicon Carne) par Pierre Guillou : IA, startups, pouvoir et enjeux.
+- [Les 6 épisodes d'INSIDERS Silicon Valley — Guide complet](https://piegu.github.io/insiders/episodes/): Accédez aux 6 épisodes de la série INSIDERS de Silicon Carne : vidéos intégrées, 30 thèses, opportunités business, verbatims et regard croisé au Brésil.
+- [Épisode 1 INSIDERS : Au cœur de la Silicon Valley (2026)](https://piegu.github.io/insiders/episodes/1-au-coeur-silicon-valley/): Analyse complète de l'épisode 1 d'INSIDERS : 5 thèses sur San Francisco et l'IA, opportunités, lois, verbatims, fact-checking et miroir Brésil (24 min).
+- [Épisode 2 INSIDERS : Bulle IA, CapEx et revenus réels](https://piegu.github.io/insiders/episodes/2-bulle-ia/): Décryptage de l'épisode 2 d'INSIDERS : revenus IA face aux 2 500 Md$ de CapEx, CoreWeave, graphique économique, fact-checking et miroir Brésil (25 min).
+- [Épisode 3 INSIDERS : Trump, Musk, Thiel et pouvoir Tech](https://piegu.github.io/insiders/episodes/3-tech-pouvoir-trump-musk-thiel/): Analyse de l'épisode 3 d'INSIDERS : influence politique de la Silicon Valley, Trump, Musk, Thiel, défense IA, fact-checking et miroir Brésil (20 min).
+- [Épisode 4 INSIDERS : La fabrique des géants de demain](https://piegu.github.io/insiders/episodes/4-fabrique-geants-demain/): Décryptage de l'épisode 4 d'INSIDERS : capital-risque, vitesse de valorisation des startups IA, talents, graphique comparatif et miroir Brésil (20 min).
+- [Épisode 5 INSIDERS : L'IA est-elle un danger humain ?](https://piegu.github.io/insiders/episodes/5-ia-danger-humanite/): Analyse de l'épisode 5 d'INSIDERS : alignement, sûreté IA, budget sécurité inférieur à 2 %, risques existentiels, fact-checking et miroir Brésil (26 min).
+- [Épisode 6 INSIDERS : Silicon Valley et l'intérêt commun](https://piegu.github.io/insiders/episodes/6-silicon-valley-bien/): Décryptage de l'épisode 6 d'INSIDERS : utopie tech, impact social et démocratique de l'IA, verbatims, fact-checking sourcé et miroir Brésil (23 min).
+- [Miroir Brésil IA : 8 dossiers, usages, startups et lois](https://piegu.github.io/insiders/miroir-bresil/): Dossier complet sur l'IA au Brésil par Pierre Guillou (Brasília) : usages, PBIA, PL 2338, startups, data centers, universités, 9 tableaux et graphique.
+- [Miroir France IA : usages, investissements, AI Act & Hub](https://piegu.github.io/insiders/miroir-france/): Dossier complet sur l'IA en France : adoption, levées, startups (Mistral, Poolside), institutions, pôles régionaux, AI Act et 6 tableaux comparatifs.
+- [Fact-Checking INSIDERS : 13 fiches vérifiées sur l'IA](https://piegu.github.io/insiders/fact-checking/): Vérification scientifique des 13 affirmations clés de la série INSIDERS : MIT, Stanford HAI, NBER, PitchBook, CSIS, Gartner et Goldman Sachs par thème.
+- [Annuaire INSIDERS : 194 intervenants, startups et labos](https://piegu.github.io/insiders/annuaire/): Index complet A–Z des 194 personnalités, entreprises, fonds et institutions cités dans INSIDERS (Silicon Valley, Brésil, France), filtrable par pays.
+- [Glossaire IA INSIDERS : 17 définitions clés expliquées](https://piegu.github.io/insiders/glossaire-ia/): 17 définitions claires et illustrées des concepts clés d'INSIDERS : AGI, p(doom), paradoxe de Moravec, agents IA, CapEx, alignement et souveraineté.
+- [Démarche, sources et crédits — INSIDERS par Pierre Guillou](https://piegu.github.io/insiders/demarche-sources/): Méthodologie de vérification, profil de Pierre Guillou (Français vivant à Brasília), sources institutionnelles, crédits Silicon Carne et formulaire.
+
+## Optional
+
+- [Version intégrale (llms-full.txt)](https://piegu.github.io/insiders/llms-full.txt): Contenu éditorial complet en Markdown : accueil, 6 épisodes et leurs miroirs Brésil, dossiers Brésil et France, 13 fact-checks, glossaire et démarche.

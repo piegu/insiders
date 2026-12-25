@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="../../assets/images/favicon.svg">
+  <title>Épisode 2 INSIDERS : Bulle IA, CapEx et revenus réels</title>
+  <meta name="description" content="Décryptage de l'épisode 2 d'INSIDERS : revenus IA face aux 2 500 Md$ de CapEx, CoreWeave, graphique économique, fact-checking et miroir Brésil (25 min).">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://piegu.github.io/insiders/episodes/2-bulle-ia/">
+  <link rel="alternate" type="text/plain" title="LLMs summary" href="https://piegu.github.io/insiders/llms.txt">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="INSIDERS — Silicon Valley, Brésil &amp; France">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:url" content="https://piegu.github.io/insiders/episodes/2-bulle-ia/">
+  <meta property="og:title" content="Épisode 2 INSIDERS : Bulle IA, CapEx et revenus réels">
+  <meta property="og:description" content="Décryptage de l'épisode 2 d'INSIDERS : revenus IA face aux 2 500 Md$ de CapEx, CoreWeave, graphique économique, fact-checking et miroir Brésil (25 min).">
+  <meta property="og:image" content="https://piegu.github.io/insiders/assets/images/insiders-hero-v2.jpg">
+  <meta property="og:image:width" content="1376">
+  <meta property="og:image:height" content="768">
+  <meta property="og:image:alt" content="INSIDERS — Dans les coulisses de la Silicon Valley vue depuis le Brésil (crédit image : Silicon Carne)">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@pierre_guillou">
+  <meta name="twitter:title" content="Épisode 2 INSIDERS : Bulle IA, CapEx et revenus réels">
+  <meta name="twitter:description" content="Décryptage de l'épisode 2 d'INSIDERS : revenus IA face aux 2 500 Md$ de CapEx, CoreWeave, graphique économique, fact-checking et miroir Brésil (25 min).">
+  <meta name="twitter:image" content="https://piegu.github.io/insiders/assets/images/insiders-hero-v2.jpg">
+  <meta name="twitter:image:alt" content="INSIDERS — Dans les coulisses de la Silicon Valley vue depuis le Brésil (crédit image : Silicon Carne)">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"INSIDERS #2 : La bulle de l'IA va-t-elle exploser ?","description":"Décryptage de l'épisode 2 d'INSIDERS : revenus IA face aux 2 500 Md$ de CapEx, CoreWeave, graphique économique, fact-checking et miroir Brésil (25 min).","url":"https://piegu.github.io/insiders/episodes/2-bulle-ia/","inLanguage":"fr-FR","dateModified":"2026-12-25","author":{"@type":"Person","name":"Pierre Guillou","description":"Consultant et spécialiste IA français vivant à Brasília (Brésil), auteur du dossier INSIDERS.","url":"https://www.linkedin.com/in/pierreguillou/","sameAs":["https://www.linkedin.com/in/pierreguillou/","https://x.com/pierre_guillou","https://medium.com/@pierre_guillou"]},"image":"https://piegu.github.io/insiders/assets/images/insiders-hero-v2.jpg"},{"@type":"VideoObject","name":"INSIDERS #2 : La bulle de l'IA va-t-elle exploser ?","description":"Ce deuxième épisode s'attaque à l'interrogation financière majeure de la Silicon Valley : l'écosystème de l'IA est-il au cœur d'une bulle spéculative ? Chloé Roumengas et Carlos Diaz rencontrent des investisseurs de premier plan (Juan Pablo Zurcher, Ben Asparov chez Founders Fund, Frédéric Rombaut, Augustin Sayer) et le professeur Emmanuel Candès à Stanford pour décortiquer le financement circulaire et le fossé entre valorisations et revenus réels.","embedUrl":"https://www.youtube-nocookie.com/embed/GrUeaIL_D4c","contentUrl":"https://www.youtube.com/watch?v=GrUeaIL_D4c&list=PLWOBH7lXDKns&index=5","thumbnailUrl":"https://i.ytimg.com/vi/GrUeaIL_D4c/hqdefault.jpg","duration":"PT25M13S","uploadDate":"2026-01-15"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://piegu.github.io/insiders/"},{"@type":"ListItem","position":2,"name":"Épisodes","item":"https://piegu.github.io/insiders/episodes/"},{"@type":"ListItem","position":3,"name":"Épisode 2 — La bulle de l'IA va-t-elle exploser ?","item":"https://piegu.github.io/insiders/episodes/2-bulle-ia/"}]}]}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js" defer></script>
+  <link rel="stylesheet" href="../../assets/css/styles.css">
+</head>
+<body data-default-chart-mode="revenue">
+  <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+  <nav class="site-topbar" aria-label="Barre de navigation principale">
+    <div class="site-topbar-inner">
+      <a class="topbar-brand" href="../../" aria-label="Retour à l'accueil INSIDERS">
+        <span class="topbar-brand-badge">INSIDERS</span>
+        <span class="topbar-brand-sub">Dans les coulisses de la Silicon Valley… vue depuis le Brésil</span>
+      </a>
+      <div class="topbar-actions">
+        <button type="button" id="menu-toggle" class="menu-toggle-btn" aria-expanded="false" aria-controls="nav-drawer" aria-label="Ouvrir le menu de navigation" onclick="toggleDrawer()">
+          <span class="hamburger-icon" aria-hidden="true">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </span>
+          <span>Menu</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+
+  <div id="drawer-backdrop" class="drawer-backdrop" onclick="closeDrawer()" aria-hidden="true"></div>
+  <aside id="nav-drawer" class="nav-drawer" role="dialog" aria-modal="true" aria-label="Menu principal de navigation" aria-hidden="true">
+    <div class="nav-drawer-head">
+      <span class="nav-drawer-title">Navigation · INSIDERS</span>
+      <button type="button" id="drawer-close-btn" class="drawer-close-btn" onclick="closeDrawer()" aria-label="Fermer le menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="nav-drawer-body">
+      <div>
+        <div class="drawer-group-label">Sections du dossier</div>
+        <ul class="drawer-list">
+          <li><a class="drawer-link" href="../../"><span>Vue d'ensemble &amp; Accueil</span><span aria-hidden="true">→</span></a></li><li><a class="drawer-link" href="../../episodes/"><span>Les 6 épisodes &amp; Vidéos</span><span aria-hidden="true">→</span></a></li><li><a class="drawer-link" href="../../miroir-bresil/"><span>Miroir Brésil (8 dossiers)</span><span aria-hidden="true">→</span></a></li><li><a class="drawer-link" href="../../miroir-france/"><span>Miroir France (6 dossiers)</span><span aria-hidden="true">→</span></a></li><li><a class="drawer-link" href="../../fact-checking/"><span>Fact-Checking (13 fiches)</span><span aria-hidden="true">→</span></a></li><li><a class="drawer-link" href="../../annuaire/"><span>Annuaire (194 entités)</span><span aria-hidden="true">→</span></a></li><li><a class="drawer-link" href="../../glossaire-ia/"><span>Glossaire IA (17 termes)</span><span aria-hidden="true">→</span></a></li><li><a class="drawer-link" href="../../demarche-sources/"><span>Démarche, Sources &amp; Contact</span><span aria-hidden="true">→</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="drawer-group-label">Accès direct aux 6 épisodes</div>
+        <ul class="drawer-list"><li><a class="drawer-link" href="../../episodes/1-au-coeur-silicon-valley/"><span>ÉP. 01 · Au cœur de la Silicon Valley</span><span aria-hidden="true">→</span></a></li><li><a class="drawer-link" href="../../episodes/2-bulle-ia/" aria-current="page"><span>ÉP. 02 · La bulle de l'IA va-t-elle exploser ?</span><span aria-hidden="true">→</span></a></li><li><a class="drawer-link" href="../../episodes/3-tech-pouvoir-trump-musk-thiel/"><span>ÉP. 03 · Trump, Musk, Thiel… la Tech prend le pouvoir ?</span><span aria-hidden="true">→</span></a></li><li><a class="drawer-link" href="../../episodes/4-fabrique-geants-demain/"><span>ÉP. 04 · La fabrique des géants de demain</span><span aria-hidden="true">→</span></a></li><li><a class="drawer-link" href="../../episodes/5-ia-danger-humanite/"><span>ÉP. 05 · L'IA est-elle un danger pour l'humanité ?</span><span aria-hidden="true">→</span></a></li><li><a class="drawer-link" href="../../episodes/6-silicon-valley-bien/"><span>ÉP. 06 · FINAL · La Silicon Valley nous veut-elle du bien ?</span><span aria-hidden="true">→</span></a></li></ul>
+      </div>
+      <div>
+        <div class="drawer-group-label">Chaînes officielles</div>
+        <ul class="drawer-list">
+          <li><a class="drawer-link" href="https://www.youtube.com/watch?v=9OEw0ULrODo&amp;list=PLWOBH7lXDKns" target="_blank" rel="noopener noreferrer"><span style="display:inline-flex;align-items:center;gap:0.5rem;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="4" fill="#d70100"/><path d="M10 9.2L15.6 12L10 14.8V9.2Z" fill="#FFFFFF"/></svg><span>Playlist officielle YouTube</span></span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a></li>
+          <li><a class="drawer-link" href="https://siliconcarne.substack.com/" target="_blank" rel="noopener noreferrer"><span>Silicon Carne · Substack</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a></li>
+          <li><a class="drawer-link" href="https://www.linkedin.com/in/pierreguillou/" target="_blank" rel="noopener noreferrer"><span style="display:inline-flex;align-items:center;gap:0.5rem;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#0A66C2" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg><span>Pierre Guillou · LinkedIn</span></span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a></li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <div class="shell">
+
+    <header class="subpage-header">
+      
+      <nav class="breadcrumb" aria-label="Fil d'Ariane">
+        <ol class="breadcrumb-list">
+          <li><a href="../../">Accueil</a></li><li><span class="breadcrumb-sep" aria-hidden="true">/</span><a href="../../episodes/">Épisodes</a></li><li><span class="breadcrumb-sep" aria-hidden="true">/</span><span aria-current="page">Épisode 2 — La bulle de l'IA va-t-elle exploser ?</span></li>
+        </ol>
+      </nav>
+      <div class="eyebrow-row"><span class="eyebrow-dot" aria-hidden="true"></span><span>ÉP. 02 · Durée 25:13 · 156K vues</span></div>
+      <h1 class="subpage-title">INSIDERS #2 : La bulle de l'IA va-t-elle exploser ?</h1>
+      <p class="subpage-lede">Ce deuxième épisode s'attaque à l'interrogation financière majeure de la Silicon Valley : l'écosystème de l'IA est-il au cœur d'une bulle spéculative ? Chloé Roumengas et Carlos Diaz rencontrent des investisseurs de premier plan (Juan Pablo Zurcher, Ben Asparov chez Founders Fund, Frédéric Rombaut, Augustin Sayer) et le professeur Emmanuel Candès à Stanford pour décortiquer le financement circulaire et le fossé entre valorisations et revenus réels.</p>
+
+      <div class="spotlight-wrap">
+        <label class="spotlight-label" for="spotlight-search">
+          <span>Recherche instantanée Spotlight (épisodes, intervenants, fact-checks, concepts)</span>
+          <span class="kbd-hint">Raccourci : /</span>
+        </label>
+        <div class="spotlight-box">
+          <span class="spotlight-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </span>
+          <input
+            type="search"
+            id="spotlight-search"
+            class="spotlight-input"
+            placeholder="Ex. CoreWeave, Acemoglu, PBIA, Mistral, Anduril, Moravec…"
+            oninput="handleSpotlightInput(this.value)"
+            autocomplete="off"
+          >
+          <button type="button" id="spotlight-clear-btn" class="spotlight-clear" onclick="clearSpotlight()">Effacer</button>
+        </div>
+        <div id="spotlight-results" class="spotlight-results" role="region" aria-live="polite"></div>
+      </div>
+    </header>
+
+    <nav id="main-tabs-nav" class="main-tabs-nav" aria-label="Sections principales du dossier">
+      <div class="main-tablist">
+        
+        <a class="main-tab-btn" data-tab="overview" href="../../">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
+          <span>Vue d'ensemble</span>
+        </a>
+        <a class="main-tab-btn" data-tab="explorer" href="../../episodes/" aria-current="page">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+          <span>Épisodes &amp; Vidéos</span>
+        </a>
+        <a class="main-tab-btn" data-tab="brazil" href="../../miroir-bresil/">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>Miroir Brésil</span>
+        </a>
+        <a class="main-tab-btn" data-tab="france" href="../../miroir-france/">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+          <span>Miroir France</span>
+        </a>
+        <a class="main-tab-btn" data-tab="factcheck" href="../../fact-checking/">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+          <span>Fact-Checking</span>
+        </a>
+        <a class="main-tab-btn" data-tab="directory" href="../../annuaire/">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <span>Annuaire (194)</span>
+        </a>
+        <a class="main-tab-btn" data-tab="glossary" href="../../glossaire-ia/">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          <span>Glossaire IA</span>
+        </a>
+        <a class="main-tab-btn" data-tab="demarche" href="../../demarche-sources/">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+          <span>Démarche &amp; Sources</span>
+        </a>
+      </div>
+    </nav>
+
+    <main id="main-content" tabindex="-1">
+
+    <section class="section-block">
+      
+    <aside class="en-bref" aria-labelledby="en-bref-ep2">
+      <div class="en-bref-head">
+        <h2 id="en-bref-ep2" class="en-bref-title">En bref</h2>
+        <p class="en-bref-date">Mis à jour le <time datetime="2026-12-25">25 décembre 2026</time></p>
+      </div>
+      <ul class="en-bref-list">
+      <li>INSIDERS #2 : La bulle de l'IA va-t-elle exploser ? — 25:13, 156K vues.</li>
+      <li>Cinq thèses : Une « bulle d'infrastructure nécessaire » ; Le piège du Financement Circulaire et des Neo-Clouds ; Découplage entre revenus actuels et CapEx ; Crise du Compute universitaire à Stanford ; Le Pari de Pascal et l'écart culturel US-Europe.</li>
+      <li>2 fiches de fact-checking : Risque financier élevé confirmé ; Comparaison vérifiée.</li>
+      <li>Miroir Brésil : Une « bulle d'infrastructure nécessaire » (Autre moteur, atout énergétique majeur) ; Le piège du financement circulaire et des Neo-Clouds (Subi plutôt que pratiqué) ; Découplage entre revenus actuels et CapEx (Discipline financière beaucoup plus stricte) ; Crise du Compute universitaire à Stanford (Même contrainte, compensée par l'investissement public) ; Le Pari de Pascal et l'écart culturel US-Europe (Entre les deux).</li>
+      </ul>
+      <p class="en-bref-attr">Synthèse et vérification : Pierre Guillou, Français vivant à Brasília</p>
+    </aside>
+      
+      <nav class="ep-tabs" aria-label="Choisir un épisode">
+        
+          <a class="pill-tab" href="../../episodes/1-au-coeur-silicon-valley/">
+            ÉP. 01 · Au cœur de la Silicon Valley
+          </a>
+          <a class="pill-tab is-active" href="../../episodes/2-bulle-ia/" aria-current="page">
+            ÉP. 02 · La bulle de l'IA va-t-elle exploser ?
+          </a>
+          <a class="pill-tab" href="../../episodes/3-tech-pouvoir-trump-musk-thiel/">
+            ÉP. 03 · Trump, Musk, Thiel… la Tech prend le pouvoir ?
+          </a>
+          <a class="pill-tab" href="../../episodes/4-fabrique-geants-demain/">
+            ÉP. 04 · La fabrique des géants de demain
+          </a>
+          <a class="pill-tab" href="../../episodes/5-ia-danger-humanite/">
+            ÉP. 05 · L'IA est-elle un danger pour l'humanité ?
+          </a>
+          <a class="pill-tab" href="../../episodes/6-silicon-valley-bien/">
+            ÉP. 06 · FINAL · La Silicon Valley nous veut-elle du bien ?
+          </a>
+      </nav>
+
+      <div class="explorer-grid">
+        <div style="grid-column: 1 / -1;">
+          <div class="ep-view-switcher" role="group" aria-label="Mode d'affichage de l'épisode">
+            <span class="ep-view-switcher-label">Point de vue affiché pour l'Épisode 2 :</span>
+            <div class="ep-view-pills">
+              <button type="button" class="ep-view-pill is-active" data-ep-view="both" aria-pressed="true" onclick="setEpisodeViewMode('both')">Vue complète (SV + Brésil)</button>
+              <button type="button" class="ep-view-pill" data-ep-view="sv" aria-pressed="false" onclick="setEpisodeViewMode('sv')">Silicon Valley (Ép. 2)</button>
+              <button type="button" class="ep-view-pill" data-ep-view="brazil" aria-pressed="false" onclick="setEpisodeViewMode('brazil')">Miroir Brésil (Pierre)</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="ep-main-col" style="display: flex; flex-direction: column; gap: var(--space-lg);">
+          <article class="card card-terracotta-accent">
+            <div class="explorer-header-row">
+              <span class="badge badge-terracotta">Dans le documentaire · ÉP. 02 (25:13)</span>
+              <a class="yt-external-btn" href="https://www.youtube.com/watch?v=GrUeaIL_D4c&list=PLWOBH7lXDKns&index=5" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="4" fill="#d70100"/><path d="M10 9.2L15.6 12L10 14.8V9.2Z" fill="#FFFFFF"/></svg><span>Regarder sur YouTube</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            </div>
+            <p style="margin: 0; color: var(--on-surface-variant);">Financement circulaire, Neo-Clouds surendettés, comparaison avec l'Ozempic et crise du compute à l'université Stanford.</p>
+            <div style="font-size: 0.85rem; color: var(--on-surface-variant);">
+              <strong>Réalisation &amp; animation :</strong> Chloé Roumengas &amp; Carlos Diaz · <strong>Audience :</strong> 156K vues
+            </div>
+          </article>
+
+          <article class="yt-player-card" data-ep-sv aria-label="Lecteur vidéo de l'épisode 2">
+            <div class="explorer-header-row">
+              <h2 style="margin: 0; font-family: var(--font-headline); font-size: 1.12rem;">Visionner l'épisode 2 directement sur cette page</h2>
+              <span class="badge badge-slate">YouTube · 16:9</span>
+            </div>
+            <div class="yt-embed-wrap">
+              <iframe
+                src="https://www.youtube-nocookie.com/embed/GrUeaIL_D4c?list=PLWOBH7lXDKns&amp;rel=0"
+                title="INSIDERS #2 : La bulle de l'IA va-t-elle exploser ?"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
+            <div class="yt-actions-bar">
+              <a class="yt-external-btn" href="https://www.youtube.com/watch?v=GrUeaIL_D4c&list=PLWOBH7lXDKns&index=5" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="4" fill="#d70100"/><path d="M10 9.2L15.6 12L10 14.8V9.2Z" fill="#FFFFFF"/></svg><span>Ouvrir la vidéo sur YouTube (nouvel onglet)</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+              <button type="button" class="copy-btn" onclick="copyText('https://www.youtube.com/watch?v=GrUeaIL_D4c&list=PLWOBH7lXDKns&index=5', this)"><span>Copier le lien YouTube</span></button>
+            </div>
+          </article>
+
+          <article class="card" data-ep-sv>
+            <div class="explorer-header-row">
+              <h2 style="margin: 0; font-family: var(--font-headline); font-size: 1.2rem;">Les 5 thèses majeures de l'épisode</h2>
+              <span class="badge badge-terracotta">Synthèse vidéo</span>
+            </div>
+            <ol class="thesis-list">
+        <li class="thesis-item">
+          <span class="thesis-num">1</span>
+          <div class="thesis-text">
+            <strong>Une « bulle d'infrastructure nécessaire »</strong>
+            <span>Comme la bulle Internet de 2000 qui a financé la fibre optique mondiale (Global Crossing), la surcapacité en GPU laissera une infrastructure durable.</span>
+          </div>
+        </li>
+        <li class="thesis-item">
+          <span class="thesis-num">2</span>
+          <div class="thesis-text">
+            <strong>Le piège du Financement Circulaire et des Neo-Clouds</strong>
+            <span>Les fonds levés repartent aussitôt en location de calcul vers les hyperscalers ou des acteurs très endettés comme CoreWeave.</span>
+          </div>
+        </li>
+        <li class="thesis-item">
+          <span class="thesis-num">3</span>
+          <div class="thesis-text">
+            <strong>Découplage entre revenus actuels et CapEx</strong>
+            <span>L'IA génère ~150 Md$ d'ARR contre 2 500 Md$ nécessaires dans 5 ans pour rentabiliser les investissements (×16) — moins que les médicaments anti-obésité GLP-1.</span>
+          </div>
+        </li>
+        <li class="thesis-item">
+          <span class="thesis-num">4</span>
+          <div class="thesis-text">
+            <strong>Crise du Compute universitaire à Stanford</strong>
+            <span>Les universités perdent leurs chercheurs face aux salaires Big Tech et n'ont plus les 15 M$ requis pour faire tourner 10 000 GPU sur 4 jours.</span>
+          </div>
+        </li>
+        <li class="thesis-item">
+          <span class="thesis-num">5</span>
+          <div class="thesis-text">
+            <strong>Le Pari de Pascal et l'écart culturel US-Europe</strong>
+            <span>Les géants sur-investissent par peur d'être éliminés s'ils n'agissent pas, creusant l'écart avec la prudence européenne.</span>
+          </div>
+        </li></ol>
+          </article>
+
+          
+          <article class="card ep-brazil-card" data-ep-br aria-label="Miroir Brésil de l'épisode 2">
+            <div class="explorer-header-row">
+              <div>
+                <span class="badge badge-sage">Miroir Brésil · Le regard de Pierre (Brasília)</span>
+                <h2 style="margin: 0.4rem 0 0; font-family: var(--font-headline); font-size: 1.25rem;">En miroir de l'Épisode 2 : ce qui se passe au Brésil</h2>
+              </div>
+              <a class="ep-fc-cta-btn" href="../../miroir-bresil/">
+                <span>Dossier complet Miroir Brésil</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+            <ul class="ep-brazil-list">
+          <li class="ep-brazil-item">
+            <div class="ep-brazil-item-head">
+              <span class="ep-brazil-item-title">1. Une « bulle d'infrastructure nécessaire »</span>
+              <span class="br-status-badge br-status-different">Autre moteur, atout énergétique majeur</span>
+            </div>
+            <p class="ep-brazil-sv"><strong>Silicon Valley (Ép. 2) :</strong> Des centaines de milliards investis en GPU et data centers, dont l'infrastructure survivra même en cas de correction.</p>
+            <p class="ep-brazil-br"><strong>Au Brésil (Pierre, Brasília) :</strong> Les 5 hyperscalers US investissent ~790 Md$ en 2026. Le Brésil joue une carte complémentaire : une matrice électrique très majoritairement renouvelable (hydraulique, éolien, solaire) qui attire des méga-projets de data centers — <strong>Ascenty</strong> (1,2 Md$), <strong>Scala</strong> (R$ 25 Md estimés par la FGV), et le complexe hyperscale de la <strong>ZPE du Pecém</strong> près de Fortaleza (câbles sous-marins vers l'Europe et les États-Unis + projet ByteDance/Voltalia validé en décembre 2026, <a href="https://movimentoeconomico.com.br/economia/portos/2026/12/23/data-center-de-r-1817-bi-e-amonia-verde-de-r-55-bi-ganham-aval-na-zpe-do-pecem/" target="_blank" rel="noopener noreferrer">Movimento Econômico</a>).</p>
+          </li>
+          <li class="ep-brazil-item">
+            <div class="ep-brazil-item-head">
+              <span class="ep-brazil-item-title">2. Le piège du financement circulaire et des Neo-Clouds</span>
+              <span class="br-status-badge br-status-different">Subi plutôt que pratiqué</span>
+            </div>
+            <p class="ep-brazil-sv"><strong>Silicon Valley (Ép. 2) :</strong> Les hyperscalers investissent dans les labs IA qui leur rachètent du cloud GPU.</p>
+            <p class="ep-brazil-br"><strong>Au Brésil (Pierre, Brasília) :</strong> Les startups IA brésiliennes ne bénéficient pas de crédits GPU circulaires à milliards : elles paient leurs jetons et GPU en dollars alors que leurs clients paient en reais. D'où la montée d'offres d'inférence locale souveraine comme <strong>Maritaca AI (<code>br-sp</code>)</strong> et <strong>WideLabs</strong>, ainsi que de couches d'optimisation de coûts (ex. <strong>ASALYS</strong>).</p>
+          </li>
+          <li class="ep-brazil-item">
+            <div class="ep-brazil-item-head">
+              <span class="ep-brazil-item-title">3. Découplage entre revenus actuels et CapEx</span>
+              <span class="br-status-badge br-status-different">Discipline financière beaucoup plus stricte</span>
+            </div>
+            <p class="ep-brazil-sv"><strong>Silicon Valley (Ép. 2) :</strong> Des valorisations géantes déconnectées de la rentabilité immédiate.</p>
+            <p class="ep-brazil-br"><strong>Au Brésil (Pierre, Brasília) :</strong> Avec des taux d'intérêt élevés et des fonds VC locaux prudents (Kaszek, Monashees, Canary), les startups IA brésiliennes doivent prouver un ROI rapide. Les deux plus grosses valorisations du pays — <strong>Tractian</strong> (1,4 Md$, maintenance industrielle) et <strong>Enter</strong> (1,2 Md$, contentieux) — vendent des économies mesurables dès le premier trimestre.</p>
+          </li>
+          <li class="ep-brazil-item">
+            <div class="ep-brazil-item-head">
+              <span class="ep-brazil-item-title">4. Crise du Compute universitaire à Stanford</span>
+              <span class="br-status-badge br-status-exists">Même contrainte, compensée par l'investissement public</span>
+            </div>
+            <p class="ep-brazil-sv"><strong>Silicon Valley (Ép. 2) :</strong> Même Stanford peine à rivaliser en GPU avec les laboratoires privés.</p>
+            <p class="ep-brazil-br"><strong>Au Brésil (Pierre, Brasília) :</strong> Les universités brésiliennes sont encore plus contraintes en calcul, mais réagissent : l'<strong>Unicamp</strong> a inauguré le supercalculateur IA <strong>Abaporu</strong> fin 2025, et le <strong>PBIA</strong> prévoit un supercalculateur national (toutefois reporté vers 2028 selon la ministre du MCTI, <a href="https://c-level.folha.uol.com.br/infraestrutura/2026/12/inauguracao-de-supercomputador-pelo-governo-pode-ficar-para-2028-diz-ministra.shtml" target="_blank" rel="noopener noreferrer">Folha, 21 déc. 2026</a>).</p>
+          </li>
+          <li class="ep-brazil-item">
+            <div class="ep-brazil-item-head">
+              <span class="ep-brazil-item-title">5. Le Pari de Pascal et l'écart culturel US-Europe</span>
+              <span class="br-status-badge br-status-different">Entre les deux</span>
+            </div>
+            <p class="ep-brazil-sv"><strong>Silicon Valley (Ép. 2) :</strong> L'Amérique mise tout sur l'IA par peur de rater la révolution, tandis que l'Europe hésite.</p>
+            <p class="ep-brazil-br"><strong>Au Brésil (Pierre, Brasília) :</strong> Le secteur privé brésilien adopte l'IA à vitesse américaine (notamment les banques, l'agro et le retail), mais l'investissement public et la fiscalité avancent à vitesse lente : <strong>Reuters (18 déc. 2026)</strong> alerte que les retards autour du régime fiscal <strong>ReData</strong> mettent en péril jusqu'à <strong>15 milliards de dollars</strong> d'investissements data centers au Brésil.</p>
+          </li></ul>
+            <div class="br-note-box"><strong>Opportunités IA au Brésil (Ép. 2) :</strong><ul class="br-edu-list"><li>Data centers IA alimentés en énergie verte (Nordeste et Sudeste) dès que le cadre fiscal ReData sera stabilisé.</li><li>Modèles souverains et <em>SLMs</em> peu coûteux en portugais (<strong>Maritaca AI</strong>, <strong>WideLabs</strong>, <strong>Tucano 3</strong>).</li></ul></div>
+            <aside class="ep-brazil-bonus"><div class="ep-brazil-bonus-title">Bonus législation (regard d'un Français au Brésil — Ép. 2)</div><p style="margin:0.25rem 0 0;">Vu de Brasília, la bataille de l'infrastructure IA est avant tout <strong>fiscale et douanière</strong> : sans régime d'exonération pérenne sur l'importation de GPU (ReData), le Brésil perd son avantage électrique face au Chili, à l'Europe (InvestAI) et aux États-Unis.</p></aside>
+          </article>
+
+          <article class="card" data-ep-sv>
+            <div class="explorer-header-row">
+              <h2 style="margin: 0; font-family: var(--font-headline); font-size: 1.2rem;">Verbatims &amp; citations marquantes</h2>
+              <span class="badge badge-terracotta">Parole directe</span>
+            </div>
+            <div class="verbatims-grid">
+        <article class="verbatim-card">
+          <p class="verbatim-quote">« Pour 1 € investi dans l'IA aujourd'hui, il y a 70 centimes qui sont réinvestis dans un rayon de 30 km autour de San Francisco. »</p>
+          <div class="verbatim-author">
+            <span class="verbatim-name">Carlos Diaz</span>
+            <span class="verbatim-context">Illustration concrète de la concentration géographique du financement circulaire.</span>
+          </div>
+        </article>
+        <article class="verbatim-card">
+          <p class="verbatim-quote">« L'entreprise a fait faillite, les investisseurs ont tout perdu, mais nous, l'humanité, on a gardé la fibre optique sous-marine ! La bulle, c'est ce qui permet d'organiser un transfert massif de ressources à l'échelle d'un pays. »</p>
+          <div class="verbatim-author">
+            <span class="verbatim-name">Frédéric Rombaut</span>
+            <span class="verbatim-context">Ancien banquier chez Rothschild expliquant la théorie américaine de la bulle productive.</span>
+          </div>
+        </article>
+        <article class="verbatim-card">
+          <p class="verbatim-quote">« Pour tester une idée scientifique avec mes étudiants, il faut faire tourner 10 000 GPU pendant 4 jours, soit 15 millions de dollars de calcul. Google et OpenAI sont en train de définir l'agenda scientifique mondial. »</p>
+          <div class="verbatim-author">
+            <span class="verbatim-name">Emmanuel Candès</span>
+            <span class="verbatim-context">Professeur à Stanford alertant sur la perte d'indépendance académique.</span>
+          </div>
+        </article>
+        <article class="verbatim-card">
+          <p class="verbatim-quote">« Quand tu vends ta boîte 50 millions de dollars chez Y Combinator, c'est considéré comme un échec. L'Américain réinvestit tout dans la Tech pour viser le milliard. »</p>
+          <div class="verbatim-author">
+            <span class="verbatim-name">Augustin Sayer</span>
+            <span class="verbatim-context">Partner chez OVNI Capital sur l'écart culturel d'ambition entre France et États-Unis.</span>
+          </div>
+        </article></div>
+          </article>
+
+          
+          <section class="card" data-ep-sv aria-label="Fact-checking lié à l'épisode 2">
+            <div class="explorer-header-row">
+              <div>
+                <span class="badge badge-sage">Fact-Checking · 2 fiches vérifiées</span>
+                <h2 style="margin: 0.35rem 0 0; font-family: var(--font-headline); font-size: 1.2rem;">Vérifications scientifiques de l'Épisode 2</h2>
+              </div>
+              <a class="ep-fc-cta-btn" href="../../fact-checking/?ep=2">
+                <span>Voir dans le dossier Fact-Checking</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:var(--space-md);margin-top:var(--space-md);">
+              
+              <article class="fc-card" style="padding:var(--space-md);">
+                <div class="fc-top">
+                  <div>
+                    <span class="badge badge-slate">Économie &amp; Bulle</span>
+                    <h3 class="fc-topic" style="margin-top:0.35rem;font-size:1.05rem;">Viabilité des « Neo-Clouds » GPU et du financement circulaire</h3>
+                  </div>
+                  <span class="badge badge-petrol">Risque financier élevé confirmé</span>
+                </div>
+                <p style="margin:0.5rem 0 0;font-size:0.93rem;color:var(--on-surface-variant);"><strong>Dans la vidéo :</strong> Des acteurs spécialisés comme CoreWeave lèvent des milliards en dette pour louer des GPU aux startups financées par les mêmes géants, tout en comparant cela à la pose bénéfique de la fibre optique en 2000.</p>
+                <p style="margin:0.4rem 0 0;font-size:0.93rem;"><strong>Vérification :</strong> PitchBook, JPMorgan et Sequoia Capital (David Cahn : "mur des 600 Md$") confirment la fragilité extrême du levier : des puces H100 se déprécient en 3 ans face aux générations Blackwell, exposant les Neo-Clouds surendettés à l'insolvabilité au moindre ralentissement. Parallèlement, la SEC et des auditeurs (PwC, EY) scrutent le round-tripping comptable.</p>
+                <div class="fc-source-line" style="margin-top:0.4rem;">Sources : Sequoia Capital (David Cahn) · PitchBook · JPMorgan · SEC · PwC / EY · <a href="../../fact-checking/#fc-4">Lien direct vers la fiche →</a></div>
+              </article>
+              <article class="fc-card" style="padding:var(--space-md);">
+                <div class="fc-top">
+                  <div>
+                    <span class="badge badge-slate">Économie &amp; Bulle</span>
+                    <h3 class="fc-topic" style="margin-top:0.35rem;font-size:1.05rem;">Chiffre d'affaires réel : IA générative vs médicaments GLP-1</h3>
+                  </div>
+                  <span class="badge badge-petrol">Comparaison vérifiée</span>
+                </div>
+                <p style="margin:0.5rem 0 0;font-size:0.93rem;color:var(--on-surface-variant);"><strong>Dans la vidéo :</strong> Les traitements anti-obésité (Ozempic, Mounjaro) génèrent autant ou davantage de revenus réels et rentables que l'ensemble des grands laboratoires d'IA.</p>
+                <p style="margin:0.4rem 0 0;font-size:0.93rem;"><strong>Vérification :</strong> Les données financières de Novo Nordisk et Eli Lilly confirment une rentabilité nette exceptionnelle des agonistes GLP-1 (70 à 150 Md$ d'ARR en trajectoire), alors que les laboratoires d'IA restent lourdement déficitaires en raison des milliards dépensés en compute pour chaque dollar facturé. Gartner prévoit l'abandon de 30 % des projets d'IA générative après preuve de concept.</p>
+                <div class="fc-source-line" style="margin-top:0.4rem;">Sources : Novo Nordisk · Eli Lilly · Gartner · Federal Reserve (effet richesse 401k) · <a href="../../fact-checking/#fc-5">Lien direct vers la fiche →</a></div>
+              </article>
+            </div>
+          </section>
+        </div>
+
+        <aside data-ep-sv style="display: flex; flex-direction: column; gap: var(--space-lg);" aria-label="Opportunités et gouvernance de l'épisode 2">
+          <article class="card card-compact card-amber-accent">
+            <div class="explorer-header-row">
+              <h2 style="margin: 0; font-family: var(--font-headline); font-size: 1.15rem;">Opportunités business &amp; startups</h2>
+              <span class="badge badge-amber">Ambre · Business</span>
+            </div>
+            <ul class="bullet-stack"><li><strong>Infrastructures Neo-Cloud GPU (CoreWeave) :</strong> Hébergeurs spécialisés louant de la puissance GPU NVIDIA sur mesure, mais exposés à un fort levier de dette.</li><li><strong>Couche applicative & Harnesses agentiques :</strong> Passage des simples chatbots vers des outils d'exécution métier et de code autonomes (Cursor, Claude, Codex).</li><li><strong>Pont transatlantique US (OVNI Capital) :</strong> Accompagnement de pépites européennes s'implantant aux États-Unis (comme Hugging Face) pour capter la liquidité américaine.</li></ul>
+          </article>
+
+          <article class="card card-compact card-slate-accent">
+            <div class="explorer-header-row">
+              <h2 style="margin: 0; font-family: var(--font-headline); font-size: 1.15rem;">Lois, géopolitique &amp; éthique</h2>
+              <span class="badge badge-slate">Ardoise · Cadre</span>
+            </div>
+            <ul class="bullet-stack"><li><strong>Risque systémique sur les retraites 401(k) :</strong> 60 % des ménages américains sont exposés en bourse ; NVIDIA pèse ~8 % du S&P 500 et la moitié de l'indice dépend de la narrative IA.</li><li><strong>Privatisation de l'agenda scientifique :</strong> Sans capacité de calcul publique équivalente, Google et OpenAI orientent seuls les recherches fondamentales testables.</li><li><strong>Culture de la sortie à 1 milliard :</strong> Chez Y Combinator, vendre sa société 50 M$ est vu comme un échec ; le capital est réinvesti pour viser le milliard.</li></ul>
+          </article>
+        </aside>
+      </div>
+
+      
+      <section class="chart-panel" aria-label="Mise en perspective chiffrée">
+        <div class="explorer-header-row">
+          <div>
+            <span class="badge badge-petrol">Mise en perspective chiffrée</span>
+            <h2 id="chart-title" class="explorer-title" style="margin-top: var(--space-xs);">L'équation économique de l'IA : Revenus réels vs Attentes (Md$)</h2>
+          </div>
+          <div class="ep-tabs" role="group" aria-label="Choisir la vue graphique">
+            <button type="button" id="chart-btn-rev" class="pill-tab is-petrol is-active" onclick="switchChartMode('revenue')">Revenus vs CapEx (Ép. 2)</button>
+            <button type="button" id="chart-btn-val" class="pill-tab is-petrol" onclick="switchChartMode('valuation')">Vitesse de valorisation (Ép. 4)</button>
+          </div>
+        </div>
+        <p id="chart-caption" class="section-sub" style="margin: 0;">Données citées dans l'Épisode 2 (Frédéric Rombaut & Carlos Diaz) : l'écart entre le chiffre d'affaires actuel des labos IA, le marché médical GLP-1 et les 2 500 Md$ d'ARR requis d'ici 5 ans.</p>
+        <div class="chart-box">
+          <canvas id="macro-chart" aria-label="Graphique comparatif économique de la série INSIDERS"></canvas>
+        </div>
+      </section>
+      
+      <nav class="ep-prev-next" aria-label="Épisode précédent et suivant">
+        <a class="ep-nav-card" href="../../episodes/1-au-coeur-silicon-valley/"><span class="ep-nav-dir">← Épisode précédent</span><span class="ep-nav-title">ÉP. 01 · Au cœur de la Silicon Valley</span></a>
+        <a class="ep-nav-card is-next" href="../../episodes/3-tech-pouvoir-trump-musk-thiel/"><span class="ep-nav-dir">Épisode suivant →</span><span class="ep-nav-title">ÉP. 03 · Trump, Musk, Thiel… la Tech prend le pouvoir ?</span></a>
+      </nav>
+    </section>
+    </main>
+
+
+    <footer id="sec-colophon" class="colophon-footer" aria-labelledby="colophon-heading">
+      <div class="colophon-head">
+        <span class="section-kicker is-petrol">Colophon &amp; Transparence éditoriale</span>
+        <h2 id="colophon-heading" class="colophon-title">Crédits, Responsabilités &amp; Contact</h2>
+      </div>
+      <div class="colophon-grid">
+        <div class="colophon-info">
+          <div class="colophon-block">
+            <h3>Crédits intégraux à Silicon Carne</h3>
+            <p>Tout le crédit du travail journalistique, de terrain, de réalisation et d'interviews revient intégralement à <strong>Silicon Carne</strong> — <strong>Carlos Diaz</strong> et <strong>Chloé Roumengas</strong> — ainsi qu'aux équipes de production de la série <em>INSIDERS</em>.</p>
+            <div class="colophon-links">
+              <a class="social-chip" href="https://www.youtube.com/@siliconcarnepod" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="4" fill="#d70100"/><path d="M10 9.2L15.6 12L10 14.8V9.2Z" fill="#FFFFFF"/></svg><span>YouTube Silicon Carne</span></a>
+              <a class="social-chip" href="https://x.com/siliconcarnesf" target="_blank" rel="noopener noreferrer"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X @siliconcarnesf</span></a>
+              <a class="social-chip" href="https://siliconcarne.substack.com/" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg><span>Substack Silicon Carne</span></a>
+            </div>
+          </div>
+          <div class="colophon-block">
+            <h3>Responsabilités &amp; Signalement d'erreur</h3>
+            <p>Ce site est une initiative personnelle, indépendante et non affiliée à Silicon Carne, réalisée par <strong>Pierre Guillou</strong> (Français vivant à Brasília). Si une imprécision ou un lien brisé apparaît, signalez-le afin qu'il soit corrigé rapidement.</p>
+          </div>
+        </div>
+        
+        <div class="contact-panel">
+          <h3>Navigation du dossier &amp; Contact</h3>
+          <p class="contact-panel-sub">Explorez l'ensemble des 14 pages thématiques ou écrivez à Pierre Guillou pour proposer une source ou signaler une précision.</p>
+          <div class="footer-nav-links">
+            <a href="../../">Accueil</a>
+            <a href="../../episodes/">Les 6 épisodes</a>
+            <a href="../../miroir-bresil/">Miroir Brésil</a>
+            <a href="../../miroir-france/">Miroir France</a>
+            <a href="../../fact-checking/">Fact-Checking</a>
+            <a href="../../annuaire/">Annuaire (194)</a>
+            <a href="../../glossaire-ia/">Glossaire IA</a>
+            <a href="../../demarche-sources/">Démarche &amp; Sources</a>
+          </div>
+          <div style="margin-top: var(--space-md);">
+            <a class="ep-fc-cta-btn" href="../../demarche-sources/#contact">
+              <span>Écrire à Pierre / Signaler une erreur</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="colophon-bottom-bar">
+        <div><strong>INSIDERS — Dans les coulisses de la Silicon Valley</strong> · Enrichi par <a class="pierre-link" href="https://www.linkedin.com/in/pierreguillou/" target="_blank" rel="noopener noreferrer">Pierre Guillou</a> depuis Brasília (Brésil).</div>
+        <div>Sources : série INSIDERS (Silicon Carne, Ép. 1–6) · Références croisées : MIT, Stanford HAI, NBER, PitchBook, CSIS, Brookings, Sequoia Capital, Gartner, Goldman Sachs, FTC.</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>window.__INSIDERS_ROOT__ = "../../";</script>
+  <script src="../../assets/js/data.js"></script>
+  <script src="../../assets/js/app.js"></script>
+</body>
+</html>

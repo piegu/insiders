@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="../../assets/images/favicon.svg">
+  <title>Épisode 4 INSIDERS : La fabrique des géants de demain</title>
+  <meta name="description" content="Décryptage de l'épisode 4 d'INSIDERS : capital-risque, vitesse de valorisation des startups IA, talents, graphique comparatif et miroir Brésil (20 min).">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://piegu.github.io/insiders/episodes/4-fabrique-geants-demain/">
+  <link rel="alternate" type="text/plain" title="LLMs summary" href="https://piegu.github.io/insiders/llms.txt">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="INSIDERS — Silicon Valley, Brésil &amp; France">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:url" content="https://piegu.github.io/insiders/episodes/4-fabrique-geants-demain/">
+  <meta property="og:title" content="Épisode 4 INSIDERS : La fabrique des géants de demain">
+  <meta property="og:description" content="Décryptage de l'épisode 4 d'INSIDERS : capital-risque, vitesse de valorisation des startups IA, talents, graphique comparatif et miroir Brésil (20 min).">
+  <meta property="og:image" content="https://piegu.github.io/insiders/assets/images/insiders-hero-v2.jpg">
+  <meta property="og:image:width" content="1376">
+  <meta property="og:image:height" content="768">
+  <meta property="og:image:alt" content="INSIDERS — Dans les coulisses de la Silicon Valley vue depuis le Brésil (crédit image : Silicon Carne)">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@pierre_guillou">
+  <meta name="twitter:title" content="Épisode 4 INSIDERS : La fabrique des géants de demain">
+  <meta name="twitter:description" content="Décryptage de l'épisode 4 d'INSIDERS : capital-risque, vitesse de valorisation des startups IA, talents, graphique comparatif et miroir Brésil (20 min).">
+  <meta name="twitter:image" content="https://piegu.github.io/insiders/assets/images/insiders-hero-v2.jpg">
+  <meta name="twitter:image:alt" content="INSIDERS — Dans les coulisses de la Silicon Valley vue depuis le Brésil (crédit image : Silicon Carne)">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"INSIDERS #4 : La Silicon Valley, la fabrique des géants de demain !","description":"Décryptage de l'épisode 4 d'INSIDERS : capital-risque, vitesse de valorisation des startups IA, talents, graphique comparatif et miroir Brésil (20 min).","url":"https://piegu.github.io/insiders/episodes/4-fabrique-geants-demain/","inLanguage":"fr-FR","dateModified":"2026-12-25","author":{"@type":"Person","name":"Pierre Guillou","description":"Consultant et spécialiste IA français vivant à Brasília (Brésil), auteur du dossier INSIDERS.","url":"https://www.linkedin.com/in/pierreguillou/","sameAs":["https://www.linkedin.com/in/pierreguillou/","https://x.com/pierre_guillou","https://medium.com/@pierre_guillou"]},"image":"https://piegu.github.io/insiders/assets/images/insiders-hero-v2.jpg"},{"@type":"VideoObject","name":"INSIDERS #4 : La Silicon Valley, la fabrique des géants de demain !","description":"Ce quatrième épisode pénètre dans les incubateurs et laboratoires de la Silicon Valley pour comprendre comment naissent les géants de l'IA et de la robotique. Visite chez Y Combinator avec Nicolas Dessaigne, immersion dans la Hacker House The Bridge avec de jeunes fondateurs européens, puis échange décisif avec Jennifer Prenky (ex-Google DeepMind) sur les limites des modèles de langage face au monde physique.","embedUrl":"https://www.youtube-nocookie.com/embed/g-Q29MjfSzI","contentUrl":"https://www.youtube.com/watch?v=g-Q29MjfSzI&list=PLWOBH7lXDKns&index=3","thumbnailUrl":"https://i.ytimg.com/vi/g-Q29MjfSzI/hqdefault.jpg","duration":"PT20M47S","uploadDate":"2026-01-15"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://piegu.github.io/insiders/"},{"@type":"ListItem","position":2,"name":"Épisodes","item":"https://piegu.github.io/insiders/episodes/"},{"@type":"ListItem","position":3,"name":"Épisode 4 — La fabrique des géants de demain","item":"https://piegu.github.io/insiders/episodes/4-fabrique-geants-demain/"}]}]}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js" defer></script>
+  <link rel="stylesheet" href="../../assets/css/styles.css">
+</head>
+<body data-default-chart-mode="valuation">
+  <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+  <nav class="site-topbar" aria-label="Barre de navigation principale">
+    <div class="site-topbar-inner">
+      <a class="topbar-brand" href="../../" aria-label="Retour à l'accueil INSIDERS">
+        <span class="topbar-brand-badge">INSIDERS</span>
+        <span class="topbar-brand-sub">Dans les coulisses de la Silicon Valley… vue depuis le Brésil</span>
+      </a>
+      <div class="topbar-actions">
+        <button type="button" id="menu-toggle" class="menu-toggle-btn" aria-expanded="false" aria-controls="nav-drawer" aria-label="Ouvrir le menu de navigation" onclick="toggleDrawer()">
+          <span class="hamburger-icon" aria-hidden="true">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </span>
+          <span>Menu</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+
+  <div id="drawer-backdrop" class="drawer-backdrop" onclick="closeDrawer()" aria-hidden="true"></div>
+  <aside id="nav-drawer" class="nav-drawer" role="dialog" aria-modal="true" aria-label="Menu principal de navigation" aria-hidden="true">
+    <div class="nav-drawer-head">
+      <span class="nav-drawer-title">Navigation · INSIDERS</span>
+      <button type="button" id="drawer-close-btn" class="drawer-close-btn" onclick="closeDrawer()" aria-label="Fermer le menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="nav-drawer-body">
+      <div>
+        <div class="drawer-group-label">Sections du dossier</div>
+        <ul class="drawer-list">
+          <li><a class="drawer-link" href="../../"><span>Vue d'ensemble &amp; Accueil</span><span aria-hidden="true">→</span></a></li><li><a class="drawer-link" href="../../episodes/"><span>Les 6 épisodes &amp; Vidéos</span><span aria-hidden="true">→</span></a></li><li><a class="drawer-link" href="../../miroir-bresil/"><span>Miroir Brésil (8 dossiers)</span><span aria-hidden="true">→</span></a></li><li><a class="drawer-link" href="../../miroir-france/"><span>Miroir France (6 dossiers)</span><span aria-hidden="true">→</span></a></li><li><a class="drawer-link" href="../../fact-checking/"><span>Fact-Checking (13 fiches)</span><span aria-hidden="true">→</span></a></li><li><a class="drawer-link" href="../../annuaire/"><span>Annuaire (194 entités)</span><span aria-hidden="true">→</span></a></li><li><a class="drawer-link" href="../../glossaire-ia/"><span>Glossaire IA (17 termes)</span><span aria-hidden="true">→</span></a></li><li><a class="drawer-link" href="../../demarche-sources/"><span>Démarche, Sources &amp; Contact</span><span aria-hidden="true">→</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="drawer-group-label">Accès direct aux 6 épisodes</div>
+        <ul class="drawer-list"><li><a class="drawer-link" href="../../episodes/1-au-coeur-silicon-valley/"><span>ÉP. 01 · Au cœur de la Silicon Valley</span><span aria-hidden="true">→</span></a></li><li><a class="drawer-link" href="../../episodes/2-bulle-ia/"><span>ÉP. 02 · La bulle de l'IA va-t-elle exploser ?</span><span aria-hidden="true">→</span></a></li><li><a class="drawer-link" href="../../episodes/3-tech-pouvoir-trump-musk-thiel/"><span>ÉP. 03 · Trump, Musk, Thiel… la Tech prend le pouvoir ?</span><span aria-hidden="true">→</span></a></li><li><a class="drawer-link" href="../../episodes/4-fabrique-geants-demain/" aria-current="page"><span>ÉP. 04 · La fabrique des géants de demain</span><span aria-hidden="true">→</span></a></li><li><a class="drawer-link" href="../../episodes/5-ia-danger-humanite/"><span>ÉP. 05 · L'IA est-elle un danger pour l'humanité ?</span><span aria-hidden="true">→</span></a></li><li><a class="drawer-link" href="../../episodes/6-silicon-valley-bien/"><span>ÉP. 06 · FINAL · La Silicon Valley nous veut-elle du bien ?</span><span aria-hidden="true">→</span></a></li></ul>
+      </div>
+      <div>
+        <div class="drawer-group-label">Chaînes officielles</div>
+        <ul class="drawer-list">
+          <li><a class="drawer-link" href="https://www.youtube.com/watch?v=9OEw0ULrODo&amp;list=PLWOBH7lXDKns" target="_blank" rel="noopener noreferrer"><span style="display:inline-flex;align-items:center;gap:0.5rem;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="4" fill="#d70100"/><path d="M10 9.2L15.6 12L10 14.8V9.2Z" fill="#FFFFFF"/></svg><span>Playlist officielle YouTube</span></span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a></li>
+          <li><a class="drawer-link" href="https://siliconcarne.substack.com/" target="_blank" rel="noopener noreferrer"><span>Silicon Carne · Substack</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a></li>
+          <li><a class="drawer-link" href="https://www.linkedin.com/in/pierreguillou/" target="_blank" rel="noopener noreferrer"><span style="display:inline-flex;align-items:center;gap:0.5rem;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#0A66C2" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg><span>Pierre Guillou · LinkedIn</span></span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a></li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <div class="shell">
+
+    <header class="subpage-header">
+      
+      <nav class="breadcrumb" aria-label="Fil d'Ariane">
+        <ol class="breadcrumb-list">
+          <li><a href="../../">Accueil</a></li><li><span class="breadcrumb-sep" aria-hidden="true">/</span><a href="../../episodes/">Épisodes</a></li><li><span class="breadcrumb-sep" aria-hidden="true">/</span><span aria-current="page">Épisode 4 — La fabrique des géants de demain</span></li>
+        </ol>
+      </nav>
+      <div class="eyebrow-row"><span class="eyebrow-dot" aria-hidden="true"></span><span>ÉP. 04 · Durée 20:47 · 129K vues</span></div>
+      <h1 class="subpage-title">INSIDERS #4 : La Silicon Valley, la fabrique des géants de demain !</h1>
+      <p class="subpage-lede">Ce quatrième épisode pénètre dans les incubateurs et laboratoires de la Silicon Valley pour comprendre comment naissent les géants de l'IA et de la robotique. Visite chez Y Combinator avec Nicolas Dessaigne, immersion dans la Hacker House The Bridge avec de jeunes fondateurs européens, puis échange décisif avec Jennifer Prenky (ex-Google DeepMind) sur les limites des modèles de langage face au monde physique.</p>
+
+      <div class="spotlight-wrap">
+        <label class="spotlight-label" for="spotlight-search">
+          <span>Recherche instantanée Spotlight (épisodes, intervenants, fact-checks, concepts)</span>
+          <span class="kbd-hint">Raccourci : /</span>
+        </label>
+        <div class="spotlight-box">
+          <span class="spotlight-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </span>
+          <input
+            type="search"
+            id="spotlight-search"
+            class="spotlight-input"
+            placeholder="Ex. CoreWeave, Acemoglu, PBIA, Mistral, Anduril, Moravec…"
+            oninput="handleSpotlightInput(this.value)"
+            autocomplete="off"
+          >
+          <button type="button" id="spotlight-clear-btn" class="spotlight-clear" onclick="clearSpotlight()">Effacer</button>
+        </div>
+        <div id="spotlight-results" class="spotlight-results" role="region" aria-live="polite"></div>
+      </div>
+    </header>
+
+    <nav id="main-tabs-nav" class="main-tabs-nav" aria-label="Sections principales du dossier">
+      <div class="main-tablist">
+        
+        <a class="main-tab-btn" data-tab="overview" href="../../">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
+          <span>Vue d'ensemble</span>
+        </a>
+        <a class="main-tab-btn" data-tab="explorer" href="../../episodes/" aria-current="page">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+          <span>Épisodes &amp; Vidéos</span>
+        </a>
+        <a class="main-tab-btn" data-tab="brazil" href="../../miroir-bresil/">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>Miroir Brésil</span>
+        </a>
+        <a class="main-tab-btn" data-tab="france" href="../../miroir-france/">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+          <span>Miroir France</span>
+        </a>
+        <a class="main-tab-btn" data-tab="factcheck" href="../../fact-checking/">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+          <span>Fact-Checking</span>
+        </a>
+        <a class="main-tab-btn" data-tab="directory" href="../../annuaire/">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <span>Annuaire (194)</span>
+        </a>
+        <a class="main-tab-btn" data-tab="glossary" href="../../glossaire-ia/">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          <span>Glossaire IA</span>
+        </a>
+        <a class="main-tab-btn" data-tab="demarche" href="../../demarche-sources/">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+          <span>Démarche &amp; Sources</span>
+        </a>
+      </div>
+    </nav>
+
+    <main id="main-content" tabindex="-1">
+
+    <section class="section-block">
+      
+    <aside class="en-bref" aria-labelledby="en-bref-ep4">
+      <div class="en-bref-head">
+        <h2 id="en-bref-ep4" class="en-bref-title">En bref</h2>
+        <p class="en-bref-date">Mis à jour le <time datetime="2026-12-25">25 décembre 2026</time></p>
+      </div>
+      <ul class="en-bref-list">
+      <li>INSIDERS #4 : La Silicon Valley, la fabrique des géants de demain ! — 20:47, 129K vues.</li>
+      <li>Cinq thèses : Y Combinator comme matrice de l'IA mondiale ; La culture d'immersion des Hacker Houses ; Robotique humanoïde vs Paradoxe de Moravec ; L'impasse du tout-langage et les World Models ; Enfermement financier dans les LLM.</li>
+      <li>2 fiches de fact-checking : Limite scientifique confirmée ; Taux d'échec plus élevé.</li>
+      <li>Miroir Brésil : Y Combinator comme matrice de l'IA mondiale (Latitud en relais local + 47 startups à YC) ; La culture d'immersion des Hacker Houses (Culture de hubs corporate plutôt que Hacker Houses) ; Robotique humanoïde vs Paradoxe de Moravec (La Physical AI est déjà rentable dans l'agro et l'industrie) ; L'impasse du tout-langage et les World Models (Spécialisation verticale plutôt que course aux World Models) ; Enfermement financier dans les LLM (Pragmatisme applicatif).</li>
+      </ul>
+      <p class="en-bref-attr">Synthèse et vérification : Pierre Guillou, Français vivant à Brasília</p>
+    </aside>
+      
+      <nav class="ep-tabs" aria-label="Choisir un épisode">
+        
+          <a class="pill-tab" href="../../episodes/1-au-coeur-silicon-valley/">
+            ÉP. 01 · Au cœur de la Silicon Valley
+          </a>
+          <a class="pill-tab" href="../../episodes/2-bulle-ia/">
+            ÉP. 02 · La bulle de l'IA va-t-elle exploser ?
+          </a>
+          <a class="pill-tab" href="../../episodes/3-tech-pouvoir-trump-musk-thiel/">
+            ÉP. 03 · Trump, Musk, Thiel… la Tech prend le pouvoir ?
+          </a>
+          <a class="pill-tab is-active" href="../../episodes/4-fabrique-geants-demain/" aria-current="page">
+            ÉP. 04 · La fabrique des géants de demain
+          </a>
+          <a class="pill-tab" href="../../episodes/5-ia-danger-humanite/">
+            ÉP. 05 · L'IA est-elle un danger pour l'humanité ?
+          </a>
+          <a class="pill-tab" href="../../episodes/6-silicon-valley-bien/">
+            ÉP. 06 · FINAL · La Silicon Valley nous veut-elle du bien ?
+          </a>
+      </nav>
+
+      <div class="explorer-grid">
+        <div style="grid-column: 1 / -1;">
+          <div class="ep-view-switcher" role="group" aria-label="Mode d'affichage de l'épisode">
+            <span class="ep-view-switcher-label">Point de vue affiché pour l'Épisode 4 :</span>
+            <div class="ep-view-pills">
+              <button type="button" class="ep-view-pill is-active" data-ep-view="both" aria-pressed="true" onclick="setEpisodeViewMode('both')">Vue complète (SV + Brésil)</button>
+              <button type="button" class="ep-view-pill" data-ep-view="sv" aria-pressed="false" onclick="setEpisodeViewMode('sv')">Silicon Valley (Ép. 4)</button>
+              <button type="button" class="ep-view-pill" data-ep-view="brazil" aria-pressed="false" onclick="setEpisodeViewMode('brazil')">Miroir Brésil (Pierre)</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="ep-main-col" style="display: flex; flex-direction: column; gap: var(--space-lg);">
+          <article class="card card-terracotta-accent">
+            <div class="explorer-header-row">
+              <span class="badge badge-terracotta">Dans le documentaire · ÉP. 04 (20:47)</span>
+              <a class="yt-external-btn" href="https://www.youtube.com/watch?v=g-Q29MjfSzI&list=PLWOBH7lXDKns&index=3" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="4" fill="#d70100"/><path d="M10 9.2L15.6 12L10 14.8V9.2Z" fill="#FFFFFF"/></svg><span>Regarder sur YouTube</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            </div>
+            <p style="margin: 0; color: var(--on-surface-variant);">Immersion chez Y Combinator et la Hacker House The Bridge, essor de la robotique et remise en cause des LLM par Jennifer Prenky.</p>
+            <div style="font-size: 0.85rem; color: var(--on-surface-variant);">
+              <strong>Réalisation &amp; animation :</strong> Chloé Roumengas &amp; Carlos Diaz · <strong>Audience :</strong> 129K vues
+            </div>
+          </article>
+
+          <article class="yt-player-card" data-ep-sv aria-label="Lecteur vidéo de l'épisode 4">
+            <div class="explorer-header-row">
+              <h2 style="margin: 0; font-family: var(--font-headline); font-size: 1.12rem;">Visionner l'épisode 4 directement sur cette page</h2>
+              <span class="badge badge-slate">YouTube · 16:9</span>
+            </div>
+            <div class="yt-embed-wrap">
+              <iframe
+                src="https://www.youtube-nocookie.com/embed/g-Q29MjfSzI?list=PLWOBH7lXDKns&amp;rel=0"
+                title="INSIDERS #4 : La Silicon Valley, la fabrique des géants de demain !"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
+            <div class="yt-actions-bar">
+              <a class="yt-external-btn" href="https://www.youtube.com/watch?v=g-Q29MjfSzI&list=PLWOBH7lXDKns&index=3" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="4" fill="#d70100"/><path d="M10 9.2L15.6 12L10 14.8V9.2Z" fill="#FFFFFF"/></svg><span>Ouvrir la vidéo sur YouTube (nouvel onglet)</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+              <button type="button" class="copy-btn" onclick="copyText('https://www.youtube.com/watch?v=g-Q29MjfSzI&list=PLWOBH7lXDKns&index=3', this)"><span>Copier le lien YouTube</span></button>
+            </div>
+          </article>
+
+          <article class="card" data-ep-sv>
+            <div class="explorer-header-row">
+              <h2 style="margin: 0; font-family: var(--font-headline); font-size: 1.2rem;">Les 5 thèses majeures de l'épisode</h2>
+              <span class="badge badge-terracotta">Synthèse vidéo</span>
+            </div>
+            <ol class="thesis-list">
+        <li class="thesis-item">
+          <span class="thesis-num">1</span>
+          <div class="thesis-text">
+            <strong>Y Combinator comme matrice de l'IA mondiale</strong>
+            <span>Avec 250 startups par batch (90 % en IA) et des chèques de 500 000 $, YC a vu naître OpenAI puis Anthropic.</span>
+          </div>
+        </li>
+        <li class="thesis-item">
+          <span class="thesis-num">2</span>
+          <div class="thesis-text">
+            <strong>La culture d'immersion des Hacker Houses</strong>
+            <span>À The Bridge, 50 jeunes fondateurs vivent et travaillent en tunnel intensif pendant 8 semaines à San Francisco pour passer de 0 à 1.</span>
+          </div>
+        </li>
+        <li class="thesis-item">
+          <span class="thesis-num">3</span>
+          <div class="thesis-text">
+            <strong>Robotique humanoïde vs Paradoxe de Moravec</strong>
+            <span>19 Md$ investis en 6 mois, mais les gestes physiques simples restent très difficiles — et la Chine livre 9 robots sur 10.</span>
+          </div>
+        </li>
+        <li class="thesis-item">
+          <span class="thesis-num">4</span>
+          <div class="thesis-text">
+            <strong>L'impasse du tout-langage et les World Models</strong>
+            <span>Selon Jennifer Prenky, les lois de la physique ne s'expriment pas par des mots : il faut des modèles de monde physiques.</span>
+          </div>
+        </li>
+        <li class="thesis-item">
+          <span class="thesis-num">5</span>
+          <div class="thesis-text">
+            <strong>Enfermement financier dans les LLM</strong>
+            <span>Anthropic atteint 1 500 Md$ de valorisation en 5 ans (contre 42 ans pour Apple), mettant une pression extrême sur les chercheurs.</span>
+          </div>
+        </li></ol>
+          </article>
+
+          
+          <article class="card ep-brazil-card" data-ep-br aria-label="Miroir Brésil de l'épisode 4">
+            <div class="explorer-header-row">
+              <div>
+                <span class="badge badge-sage">Miroir Brésil · Le regard de Pierre (Brasília)</span>
+                <h2 style="margin: 0.4rem 0 0; font-family: var(--font-headline); font-size: 1.25rem;">En miroir de l'Épisode 4 : ce qui se passe au Brésil</h2>
+              </div>
+              <a class="ep-fc-cta-btn" href="../../miroir-bresil/">
+                <span>Dossier complet Miroir Brésil</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+            <ul class="ep-brazil-list">
+          <li class="ep-brazil-item">
+            <div class="ep-brazil-item-head">
+              <span class="ep-brazil-item-title">1. Y Combinator comme matrice de l'IA mondiale</span>
+              <span class="br-status-badge br-status-different">Latitud en relais local + 47 startups à YC</span>
+            </div>
+            <p class="ep-brazil-sv"><strong>Silicon Valley (Ép. 4) :</strong> YC standardise la création de startups IA à vitesse industrielle.</p>
+            <p class="ep-brazil-br"><strong>Au Brésil (Pierre, Brasília) :</strong> L'équivalent régional le plus crédible est <strong>Latitud</strong> (São Paulo, 158 entreprises accompagnées, 1 Md$ levé), complété par <strong>Cubo Itaú</strong> (programme <em>AI Native Founders</em>, 21→30 startups fin 2026), <strong>ACE Startups</strong>, <strong>BNDES Garagem</strong> et <strong>Google for Startups Campus</strong>. En parallèle, <strong>47 startups brésiliennes</strong> ont intégré Y Combinator (<a href="https://www.roundfunded.com/en/yc-startups/country/brazil" target="_blank" rel="noopener noreferrer">Round Funded</a>) : la passerelle existe, mais reste sélective.</p>
+          </li>
+          <li class="ep-brazil-item">
+            <div class="ep-brazil-item-head">
+              <span class="ep-brazil-item-title">2. La culture d'immersion des Hacker Houses</span>
+              <span class="br-status-badge br-status-different">Culture de hubs corporate plutôt que Hacker Houses</span>
+            </div>
+            <p class="ep-brazil-sv"><strong>Silicon Valley (Ép. 4) :</strong> Jeunes fondateurs vivant et codant ensemble 7j/7.</p>
+            <p class="ep-brazil-br"><strong>Au Brésil (Pierre, Brasília) :</strong> Les lieux phares (<strong>Cubo Itaú</strong>, <strong>Inovabra Habitat</strong>, <strong>Porto Digital</strong>, <strong>ACATE</strong>) sont ouverts, professionnels et orientés business B2B avec les grandes entreprises, loin de l'ascétisme des Hacker Houses californiennes.</p>
+          </li>
+          <li class="ep-brazil-item">
+            <div class="ep-brazil-item-head">
+              <span class="ep-brazil-item-title">3. Robotique humanoïde vs Paradoxe de Moravec</span>
+              <span class="br-status-badge br-status-different">La Physical AI est déjà rentable dans l'agro et l'industrie</span>
+            </div>
+            <p class="ep-brazil-sv"><strong>Silicon Valley (Ép. 4) :</strong> Course aux robots humanoïdes domestiques et industriels (Figure, Optimus).</p>
+            <p class="ep-brazil-br"><strong>Au Brésil (Pierre, Brasília) :</strong> Le Brésil ne court pas après les humanoïdes de salon, mais déploie de la <strong>Physical AI</strong> sur ses points forts économiques : <strong>Tractian</strong> (1,4 Md$, capteurs et IA industrielle), <strong>Vega Robotics</strong> (vision usine à Campinas), <strong>Speedbird</strong> (drones de livraison), <strong>Automni</strong> (robots d'entrepôt), <strong>TideWise</strong> (navires autonomes à Rio), et surtout l'<strong>agro-industrie</strong> — tracteurs 100 % autonomes dans la canne à sucre (<a href="https://valorinternational.globo.com/agribusiness/news/2026/03/31/fully-autonomous-tractors-debut-in-brazils-sugarcane-industry.ghtml" target="_blank" rel="noopener noreferrer">Valor International, mars 2026</a>), robots dans le coton et pesée 3D du bétail (<strong>Olho do Dono</strong>).</p>
+          </li>
+          <li class="ep-brazil-item">
+            <div class="ep-brazil-item-head">
+              <span class="ep-brazil-item-title">4. L'impasse du tout-langage et les World Models</span>
+              <span class="br-status-badge br-status-different">Spécialisation verticale plutôt que course aux World Models</span>
+            </div>
+            <p class="ep-brazil-sv"><strong>Silicon Valley (Ép. 4) :</strong> Les chercheurs estiment que les LLM seuls ne suffiront pas et investissent dans les <em>World Models</em>.</p>
+            <p class="ep-brazil-br"><strong>Au Brésil (Pierre, Brasília) :</strong> Les chercheurs brésiliens se concentrent sur des modèles adaptés aux données locales (portugais, droit, agro, santé, voix) — comme <strong>Maritaca AI</strong> (<em>Sabiá-4 Thinking</em> + <em>Data Ocean</em>), <strong>NeoSpace</strong> (<em>Large Data Models</em> bancaires) et <strong>Lero</strong> (voix IA brésilienne).</p>
+          </li>
+          <li class="ep-brazil-item">
+            <div class="ep-brazil-item-head">
+              <span class="ep-brazil-item-title">5. Enfermement financier dans les LLM</span>
+              <span class="br-status-badge br-status-different">Pragmatisme applicatif</span>
+            </div>
+            <p class="ep-brazil-sv"><strong>Silicon Valley (Ép. 4) :</strong> Des dizaines de milliards bloqués dans des modèles de frontière difficiles à rentabiliser.</p>
+            <p class="ep-brazil-br"><strong>Au Brésil (Pierre, Brasília) :</strong> Faute de milliards à brûler, 94 % du capital IA brésilien va à des entreprises <strong>AI-native applicatives</strong> (<a href="https://corporisbrasil.com.br/empresas-de-ia-nativas-levam-94-do-capital-no-brasil/" target="_blank" rel="noopener noreferrer">Corporis Brasil</a>) qui résolvent des problèmes concrets (audit santé avec <strong>Arvo</strong>, juridique avec <strong>Enter</strong>, marketing avec <strong>Uncover</strong>, sécurité avec <strong>Pax</strong> et <strong>Gabriel</strong>).</p>
+          </li></ul>
+            
+            <aside class="ep-brazil-bonus"><div class="ep-brazil-bonus-title">Bonus législation (regard d'un Français au Brésil — Ép. 4)</div><p style="margin:0.25rem 0 0;">Le développement rapide de la robotique agricole, des drones (<strong>Speedbird</strong>) et de l'IA juridique (<strong>Enter</strong> face à l'OAB) crée au Brésil des frictions réglementaires très concrètes (ANAC pour les drones, ordres professionnels pour le droit et la médecine) qui se règlent souvent avant même l'adoption du <em>Marco Legal</em> général.</p></aside>
+          </article>
+
+          <article class="card" data-ep-sv>
+            <div class="explorer-header-row">
+              <h2 style="margin: 0; font-family: var(--font-headline); font-size: 1.2rem;">Verbatims &amp; citations marquantes</h2>
+              <span class="badge badge-terracotta">Parole directe</span>
+            </div>
+            <div class="verbatims-grid">
+        <article class="verbatim-card">
+          <p class="verbatim-quote">« Ce n'est pas nous qui décidons de ce que les fondateurs construisent. Nous sommes observateurs du futur et nous sommes là pour aider les fondateurs à le créer. »</p>
+          <div class="verbatim-author">
+            <span class="verbatim-name">Nicolas Dessaigne</span>
+            <span class="verbatim-context">Partner chez Y Combinator sur la philosophie de sélection de l'accélérateur.</span>
+          </div>
+        </article>
+        <article class="verbatim-card">
+          <p class="verbatim-quote">« Si je lâche un œuf sur la moquette, les lois de la physique ne sont pas représentées par du langage. On ne peut pas tout résoudre avec des mots et des LLMs. »</p>
+          <div class="verbatim-author">
+            <span class="verbatim-name">Jennifer Prenky</span>
+            <span class="verbatim-context">Chercheuse ex-Google DeepMind expliquant l'essor des World Models.</span>
+          </div>
+        </article>
+        <article class="verbatim-card">
+          <p class="verbatim-quote">« Quand tu as mis 10 milliards dans les LLM, tu ne veux pas entendre qu'il y a une alternative plus puissante. Les investisseurs s'enferment dans leur déni. »</p>
+          <div class="verbatim-author">
+            <span class="verbatim-name">Jennifer Prenky</span>
+            <span class="verbatim-context">Critique de la dépendance financière des capitaux-risqueurs aux architectures textuelles.</span>
+          </div>
+        </article>
+        <article class="verbatim-card">
+          <p class="verbatim-quote">« Anthropic a atteint 1 500 milliards de valorisation en 5 ans. Apple avait mis 42 ans. Ce n'est plus seulement l'histoire de la Tech, c'est l'histoire de l'économie. »</p>
+          <div class="verbatim-author">
+            <span class="verbatim-name">Chloé Roumengas</span>
+            <span class="verbatim-context">Synthèse de l'accélération historique des valorisations IA.</span>
+          </div>
+        </article></div>
+          </article>
+
+          
+          <section class="card" data-ep-sv aria-label="Fact-checking lié à l'épisode 4">
+            <div class="explorer-header-row">
+              <div>
+                <span class="badge badge-sage">Fact-Checking · 2 fiches vérifiées</span>
+                <h2 style="margin: 0.35rem 0 0; font-family: var(--font-headline); font-size: 1.2rem;">Vérifications scientifiques de l'Épisode 4</h2>
+              </div>
+              <a class="ep-fc-cta-btn" href="../../fact-checking/?ep=4">
+                <span>Voir dans le dossier Fact-Checking</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:var(--space-md);margin-top:var(--space-md);">
+              
+              <article class="fc-card" style="padding:var(--space-md);">
+                <div class="fc-top">
+                  <div>
+                    <span class="badge badge-slate">Robotique &amp; Sécurité</span>
+                    <h3 class="fc-topic" style="margin-top:0.35rem;font-size:1.05rem;">Les LLM peuvent-ils tout résoudre, y compris le monde physique ?</h3>
+                  </div>
+                  <span class="badge badge-petrol">Limite scientifique confirmée</span>
+                </div>
+                <p style="margin:0.5rem 0 0;font-size:0.93rem;color:var(--on-surface-variant);"><strong>Dans la vidéo :</strong> Jennifer Prenky (ex-DeepMind) affirme que les investisseurs enfermés dans les LLM refusent de voir qu'on ne peut pas modéliser la gravité et le réel avec du texte.</p>
+                <p style="margin:0.4rem 0 0;font-size:0.93rem;"><strong>Vérification :</strong> Le consensus de recherche (Yann LeCun chez Meta avec l'architecture JEPA, Hans Moravec à Carnegie Mellon) valide cette limite : la motricité et la physique intuitive exigent des World Models non-verbaux. De plus, Gartner place l'IA générative à l'entrée d'une phase de désillusion face aux coûts de scalabilité.</p>
+                <div class="fc-source-line" style="margin-top:0.4rem;">Sources : Carnegie Mellon Robotics · Meta AI (JEPA / Yann LeCun) · Gartner Hype Cycle · <a href="../../fact-checking/#fc-8">Lien direct vers la fiche →</a></div>
+              </article>
+              <article class="fc-card" style="padding:var(--space-md);">
+                <div class="fc-top">
+                  <div>
+                    <span class="badge badge-slate">Robotique &amp; Sécurité</span>
+                    <h3 class="fc-topic" style="margin-top:0.35rem;font-size:1.05rem;">Hacker Houses et valorisations géantes sans produit</h3>
+                  </div>
+                  <span class="badge badge-petrol">Taux d'échec plus élevé</span>
+                </div>
+                <p style="margin:0.5rem 0 0;font-size:0.93rem;color:var(--on-surface-variant);"><strong>Dans la vidéo :</strong> Les Hacker Houses comme The Bridge fabriquent des startups en 8 semaines et des labos comme Thinking Machines lèvent 2 Md$ avant même d'avoir un produit.</p>
+                <p style="margin:0.4rem 0 0;font-size:0.93rem;"><strong>Vérification :</strong> Les données de PitchBook indiquent que les équipes formées artificiellement sur un temps très court en Hacker House présentent un taux de dissolution supérieur aux équipes ayant un historique commun. Quant aux méga-levées pré-produit, elles reflètent une sur-liquidité ponctuelle plus qu'un modèle économique validé.</p>
+                <div class="fc-source-line" style="margin-top:0.4rem;">Sources : PitchBook · Stanford CASBS (sociologie du surtravail) · <a href="../../fact-checking/#fc-9">Lien direct vers la fiche →</a></div>
+              </article>
+            </div>
+          </section>
+        </div>
+
+        <aside data-ep-sv style="display: flex; flex-direction: column; gap: var(--space-lg);" aria-label="Opportunités et gouvernance de l'épisode 4">
+          <article class="card card-compact card-amber-accent">
+            <div class="explorer-header-row">
+              <h2 style="margin: 0; font-family: var(--font-headline); font-size: 1.15rem;">Opportunités business &amp; startups</h2>
+              <span class="badge badge-amber">Ambre · Business</span>
+            </div>
+            <ul class="bullet-stack"><li><strong>Startups IA-First chez Y Combinator :</strong> 90 % des projets sélectionnés bâtissent leur architecture autour de l'IA, guidés par les Requests for Startups.</li><li><strong>Bootcamps & Hacker Houses (The Bridge) :</strong> Modèle de colocation intensive permettant de former une équipe et lever jusqu'à 250 000 $ en 8 semaines.</li><li><strong>Robotique assistive & humanoïde :</strong> Déploiement industriel et robots de service soutenus par 19 Md$ d'investissements au premier semestre 2026.</li><li><strong>Physical World Models / Embodied AI :</strong> Modèles d'IA non-verbaux entraînés directement sur la physique, la géométrie spatiale et la motricité.</li></ul>
+          </article>
+
+          <article class="card card-compact card-slate-accent">
+            <div class="explorer-header-row">
+              <h2 style="margin: 0; font-family: var(--font-headline); font-size: 1.15rem;">Lois, géopolitique &amp; éthique</h2>
+              <span class="badge badge-slate">Ardoise · Cadre</span>
+            </div>
+            <ul class="bullet-stack"><li><strong>Hégémonie industrielle chinoise en robotique :</strong> 90 % des robots humanoïdes livrés viennent de Chine, créant une dépendance sur les servomoteurs et capteurs.</li><li><strong>Sécurité physique (ISO 10218 / OSHA) :</strong> Les robots physiques affrontent des normes de sécurité matérielle bien plus strictes que les logiciels SaaS.</li><li><strong>Intégrité scientifique vs pression financière :</strong> Départ de chercheurs seniors refusant l'enfermement stratégique imposé par des levées pré-produit (Thinking Machines à 2 Md$).</li></ul>
+          </article>
+        </aside>
+      </div>
+
+      
+      <section class="chart-panel" aria-label="Mise en perspective chiffrée">
+        <div class="explorer-header-row">
+          <div>
+            <span class="badge badge-petrol">Mise en perspective chiffrée</span>
+            <h2 id="chart-title" class="explorer-title" style="margin-top: var(--space-xs);">Temps nécessaire pour atteindre &gt; 1 000 Md$ de valorisation (années)</h2>
+          </div>
+          <div class="ep-tabs" role="group" aria-label="Choisir la vue graphique">
+            <button type="button" id="chart-btn-rev" class="pill-tab is-petrol" onclick="switchChartMode('revenue')">Revenus vs CapEx (Ép. 2)</button>
+            <button type="button" id="chart-btn-val" class="pill-tab is-petrol is-active" onclick="switchChartMode('valuation')">Vitesse de valorisation (Ép. 4)</button>
+          </div>
+        </div>
+        <p id="chart-caption" class="section-sub" style="margin: 0;">Contraste souligné par Chloé Roumengas dans l'Épisode 4 : Anthropic atteint 1 500 Md$ en 5 ans d'existence, contre 42 ans pour qu'Apple franchisse le seuil des 1 000 Md$.</p>
+        <div class="chart-box">
+          <canvas id="macro-chart" aria-label="Graphique comparatif économique de la série INSIDERS"></canvas>
+        </div>
+      </section>
+      
+      <nav class="ep-prev-next" aria-label="Épisode précédent et suivant">
+        <a class="ep-nav-card" href="../../episodes/3-tech-pouvoir-trump-musk-thiel/"><span class="ep-nav-dir">← Épisode précédent</span><span class="ep-nav-title">ÉP. 03 · Trump, Musk, Thiel… la Tech prend le pouvoir ?</span></a>
+        <a class="ep-nav-card is-next" href="../../episodes/5-ia-danger-humanite/"><span class="ep-nav-dir">Épisode suivant →</span><span class="ep-nav-title">ÉP. 05 · L'IA est-elle un danger pour l'humanité ?</span></a>
+      </nav>
+    </section>
+    </main>
+
+
+    <footer id="sec-colophon" class="colophon-footer" aria-labelledby="colophon-heading">
+      <div class="colophon-head">
+        <span class="section-kicker is-petrol">Colophon &amp; Transparence éditoriale</span>
+        <h2 id="colophon-heading" class="colophon-title">Crédits, Responsabilités &amp; Contact</h2>
+      </div>
+      <div class="colophon-grid">
+        <div class="colophon-info">
+          <div class="colophon-block">
+            <h3>Crédits intégraux à Silicon Carne</h3>
+            <p>Tout le crédit du travail journalistique, de terrain, de réalisation et d'interviews revient intégralement à <strong>Silicon Carne</strong> — <strong>Carlos Diaz</strong> et <strong>Chloé Roumengas</strong> — ainsi qu'aux équipes de production de la série <em>INSIDERS</em>.</p>
+            <div class="colophon-links">
+              <a class="social-chip" href="https://www.youtube.com/@siliconcarnepod" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="4" fill="#d70100"/><path d="M10 9.2L15.6 12L10 14.8V9.2Z" fill="#FFFFFF"/></svg><span>YouTube Silicon Carne</span></a>
+              <a class="social-chip" href="https://x.com/siliconcarnesf" target="_blank" rel="noopener noreferrer"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X @siliconcarnesf</span></a>
+              <a class="social-chip" href="https://siliconcarne.substack.com/" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg><span>Substack Silicon Carne</span></a>
+            </div>
+          </div>
+          <div class="colophon-block">
+            <h3>Responsabilités &amp; Signalement d'erreur</h3>
+            <p>Ce site est une initiative personnelle, indépendante et non affiliée à Silicon Carne, réalisée par <strong>Pierre Guillou</strong> (Français vivant à Brasília). Si une imprécision ou un lien brisé apparaît, signalez-le afin qu'il soit corrigé rapidement.</p>
+          </div>
+        </div>
+        
+        <div class="contact-panel">
+          <h3>Navigation du dossier &amp; Contact</h3>
+          <p class="contact-panel-sub">Explorez l'ensemble des 14 pages thématiques ou écrivez à Pierre Guillou pour proposer une source ou signaler une précision.</p>
+          <div class="footer-nav-links">
+            <a href="../../">Accueil</a>
+            <a href="../../episodes/">Les 6 épisodes</a>
+            <a href="../../miroir-bresil/">Miroir Brésil</a>
+            <a href="../../miroir-france/">Miroir France</a>
+            <a href="../../fact-checking/">Fact-Checking</a>
+            <a href="../../annuaire/">Annuaire (194)</a>
+            <a href="../../glossaire-ia/">Glossaire IA</a>
+            <a href="../../demarche-sources/">Démarche &amp; Sources</a>
+          </div>
+          <div style="margin-top: var(--space-md);">
+            <a class="ep-fc-cta-btn" href="../../demarche-sources/#contact">
+              <span>Écrire à Pierre / Signaler une erreur</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="colophon-bottom-bar">
+        <div><strong>INSIDERS — Dans les coulisses de la Silicon Valley</strong> · Enrichi par <a class="pierre-link" href="https://www.linkedin.com/in/pierreguillou/" target="_blank" rel="noopener noreferrer">Pierre Guillou</a> depuis Brasília (Brésil).</div>
+        <div>Sources : série INSIDERS (Silicon Carne, Ép. 1–6) · Références croisées : MIT, Stanford HAI, NBER, PitchBook, CSIS, Brookings, Sequoia Capital, Gartner, Goldman Sachs, FTC.</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>window.__INSIDERS_ROOT__ = "../../";</script>
+  <script src="../../assets/js/data.js"></script>
+  <script src="../../assets/js/app.js"></script>
+</body>
+</html>
