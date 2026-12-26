@@ -242,3 +242,7 @@ Dans la vidéo : Bloquer l'exportation des puces NVIDIA et des machines ASML mai
 Vérification : Les travaux du Peterson Institute for International Economics (PIIE) montrent que les sanctions ont accéléré l'effort de souveraineté chinois : Huawei et SMIC développent leurs propres accélérateurs (Ascend 910B), réduisant à long terme le contrôle américain sur la chaîne mondiale.
 
 Sources : Peterson Institute (PIIE) · CSET Georgetown · Stanford Digital Economy Lab · [Lien direct vers la fiche →](../../fact-checking/#fc-7)
+
+Une source vérifiable, un chiffre récent ou un complément utile sur cette page ? Toutes les propositions sont relues et vérifiées par Pierre Guillou avant publication.
+
+[Proposer une source ou un complément→](../../demarche-sources/?sujet=complement&page=INSIDERS%20%233%20%E2%80%94%20Trump%2C%20Musk%2C%20Thiel%20et%20pouvoir%20Tech&url=https%3A%2F%2Fpiegu.github.io%2Finsiders%2Fepisodes%2F3-tech-pouvoir-trump-musk-thiel%2F#contact)

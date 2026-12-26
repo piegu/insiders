@@ -1811,3 +1811,7 @@ INSIDERS #2
 ## 🇺🇸Juan Pablo Zurcher
 
 Partner chez Velo Partners, ex-Head of Global Supercharger chez Tesla
+
+Une source vérifiable, un chiffre récent ou un complément utile sur cette page ? Toutes les propositions sont relues et vérifiées par Pierre Guillou avant publication.
+
+[Proposer une source ou un complément→](../demarche-sources/?sujet=complement&page=Annuaire&url=https%3A%2F%2Fpiegu.github.io%2Finsiders%2Fannuaire%2F#contact)

@@ -188,3 +188,7 @@ Fin décembre 2026
 | Calendrier | Obligations des modèles à usage général depuis le 2 août 2025 ; obligations « haut risque » de l'annexe III reportées au 2 déc. 2027 par le Digital Omnibus (règlement (UE) 2026/1744) | Dérégulation fédérale affichée ; initiatives des États (Californie, Colorado) contestées | Urgence votée à la Chambre en déc. 2026 ; vote final reporté à février 2027 |
 | Autorités | AI Office européen ; en France, la CNIL comme autorité de référence dans un schéma réparti entre plusieurs régulateurs | Agences fédérales sectorielles | Gouvernance en cours de définition par le texte |
 | Point de vigilance | Articulation avec le RGPD, dont la CNIL est aussi l'autorité de contrôle | Compétition entre États et gouvernement fédéral | Texte encore en discussion fin 2026 |
+
+Une source vérifiable, un chiffre récent ou un complément utile sur cette page ? Toutes les propositions sont relues et vérifiées par Pierre Guillou avant publication.
+
+[Proposer une source ou un complément→](../demarche-sources/?sujet=complement&page=Miroir%20France&url=https%3A%2F%2Fpiegu.github.io%2Finsiders%2Fmiroir-france%2F#contact)

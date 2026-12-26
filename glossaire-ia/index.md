@@ -185,3 +185,7 @@ Règlement européen sur l'IA
 Cadre réglementaire européen sur l'intelligence artificielle qui définit notamment des exigences spécifiques de transparence et d'encadrement pour les systèmes interagissant directement avec les personnes physiques.
 
 INSIDERS #6 : mis en regard de la surveillance de la FTC aux États-Unis sur les services d'assistance automatisés.
+
+Une source vérifiable, un chiffre récent ou un complément utile sur cette page ? Toutes les propositions sont relues et vérifiées par Pierre Guillou avant publication.
+
+[Proposer une source ou un complément→](../demarche-sources/?sujet=complement&page=Glossaire%20IA&url=https%3A%2F%2Fpiegu.github.io%2Finsiders%2Fglossaire-ia%2F#contact)

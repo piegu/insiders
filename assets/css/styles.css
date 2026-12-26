@@ -4301,3 +4301,74 @@ aside[id],
 article[id] {
   scroll-margin-top: calc(var(--topbar-h, 58px) + 76px);
 }
+
+/* ---------- Bouton « Proposer une source ou un complément » (bas des pages de contenu) ---------- */
+.suggest-source-band {
+  padding-top: clamp(1.4rem, 2.6vw, 2.2rem);
+  padding-bottom: clamp(1.4rem, 2.6vw, 2.2rem);
+}
+.suggest-source {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.9rem 1.5rem;
+  max-width: 100%;
+  padding: 1rem 1.2rem;
+  background: #ffffff;
+  border: 1px solid var(--inv-rule);
+  border-left: 3px solid #d70100;
+  border-radius: 4px;
+}
+.suggest-source-lead {
+  margin: 0;
+  flex: 1 1 28rem;
+  max-width: 68ch;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--on-surface-variant, #3d3a34);
+}
+a.suggest-source-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex: 0 0 auto;
+  min-height: 42px;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--inv-rule);
+  border-radius: 4px;
+  background: var(--inv-paper);
+  color: inherit;
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color 0.16s ease, color 0.16s ease;
+}
+a.suggest-source-btn:hover,
+a.suggest-source-btn:focus-visible {
+  border-color: #d70100;
+  color: #d70100;
+  outline: none;
+}
+.contact-context {
+  margin: 0.85rem 0 0;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--inv-rule);
+  border-left: 3px solid #d70100;
+  border-radius: 4px;
+  background: var(--inv-paper);
+  font-size: 0.92rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 640px) {
+  .suggest-source {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  a.suggest-source-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

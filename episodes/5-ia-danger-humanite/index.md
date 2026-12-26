@@ -228,3 +228,7 @@ Dans la vidéo : Des chercheurs de premier plan et le CAIS alertent sur le risqu
 Vérification : Si le Stanford AI Index confirme la réalité immédiate des risques de cybersécurité, de sycophantie et de désinformation, des pionniers comme Yann LeCun jugent le scénario d'extinction par des LLM dénués de modèle physique comme irréaliste à court terme. Le consensus au MIT et à UC Berkeley porte surtout sur l'absence de preuve mathématique d'alignement et le besoin d'audits indépendants.
 
 Sources : Stanford HAI & AI Index · MIT · UC Berkeley · Center for AI Safety · Meta AI · [Lien direct vers la fiche →](../../fact-checking/#fc-10)
+
+Une source vérifiable, un chiffre récent ou un complément utile sur cette page ? Toutes les propositions sont relues et vérifiées par Pierre Guillou avant publication.
+
+[Proposer une source ou un complément→](../../demarche-sources/?sujet=complement&page=INSIDERS%20%235%20%E2%80%94%20L'IA%20est-elle%20un%20danger%20humain%20%3F&url=https%3A%2F%2Fpiegu.github.io%2Finsiders%2Fepisodes%2F5-ia-danger-humanite%2F#contact)

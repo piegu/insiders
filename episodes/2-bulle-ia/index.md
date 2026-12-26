@@ -263,3 +263,7 @@ Mise en perspective chiffrée
 ## L'équation économique de l'IA : Revenus réels vs Attentes (Md$)
 
 Données citées dans INSIDERS #2 (Frédéric Rombaut & Carlos Diaz) : l'écart entre le chiffre d'affaires actuel des labos IA, le marché médical GLP-1 et les 2 500 Md$ d'ARR requis d'ici 5 ans.
+
+Une source vérifiable, un chiffre récent ou un complément utile sur cette page ? Toutes les propositions sont relues et vérifiées par Pierre Guillou avant publication.
+
+[Proposer une source ou un complément→](../../demarche-sources/?sujet=complement&page=INSIDERS%20%232%20%E2%80%94%20Bulle%20IA%2C%20CapEx%20et%20revenus%20r%C3%A9els&url=https%3A%2F%2Fpiegu.github.io%2Finsiders%2Fepisodes%2F2-bulle-ia%2F#contact)

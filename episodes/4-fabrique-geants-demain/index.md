@@ -250,3 +250,7 @@ Mise en perspective chiffrée
 ## Temps nécessaire pour atteindre > 1 000 Md$ de valorisation (années)
 
 Contraste souligné par Chloé Roumengas dans INSIDERS #4 : Anthropic atteint 1 500 Md$ en 5 ans d'existence, contre 42 ans pour qu'Apple franchisse le seuil des 1 000 Md$.
+
+Une source vérifiable, un chiffre récent ou un complément utile sur cette page ? Toutes les propositions sont relues et vérifiées par Pierre Guillou avant publication.
+
+[Proposer une source ou un complément→](../../demarche-sources/?sujet=complement&page=INSIDERS%20%234%20%E2%80%94%20La%20fabrique%20des%20g%C3%A9ants%20de%20demain&url=https%3A%2F%2Fpiegu.github.io%2Finsiders%2Fepisodes%2F4-fabrique-geants-demain%2F#contact)

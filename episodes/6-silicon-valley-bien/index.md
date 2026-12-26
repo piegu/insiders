@@ -247,3 +247,7 @@ Dans la vidéo : Des flottes d'agents autonomes permettent à un fondateur uniqu
 Vérification : Le Prof. Emmanuel Candès (Stanford) établit une distinction nette entre calcul automatisé et pensée humaine : l'IA est une « machine cognitive » dédiée au traitement algorithmique de symboles et de données vectorielles. Les modèles de langage reposent sur des architectures prédictives statistiques (Stochastic Parrot) sans représentation interne du monde physique, et Yann LeCun rappelle la différence entre optimisation d'information et motivation propre. Sur le plan économique, Goldman Sachs évalue l'impact du déploiement des agents IA sur les gains de productivité sectoriels.
 
 Sources : [Prof. Emmanuel Candès (Stanford)](https://profiles.stanford.edu/emmanuel-candes) · [Yann LeCun](https://www.linkedin.com/in/yann-lecun) · [Goldman Sachs](https://www.goldmansachs.com/) · [Lien direct vers la fiche →](../../fact-checking/#fc-13)
+
+Une source vérifiable, un chiffre récent ou un complément utile sur cette page ? Toutes les propositions sont relues et vérifiées par Pierre Guillou avant publication.
+
+[Proposer une source ou un complément→](../../demarche-sources/?sujet=complement&page=INSIDERS%20%236%20%E2%80%94%20Silicon%20Valley%20et%20l'int%C3%A9r%C3%AAt%20commun&url=https%3A%2F%2Fpiegu.github.io%2Finsiders%2Fepisodes%2F6-silicon-valley-bien%2F#contact)

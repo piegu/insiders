@@ -756,6 +756,60 @@ document.addEventListener('keydown', function (e) {
   }
 });
 
+
+// Pré-remplissage du formulaire de contact quand on arrive depuis
+// « Proposer une source ou un complément » (?sujet=complement&page=…&url=…#contact).
+// Une visite directe de demarche-sources/#contact ne change rien.
+function applyContributionPrefill() {
+  const form = document.getElementById('contact-form');
+  if (!form) return;
+  const params = new URLSearchParams(window.location.search);
+  if (params.get('sujet') !== 'complement') return;
+
+  const page = String(params.get('page') || '').replace(/\s+/g, ' ').trim().slice(0, 180);
+  const rawUrl = String(params.get('url') || '').trim().slice(0, 300);
+  let url = '';
+  try {
+    const parsed = new URL(rawUrl);
+    if (parsed.protocol === 'https:' && parsed.hostname === 'piegu.github.io' && parsed.pathname.indexOf('/insiders/') === 0) {
+      url = parsed.origin + parsed.pathname;
+    }
+  } catch (_) {}
+
+  const label = page || 'cette page';
+  const topicText = 'Complément / source pour : ' + label + (url ? ' — ' + url : '');
+
+  const topicEl = document.getElementById('contact-topic');
+  if (topicEl) {
+    let opt = Array.from(topicEl.options).find(o => o.value === topicText);
+    if (!opt) {
+      opt = document.createElement('option');
+      opt.value = topicText;
+      opt.textContent = topicText;
+      topicEl.appendChild(opt);
+    }
+    topicEl.value = topicText;
+  }
+
+  const panel = document.getElementById('contact');
+  if (panel && !document.getElementById('contact-context')) {
+    const note = document.createElement('p');
+    note.id = 'contact-context';
+    note.className = 'contact-context';
+    note.textContent = url
+      ? 'Votre proposition concerne : ' + label + ' — ' + url
+      : 'Votre proposition concerne : ' + label;
+    const sub = panel.querySelector('.contact-panel-sub');
+    if (sub && sub.parentNode) sub.insertAdjacentElement('afterend', note);
+    else panel.insertBefore(note, form);
+  }
+
+  const msgEl = document.getElementById('contact-message');
+  if (msgEl && !msgEl.value) {
+    msgEl.placeholder = 'Indiquez la source vérifiable, le chiffre récent ou le complément utile…';
+  }
+}
+
 document.addEventListener('DOMContentLoaded', function () {
   refreshIcons();
 
@@ -778,6 +832,7 @@ document.addEventListener('DOMContentLoaded', function () {
   ]);
 
   applyUrlQueryParams();
+  applyContributionPrefill();
 });
 
 function normalizeQueryValue(value) {

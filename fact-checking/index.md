@@ -223,3 +223,7 @@ Fait scientifique & critique
 Le Prof. Emmanuel Candès (Stanford) établit une distinction nette entre calcul automatisé et pensée humaine : l'IA est une « machine cognitive » dédiée au traitement algorithmique de symboles et de données vectorielles. Les modèles de langage reposent sur des architectures prédictives statistiques (Stochastic Parrot) sans représentation interne du monde physique, et Yann LeCun rappelle la différence entre optimisation d'information et motivation propre. Sur le plan économique, Goldman Sachs évalue l'impact du déploiement des agents IA sur les gains de productivité sectoriels.
 
 Sources de référence : [Prof. Emmanuel Candès (Stanford)](https://profiles.stanford.edu/emmanuel-candes) · [Yann LeCun](https://www.linkedin.com/in/yann-lecun) · [Goldman Sachs](https://www.goldmansachs.com/) · [Voir INSIDERS #6 →](../episodes/6-silicon-valley-bien/)
+
+Une source vérifiable, un chiffre récent ou un complément utile sur cette page ? Toutes les propositions sont relues et vérifiées par Pierre Guillou avant publication.
+
+[Proposer une source ou un complément→](../demarche-sources/?sujet=complement&page=Fact-Checking&url=https%3A%2F%2Fpiegu.github.io%2Finsiders%2Ffact-checking%2F#contact)

@@ -267,3 +267,7 @@ Dans la vidéo : L'Europe étouffe ses startups par l'hyper-régulation (EU AI A
 Vérification : Les analyses du Centre for European Reform (CER) et le rapport Draghi soulignent que le retard européen tient d'abord au déficit massif de capitaux privés (VC) et d'infrastructures de calcul (GPU), bien plus qu'à la seule réglementation.
 
 Sources : Centre for European Reform (CER) · Rapport Mario Draghi · [Lien direct vers la fiche →](../../fact-checking/#fc-3)
+
+Une source vérifiable, un chiffre récent ou un complément utile sur cette page ? Toutes les propositions sont relues et vérifiées par Pierre Guillou avant publication.
+
+[Proposer une source ou un complément→](../../demarche-sources/?sujet=complement&page=INSIDERS%20%231%20%E2%80%94%20Au%20c%C5%93ur%20de%20la%20Silicon%20Valley&url=https%3A%2F%2Fpiegu.github.io%2Finsiders%2Fepisodes%2F1-au-coeur-silicon-valley%2F#contact)
