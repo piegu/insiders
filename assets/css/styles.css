@@ -4159,3 +4159,35 @@ body {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+
+/* ---------- v3 (Pierre, 26/12/2026) ---------- */
+/* Page /episodes/ : bloc entièrement cliquable, lien unique, liseré rouge #d70100 au survol et au focus */
+a.ep-hub-link {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+a.ep-hub-link:hover,
+a.ep-hub-link:focus-visible {
+  border-color: #d70100;
+  box-shadow: 0 0 0 1px #d70100, 0 12px 26px rgba(215, 1, 0, 0.11);
+  transform: translateY(-2px);
+  outline: none;
+}
+a.ep-hub-link:hover .ep-open-btn,
+a.ep-hub-link:focus-visible .ep-open-btn {
+  background: var(--terracotta-accessible);
+  color: #ffffff;
+  border-color: var(--terracotta-accessible);
+}
+a.ep-hub-link .ep-slide-actions {
+  justify-content: flex-start;
+}
+
+/* Pages d'épisodes : moteur de recherche centré horizontalement */
+body.page-episode .subpage-header > .spotlight-wrap {
+  align-self: center;
+  margin-left: auto;
+  margin-right: auto;
+}

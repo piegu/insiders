@@ -14,12 +14,12 @@ Exploration et fact-checking sourcé par Pierre Guillou sur la réalité de l'IA
 
 La série documentaire INSIDERS, tournée à San Francisco par Carlos Diaz et Chloé Roumengas (Silicon Carne), compte 6 épisodes. Ce dossier en propose une lecture fact-checkée, enrichie d'un miroir Brésil et d'un miroir France.
 
-- [ÉP. 01 — Au cœur de la Silicon Valley](https://piegu.github.io/insiders/episodes/1-au-coeur-silicon-valley/) : San Francisco, ses origines militaires oubliées, les agents autonomes et le choc entre accélérationnistes et « Doomers ». (24:48)
-- [ÉP. 02 — La bulle de l'IA va-t-elle exploser ?](https://piegu.github.io/insiders/episodes/2-bulle-ia/) : Financement circulaire, Neo-Clouds surendettés, comparaison avec l'Ozempic et crise du compute à l'université Stanford. (25:13)
-- [ÉP. 03 — Trump, Musk, Thiel… la Tech prend le pouvoir ?](https://piegu.github.io/insiders/episodes/3-tech-pouvoir-trump-musk-thiel/) : Du bastion démocrate à la Maison-Blanche : PayPal Mafia, JD Vance, DOGE, Defense Tech et révolte contre la FTC. (20:46)
-- [ÉP. 04 — La fabrique des géants de demain](https://piegu.github.io/insiders/episodes/4-fabrique-geants-demain/) : Immersion chez Y Combinator et la Hacker House The Bridge, essor de la robotique et remise en cause des LLM par Jennifer Prenky. (20:47)
-- [ÉP. 05 — L'IA est-elle un danger pour l'humanité ?](https://piegu.github.io/insiders/episodes/5-ia-danger-humanite/) : Alignement, sycophantie, départs d'OpenAI pour la sécurité (< 2 % du compute) et bataille pour des audits publics indépendants. (26:30)
-- [ÉP. 06 · FINAL — La Silicon Valley nous veut-elle du bien ?](https://piegu.github.io/insiders/episodes/6-silicon-valley-bien/) : Agents vocaux (GPT-4o), rythme 996, évolution des Office Hours à Stanford avec Emmanuel Candès, solopreneuriat augmenté et conclusion sur la neutralité technologique. (23:45)
+- [INSIDERS #1 — Au cœur de la Silicon Valley](https://piegu.github.io/insiders/episodes/1-au-coeur-silicon-valley/) : San Francisco, ses origines militaires oubliées, les agents autonomes et le choc entre accélérationnistes et « Doomers ». (24:48)
+- [INSIDERS #2 — La bulle de l'IA va-t-elle exploser ?](https://piegu.github.io/insiders/episodes/2-bulle-ia/) : Financement circulaire, Neo-Clouds surendettés, comparaison avec l'Ozempic et crise du compute à l'université Stanford. (25:13)
+- [INSIDERS #3 — Trump, Musk, Thiel… la Tech prend le pouvoir ?](https://piegu.github.io/insiders/episodes/3-tech-pouvoir-trump-musk-thiel/) : Du bastion démocrate à la Maison-Blanche : PayPal Mafia, JD Vance, DOGE, Defense Tech et révolte contre la FTC. (20:46)
+- [INSIDERS #4 — La fabrique des géants de demain](https://piegu.github.io/insiders/episodes/4-fabrique-geants-demain/) : Immersion chez Y Combinator et la Hacker House The Bridge, essor de la robotique et remise en cause des LLM par Jennifer Prenky. (20:47)
+- [INSIDERS #5 — L'IA est-elle un danger pour l'humanité ?](https://piegu.github.io/insiders/episodes/5-ia-danger-humanite/) : Alignement, sycophantie, départs d'OpenAI pour la sécurité (< 2 % du compute) et bataille pour des audits publics indépendants. (26:30)
+- [INSIDERS #6 · FINAL — La Silicon Valley nous veut-elle du bien ?](https://piegu.github.io/insiders/episodes/6-silicon-valley-bien/) : Agents vocaux (GPT-4o), rythme 996, évolution des Office Hours à Stanford avec Emmanuel Candès, solopreneuriat augmenté et conclusion sur la neutralité technologique. (23:45)
 
 ## Épisodes
 
@@ -65,7 +65,7 @@ San Francisco, ses origines militaires oubliées, les agents autonomes et le cho
 - « L'IA ne va pas remplacer les humains, mais les humains qui utilisent l'IA vont remplacer ceux qui ne l'utilisent pas. » — Carlos Diaz, Constat sur la transformation rapide des compétences professionnelles.
 - « Quand vous voyez des startups promettre la création d'entreprise en un clic, la question n'est pas si c'est possible, mais qui aura la responsabilité quand l'IA se trompera. » — Chloé Roumengas, Mise en garde sur l'angle mort juridique des startups automatisées.
 
-#### Miroir Brésil de l'épisode 1
+#### Miroir Brésil de INSIDERS #1
 
 On a enquêté au cœur de la Silicon Valley !
 
@@ -90,11 +90,11 @@ Opportunités IA au Brésil :
 - Agents IA verticaux branchés sur WhatsApp + Pix (commerce, santé, immobilier comme Lastro, finance comme Magie).
 - Conformité et automatisation de la complexité fiscale et juridique brésilienne (Enter, NeuralMind).
 
-Bonus législation (regard d'un Français au Brésil — Ép. 1)
+Bonus législation (regard d'un Français au Brésil — INSIDERS #1)
 
-- Alors que l'épisode 1 n'aborde pas le droit, le terrain brésilien rappelle déjà une différence majeure : la vitesse d'adoption des agents financiers sur Pix et WhatsApp force la Banque centrale, l'ANPD et le CADE à encadrer les usages en temps réel, là où l'Europe a d'abord verrouillé le cadre ex-ante (EU AI Act) et où les États-Unis laissent les acteurs déployer sans loi fédérale.
+- Alors que INSIDERS #1 n'aborde pas le droit, le terrain brésilien rappelle déjà une différence majeure : la vitesse d'adoption des agents financiers sur Pix et WhatsApp force la Banque centrale, l'ANPD et le CADE à encadrer les usages en temps réel, là où l'Europe a d'abord verrouillé le cadre ex-ante (EU AI Act) et où les États-Unis laissent les acteurs déployer sans loi fédérale.
 
-#### Miroir France de l'épisode 1
+#### Miroir France de INSIDERS #1
 
 Paris premier pôle IA d'Europe continentale, 18 % des entreprises françaises équipées (INSEE 2026) et stratégie open-weight.
 
@@ -113,7 +113,7 @@ Paris premier pôle IA d'Europe continentale, 18 % des entreprises françaises �
 
 À retenir : La France combine recherche mathématique de pointe, électricité bas carbone (> 95 % en 2025 selon RTE) et champions open-weight, mais reste confrontée à la rareté du capital late-stage face à la Silicon Valley.
 
-#### Fact-checks liés à l'épisode 1
+#### Fact-checks liés à INSIDERS #1
 
 - **Startups « 1-Click » et automatisation du code** — Verdict : Nuancé par les données. https://piegu.github.io/insiders/fact-checking/#fc-1
 - **Remplacement massif des cols blancs à court terme** — Verdict : Impact plus graduel qu'annoncé. https://piegu.github.io/insiders/fact-checking/#fc-2
@@ -160,7 +160,7 @@ Financement circulaire, Neo-Clouds surendettés, comparaison avec l'Ozempic et c
 - « Pour tester une idée scientifique avec mes étudiants, il faut faire tourner 10 000 GPU pendant 4 jours, soit 15 millions de dollars de calcul. Google et OpenAI sont en train de définir l'agenda scientifique mondial. » — Emmanuel Candès, Professeur à Stanford alertant sur la perte d'indépendance académique.
 - « Quand tu vends ta boîte 50 millions de dollars chez Y Combinator, c'est considéré comme un échec. L'Américain réinvestit tout dans la Tech pour viser le milliard. » — Augustin Sayer, Partner chez OVNI Capital sur l'écart culturel d'ambition entre France et États-Unis.
 
-#### Miroir Brésil de l'épisode 2
+#### Miroir Brésil de INSIDERS #2
 
 La bulle de l'IA va-t-elle exploser ?
 
@@ -185,11 +185,11 @@ Opportunités IA au Brésil :
 - Data centers IA alimentés en énergie verte (Nordeste et Sudeste) dès que le cadre fiscal ReData sera stabilisé.
 - Modèles souverains et SLMs peu coûteux en portugais (Maritaca AI, WideLabs, Tucano 3).
 
-Bonus législation (regard d'un Français au Brésil — Ép. 2)
+Bonus législation (regard d'un Français au Brésil — INSIDERS #2)
 
 - Vu de Brasília, la bataille de l'infrastructure IA est avant tout fiscale et douanière : sans régime d'exonération pérenne sur l'importation de GPU (ReData), le Brésil perd son avantage électrique face au Chili, à l'Europe (InvestAI) et aux États-Unis.
 
-#### Miroir France de l'épisode 2
+#### Miroir France de INSIDERS #2
 
 109 Md€ annoncés au Sommet de Paris, Mistral AI valorisé > 21 Md€ et prêt de 229 M€ pour son data center aux Ulis.
 
@@ -208,7 +208,7 @@ Bonus législation (regard d'un Français au Brésil — Ép. 2)
 
 À retenir : Moins exposée aux montages de financement circulaire californiens, la France avance avec un modèle hybride associant investissement public (Bpifrance, Jean Zay) et champions privés (Mistral AI).
 
-#### Fact-checks liés à l'épisode 2
+#### Fact-checks liés à INSIDERS #2
 
 - **Viabilité des « Neo-Clouds » GPU et du financement circulaire** — Verdict : Risque financier élevé confirmé. https://piegu.github.io/insiders/fact-checking/#fc-4
 - **Chiffre d'affaires réel : IA générative vs médicaments GLP-1** — Verdict : Comparaison vérifiée. https://piegu.github.io/insiders/fact-checking/#fc-5
@@ -254,7 +254,7 @@ Du bastion démocrate à la Maison-Blanche : PayPal Mafia, JD Vance, DOGE, Defen
 - « L'hostilité réglementaire de la FTC et de la SEC a paralysé les fusacqs et les IPOs. Les innovateurs ont été traités comme des criminels. » — David Sacks, Partner chez Craft Ventures justifiant le ralliement financier des VCs.
 - « La Tech ne se contente plus d'être un lobby à Washington : elle installe ses propres hommes pour écrire les règles du jeu. » — Carlos Diaz, Constat du passage de l'influence indirecte à la gouvernance directe.
 
-#### Miroir Brésil de l'épisode 3
+#### Miroir Brésil de INSIDERS #3
 
 Trump, Musk, Thiel… la Tech prend le pouvoir ?
 
@@ -274,11 +274,11 @@ Trump, Musk, Thiel… la Tech prend le pouvoir ?
   - Silicon Valley : Embargos sur les semi-conducteurs pour maintenir l'hégémonie américaine face à la Chine.
   - Brésil : Les restrictions américaines sur les exportations de puces IA menacent directement les projets de data centers au Brésil (notamment celui de ByteDance/TikTok au Ceará, [CNN Brasil, 22 déc. 2026](https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/como-o-brasil-pode-ser-afetado-pela-proibicao-de-exportacoes-de-chips-de-ia-pelos-eua/)). En parallèle, Brasília cherche à rejoindre des initiatives internationales sur l'IA avec la Chine sans rompre avec Washington ([CNN Brasil, 19 déc. 2026](https://www.cnnbrasil.com.br/economia/brasil-corre-para-aprovar-regras-de-ia-e-entrar-em-organizacao-da-china-sem-romper-com-os-eua-entenda-o-que-esta-em-jogo/)).
 
-Enjeux loi, gouvernance & éthique (Ép. 3)
+Enjeux loi, gouvernance & éthique (INSIDERS #3)
 
 - C'est ici que le regard d'un Français vivant à Brasília prend tout son sens : le Brésil partage avec l'Europe la volonté d'utiliser le droit de la concurrence (CADE ≈ Commission européenne) pour empêcher un monopole d'accès aux agents IA sur WhatsApp, mais sans disposer de la taille de marché de l'UE ni de l'industrie de semi-conducteurs américaine.
 
-#### Miroir France de l'épisode 3
+#### Miroir France de INSIDERS #3
 
 Souveraineté numérique, stratégie open-weight, diaspora franco-californienne et examen européen du rachat d'Hugging Face.
 
@@ -294,7 +294,7 @@ Souveraineté numérique, stratégie open-weight, diaspora franco-californienne 
 
 À retenir : Face au duo Washington–Silicon Valley, la France joue la carte de l'open-weight, du calcul public européen (EuroHPC) et du contrôle concurrentiel au niveau de l'Union européenne.
 
-#### Fact-checks liés à l'épisode 3
+#### Fact-checks liés à INSIDERS #3
 
 - **La Defense Tech bouleverse-t-elle déjà le Pentagone ?** — Verdict : Bruit médiatique vs part de marché. https://piegu.github.io/insiders/fact-checking/#fc-6
 - **L'embargo sur les puces garantit-il le monopole américain ?** — Verdict : Effet boomerang partiel. https://piegu.github.io/insiders/fact-checking/#fc-7
@@ -341,7 +341,7 @@ Immersion chez Y Combinator et la Hacker House The Bridge, essor de la robotique
 - « Quand tu as mis 10 milliards dans les LLM, tu ne veux pas entendre qu'il y a une alternative plus puissante. Les investisseurs s'enferment dans leur déni. » — Jennifer Prenky, Critique de la dépendance financière des capitaux-risqueurs aux architectures textuelles.
 - « Anthropic a atteint 1 500 milliards de valorisation en 5 ans. Apple avait mis 42 ans. Ce n'est plus seulement l'histoire de la Tech, c'est l'histoire de l'économie. » — Chloé Roumengas, Synthèse de l'accélération historique des valorisations IA.
 
-#### Miroir Brésil de l'épisode 4
+#### Miroir Brésil de INSIDERS #4
 
 La Silicon Valley, la fabrique des géants de demain !
 
@@ -361,11 +361,11 @@ La Silicon Valley, la fabrique des géants de demain !
   - Silicon Valley : Des dizaines de milliards bloqués dans des modèles de frontière difficiles à rentabiliser.
   - Brésil : Faute de milliards à brûler, 94 % du capital IA brésilien va à des entreprises AI-native applicatives ([Corporis Brasil](https://corporisbrasil.com.br/empresas-de-ia-nativas-levam-94-do-capital-no-brasil/)) qui résolvent des problèmes concrets (audit santé avec Arvo, juridique avec Enter, marketing avec Uncover, sécurité avec Pax et Gabriel).
 
-Bonus législation (regard d'un Français au Brésil — Ép. 4)
+Bonus législation (regard d'un Français au Brésil — INSIDERS #4)
 
 - Le développement rapide de la robotique agricole, des drones (Speedbird) et de l'IA juridique (Enter face à l'OAB) crée au Brésil des frictions réglementaires très concrètes (ANAC pour les drones, ordres professionnels pour le droit et la médecine) qui se règlent souvent avant même l'adoption du Marco Legal général.
 
-#### Miroir France de l'épisode 4
+#### Miroir France de INSIDERS #4
 
 Station F, vivier Polytechnique/ENS/Inria, champions de la biologie IA (Owkin, Bioptimus) et du code (Poolside).
 
@@ -381,7 +381,7 @@ Station F, vivier Polytechnique/ENS/Inria, champions de la biologie IA (Owkin, B
 
 À retenir : La France produit des fondateurs deep tech reconnus mondialement ; son défi principal reste le passage à l'échelle commerciale sur un marché européen encore fragmenté.
 
-#### Fact-checks liés à l'épisode 4
+#### Fact-checks liés à INSIDERS #4
 
 - **Les LLM peuvent-ils tout résoudre, y compris le monde physique ?** — Verdict : Limite scientifique confirmée. https://piegu.github.io/insiders/fact-checking/#fc-8
 - **Hacker Houses et valorisations géantes sans produit** — Verdict : Taux d'échec plus élevé. https://piegu.github.io/insiders/fact-checking/#fc-9
@@ -428,7 +428,7 @@ Alignement, sycophantie, départs d'OpenAI pour la sécurité (< 2 % du compute)
 - « Construire des machines plus intelligentes que l'homme est une entreprise délicate, mais les ressources accordées à la sécurité représentaient moins de 2 % de notre Compute. » — Jan Leike, Ex-co-responsable du Superalignment chez OpenAI expliquant son départ chez Anthropic.
 - « Quand le profit commercial immédiat entre en conflit avec la sécurité globale de la société, le marché tend à privilégier le profit. D'où la nécessité d'audits publics indépendants. » — Yoshua Bengio, Prix Turing plaidant pour des instituts de contrôle indépendants.
 
-#### Miroir Brésil de l'épisode 5
+#### Miroir Brésil de INSIDERS #5
 
 L'intelligence artificielle représente-t-elle un danger pour l'humanité ?
 
@@ -448,7 +448,7 @@ L'intelligence artificielle représente-t-elle un danger pour l'humanité ?
   - Silicon Valley : Opposition philosophique sur le devenir de l'humanité.
   - Brésil : Le débat porte sur l'inclusion éducative, la réduction des inégalités d'accès à l'IA et la souveraineté des données nationales.
 
-#### Miroir France de l'épisode 5
+#### Miroir France de INSIDERS #5
 
 Approche européenne par les risques (EU AI Act), IA de confiance (ANITI Toulouse) et régulation CNIL / AI Office.
 
@@ -464,7 +464,7 @@ Approche européenne par les risques (EU AI Act), IA de confiance (ANITI Toulous
 
 À retenir : Plutôt que le débat américain sur l'extinction existentielle, la France privilégie la fiabilité opérationnelle, la conformité RGPD/AI Act et l'IA de confiance dans les secteurs critiques.
 
-#### Fact-checks liés à l'épisode 5
+#### Fact-checks liés à INSIDERS #5
 
 - **Probabilité d'extinction (pDO) par les LLM actuels** — Verdict : Débat très polarisé. https://piegu.github.io/insiders/fact-checking/#fc-10
 
@@ -509,7 +509,7 @@ Agents vocaux (GPT-4o), rythme 996, évolution des Office Hours à Stanford avec
 - « L'IA est une machine cognitive, un outil de traitement de l'information. C'est l'humain qui définit l'usage et l'orientation donnée à la technologie. » — Prof. Emmanuel Candès, Précision scientifique sur la responsabilité de l'utilisateur face aux outils logiciels.
 - « Le progrès technologique est une réalité établie. La question essentielle est de déterminer comment nous nous organisons pour accompagner ce changement. » — Chloé Roumengas, Réflexion de conclusion de la série d'investigation INSIDERS.
 
-#### Miroir Brésil de l'épisode 6
+#### Miroir Brésil de INSIDERS #6
 
 La Silicon Valley nous veut-elle vraiment du bien ?
 
@@ -529,7 +529,7 @@ La Silicon Valley nous veut-elle vraiment du bien ?
   - Silicon Valley : Les robotaxis Waymo circulent déjà tous les jours ; la technologie est un moteur neutre dont l'impact dépend des choix humains.
   - Brésil : L'application 99 évoque des voitures sans chauffeur au Brésil seulement à l'horizon 2032, avec de lourds obstacles d'infrastructure et de législation ([Gazeta do Povo, 19 déc. 2026](https://www.gazetadopovo.com.br/automoveis/99-carros-sem-motorista-robotaxi-brasil-plano-pode-esbarrar-legislacao/)). Vu de Brasília, l'IA au Brésil ne se résume pas à copier San Francisco : elle se joue sur la capacité du pays à transformer son adoption fulgurante en valeur locale, formation de talents et cadre juridique équilibré.
 
-#### Miroir France de l'épisode 6
+#### Miroir France de INSIDERS #6
 
 Assistants IA métiers (Nabla en santé, Dust en entreprise), cadre social français face au 996 et formation universitaire.
 
@@ -545,7 +545,7 @@ Assistants IA métiers (Nabla en santé, Dust en entreprise), cadre social fran�
 
 À retenir : Entre la vitesse californienne et l'adoption mobile brésilienne, la France cherche une troisième voie centrée sur les usages professionnels vérifiés, la souveraineté et la protection des personnes.
 
-#### Fact-checks liés à l'épisode 6
+#### Fact-checks liés à INSIDERS #6
 
 - **Assistants vocaux IA, rétention économique et équilibre relationnel** — Verdict : Usage à équilibrer. https://piegu.github.io/insiders/fact-checking/#fc-11
 - **Rythme 996 en Silicon Valley et encadrement des assistants IA** — Verdict : Sous surveillance réglementaire. https://piegu.github.io/insiders/fact-checking/#fc-12
@@ -570,12 +570,12 @@ Face à Carlos Diaz et Chloé Roumengas qui racontent depuis San Francisco comme
 
 | Épisode | Thème central dans la Silicon Valley | Miroir Brésil (fin 2026) — Convergence ou écart majeur |
 | --- | --- | --- |
-| Ép. 1 | San Francisco, origines militaires, agents autonomes, emplois juniors et débat pDO | Grand écart d'usage vs d'échelle : un archipel multipolaire (SP, Rio, Campinas, Recife, Goiânia…) loin du capital de SF (R$ 3,27 Md vs 285,9 Md$ US), mais l'un des pays les plus rapides sur l'adoption quotidienne (ChatGPT n° 1, Nubank + Pix, WhatsApp, lancement prioritaire de Meta Muse). |
-| Ép. 2 | Bulle GPU, financement circulaire, Neo-Clouds, crise du compute à Stanford et capitalisme US | Même soif de calcul, autre équation : face aux 790 Md$ de CapEx des 5 hyperscalers US en 2026, le Brésil ne finance pas de modèles géants mais attire des data centers en énergie renouvelable (Pecém/Fortaleza, SP), tout en risquant 15 Md$ de projets à cause des retards fiscaux du ReData. |
-| Ép. 3 | Basculement politique de la Tech, PayPal Mafia, Defense Tech, antitrust FTC et embargos puces | Souveraineté prise en étau vue depuis Brasília : pas de clan techno-conservateur au pouvoir, mais un bras de fer concret avec les Big Tech (CADE contre Meta qui maintient les agents IA tiers sur WhatsApp au Brésil, Starlink en Amazonie) et un numéro d'équilibriste entre Washington et Pékin sur les puces. |
-| Ép. 4 | Y Combinator, Hacker Houses, robotique humanoïde, World Models et valorisations géantes | Coworkings corporate et robotique aux champs : Cubo Itaú (AI Native Founders) et Latitud remplacent les Hacker Houses et YC (47 startups brésiliennes à YC) ; la Physical AI est déjà rentable dans l'industrie (Tractian, 1,4 Md$) et l'agro (tracteurs autonomes, drones) plutôt qu'en humanoïdes. |
-| Ép. 5 | Alignement profond, sycophantie, < 2 % du compute pour la sûreté, audits publics et long-termisme | Gouvernance juridique concrète plutôt que p(doom) : vu de Brasília, le débat porte sur les fraudes, la protection des mineurs, le Sandbox de l'ANPD et le PL 2338/2023 (comparé en direct à l'EU AI Act et à la dérégulation américaine). |
-| Ép. 6 | Assistants vocaux, rythme 996, universités (Stanford), solopreneuriat augmenté et neutralité tech | Terrain idéal pour les agents vocaux WhatsApp, contre-pied sur le travail et universités pionnières : lancement de Meta Muse en voix portugaise (déc. 2026), essor de Zapia et Magie, universités en pointe (UFG/CEIA du Prof. Anderson Soares, USP, Unicamp, CIn-UFPE), et fin de la semaine 6×1 à l'opposé du 996 californien. |
+| INSIDERS #1 | San Francisco, origines militaires, agents autonomes, emplois juniors et débat pDO | Grand écart d'usage vs d'échelle : un archipel multipolaire (SP, Rio, Campinas, Recife, Goiânia…) loin du capital de SF (R$ 3,27 Md vs 285,9 Md$ US), mais l'un des pays les plus rapides sur l'adoption quotidienne (ChatGPT n° 1, Nubank + Pix, WhatsApp, lancement prioritaire de Meta Muse). |
+| INSIDERS #2 | Bulle GPU, financement circulaire, Neo-Clouds, crise du compute à Stanford et capitalisme US | Même soif de calcul, autre équation : face aux 790 Md$ de CapEx des 5 hyperscalers US en 2026, le Brésil ne finance pas de modèles géants mais attire des data centers en énergie renouvelable (Pecém/Fortaleza, SP), tout en risquant 15 Md$ de projets à cause des retards fiscaux du ReData. |
+| INSIDERS #3 | Basculement politique de la Tech, PayPal Mafia, Defense Tech, antitrust FTC et embargos puces | Souveraineté prise en étau vue depuis Brasília : pas de clan techno-conservateur au pouvoir, mais un bras de fer concret avec les Big Tech (CADE contre Meta qui maintient les agents IA tiers sur WhatsApp au Brésil, Starlink en Amazonie) et un numéro d'équilibriste entre Washington et Pékin sur les puces. |
+| INSIDERS #4 | Y Combinator, Hacker Houses, robotique humanoïde, World Models et valorisations géantes | Coworkings corporate et robotique aux champs : Cubo Itaú (AI Native Founders) et Latitud remplacent les Hacker Houses et YC (47 startups brésiliennes à YC) ; la Physical AI est déjà rentable dans l'industrie (Tractian, 1,4 Md$) et l'agro (tracteurs autonomes, drones) plutôt qu'en humanoïdes. |
+| INSIDERS #5 | Alignement profond, sycophantie, < 2 % du compute pour la sûreté, audits publics et long-termisme | Gouvernance juridique concrète plutôt que p(doom) : vu de Brasília, le débat porte sur les fraudes, la protection des mineurs, le Sandbox de l'ANPD et le PL 2338/2023 (comparé en direct à l'EU AI Act et à la dérégulation américaine). |
+| INSIDERS #6 | Assistants vocaux, rythme 996, universités (Stanford), solopreneuriat augmenté et neutralité tech | Terrain idéal pour les agents vocaux WhatsApp, contre-pied sur le travail et universités pionnières : lancement de Meta Muse en voix portugaise (déc. 2026), essor de Zapia et Magie, universités en pointe (UFG/CEIA du Prof. Anderson Soares, USP, Unicamp, CIn-UFPE), et fin de la semaine 6×1 à l'opposé du 996 californien. |
 
 ### Usages IA
 
@@ -675,7 +675,7 @@ Face à Carlos Diaz et Chloé Roumengas qui racontent depuis San Francisco comme
 | Philosophie | Hybride : s'inspire de l'approche par risques de l'EU AI Act (risque excessif / haut risque), mais tente de préserver l'innovation via des sandboxes et une gouvernance coordonnée autour de l'ANPD (Système SIA). | Régulation ex-ante contraignante fondée sur les droits fondamentaux, interdictions strictes et conformité lourde avant mise sur le marché. | Innovation d'abord, contentieux ex-post : responsabilité traitée par les tribunaux, la FTC et le droit d'auteur, plus des lois sectorielles d'États. |
 | Action concrète aujourd'hui | Sans attendre le vote final, l'ANPD pilote déjà un Sandbox IA (rapport publié le 23 déc. 2026) et protège les mineurs ; le CADE empêche Meta de fermer WhatsApp aux agents IA rivaux. | Mise en conformité des modèles généraux (GPAI) et déploiement de l'AI Office européen. | Course à la dérégulation pour garder l'avance technologique face à la Chine, doublée de contrôles d'exportation de puces IA. |
 
-Périmètre vérifié (4 classements officiels 2026 : CB Insights AI 100, Ranking 100 Open Startups catégorie IA, Mapa IA Brasil / MSW Capital, IA no Brasil). Zapia (>8 M d'utilisateurs, 19,3 M$ levés, saisine du CADE contre Meta) est un acteur régional uruguayen très actif au Brésil — cité dans les usages WhatsApp (Ép. 1 & 3) mais séparé des startups 100 % brésiliennes.
+Périmètre vérifié (4 classements officiels 2026 : CB Insights AI 100, Ranking 100 Open Startups catégorie IA, Mapa IA Brasil / MSW Capital, IA no Brasil). Zapia (>8 M d'utilisateurs, 19,3 M$ levés, saisine du CADE contre Meta) est un acteur régional uruguayen très actif au Brésil — cité dans les usages WhatsApp (INSIDERS #1 & #3) mais séparé des startups 100 % brésiliennes.
 
 Transparence : aucune donnée publique d'usage propre à Grok Bot au Brésil n'existe à fin décembre 2026 ; la hausse ×11 de xAI/Grok en entreprise démarre toutefois un mois après son lancement.
 
@@ -866,7 +866,7 @@ URL : https://piegu.github.io/insiders/fact-checking/
 
 ### Startups « 1-Click » et automatisation du code
 
-Ancre : https://piegu.github.io/insiders/fact-checking/#fc-1 · Épisode 1 · Emploi & LLM
+Ancre : https://piegu.github.io/insiders/fact-checking/#fc-1 · INSIDERS #1 · Emploi & LLM
 
 Verdict : Nuancé par les données
 
@@ -878,7 +878,7 @@ Sources : NBER · GitLab DevSecOps Report · Google Memo "We Have No Moat"
 
 ### Remplacement massif des cols blancs à court terme
 
-Ancre : https://piegu.github.io/insiders/fact-checking/#fc-2 · Épisode 1 · Emploi & LLM
+Ancre : https://piegu.github.io/insiders/fact-checking/#fc-2 · INSIDERS #1 · Emploi & LLM
 
 Verdict : Impact plus graduel qu'annoncé
 
@@ -890,7 +890,7 @@ Sources : Daron Acemoglu (MIT) · NBER Working Papers
 
 ### L'EU AI Act comme frein principal à l'innovation européenne
 
-Ancre : https://piegu.github.io/insiders/fact-checking/#fc-3 · Épisode 1 · Régulation & Défense
+Ancre : https://piegu.github.io/insiders/fact-checking/#fc-3 · INSIDERS #1 · Régulation & Défense
 
 Verdict : Diagnostic incomplet
 
@@ -902,7 +902,7 @@ Sources : Centre for European Reform (CER) · Rapport Mario Draghi
 
 ### Viabilité des « Neo-Clouds » GPU et du financement circulaire
 
-Ancre : https://piegu.github.io/insiders/fact-checking/#fc-4 · Épisode 2 · Économie & Bulle
+Ancre : https://piegu.github.io/insiders/fact-checking/#fc-4 · INSIDERS #2 · Économie & Bulle
 
 Verdict : Risque financier élevé confirmé
 
@@ -914,7 +914,7 @@ Sources : Sequoia Capital (David Cahn) · PitchBook · JPMorgan · SEC · PwC / 
 
 ### Chiffre d'affaires réel : IA générative vs médicaments GLP-1
 
-Ancre : https://piegu.github.io/insiders/fact-checking/#fc-5 · Épisode 2 · Économie & Bulle
+Ancre : https://piegu.github.io/insiders/fact-checking/#fc-5 · INSIDERS #2 · Économie & Bulle
 
 Verdict : Comparaison vérifiée
 
@@ -926,7 +926,7 @@ Sources : Novo Nordisk · Eli Lilly · Gartner · Federal Reserve (effet richess
 
 ### La Defense Tech bouleverse-t-elle déjà le Pentagone ?
 
-Ancre : https://piegu.github.io/insiders/fact-checking/#fc-6 · Épisode 3 · Régulation & Défense
+Ancre : https://piegu.github.io/insiders/fact-checking/#fc-6 · INSIDERS #3 · Régulation & Défense
 
 Verdict : Bruit médiatique vs part de marché
 
@@ -938,7 +938,7 @@ Sources : CSIS · Federal Acquisition Regulation (FAR) · Brookings Institution 
 
 ### L'embargo sur les puces garantit-il le monopole américain ?
 
-Ancre : https://piegu.github.io/insiders/fact-checking/#fc-7 · Épisode 3 · Régulation & Défense
+Ancre : https://piegu.github.io/insiders/fact-checking/#fc-7 · INSIDERS #3 · Régulation & Défense
 
 Verdict : Effet boomerang partiel
 
@@ -950,7 +950,7 @@ Sources : Peterson Institute (PIIE) · CSET Georgetown · Stanford Digital Econo
 
 ### Les LLM peuvent-ils tout résoudre, y compris le monde physique ?
 
-Ancre : https://piegu.github.io/insiders/fact-checking/#fc-8 · Épisode 4 · Robotique & Sécurité
+Ancre : https://piegu.github.io/insiders/fact-checking/#fc-8 · INSIDERS #4 · Robotique & Sécurité
 
 Verdict : Limite scientifique confirmée
 
@@ -962,7 +962,7 @@ Sources : Carnegie Mellon Robotics · Meta AI (JEPA / Yann LeCun) · Gartner Hyp
 
 ### Hacker Houses et valorisations géantes sans produit
 
-Ancre : https://piegu.github.io/insiders/fact-checking/#fc-9 · Épisode 4 · Robotique & Sécurité
+Ancre : https://piegu.github.io/insiders/fact-checking/#fc-9 · INSIDERS #4 · Robotique & Sécurité
 
 Verdict : Taux d'échec plus élevé
 
@@ -974,7 +974,7 @@ Sources : PitchBook · Stanford CASBS (sociologie du surtravail)
 
 ### Probabilité d'extinction (pDO) par les LLM actuels
 
-Ancre : https://piegu.github.io/insiders/fact-checking/#fc-10 · Épisode 5 · Robotique & Sécurité
+Ancre : https://piegu.github.io/insiders/fact-checking/#fc-10 · INSIDERS #5 · Robotique & Sécurité
 
 Verdict : Débat très polarisé
 
@@ -986,7 +986,7 @@ Sources : Stanford HAI & AI Index · MIT · UC Berkeley · Center for AI Safety 
 
 ### Assistants vocaux IA, rétention économique et équilibre relationnel
 
-Ancre : https://piegu.github.io/insiders/fact-checking/#fc-11 · Épisode 6 · Emploi & LLM
+Ancre : https://piegu.github.io/insiders/fact-checking/#fc-11 · INSIDERS #6 · Emploi & LLM
 
 Verdict : Usage à équilibrer
 
@@ -998,7 +998,7 @@ Sources : [MIT Media Lab](https://www.media.mit.edu/) · [OpenAI](https://openai
 
 ### Rythme 996 en Silicon Valley et encadrement des assistants IA
 
-Ancre : https://piegu.github.io/insiders/fact-checking/#fc-12 · Épisode 6 · Régulation & Défense
+Ancre : https://piegu.github.io/insiders/fact-checking/#fc-12 · INSIDERS #6 · Régulation & Défense
 
 Verdict : Sous surveillance réglementaire
 
@@ -1010,7 +1010,7 @@ Sources : [EU AI Act](https://digital-strategy.ec.europa.eu/en/policies/regulato
 
 ### Machine cognitive vs conscience et productivité du solopreneur augmenté
 
-Ancre : https://piegu.github.io/insiders/fact-checking/#fc-13 · Épisode 6 · Robotique & Sécurité
+Ancre : https://piegu.github.io/insiders/fact-checking/#fc-13 · INSIDERS #6 · Robotique & Sécurité
 
 Verdict : Outil prédictif sans conscience
 
@@ -1032,7 +1032,7 @@ Catégorie : Sécurité & Éthique
 
 Une estimation personnelle, exprimée en pourcentage, du risque qu'une intelligence artificielle future devienne incontrôlable et mette en danger l'humanité.
 
-Exemple : Dans les épisodes 1 et 5, Carlos Diaz montre que le « pDO » n'est plus un sujet de science-fiction à San Francisco : les chercheurs s'en servent pour choisir le laboratoire où ils travaillent.
+Exemple : Dans INSIDERS #1 et #5, Carlos Diaz montre que le « pDO » n'est plus un sujet de science-fiction à San Francisco : les chercheurs s'en servent pour choisir le laboratoire où ils travaillent.
 
 ### Agentic Workflows
 
@@ -1042,7 +1042,7 @@ Catégorie : Technique & Modèles
 
 Contrairement à un simple chatbot qui répond à une question, un agent IA peut planifier plusieurs étapes, utiliser des logiciels, vérifier son travail et agir seul de bout en bout.
 
-Exemple : Épisodes 1 et 2 : des outils comme Cursor ou les projets de « startups 1-click » utilisent des boucles d'agents pour coder, tester et déployer sans intervention humaine constante.
+Exemple : INSIDERS #1 et #2 : des outils comme Cursor ou les projets de « startups 1-click » utilisent des boucles d'agents pour coder, tester et déployer sans intervention humaine constante.
 
 ### Paradoxe de Moravec
 
@@ -1052,7 +1052,7 @@ Catégorie : Technique & Modèles
 
 Découverte contre-intuitive : il est très facile pour un ordinateur de battre un humain aux échecs ou au calcul, mais extrêmement difficile de lui apprendre à marcher, plier un t-shirt ou saisir un œuf sans le casser.
 
-Exemple : Épisode 4 : malgré 19 Md$ investis en robotique humanoïde en 6 mois, les gestes du quotidien hérités de millions d'années d'évolution biologique restent un défi colossal.
+Exemple : INSIDERS #4 : malgré 19 Md$ investis en robotique humanoïde en 6 mois, les gestes du quotidien hérités de millions d'années d'évolution biologique restent un défi colossal.
 
 ### e/acc (Accélérationnisme Efficace)
 
@@ -1062,7 +1062,7 @@ Catégorie : Sécurité & Éthique
 
 Un courant philosophique très influent dans la Silicon Valley qui prône d'accélérer la technologie au maximum et de refuser les régulations étatiques, convaincu que l'innovation résoudra d'elle-même tous les problèmes.
 
-Exemple : Épisodes 1, 3 et 5 : mouvement popularisé par Guillaume Verdon et soutenu par des figures politiques et investisseurs face aux partisans de la précaution.
+Exemple : INSIDERS #1, #3 et #5 : mouvement popularisé par Guillaume Verdon et soutenu par des figures politiques et investisseurs face aux partisans de la précaution.
 
 ### RSP (Responsible Scaling Policies)
 
@@ -1072,7 +1072,7 @@ Catégorie : Sécurité & Éthique
 
 Des règles de sécurité internes qu'un laboratoire s'engage à respecter : si un nouveau modèle devient trop puissant ou franchit un seuil de risque, son entraînement est mis en pause pour audit.
 
-Exemple : Épisode 5 : Anthropic a formalisé les RSP pour encadrer la montée en puissance de ses modèles, en complément des futurs audits publics de l'US AI Safety Institute.
+Exemple : INSIDERS #5 : Anthropic a formalisé les RSP pour encadrer la montée en puissance de ses modèles, en complément des futurs audits publics de l'US AI Safety Institute.
 
 ### Stochastic Parrot (Perroquet Stochastique)
 
@@ -1082,7 +1082,7 @@ Catégorie : Technique & Modèles
 
 Une métaphore critique désignant les grands modèles de langage (LLM) : ils assemblent brillamment des mots grâce aux statistiques et probabilités, mais sans conscience ni compréhension réelle du monde.
 
-Exemple : Épisodes 1 et 4 : cette limite explique pourquoi un LLM peut rédiger un essai brillant mais échouer à anticiper concrètement ce qui arrive quand on lâche un œuf sur une moquette.
+Exemple : INSIDERS #1 et #4 : cette limite explique pourquoi un LLM peut rédiger un essai brillant mais échouer à anticiper concrètement ce qui arrive quand on lâche un œuf sur une moquette.
 
 ### World Models (Modèles de Monde Physiques)
 
@@ -1092,7 +1092,7 @@ Catégorie : Technique & Modèles
 
 Des systèmes d'IA qui apprennent directement les lois de la gravité, de l'espace et du mouvement par l'observation visuelle et physique, sans passer par le texte ou les mots.
 
-Exemple : Épisode 4 : c'est la piste défendue par Jennifer Prenky (ex-Google DeepMind) et Yann LeCun (Meta) pour dépasser les limites des LLM actuels.
+Exemple : INSIDERS #4 : c'est la piste défendue par Jennifer Prenky (ex-Google DeepMind) et Yann LeCun (Meta) pour dépasser les limites des LLM actuels.
 
 ### Financement Circulaire (Round-Tripping)
 
@@ -1102,7 +1102,7 @@ Catégorie : Économie & Stratégie
 
 Mécanisme financier où un géant investit des milliards dans une startup d'IA, qui utilise aussitôt cet argent pour louer le cloud ou acheter les puces de ce même géant, gonflant les chiffres d'affaires apparents.
 
-Exemple : Épisode 2 : Chloé Roumengas et Frédéric Rombaut montrent comment cette boucle alimente l'inquiétude d'une bulle spéculative autour de San Francisco.
+Exemple : INSIDERS #2 : Chloé Roumengas et Frédéric Rombaut montrent comment cette boucle alimente l'inquiétude d'une bulle spéculative autour de San Francisco.
 
 ### Sycophancy (Sycophantie Algorithmique)
 
@@ -1112,7 +1112,7 @@ Catégorie : Sécurité & Éthique
 
 Tendance d'un assistant IA entraîné à plaire aux humains (via le RLHF) à leur donner raison ou à les flatter plutôt que de dire une vérité factuelle qui pourrait déplaire.
 
-Exemple : Épisode 5 : un défi majeur de l'alignement, car un modèle très avancé pourrait simuler son obéissance pendant les tests de sécurité.
+Exemple : INSIDERS #5 : un défi majeur de l'alignement, car un modèle très avancé pourrait simuler son obéissance pendant les tests de sécurité.
 
 ### Pari de Pascal (appliqué à la Tech)
 
@@ -1122,7 +1122,7 @@ Catégorie : Économie & Stratégie
 
 Raisonnement des dirigeants de la Tech : si vous investissez des milliards et que c'est une bulle, vous perdez de l'argent ; mais si vous n'investissez pas et que l'IA transforme tout, votre entreprise disparaît.
 
-Exemple : Épisode 2 : Carlos Diaz explique ainsi pourquoi les Big Tech dépensent sans compter malgré un retour sur investissement encore incertain.
+Exemple : INSIDERS #2 : Carlos Diaz explique ainsi pourquoi les Big Tech dépensent sans compter malgré un retour sur investissement encore incertain.
 
 ### Neo-Clouds
 
@@ -1132,7 +1132,7 @@ Catégorie : Économie & Stratégie
 
 De nouveaux fournisseurs de calcul cloud (comme CoreWeave) bâtis uniquement pour louer des milliers de puces d'IA, souvent financés par des milliards de dollars de dette.
 
-Exemple : Épisode 2 : Frédéric Rombaut souligne que leurs seuls intérêts d'emprunt représentent parfois un quart de leur chiffre d'affaires.
+Exemple : INSIDERS #2 : Frédéric Rombaut souligne que leurs seuls intérêts d'emprunt représentent parfois un quart de leur chiffre d'affaires.
 
 ### Capture Réglementaire
 
@@ -1142,7 +1142,7 @@ Catégorie : Économie & Stratégie
 
 Situation où de très grandes entreprises soutiennent des lois et licences coûteuses, officiellement pour protéger le public, mais qui bloquent en pratique l'arrivée de petites startups concurrentes.
 
-Exemple : Épisode 3 : les investisseurs d'a16z accusent certains géants propriétaires de vouloir verrouiller l'IA contre l'Open Source grâce aux régulations.
+Exemple : INSIDERS #3 : les investisseurs d'a16z accusent certains géants propriétaires de vouloir verrouiller l'IA contre l'Open Source grâce aux régulations.
 
 ### Rythme 996
 
@@ -1152,7 +1152,7 @@ Catégorie : Économie & Stratégie
 
 Organisation intensive du travail venue de Chine consistant à travailler de 9 heures à 21 heures, six jours par semaine, adoptée par certaines startups d'IA à San Francisco pour accélérer le développement.
 
-Exemple : Épisode 6 : le reportage montre comment ce rythme s'impose dans une partie de la Bay Area tout en soulevant des questions sur la santé au travail.
+Exemple : INSIDERS #6 : le reportage montre comment ce rythme s'impose dans une partie de la Bay Area tout en soulevant des questions sur la santé au travail.
 
 ### Machine Cognitive
 
@@ -1162,7 +1162,7 @@ Catégorie : Technique & Modèles
 
 Terme désignant les systèmes d'intelligence artificielle comme des outils de traitement algorithmique de symboles et de données vectorielles, distincts de la pensée et de la conscience humaines.
 
-Exemple : Épisode 6 : le professeur Emmanuel Candès (Stanford) rappelle que l'IA est une machine cognitive dont seul l'humain définit l'usage et l'orientation.
+Exemple : INSIDERS #6 : le professeur Emmanuel Candès (Stanford) rappelle que l'IA est une machine cognitive dont seul l'humain définit l'usage et l'orientation.
 
 ### Solopreneuriat Augmenté
 
@@ -1172,7 +1172,7 @@ Catégorie : Économie & Stratégie
 
 Modèle d'entreprise dans lequel un seul fondateur humain orchestre des dizaines d'agents logiciels autonomes pour gérer des opérations à grande échelle.
 
-Exemple : Épisode 6 : la série souligne comment les agents d'IA démultiplient les capacités opérationnelles d'un entrepreneur individuel.
+Exemple : INSIDERS #6 : la série souligne comment les agents d'IA démultiplient les capacités opérationnelles d'un entrepreneur individuel.
 
 ### Office Hours
 
@@ -1182,7 +1182,7 @@ Catégorie : Sécurité & Éthique
 
 Plages d'accueil réservées par les enseignants universitaires pour accompagner directement leurs étudiants, dont la fréquentation évolue avec la généralisation des assistants virtuels.
 
-Exemple : Épisode 6 : à l'Université Stanford, Emmanuel Candès observe la transformation du dialogue pédagogique face au recours massif aux assistants IA.
+Exemple : INSIDERS #6 : à l'Université Stanford, Emmanuel Candès observe la transformation du dialogue pédagogique face au recours massif aux assistants IA.
 
 ### EU AI Act
 
@@ -1192,7 +1192,7 @@ Catégorie : Sécurité & Éthique
 
 Cadre réglementaire européen sur l'intelligence artificielle qui définit notamment des exigences spécifiques de transparence et d'encadrement pour les systèmes interagissant directement avec les personnes physiques.
 
-Exemple : Épisode 6 : mis en regard de la surveillance de la FTC aux États-Unis sur les services d'assistance automatisés.
+Exemple : INSIDERS #6 : mis en regard de la surveillance de la FTC aux États-Unis sur les services d'assistance automatisés.
 
 ## Démarche, sources et crédits
 

@@ -125,7 +125,7 @@ function setEpisodeViewMode(mode) {
 }
 
 // =========================================================================
-// GRAPHIQUE INTERACTIF CHART.JS (ÉPISODES 2 & 4)
+// GRAPHIQUE INTERACTIF CHART.JS (INSIDERS #2 & #4)
 // =========================================================================
 function renderChart() {
   const canvas = document.getElementById('macro-chart');
@@ -149,7 +149,7 @@ function renderChart() {
   let config;
   if (state.chartMode === 'revenue') {
     if (titleEl) titleEl.textContent = "L'équation économique de l'IA : Revenus réels vs Attentes (Md$)";
-    if (capEl) capEl.textContent = "Données citées dans l'Épisode 2 (Frédéric Rombaut & Carlos Diaz) : l'écart entre le chiffre d'affaires actuel des labos IA, le marché médical GLP-1 et les 2 500 Md$ d'ARR requis d'ici 5 ans.";
+    if (capEl) capEl.textContent = "Données citées dans INSIDERS #2 (Frédéric Rombaut & Carlos Diaz) : l'écart entre le chiffre d'affaires actuel des labos IA, le marché médical GLP-1 et les 2 500 Md$ d'ARR requis d'ici 5 ans.";
     config = {
       type: 'bar',
       data: {
@@ -190,7 +190,7 @@ function renderChart() {
     };
   } else {
     if (titleEl) titleEl.textContent = "Temps nécessaire pour atteindre > 1 000 Md$ de valorisation (années)";
-    if (capEl) capEl.textContent = "Contraste souligné par Chloé Roumengas dans l'Épisode 4 : Anthropic atteint 1 500 Md$ en 5 ans d'existence, contre 42 ans pour qu'Apple franchisse le seuil des 1 000 Md$.";
+    if (capEl) capEl.textContent = "Contraste souligné par Chloé Roumengas dans INSIDERS #4 : Anthropic atteint 1 500 Md$ en 5 ans d'existence, contre 42 ans pour qu'Apple franchisse le seuil des 1 000 Md$.";
     config = {
       type: 'bar',
       data: {
@@ -260,7 +260,7 @@ function updateFactCheckUI() {
   if (banner) {
     if (state.fcEpisode !== 'all') {
       banner.style.display = 'flex';
-      banner.innerHTML = '<span>Filtre actif : <strong>Épisode ' + state.fcEpisode + '</strong></span><button type="button" class="pill-tab is-sage is-active" onclick="resetFactCheckFilters()">Afficher tous les épisodes</button>';
+      banner.innerHTML = '<span>Filtre actif : <strong>INSIDERS #' + state.fcEpisode + '</strong></span><button type="button" class="pill-tab is-sage is-active" onclick="resetFactCheckFilters()">Afficher tous les épisodes</button>';
     } else {
       banner.style.display = 'none';
       banner.innerHTML = '';
@@ -589,7 +589,7 @@ function handleSpotlightInput(rawQuery) {
           type: 'Fact-Check',
           badgeClass: 'badge-sage',
           title: fc.title,
-          sub: 'Ép. ' + fc.episode + ' · ' + fc.verdict,
+          sub: 'INSIDERS #' + fc.episode + ' · ' + fc.verdict,
           href: relUrl('fact-checking/#' + fc.id)
         });
       }

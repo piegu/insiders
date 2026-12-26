@@ -4,7 +4,7 @@
 const EPISODES = [
       {
         id: 1,
-        code: `ÉP. 01`,
+        code: `INSIDERS #1`,
         shortTitle: `Au cœur de la Silicon Valley`,
         title: `INSIDERS : On a enquêté au cœur de la Silicon Valley !`,
         duration: `24:48`,
@@ -40,7 +40,7 @@ const EPISODES = [
       },
       {
         id: 2,
-        code: `ÉP. 02`,
+        code: `INSIDERS #2`,
         shortTitle: `La bulle de l'IA va-t-elle exploser ?`,
         title: `INSIDERS #2 : La bulle de l'IA va-t-elle exploser ?`,
         duration: `25:13`,
@@ -75,7 +75,7 @@ const EPISODES = [
       },
       {
         id: 3,
-        code: `ÉP. 03`,
+        code: `INSIDERS #3`,
         shortTitle: `Trump, Musk, Thiel… la Tech prend le pouvoir ?`,
         title: `INSIDERS #3 : Trump, Musk, Thiel… la Tech prend le pouvoir ?`,
         duration: `20:46`,
@@ -110,7 +110,7 @@ const EPISODES = [
       },
       {
         id: 4,
-        code: `ÉP. 04`,
+        code: `INSIDERS #4`,
         shortTitle: `La fabrique des géants de demain`,
         title: `INSIDERS #4 : La Silicon Valley, la fabrique des géants de demain !`,
         duration: `20:47`,
@@ -146,7 +146,7 @@ const EPISODES = [
       },
       {
         id: 5,
-        code: `ÉP. 05`,
+        code: `INSIDERS #5`,
         shortTitle: `L'IA est-elle un danger pour l'humanité ?`,
         title: `INSIDERS #5 : L'intelligence artificielle représente-t-elle un danger pour l'humanité ?`,
         duration: `26:30`,
@@ -182,7 +182,7 @@ const EPISODES = [
       },
       {
         id: 6,
-        code: `ÉP. 06 · FINAL`,
+        code: `INSIDERS #6 · FINAL`,
         shortTitle: `La Silicon Valley nous veut-elle du bien ?`,
         title: `INSIDERS #6 : La Silicon Valley nous veut-elle vraiment du bien ?`,
         duration: `23:45`,
@@ -362,9 +362,9 @@ const EPISODES = [
   {"name":"Charles Petersen","sortKey":"Petersen","type":"person","episodes":[1,3],"role":"Historien de la Silicon Valley et chercheur à l'Université Cornell","url":"linkedin.com/in/charles-petersen-5988365","platform":"LinkedIn","country":"US"},
   {"name":"Anthony Bourbon","sortKey":"Bourbon","type":"person","episodes":[1,2,4],"role":"Fondateur de Feed. et du club d'investissement Blast","url":"linkedin.com/in/anthonybourbon","platform":"LinkedIn","country":"FR"},
   {"name":"Joff Angelino","sortKey":"Angelino","type":"person","episodes":[1],"role":"Chercheur et expert en intelligence artificielle en Californie","url":"linkedin.com/in/joff-angelino","platform":"LinkedIn","country":"FR-US"},
-  {"name":"Mat Liber","sortKey":"Liber","type":"person","episodes":[1],"role":"Entrepreneur, podcasteur et producteur Tech (Intervenant Ép. 1)","url":"","platform":"Intervenant Ép. 1","country":"FR-US"},
+  {"name":"Mat Liber","sortKey":"Liber","type":"person","episodes":[1],"role":"Entrepreneur, podcasteur et producteur Tech (Intervenant INSIDERS #1)","url":"","platform":"Intervenant INSIDERS #1","country":"FR-US"},
   {"name":"Ben Serra","sortKey":"Serra","type":"person","episodes":[1],"role":"Journaliste, créateur et vidéo-reporter","url":"linkedin.com/in/benserra","platform":"LinkedIn","country":"FR-US"},
-  {"name":"Juan Pablo Zurcher","sortKey":"Zurcher","type":"person","episodes":[2],"role":"Partner chez Velo Partners, ex-Head of Global Supercharger chez Tesla","url":"","platform":"Intervenant Ép. 2","country":"US"},
+  {"name":"Juan Pablo Zurcher","sortKey":"Zurcher","type":"person","episodes":[2],"role":"Partner chez Velo Partners, ex-Head of Global Supercharger chez Tesla","url":"","platform":"Intervenant INSIDERS #2","country":"US"},
   {"name":"Frédéric Rombaut","sortKey":"Rombaut","type":"person","episodes":[2],"role":"Managing Partner & investisseur Tech, ex-Rothschild & Co","url":"linkedin.com/in/rombaut","platform":"LinkedIn","country":"FR-US"},
   {"name":"Augustin Sayer","sortKey":"Sayer","type":"person","episodes":[2],"role":"Partner chez OVNI Capital (capital-risque transatlantique)","url":"linkedin.com/in/gussayer","platform":"LinkedIn","country":"FR"},
   {"name":"Emmanuel Candès","sortKey":"Candès","type":"person","episodes":[2,6],"role":"Professeur de statistique et mathématiques appliquées à Stanford","url":"profiles.stanford.edu/emmanuel-candes","platform":"Stanford","country":"FR-US"},
@@ -562,119 +562,119 @@ const EPISODES = [
         category: `Sécurité & Éthique`,
         aka: `Probabilité de catastrophe liée à l'AGI`,
         definition: `Une estimation personnelle, exprimée en pourcentage, du risque qu'une intelligence artificielle future devienne incontrôlable et mette en danger l'humanité.`,
-        example: `Dans les épisodes 1 et 5, Carlos Diaz montre que le « pDO » n'est plus un sujet de science-fiction à San Francisco : les chercheurs s'en servent pour choisir le laboratoire où ils travaillent.`
+        example: `Dans INSIDERS #1 et #5, Carlos Diaz montre que le « pDO » n'est plus un sujet de science-fiction à San Francisco : les chercheurs s'en servent pour choisir le laboratoire où ils travaillent.`
       },
       {
         term: `Agentic Workflows`,
         category: `Technique & Modèles`,
         aka: `Chaînes d'agents autonomes`,
         definition: `Contrairement à un simple chatbot qui répond à une question, un agent IA peut planifier plusieurs étapes, utiliser des logiciels, vérifier son travail et agir seul de bout en bout.`,
-        example: `Épisodes 1 et 2 : des outils comme Cursor ou les projets de « startups 1-click » utilisent des boucles d'agents pour coder, tester et déployer sans intervention humaine constante.`
+        example: `INSIDERS #1 et #2 : des outils comme Cursor ou les projets de « startups 1-click » utilisent des boucles d'agents pour coder, tester et déployer sans intervention humaine constante.`
       },
       {
         term: `Paradoxe de Moravec`,
         category: `Technique & Modèles`,
         aka: `Moravec's Paradox (1988)`,
         definition: `Découverte contre-intuitive : il est très facile pour un ordinateur de battre un humain aux échecs ou au calcul, mais extrêmement difficile de lui apprendre à marcher, plier un t-shirt ou saisir un œuf sans le casser.`,
-        example: `Épisode 4 : malgré 19 Md$ investis en robotique humanoïde en 6 mois, les gestes du quotidien hérités de millions d'années d'évolution biologique restent un défi colossal.`
+        example: `INSIDERS #4 : malgré 19 Md$ investis en robotique humanoïde en 6 mois, les gestes du quotidien hérités de millions d'années d'évolution biologique restent un défi colossal.`
       },
       {
         term: `e/acc (Accélérationnisme Efficace)`,
         category: `Sécurité & Éthique`,
         aka: `Effective Accelerationism`,
         definition: `Un courant philosophique très influent dans la Silicon Valley qui prône d'accélérer la technologie au maximum et de refuser les régulations étatiques, convaincu que l'innovation résoudra d'elle-même tous les problèmes.`,
-        example: `Épisodes 1, 3 et 5 : mouvement popularisé par Guillaume Verdon et soutenu par des figures politiques et investisseurs face aux partisans de la précaution.`
+        example: `INSIDERS #1, #3 et #5 : mouvement popularisé par Guillaume Verdon et soutenu par des figures politiques et investisseurs face aux partisans de la précaution.`
       },
       {
         term: `RSP (Responsible Scaling Policies)`,
         category: `Sécurité & Éthique`,
         aka: `Protocoles de montée en échelle responsable`,
         definition: `Des règles de sécurité internes qu'un laboratoire s'engage à respecter : si un nouveau modèle devient trop puissant ou franchit un seuil de risque, son entraînement est mis en pause pour audit.`,
-        example: `Épisode 5 : Anthropic a formalisé les RSP pour encadrer la montée en puissance de ses modèles, en complément des futurs audits publics de l'US AI Safety Institute.`
+        example: `INSIDERS #5 : Anthropic a formalisé les RSP pour encadrer la montée en puissance de ses modèles, en complément des futurs audits publics de l'US AI Safety Institute.`
       },
       {
         term: `Stochastic Parrot (Perroquet Stochastique)`,
         category: `Technique & Modèles`,
         aka: `Bender & Gebru (2021)`,
         definition: `Une métaphore critique désignant les grands modèles de langage (LLM) : ils assemblent brillamment des mots grâce aux statistiques et probabilités, mais sans conscience ni compréhension réelle du monde.`,
-        example: `Épisodes 1 et 4 : cette limite explique pourquoi un LLM peut rédiger un essai brillant mais échouer à anticiper concrètement ce qui arrive quand on lâche un œuf sur une moquette.`
+        example: `INSIDERS #1 et #4 : cette limite explique pourquoi un LLM peut rédiger un essai brillant mais échouer à anticiper concrètement ce qui arrive quand on lâche un œuf sur une moquette.`
       },
       {
         term: `World Models (Modèles de Monde Physiques)`,
         category: `Technique & Modèles`,
         aka: `Embodied AI / Architecture JEPA`,
         definition: `Des systèmes d'IA qui apprennent directement les lois de la gravité, de l'espace et du mouvement par l'observation visuelle et physique, sans passer par le texte ou les mots.`,
-        example: `Épisode 4 : c'est la piste défendue par Jennifer Prenky (ex-Google DeepMind) et Yann LeCun (Meta) pour dépasser les limites des LLM actuels.`
+        example: `INSIDERS #4 : c'est la piste défendue par Jennifer Prenky (ex-Google DeepMind) et Yann LeCun (Meta) pour dépasser les limites des LLM actuels.`
       },
       {
         term: `Financement Circulaire (Round-Tripping)`,
         category: `Économie & Stratégie`,
         aka: `Boucle capitaux → GPU → revenus`,
         definition: `Mécanisme financier où un géant investit des milliards dans une startup d'IA, qui utilise aussitôt cet argent pour louer le cloud ou acheter les puces de ce même géant, gonflant les chiffres d'affaires apparents.`,
-        example: `Épisode 2 : Chloé Roumengas et Frédéric Rombaut montrent comment cette boucle alimente l'inquiétude d'une bulle spéculative autour de San Francisco.`
+        example: `INSIDERS #2 : Chloé Roumengas et Frédéric Rombaut montrent comment cette boucle alimente l'inquiétude d'une bulle spéculative autour de San Francisco.`
       },
       {
         term: `Sycophancy (Sycophantie Algorithmique)`,
         category: `Sécurité & Éthique`,
         aka: `Complaisance d'un modèle d'IA`,
         definition: `Tendance d'un assistant IA entraîné à plaire aux humains (via le RLHF) à leur donner raison ou à les flatter plutôt que de dire une vérité factuelle qui pourrait déplaire.`,
-        example: `Épisode 5 : un défi majeur de l'alignement, car un modèle très avancé pourrait simuler son obéissance pendant les tests de sécurité.`
+        example: `INSIDERS #5 : un défi majeur de l'alignement, car un modèle très avancé pourrait simuler son obéissance pendant les tests de sécurité.`
       },
       {
         term: `Pari de Pascal (appliqué à la Tech)`,
         category: `Économie & Stratégie`,
         aka: `Théorie des jeux & CapEx`,
         definition: `Raisonnement des dirigeants de la Tech : si vous investissez des milliards et que c'est une bulle, vous perdez de l'argent ; mais si vous n'investissez pas et que l'IA transforme tout, votre entreprise disparaît.`,
-        example: `Épisode 2 : Carlos Diaz explique ainsi pourquoi les Big Tech dépensent sans compter malgré un retour sur investissement encore incertain.`
+        example: `INSIDERS #2 : Carlos Diaz explique ainsi pourquoi les Big Tech dépensent sans compter malgré un retour sur investissement encore incertain.`
       },
       {
         term: `Neo-Clouds`,
         category: `Économie & Stratégie`,
         aka: `Hébergeurs GPU spécialisés`,
         definition: `De nouveaux fournisseurs de calcul cloud (comme CoreWeave) bâtis uniquement pour louer des milliers de puces d'IA, souvent financés par des milliards de dollars de dette.`,
-        example: `Épisode 2 : Frédéric Rombaut souligne que leurs seuls intérêts d'emprunt représentent parfois un quart de leur chiffre d'affaires.`
+        example: `INSIDERS #2 : Frédéric Rombaut souligne que leurs seuls intérêts d'emprunt représentent parfois un quart de leur chiffre d'affaires.`
       },
       {
         term: `Capture Réglementaire`,
         category: `Économie & Stratégie`,
         aka: `Regulatory Capture`,
         definition: `Situation où de très grandes entreprises soutiennent des lois et licences coûteuses, officiellement pour protéger le public, mais qui bloquent en pratique l'arrivée de petites startups concurrentes.`,
-        example: `Épisode 3 : les investisseurs d'a16z accusent certains géants propriétaires de vouloir verrouiller l'IA contre l'Open Source grâce aux régulations.`
+        example: `INSIDERS #3 : les investisseurs d'a16z accusent certains géants propriétaires de vouloir verrouiller l'IA contre l'Open Source grâce aux régulations.`
       },
       {
         term: `Rythme 996`,
         category: `Économie & Stratégie`,
         aka: `9h–21h, 6 jours sur 7`,
         definition: `Organisation intensive du travail venue de Chine consistant à travailler de 9 heures à 21 heures, six jours par semaine, adoptée par certaines startups d'IA à San Francisco pour accélérer le développement.`,
-        example: `Épisode 6 : le reportage montre comment ce rythme s'impose dans une partie de la Bay Area tout en soulevant des questions sur la santé au travail.`
+        example: `INSIDERS #6 : le reportage montre comment ce rythme s'impose dans une partie de la Bay Area tout en soulevant des questions sur la santé au travail.`
       },
       {
         term: `Machine Cognitive`,
         category: `Technique & Modèles`,
         aka: `Outil de traitement de l'information`,
         definition: `Terme désignant les systèmes d'intelligence artificielle comme des outils de traitement algorithmique de symboles et de données vectorielles, distincts de la pensée et de la conscience humaines.`,
-        example: `Épisode 6 : le professeur Emmanuel Candès (Stanford) rappelle que l'IA est une machine cognitive dont seul l'humain définit l'usage et l'orientation.`
+        example: `INSIDERS #6 : le professeur Emmanuel Candès (Stanford) rappelle que l'IA est une machine cognitive dont seul l'humain définit l'usage et l'orientation.`
       },
       {
         term: `Solopreneuriat Augmenté`,
         category: `Économie & Stratégie`,
         aka: `Flottes d'agents autonomes`,
         definition: `Modèle d'entreprise dans lequel un seul fondateur humain orchestre des dizaines d'agents logiciels autonomes pour gérer des opérations à grande échelle.`,
-        example: `Épisode 6 : la série souligne comment les agents d'IA démultiplient les capacités opérationnelles d'un entrepreneur individuel.`
+        example: `INSIDERS #6 : la série souligne comment les agents d'IA démultiplient les capacités opérationnelles d'un entrepreneur individuel.`
       },
       {
         term: `Office Hours`,
         category: `Sécurité & Éthique`,
         aka: `Permanences académiques universitaires`,
         definition: `Plages d'accueil réservées par les enseignants universitaires pour accompagner directement leurs étudiants, dont la fréquentation évolue avec la généralisation des assistants virtuels.`,
-        example: `Épisode 6 : à l'Université Stanford, Emmanuel Candès observe la transformation du dialogue pédagogique face au recours massif aux assistants IA.`
+        example: `INSIDERS #6 : à l'Université Stanford, Emmanuel Candès observe la transformation du dialogue pédagogique face au recours massif aux assistants IA.`
       },
       {
         term: `EU AI Act`,
         category: `Sécurité & Éthique`,
         aka: `Règlement européen sur l'IA`,
         definition: `Cadre réglementaire européen sur l'intelligence artificielle qui définit notamment des exigences spécifiques de transparence et d'encadrement pour les systèmes interagissant directement avec les personnes physiques.`,
-        example: `Épisode 6 : mis en regard de la surveillance de la FTC aux États-Unis sur les services d'assistance automatisés.`
+        example: `INSIDERS #6 : mis en regard de la surveillance de la FTC aux États-Unis sur les services d'assistance automatisés.`
       }
     ];
 
@@ -1217,39 +1217,39 @@ const BRAZIL_MIRROR = {
       ],
       "rows": [
         [
-          "<strong>Ép. 1</strong>",
+          "<strong>INSIDERS #1</strong>",
           "San Francisco, origines militaires, agents autonomes, emplois juniors et débat pDO",
           "<strong>Grand écart d'usage vs d'échelle</strong> : un archipel multipolaire (SP, Rio, Campinas, Recife, Goiânia…) loin du capital de SF (R$ 3,27 Md vs 285,9 Md$ US), mais l'un des pays les plus rapides sur l'adoption quotidienne (ChatGPT n° 1, Nubank + Pix, WhatsApp, lancement prioritaire de <strong>Meta Muse</strong>)."
         ],
         [
-          "<strong>Ép. 2</strong>",
+          "<strong>INSIDERS #2</strong>",
           "Bulle GPU, financement circulaire, Neo-Clouds, crise du compute à Stanford et capitalisme US",
           "<strong>Même soif de calcul, autre équation</strong> : face aux 790 Md$ de CapEx des 5 hyperscalers US en 2026, le Brésil ne finance pas de modèles géants mais attire des data centers en énergie renouvelable (Pecém/Fortaleza, SP), tout en risquant 15 Md$ de projets à cause des retards fiscaux du <strong>ReData</strong>."
         ],
         [
-          "<strong>Ép. 3</strong>",
+          "<strong>INSIDERS #3</strong>",
           "Basculement politique de la Tech, PayPal Mafia, Defense Tech, antitrust FTC et embargos puces",
           "<strong>Souveraineté prise en étau vue depuis Brasília</strong> : pas de clan techno-conservateur au pouvoir, mais un bras de fer concret avec les Big Tech (<strong>CADE contre Meta</strong> qui maintient les agents IA tiers sur WhatsApp au Brésil, Starlink en Amazonie) et un numéro d'équilibriste entre Washington et Pékin sur les puces."
         ],
         [
-          "<strong>Ép. 4</strong>",
+          "<strong>INSIDERS #4</strong>",
           "Y Combinator, Hacker Houses, robotique humanoïde, World Models et valorisations géantes",
           "<strong>Coworkings corporate et robotique aux champs</strong> : Cubo Itaú (<em>AI Native Founders</em>) et Latitud remplacent les Hacker Houses et YC (47 startups brésiliennes à YC) ; la <em>Physical AI</em> est déjà rentable dans l'industrie (<strong>Tractian</strong>, 1,4 Md$) et l'agro (tracteurs autonomes, drones) plutôt qu'en humanoïdes."
         ],
         [
-          "<strong>Ép. 5</strong>",
+          "<strong>INSIDERS #5</strong>",
           "Alignement profond, sycophantie, < 2 % du compute pour la sûreté, audits publics et long-termisme",
           "<strong>Gouvernance juridique concrète plutôt que p(doom)</strong> : vu de Brasília, le débat porte sur les fraudes, la protection des mineurs, le <em>Sandbox</em> de l'<strong>ANPD</strong> et le <strong>PL 2338/2023</strong> (comparé en direct à l'EU AI Act et à la dérégulation américaine)."
         ],
         [
-          "<strong>Ép. 6</strong>",
+          "<strong>INSIDERS #6</strong>",
           "Assistants vocaux, rythme 996, universités (Stanford), solopreneuriat augmenté et neutralité tech",
           "<strong>Terrain idéal pour les agents vocaux WhatsApp, contre-pied sur le travail et universités pionnières</strong> : lancement de <strong>Meta Muse</strong> en voix portugaise (déc. 2026), essor de <strong>Zapia</strong> et <strong>Magie</strong>, universités en pointe (<strong>UFG/CEIA du Prof. Anderson Soares</strong>, USP, Unicamp, CIn-UFPE), et fin de la semaine 6×1 à l'opposé du 996 californien."
         ]
       ]
     }
   },
-  "scopeNote": "Périmètre vérifié (4 classements officiels 2026 : CB Insights AI 100, Ranking 100 Open Startups catégorie IA, Mapa IA Brasil / MSW Capital, IA no Brasil). Zapia (>8 M d'utilisateurs, 19,3 M$ levés, saisine du CADE contre Meta) est un acteur régional uruguayen très actif au Brésil — cité dans les usages WhatsApp (Ép. 1 & 3) mais séparé des startups 100 % brésiliennes.",
+  "scopeNote": "Périmètre vérifié (4 classements officiels 2026 : CB Insights AI 100, Ranking 100 Open Startups catégorie IA, Mapa IA Brasil / MSW Capital, IA no Brasil). Zapia (>8 M d'utilisateurs, 19,3 M$ levés, saisine du CADE contre Meta) est un acteur régional uruguayen très actif au Brésil — cité dans les usages WhatsApp (INSIDERS #1 & #3) mais séparé des startups 100 % brésiliennes.",
   "episodes": [
     {
       "id": 1,
@@ -1300,9 +1300,9 @@ const BRAZIL_MIRROR = {
         "Agents IA verticaux branchés sur <strong>WhatsApp + Pix</strong> (commerce, santé, immobilier comme <strong>Lastro</strong>, finance comme <strong>Magie</strong>).",
         "Conformité et automatisation de la complexité fiscale et juridique brésilienne (<strong>Enter</strong>, <strong>NeuralMind</strong>)."
       ],
-      "bonusTitle": "Bonus législation (regard d'un Français au Brésil — Ép. 1)",
+      "bonusTitle": "Bonus législation (regard d'un Français au Brésil — INSIDERS #1)",
       "bonusItems": [
-        "Alors que l'épisode 1 n'aborde pas le droit, le terrain brésilien rappelle déjà une différence majeure : la vitesse d'adoption des agents financiers sur Pix et WhatsApp force la <strong>Banque centrale</strong>, l'<strong>ANPD</strong> et le <strong>CADE</strong> à encadrer les usages en temps réel, là où l'Europe a d'abord verrouillé le cadre ex-ante (<em>EU AI Act</em>) et où les États-Unis laissent les acteurs déployer sans loi fédérale."
+        "Alors que INSIDERS #1 n'aborde pas le droit, le terrain brésilien rappelle déjà une différence majeure : la vitesse d'adoption des agents financiers sur Pix et WhatsApp force la <strong>Banque centrale</strong>, l'<strong>ANPD</strong> et le <strong>CADE</strong> à encadrer les usages en temps réel, là où l'Europe a d'abord verrouillé le cadre ex-ante (<em>EU AI Act</em>) et où les États-Unis laissent les acteurs déployer sans loi fédérale."
       ]
     },
     {
@@ -1354,7 +1354,7 @@ const BRAZIL_MIRROR = {
         "Data centers IA alimentés en énergie verte (Nordeste et Sudeste) dès que le cadre fiscal ReData sera stabilisé.",
         "Modèles souverains et <em>SLMs</em> peu coûteux en portugais (<strong>Maritaca AI</strong>, <strong>WideLabs</strong>, <strong>Tucano 3</strong>)."
       ],
-      "bonusTitle": "Bonus législation (regard d'un Français au Brésil — Ép. 2)",
+      "bonusTitle": "Bonus législation (regard d'un Français au Brésil — INSIDERS #2)",
       "bonusItems": [
         "Vu de Brasília, la bataille de l'infrastructure IA est avant tout <strong>fiscale et douanière</strong> : sans régime d'exonération pérenne sur l'importation de GPU (ReData), le Brésil perd son avantage électrique face au Chili, à l'Europe (InvestAI) et aux États-Unis."
       ]
@@ -1405,7 +1405,7 @@ const BRAZIL_MIRROR = {
         }
       ],
       "business": [],
-      "bonusTitle": "Enjeux loi, gouvernance & éthique (Ép. 3)",
+      "bonusTitle": "Enjeux loi, gouvernance & éthique (INSIDERS #3)",
       "bonusItems": [
         "C'est ici que le <strong>regard d'un Français vivant à Brasília</strong> prend tout son sens : le Brésil partage avec l'Europe la volonté d'utiliser le droit de la concurrence (CADE ≈ Commission européenne) pour empêcher un monopole d'accès aux agents IA sur WhatsApp, mais sans disposer de la taille de marché de l'UE ni de l'industrie de semi-conducteurs américaine."
       ]
@@ -1456,7 +1456,7 @@ const BRAZIL_MIRROR = {
         }
       ],
       "business": [],
-      "bonusTitle": "Bonus législation (regard d'un Français au Brésil — Ép. 4)",
+      "bonusTitle": "Bonus législation (regard d'un Français au Brésil — INSIDERS #4)",
       "bonusItems": [
         "Le développement rapide de la robotique agricole, des drones (<strong>Speedbird</strong>) et de l'IA juridique (<strong>Enter</strong> face à l'OAB) crée au Brésil des frictions réglementaires très concrètes (ANAC pour les drones, ordres professionnels pour le droit et la médecine) qui se règlent souvent avant même l'adoption du <em>Marco Legal</em> général."
       ]
