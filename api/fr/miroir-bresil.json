@@ -543,7 +543,7 @@
       "rows": [
         [
           "<strong>INSIDERS #1</strong>",
-          "San Francisco, origines militaires, agents autonomes, emplois juniors et débat pDO",
+          "San Francisco, origines militaires, agents autonomes, emplois juniors et débat p(doom)",
           "<strong>Grand écart d'usage vs d'échelle</strong> : un archipel multipolaire (SP, Rio, Campinas, Recife, Goiânia…) loin du capital de SF (R$ 3,27 Md vs 285,9 Md$ US), mais l'un des pays les plus rapides sur l'adoption quotidienne (ChatGPT n° 1, Nubank + Pix, WhatsApp, lancement prioritaire de <strong>Meta Muse</strong>)."
         ],
         [
@@ -614,7 +614,7 @@
         },
         {
           "num": 5,
-          "title": "Fracture pDO entre « Doomers » et « e/acc »",
+          "title": "Fracture p(doom) entre « Doomers » et « e/acc »",
           "svHtml": "Guerre idéologique entre catastrophistes (<em>Doomers</em>) et accélérationnistes (<em>e/acc</em>).",
           "statusKey": "different",
           "statusLabel": "Quasi inexistant",
@@ -850,7 +850,7 @@
         {
           "num": 2,
           "title": "L'adoption des rythmes de travail intensifs (996) dans les startups",
-          "svHtml": "Retour du « 996 » (9h–21h, 6 jours sur 7) dans les startups IA de San Francisco.",
+          "svHtml": "Retour du « 996 » (9h–21h, 6 jours sur 7) dans certaines startups IA de San Francisco.",
           "statusKey": "different",
           "statusLabel": "Exact contre-pied culturel et légal",
           "brHtml": "Alors que San Francisco glorifie la semaine de 6 jours, le Brésil a officialisé en <strong>octobre–novembre 2026 la fin de l'échelle de travail 6×1</strong> (<a href=\"https://g1.globo.com/trabalho-e-carreira/noticia/2026/11/21/fim-da-escala-6x1-veja-o-que-muda-nas-folgas-horas-extras-e-jornadas-apos-decreto-de-lula.ghtml\" target=\"_blank\" rel=\"noopener noreferrer\">G1</a>). Dans les entreprises brésiliennes, l'IA est vendue comme un levier pour <strong>produire mieux sans sacrifier la vie personnelle</strong> plutôt que comme un moteur de surmenage."

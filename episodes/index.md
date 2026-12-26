@@ -27,7 +27,7 @@ INSIDERS #1
 
 ## INSIDERS #1 : On a enquêté au cœur de la Silicon Valley !
 
-Ce premier épisode immerge le spectateur au cœur de l'écosystème de San Francisco pour décrypter le paradoxe fondamental de l'intelligence artificielle. Animé par Carlos Diaz et Chloé Roumengas, le reportage croise le regard d'historiens (Charles Petersen), de chercheurs (Joff Angelino), d'investisseurs (Anthony Bourbon) et de créateurs (Ben Serra) autour de l'essor des Agentic Workflows et des risques existentiels (pDO).
+Ce premier épisode immerge le spectateur au cœur de l'écosystème de San Francisco pour décrypter le paradoxe fondamental de l'intelligence artificielle. Animé par Carlos Diaz et Chloé Roumengas, le reportage croise le regard d'historiens (Charles Petersen), de chercheurs (Joff Angelino), d'investisseurs (Anthony Bourbon) et de créateurs (Ben Serra) autour de l'essor des Agentic Workflows et des risques existentiels (p(doom)).
 
 Contenu de la page : vidéo 16:9 · 5 thèses · 4 verbatims · 3 fact-checks · Miroir Brésil
 
@@ -75,7 +75,7 @@ INSIDERS #4
 
 ## INSIDERS #4 : La Silicon Valley, la fabrique des géants de demain !
 
-Ce quatrième épisode pénètre dans les incubateurs et laboratoires de la Silicon Valley pour comprendre comment naissent les géants de l'IA et de la robotique. Visite chez Y Combinator avec Nicolas Dessaigne, immersion dans la Hacker House The Bridge avec de jeunes fondateurs européens, puis échange décisif avec Jennifer Prenky (ex-Google DeepMind) sur les limites des modèles de langage face au monde physique.
+Ce quatrième épisode pénètre dans les incubateurs et laboratoires de la Silicon Valley pour comprendre comment naissent les géants de l'IA et de la robotique. Visite chez Y Combinator avec Nicolas Dessaigne, immersion dans la Hacker House The Bridge avec de jeunes fondateurs européens, puis échange décisif avec Jennifer Prendki (ex-Google DeepMind) sur les limites des modèles de langage face au monde physique.
 
 Contenu de la page : vidéo 16:9 · 5 thèses · 4 verbatims · 2 fact-checks · Miroir Brésil
 

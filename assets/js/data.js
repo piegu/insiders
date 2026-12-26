@@ -12,16 +12,16 @@ const EPISODES = [
         ytRef: `youtube.com/watch?v=9Lj1GbOhiM4`,
         hosts: `Carlos Diaz et Chloé Roumengas`,
         hook: `San Francisco, ses origines militaires oubliées, les agents autonomes et le choc entre accélérationnistes et « Doomers ».`,
-        pitch: `Ce premier épisode immerge le spectateur au cœur de l'écosystème de San Francisco pour décrypter le paradoxe fondamental de l'intelligence artificielle. Animé par Carlos Diaz et Chloé Roumengas, le reportage croise le regard d'historiens (Charles Petersen), de chercheurs (Joff Angelino), d'investisseurs (Anthony Bourbon) et de créateurs (Ben Serra) autour de l'essor des Agentic Workflows et des risques existentiels (pDO).`,
+        pitch: `Ce premier épisode immerge le spectateur au cœur de l'écosystème de San Francisco pour décrypter le paradoxe fondamental de l'intelligence artificielle. Animé par Carlos Diaz et Chloé Roumengas, le reportage croise le regard d'historiens (Charles Petersen), de chercheurs (Joff Angelino), d'investisseurs (Anthony Bourbon) et de créateurs (Ben Serra) autour de l'essor des Agentic Workflows et des risques existentiels (p(doom)).`,
         theses: [
           { title: `San Francisco reste l'épicentre mondial irremplaçable`, desc: `Malgré les discours post-COVID sur son déclin, la ville concentre une densité unique de capitaux, de chercheurs et d'énergie entrepreneuriale.` },
           { title: `L'État américain a bâti la Silicon Valley`, desc: `Contrairement au mythe libertarien du garage, la vallée est née des commandes de la défense américaine (DARPA, NASA) dès la Guerre Froide.` },
           { title: `Passage aux agents autonomes (Agentic Workflows)`, desc: `L'IA dépasse la simple génération de texte pour exécuter des actions complexes, ouvrant une économie Agent-to-Agent (A2A).` },
           { title: `Menace sur le travail intellectuel junior`, desc: `Les tâches d'entrée de gamme (code, droit, comptabilité, rédaction) sont directement exposées à l'automatisation par les LLM.` },
-          { title: `Fracture pDO entre « Doomers » et « e/acc »`, desc: `La communauté Tech se déchire entre ceux qui estiment un risque d'extinction de 10 à 20 % et les accélérationnistes partisans d'une innovation sans frein.` }
+          { title: `Fracture p(doom) entre « Doomers » et « e/acc »`, desc: `La communauté Tech se déchire entre ceux qui estiment un risque d'extinction de 10 à 20 % et les accélérationnistes partisans d'une innovation sans frein.` }
         ],
         business: [
-          { title: `Startups 1-Click (Paulia)`, desc: `Plateformes générant une entreprise complète (juridique, marketing, code) grâce à des agents IA.` },
+          { title: `Startups 1-Click (Polsia)`, desc: `Plateformes générant une entreprise complète (juridique, marketing, code) grâce à des agents IA.` },
           { title: `Économie Agent-to-Agent (A2A)`, desc: `Marché où les agents logiciels d'entreprises distinctes négocient et achètent des services entre eux.` },
           { title: `Démocratisation du VC (Blast)`, desc: `Ouverture de l'investissement en capital-risque aux particuliers dès les premiers tours de table.` },
           { title: `Compute spatial & Infrastructure`, desc: `Demande massive en datacenters et puces spécialisées NVIDIA pour les modèles de fondation.` }
@@ -33,7 +33,7 @@ const EPISODES = [
         ],
         verbatims: [
           { quote: `Sans le Pentagone et la Seconde Guerre mondiale, le silicium n'aurait jamais poussé dans les vergers de prunes de la baie de San Francisco.`, author: `Charles Petersen`, context: `Historien à Cornell sur la genèse étatique de la Silicon Valley.` },
-          { quote: `Ce qui fait peur avec le pDO, ce n'est pas que l'IA devienne méchante, c'est qu'elle devienne si compétente que nos objectifs deviennent obsolètes.`, author: `Joff Angelino`, context: `Chercheur en IA sur le véritable enjeu du contrôle algorithmique.` },
+          { quote: `Ce qui fait peur avec le p(doom), ce n'est pas que l'IA devienne méchante, c'est qu'elle devienne si compétente que nos objectifs deviennent obsolètes.`, author: `Joff Angelino`, context: `Chercheur en IA sur le véritable enjeu du contrôle algorithmique.` },
           { quote: `L'IA ne va pas remplacer les humains, mais les humains qui utilisent l'IA vont remplacer ceux qui ne l'utilisent pas.`, author: `Carlos Diaz`, context: `Constat sur la transformation rapide des compétences professionnelles.` },
           { quote: `Quand vous voyez des startups promettre la création d'entreprise en un clic, la question n'est pas si c'est possible, mais qui aura la responsabilité quand l'IA se trompera.`, author: `Chloé Roumengas`, context: `Mise en garde sur l'angle mort juridique des startups automatisées.` }
         ]
@@ -52,7 +52,7 @@ const EPISODES = [
         theses: [
           { title: `Une « bulle d'infrastructure nécessaire »`, desc: `Comme la bulle Internet de 2000 qui a financé la fibre optique mondiale (Global Crossing), la surcapacité en GPU laissera une infrastructure durable.` },
           { title: `Le piège du Financement Circulaire et des Neo-Clouds`, desc: `Les fonds levés repartent aussitôt en location de calcul vers les hyperscalers ou des acteurs très endettés comme CoreWeave.` },
-          { title: `Découplage entre revenus actuels et CapEx`, desc: `L'IA génère ~150 Md$ d'ARR contre 2 500 Md$ nécessaires dans 5 ans pour rentabiliser les investissements (×16) — moins que les médicaments anti-obésité GLP-1.` },
+          { title: `Découplage entre revenus actuels et CapEx`, desc: `L'IA génère ~150 Md$ d'ARR contre 2 500 Md$ nécessaires dans 5 ans pour rentabiliser les investissements (×16), mis en regard des revenus très rentables des médicaments anti-obésité GLP-1.` },
           { title: `Crise du Compute universitaire à Stanford`, desc: `Les universités perdent leurs chercheurs face aux salaires Big Tech et n'ont plus les 15 M$ requis pour faire tourner 10 000 GPU sur 4 jours.` },
           { title: `Le Pari de Pascal et l'écart culturel US-Europe`, desc: `Les géants sur-investissent par peur d'être éliminés s'ils n'agissent pas, creusant l'écart avec la prudence européenne.` }
         ],
@@ -117,13 +117,13 @@ const EPISODES = [
         views: `129K vues`,
         ytRef: `youtube.com/watch?v=g-Q29MjfSzI`,
         hosts: `Chloé Roumengas & Carlos Diaz`,
-        hook: `Immersion chez Y Combinator et la Hacker House The Bridge, essor de la robotique et remise en cause des LLM par Jennifer Prenky.`,
-        pitch: `Ce quatrième épisode pénètre dans les incubateurs et laboratoires de la Silicon Valley pour comprendre comment naissent les géants de l'IA et de la robotique. Visite chez Y Combinator avec Nicolas Dessaigne, immersion dans la Hacker House The Bridge avec de jeunes fondateurs européens, puis échange décisif avec Jennifer Prenky (ex-Google DeepMind) sur les limites des modèles de langage face au monde physique.`,
+        hook: `Immersion chez Y Combinator et la Hacker House The Bridge, essor de la robotique et remise en cause des LLM par Jennifer Prendki.`,
+        pitch: `Ce quatrième épisode pénètre dans les incubateurs et laboratoires de la Silicon Valley pour comprendre comment naissent les géants de l'IA et de la robotique. Visite chez Y Combinator avec Nicolas Dessaigne, immersion dans la Hacker House The Bridge avec de jeunes fondateurs européens, puis échange décisif avec Jennifer Prendki (ex-Google DeepMind) sur les limites des modèles de langage face au monde physique.`,
         theses: [
           { title: `Y Combinator comme matrice de l'IA mondiale`, desc: `Avec 250 startups par batch (90 % en IA) et des chèques de 500 000 $, YC a vu naître OpenAI puis Anthropic.` },
           { title: `La culture d'immersion des Hacker Houses`, desc: `À The Bridge, 50 jeunes fondateurs vivent et travaillent en tunnel intensif pendant 8 semaines à San Francisco pour passer de 0 à 1.` },
           { title: `Robotique humanoïde vs Paradoxe de Moravec`, desc: `19 Md$ investis en 6 mois, mais les gestes physiques simples restent très difficiles — et la Chine livre 9 robots sur 10.` },
-          { title: `L'impasse du tout-langage et les World Models`, desc: `Selon Jennifer Prenky, les lois de la physique ne s'expriment pas par des mots : il faut des modèles de monde physiques.` },
+          { title: `L'impasse du tout-langage et les World Models`, desc: `Selon Jennifer Prendki, les lois de la physique ne s'expriment pas par des mots : il faut des modèles de monde physiques.` },
           { title: `Enfermement financier dans les LLM`, desc: `Anthropic atteint 1 500 Md$ de valorisation en 5 ans (contre 42 ans pour Apple), mettant une pression extrême sur les chercheurs.` }
         ],
         business: [
@@ -135,12 +135,12 @@ const EPISODES = [
         governance: [
           { title: `Hégémonie industrielle chinoise en robotique`, desc: `90 % des robots humanoïdes livrés viennent de Chine, créant une dépendance sur les servomoteurs et capteurs.` },
           { title: `Sécurité physique (ISO 10218 / OSHA)`, desc: `Les robots physiques affrontent des normes de sécurité matérielle bien plus strictes que les logiciels SaaS.` },
-          { title: `Intégrité scientifique vs pression financière`, desc: `Départ de chercheurs seniors refusant l'enfermement stratégique imposé par des levées pré-produit (Thinking Machines à 2 Md$).` }
+          { title: `Intégrité scientifique vs pression financière`, desc: `Départ de chercheurs seniors refusant l'enfermement stratégique imposé par des levées pré-produit (Thinking Machines Lab : 2 Md$ en juil. 2025 avant le lancement de Tinker en oct. 2025).` }
         ],
         verbatims: [
           { quote: `Ce n'est pas nous qui décidons de ce que les fondateurs construisent. Nous sommes observateurs du futur et nous sommes là pour aider les fondateurs à le créer.`, author: `Nicolas Dessaigne`, context: `Partner chez Y Combinator sur la philosophie de sélection de l'accélérateur.` },
-          { quote: `Si je lâche un œuf sur la moquette, les lois de la physique ne sont pas représentées par du langage. On ne peut pas tout résoudre avec des mots et des LLMs.`, author: `Jennifer Prenky`, context: `Chercheuse ex-Google DeepMind expliquant l'essor des World Models.` },
-          { quote: `Quand tu as mis 10 milliards dans les LLM, tu ne veux pas entendre qu'il y a une alternative plus puissante. Les investisseurs s'enferment dans leur déni.`, author: `Jennifer Prenky`, context: `Critique de la dépendance financière des capitaux-risqueurs aux architectures textuelles.` },
+          { quote: `Si je lâche un œuf sur la moquette, les lois de la physique ne sont pas représentées par du langage. On ne peut pas tout résoudre avec des mots et des LLMs.`, author: `Jennifer Prendki`, context: `Chercheuse ex-Google DeepMind expliquant l'essor des World Models.` },
+          { quote: `Quand tu as mis 10 milliards dans les LLM, tu ne veux pas entendre qu'il y a une alternative plus puissante. Les investisseurs s'enferment dans leur déni.`, author: `Jennifer Prendki`, context: `Critique de la dépendance financière des capitaux-risqueurs aux architectures textuelles.` },
           { quote: `Anthropic a atteint 1 500 milliards de valorisation en 5 ans. Apple avait mis 42 ans. Ce n'est plus seulement l'histoire de la Tech, c'est l'histoire de l'économie.`, author: `Chloé Roumengas`, context: `Synthèse de l'accélération historique des valorisations IA.` }
         ]
       },
@@ -189,11 +189,11 @@ const EPISODES = [
         views: `Épisode final`,
         ytRef: `youtube.com/watch?v=jRnnzd_s3d0`,
         hosts: `Chloé Roumengas & Carlos Diaz`,
-        hook: `Agents vocaux (GPT-4o), rythme 996, évolution des Office Hours à Stanford avec Emmanuel Candès, solopreneuriat augmenté et conclusion sur la neutralité technologique.`,
+        hook: `Agents vocaux (ChatGPT / GPT-4o), rythme 996, évolution des Office Hours à Stanford avec Emmanuel Candès, solopreneuriat augmenté et conclusion sur la neutralité technologique.`,
         pitch: `Ce sixième et dernier épisode de la série d'investigation INSIDERS conclut l'enquête au cœur de la Silicon Valley en examinant les impacts sociétaux et individuels de l'intelligence artificielle sur l'humain. Guidé par Chloé Roumengas et Carlos Diaz, le reportage explore l'émergence des agents conversationnels vocaux (ChatGPT, GPT-4o), le développement d'interfaces d'assistance personnelle, l'adoption du rythme de travail 996 venu de Chine, et la transformation des interactions pédagogiques à l'Université Stanford documentée par le professeur Emmanuel Candès. L'épisode apporte la conclusion générale de la série : l'écosystème de la Silicon Valley agit comme un moteur technologique neutre guidé par la dynamique industrielle, plaçant les citoyens et les décideurs devant la responsabilité d'accompagner activement cette transition.`,
         theses: [
           { title: `Le rôle des agents conversationnels dans l'assistance quotidienne`, desc: `L'utilisation des modèles d'IA conversationnelle comme assistants personnels offre un gain de productivité immédiat tout en modifiant les habitudes de communication individuelle.` },
-          { title: `L'adoption des rythmes de travail intensifs (996) dans les startups`, desc: `L'écosystème de San Francisco adopte des horaires de travail étendus (9h-21h, 6j/7) pour accélérer le développement des technologies d'IA.` },
+          { title: `L'adoption des rythmes de travail intensifs (996) dans les startups`, desc: `Une minorité visible de startups IA de San Francisco adopte des horaires de travail étendus (9h-21h, 6j/7) pour accélérer le développement des technologies d'IA.` },
           { title: `L'évolution des méthodes d'apprentissage à l'université`, desc: `L'accès aux assistants virtuels modifie le recours aux séances de permanence (Office Hours) des professeurs comme Emmanuel Candès à Stanford.` },
           { title: `L'émergence du solopreneuriat augmenté par les agents d'IA`, desc: `L'utilisation de flottes d'agents autonomes permet à des fondateurs uniques de gérer des opérations d'entreprise à grande échelle.` },
           { title: `La neutralité de l'accélération technologique`, desc: `La Silicon Valley développe des technologies cognitives neutres dont la valeur et l'impact dépendent de l'orientation donnée par les utilisateurs et les institutions.` }
@@ -205,7 +205,7 @@ const EPISODES = [
           { title: `Marché des Services d'Assistance Virtuelle`, desc: `Croissance des applications d'accompagnement numérique et gains de productivité sectoriels évalués par Goldman Sachs.` }
         ],
         governance: [
-          { title: `Normes du travail & modèle 996 (US-Chine)`, desc: `Rapprochement des pratiques de production logicielle intensives (9h-21h, 6j/7) entre pôles asiatiques et Bay Area, au cœur des analyses sur la santé au travail et la compétitivité (Brookings Institution).` },
+          { title: `Normes du travail & modèle 996 (US-Chine)`, desc: `Rapprochement des pratiques de production logicielle intensives (9h-21h, 6j/7) entre pôles asiatiques et Bay Area, au cœur des analyses sur la santé au travail et la régulation des plateformes.` },
           { title: `Protection des données d'interaction (EU AI Act & FTC)`, desc: `L'EU AI Act définit des exigences spécifiques pour les systèmes d'IA interagissant directement avec les personnes physiques, tandis que la FTC surveille la transparence des services d'assistance automatisés aux États-Unis.` },
           { title: `Engagement civique & contrôle décisionnel humain`, desc: `Face à des machines cognitives neutres guidées par les incitations économiques, conserver l'arbitrage humain final et équilibrer échanges directs et assistants IA reste essentiel.` }
         ],
@@ -227,9 +227,9 @@ const EPISODES = [
         topicCategory: `Emploi & LLM`,
         title: `Startups « 1-Click » et automatisation du code`,
         verdict: `Nuancé par les données`,
-        videoClaim: `Des plateformes comme Paulia promettent de créer une entreprise complète en un clic grâce à des agents IA autonomes gérant code, juridique et marketing.`,
-        scienceFact: `Si des outils de « vibe coding » (Cursor, Replit) accélèrent le prototypage, les études de GitLab et du NBER montrent que 90 % de la valeur d'une entreprise vient de la distribution, de la conformité et de l'exécution humaine. Automatiser le code ne garantit ni clients ni Product-Market Fit.`,
-        sources: `NBER · GitLab DevSecOps Report · Google Memo "We Have No Moat"`
+        videoClaim: `Des plateformes comme Polsia promettent de créer et faire tourner une entreprise complète en quelques clics grâce à des agents IA autonomes gérant code, juridique et marketing.`,
+        scienceFact: `Si des outils de « vibe coding » (Cursor, Replit) accélèrent le prototypage, le Global DevSecOps Report de GitLab (nov. 2025, 3 266 professionnels) relève que 73 % des répondants ont rencontré des problèmes avec du code généré par « vibe coding » et que 70 % jugent que l'IA complique la conformité. Le mémo interne Google « We Have No Moat » (2023) souligne par ailleurs l'érosion rapide de l'avantage purement technique face à l'open source : automatiser le code ne garantit ni conformité, ni distribution, ni Product-Market Fit.`,
+        sources: `<a href="https://www.polsia.com/" target="_blank" rel="noopener noreferrer">Polsia</a> · <a href="https://about.gitlab.com/press/releases/2025-11-10-gitlab-survey-reveals-the-ai-paradox/" target="_blank" rel="noopener noreferrer">GitLab Global DevSecOps Report (nov. 2025)</a> · <a href="https://www.semianalysis.com/p/google-we-have-no-moat-and-neither" target="_blank" rel="noopener noreferrer">Google Memo « We Have No Moat » (SemiAnalysis, 2023)</a>`
       },
       {
         id: `fc-2`,
@@ -238,8 +238,8 @@ const EPISODES = [
         title: `Remplacement massif des cols blancs à court terme`,
         verdict: `Impact plus graduel qu'annoncé`,
         videoClaim: `L'IA menace directement et massivement les emplois intellectuels (développeurs juniors, juristes, comptables), avec un risque de crise immédiate pour les diplômés.`,
-        scienceFact: `Les travaux du Prix Nobel d'Économie 2024 Daron Acemoglu (MIT) estiment que l'effet macroéconomique de l'IA générative sur le PIB et la productivité globale sur 10 ans restera modéré (< 1 % de gain), car de nombreuses tâches exigent une responsabilité légale et un jugement contextuel humain.`,
-        sources: `Daron Acemoglu (MIT) · NBER Working Papers`
+        scienceFact: `Dans son document de travail « The Simple Macroeconomics of AI » (NBER w32487, mai 2024), l'économiste du MIT Daron Acemoglu (lauréat du Prix Nobel d'Économie 2024 pour ses travaux sur les institutions et la prospérité) estime que sur 10 ans, dans le scénario de référence, la productivité totale des facteurs (TFP) augmenterait d'au plus 0,66 % et le PIB de 0,93 % à 1,16 % (jusqu'à ~1,4–1,56 % avec une réponse d'investissement renforcée) — un effet macroéconomique graduel, car de nombreuses tâches exigent une responsabilité légale et un jugement contextuel humain.`,
+        sources: `<a href="https://www.nber.org/papers/w32487" target="_blank" rel="noopener noreferrer">Daron Acemoglu — NBER w32487 (mai 2024)</a> · <a href="https://www.nobelprize.org/prizes/economic-sciences/2024/acemoglu/facts/" target="_blank" rel="noopener noreferrer">Prix Nobel d'Économie 2024</a>`
       },
       {
         id: `fc-3`,
@@ -248,28 +248,28 @@ const EPISODES = [
         title: `L'EU AI Act comme frein principal à l'innovation européenne`,
         verdict: `Diagnostic incomplet`,
         videoClaim: `L'Europe étouffe ses startups par l'hyper-régulation (EU AI Act) face à une Amérique libre d'expérimenter sans entraves.`,
-        scienceFact: `Les analyses du Centre for European Reform (CER) et le rapport Draghi soulignent que le retard européen tient d'abord au déficit massif de capitaux privés (VC) et d'infrastructures de calcul (GPU), bien plus qu'à la seule réglementation.`,
-        sources: `Centre for European Reform (CER) · Rapport Mario Draghi`
+        scienceFact: `Le rapport Draghi (sept. 2024) et le Centre for European Reform (CER, sept. 2023) montrent que le retard européen cumule deux familles de causes : un déficit massif de capitaux privés (VC) et d'infrastructures de calcul (GPU), mais aussi des chevauchements réglementaires (RGPD / AI Act) lorsque les règles pèsent sur les usages à faible risque. Côté américain, l'expérimentation n'est pas sans entraves : contrôles d'exportation de puces, règles fédérales d'acquisition (FAR) et actions de la FTC (Operation AI Comply, sept. 2024) encadrent aussi le marché.`,
+        sources: `<a href="https://commission.europa.eu/topics/eu-competitiveness/draghi-report_en" target="_blank" rel="noopener noreferrer">Rapport Mario Draghi (sept. 2024)</a> · <a href="https://www.cer.eu/publications/archive/policy-brief/2023/how-europe-can-make-most-ai" target="_blank" rel="noopener noreferrer">Centre for European Reform (sept. 2023)</a> · <a href="https://www.ftc.gov/news-events/news/press-releases/2024/09/ftc-announces-crackdown-deceptive-ai-claims-schemes" target="_blank" rel="noopener noreferrer">FTC — Operation AI Comply (2024)</a>`
       },
       {
         id: `fc-4`,
         episode: 2,
         topicCategory: `Économie & Bulle`,
         title: `Viabilité des « Neo-Clouds » GPU et du financement circulaire`,
-        verdict: `Risque financier élevé confirmé`,
+        verdict: `Risque financier élevé`,
         videoClaim: `Des acteurs spécialisés comme CoreWeave lèvent des milliards en dette pour louer des GPU aux startups financées par les mêmes géants, tout en comparant cela à la pose bénéfique de la fibre optique en 2000.`,
-        scienceFact: `PitchBook, JPMorgan et Sequoia Capital (David Cahn : "mur des 600 Md$") confirment la fragilité extrême du levier : des puces H100 se déprécient en 3 ans face aux générations Blackwell, exposant les Neo-Clouds surendettés à l'insolvabilité au moindre ralentissement. Parallèlement, la SEC et des auditeurs (PwC, EY) scrutent le round-tripping comptable.`,
-        sources: `Sequoia Capital (David Cahn) · PitchBook · JPMorgan · SEC · PwC / EY`
+        scienceFact: `PitchBook documente l'essor du financement par dette adossée à des GPU (dont un prêt à terme CoreWeave de 2,6 Md$ clos fin juillet 2026 avec JPMorgan comme arrangeur), tandis que David Cahn (Sequoia Capital, juin 2024) chiffrait déjà à 600 Md$/an l'écart de revenus à combler (« AI's $600B Question »). La durée de vie des GPU fait débat : CoreWeave retient 6 ans en comptabilité (Form 10-K 2025), quand des analystes et critiques (dont Michael Burry fin 2025) évoquent une obsolescence économique plus rapide de 2 à 4 ans face aux générations Blackwell. Côté comptabilité, Reuters (nov. 2026) rapporte que la SEC examine des pratiques liées aux financements circulaires chez NVIDIA.`,
+        sources: `<a href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm" target="_blank" rel="noopener noreferrer">CoreWeave Form 10-K 2025 (SEC)</a> · <a href="https://sequoiacap.com/article/ais-600b-question" target="_blank" rel="noopener noreferrer">Sequoia Capital — AI's $600B Question (juin 2024)</a> · <a href="https://pitchbook.com/news/articles/coreweave-completes-2-6b-term-loan-after-raising-the-spread-and-yield" target="_blank" rel="noopener noreferrer">PitchBook (juil. 2026)</a> · <a href="https://www.cnbc.com/2025/11/14/ai-gpu-depreciation-coreweave-nvidia-michael-burry.html" target="_blank" rel="noopener noreferrer">CNBC (nov. 2025)</a> · <a href="https://www.investing.com/news/economy-news/exclusiveus-secs-nvidia-probe-is-examining-potential-accounting-issues-says-5042460" target="_blank" rel="noopener noreferrer">Reuters / Investing (nov. 2026)</a>`
       },
       {
         id: `fc-5`,
         episode: 2,
         topicCategory: `Économie & Bulle`,
         title: `Chiffre d'affaires réel : IA générative vs médicaments GLP-1`,
-        verdict: `Comparaison vérifiée`,
+        verdict: `Ordres de grandeur comparables, rentabilité inégale`,
         videoClaim: `Les traitements anti-obésité (Ozempic, Mounjaro) génèrent autant ou davantage de revenus réels et rentables que l'ensemble des grands laboratoires d'IA.`,
-        scienceFact: `Les données financières de Novo Nordisk et Eli Lilly confirment une rentabilité nette exceptionnelle des agonistes GLP-1 (70 à 150 Md$ d'ARR en trajectoire), alors que les laboratoires d'IA restent lourdement déficitaires en raison des milliards dépensés en compute pour chaque dollar facturé. Gartner prévoit l'abandon de 30 % des projets d'IA générative après preuve de concept.`,
-        sources: `Novo Nordisk · Eli Lilly · Gartner · Federal Reserve (effet richesse 401k)`
+        scienceFact: `Les comptes publiés confirment la rentabilité massive des GLP-1 : chez Eli Lilly, Mounjaro (22,97 Md$) et Zepbound (13,54 Md$) en 2025 — puis 10,72 Md$ et 5,35 Md$ au seul T3 2026 (CA 2026 relevé à 91–92 Md$ tous produits) — rivalisent en ordre de grandeur avec les revenus trimestriels estimés des grands labos d'IA (a16z, nov. 2026), sans que les comptes privés d'OpenAI permettent une comparaison nette consolidée ; chez Novo Nordisk, Ozempic (127,1 Md DKK) et les soins de l'obésité (82,3 Md DKK) pèsent sur 309,1 Md DKK de ventes 2025. Parallèlement, après avoir prévu en juillet 2024 l'abandon d'au moins 30 % des projets GenAI après preuve de concept d'ici fin 2025, Gartner estime en janvier 2026 qu'au moins 50 % avaient effectivement été abandonnés à fin 2025.`,
+        sources: `<a href="https://investor.lilly.com/news-releases/news-release-details/lilly-reports-third-quarter-2026-financial-results-raises-full" target="_blank" rel="noopener noreferrer">Eli Lilly Q3 2026</a> · <a href="https://annualreport.novonordisk.com/2025/strategic-aspirations/financial-performance.html" target="_blank" rel="noopener noreferrer">Novo Nordisk Annual Report 2025</a> · <a href="https://a16z.com/big-pharma-can-rival-big-software/" target="_blank" rel="noopener noreferrer">a16z (nov. 2026)</a> · <a href="https://www.gartner.com/en/articles/genai-project-failure" target="_blank" rel="noopener noreferrer">Gartner (janv. 2026)</a>`
       },
       {
         id: `fc-6`,
@@ -278,8 +278,8 @@ const EPISODES = [
         title: `La Defense Tech bouleverse-t-elle déjà le Pentagone ?`,
         verdict: `Bruit médiatique vs part de marché`,
         videoClaim: `Des startups comme Anduril et Palantir remplacent les géants militaires traditionnels grâce aux systèmes autonomes guidés par IA.`,
-        scienceFact: `Selon le Center for Strategic and International Studies (CSIS), malgré des valorisations spectaculaires (> 14 Md$ pour Anduril), les startups de Defense Tech captent encore moins de 3 % du budget d'approvisionnement du Pentagone, toujours verrouillé par les règles FAR au profit de Lockheed Martin et Raytheon. Human Rights Watch alerte aussi sur le vide juridique des ciblages autonomes sous la Convention de Genève.`,
-        sources: `CSIS · Federal Acquisition Regulation (FAR) · Brookings Institution · Human Rights Watch`
+        scienceFact: `Malgré des valorisations spectaculaires (61 Md$ pour Anduril après sa Série H de 5 Md$ en mai 2026, contre 14 Md$ en 2024), le Center for Strategic and International Studies (CSIS, janv. 2025) souligne que l'ensemble des entreprises financées par capital-risque a capté moins de 1 % des 411 Md$ de contrats du Pentagone en 2023 (un précédent rapport CSIS de 2021 recommandait de porter un prélèvement d'innovation à 3 %). L'essentiel des achats fédéraux, régis par le Federal Acquisition Regulation (FAR), reste dominé par les grands maîtres d'œuvre historiques comme Lockheed Martin et RTX (ex-Raytheon). Human Rights Watch alerte par ailleurs sur un déficit de responsabilité (« accountability gap ») concernant l'application du droit international humanitaire (Conventions de Genève) aux systèmes d'armes autonomes.`,
+        sources: `<a href="https://www.anduril.com/news/anduril-announces-usd5b-series-h-raise" target="_blank" rel="noopener noreferrer">Anduril Series H (mai 2026)</a> · <a href="https://www.csis.org/analysis/how-ukraine-rebuilt-its-military-acquisition-system-around-commercial-technology" target="_blank" rel="noopener noreferrer">CSIS (janv. 2025)</a> · <a href="https://www.csis.org/analysis/national-security-and-innovation-ecosystem" target="_blank" rel="noopener noreferrer">CSIS (2021)</a> · <a href="https://www.acquisition.gov/browse/index/far" target="_blank" rel="noopener noreferrer">Federal Acquisition Regulation (FAR)</a> · <a href="https://www.hrw.org/news/2015/04/08/killer-robots-accountability-gap" target="_blank" rel="noopener noreferrer">Human Rights Watch</a>`
       },
       {
         id: `fc-7`,
@@ -288,38 +288,38 @@ const EPISODES = [
         title: `L'embargo sur les puces garantit-il le monopole américain ?`,
         verdict: `Effet boomerang partiel`,
         videoClaim: `Bloquer l'exportation des puces NVIDIA et des machines ASML maintient l'hégémonie absolue des États-Unis sur l'IA mondiale.`,
-        scienceFact: `Les travaux du Peterson Institute for International Economics (PIIE) montrent que les sanctions ont accéléré l'effort de souveraineté chinois : Huawei et SMIC développent leurs propres accélérateurs (Ascend 910B), réduisant à long terme le contrôle américain sur la chaîne mondiale.`,
-        sources: `Peterson Institute (PIIE) · CSET Georgetown · Stanford Digital Economy Lab`
+        scienceFact: `Le Peterson Institute for International Economics (PIIE, déc. 2023) estime que les contrôles d'exportation ne constituent qu'une solution de court terme face aux progrès chinois, tandis que le CSET Georgetown (juin 2024) documente concrètement la fabrication par Huawei et SMIC de la série d'accélérateurs Ascend 910B — malgré des limites de rendement — illustrant l'accélération de l'effort chinois de souveraineté matérielle.`,
+        sources: `<a href="https://www.piie.com/commentary/op-eds/2024/export-controls-are-only-short-term-solution-chinas-chip-progress" target="_blank" rel="noopener noreferrer">Peterson Institute — PIIE (déc. 2023)</a> · <a href="https://cset.georgetown.edu/publication/pushing-the-limits-huaweis-ai-chip-tests-u-s-export-controls/" target="_blank" rel="noopener noreferrer">CSET Georgetown (juin 2024)</a>`
       },
       {
         id: `fc-8`,
         episode: 4,
         topicCategory: `Robotique & Sécurité`,
         title: `Les LLM peuvent-ils tout résoudre, y compris le monde physique ?`,
-        verdict: `Limite scientifique confirmée`,
-        videoClaim: `Jennifer Prenky (ex-DeepMind) affirme que les investisseurs enfermés dans les LLM refusent de voir qu'on ne peut pas modéliser la gravité et le réel avec du texte.`,
-        scienceFact: `Le consensus de recherche (Yann LeCun chez Meta avec l'architecture JEPA, Hans Moravec à Carnegie Mellon) valide cette limite : la motricité et la physique intuitive exigent des World Models non-verbaux. De plus, Gartner place l'IA générative à l'entrée d'une phase de désillusion face aux coûts de scalabilité.`,
-        sources: `Carnegie Mellon Robotics · Meta AI (JEPA / Yann LeCun) · Gartner Hype Cycle`
+        verdict: `Limite physique documentée`,
+        videoClaim: `Jennifer Prendki (ex-Google DeepMind) affirme que les investisseurs enfermés dans les LLM refusent de voir qu'on ne peut pas modéliser la gravité et le réel avec du texte.`,
+        scienceFact: `Des travaux influents en recherche IA appuient cette critique des architectures purement textuelles : le programme de World Models / JEPA développé par Yann LeCun au sein de Meta AI et le paradoxe classique formulé par Hans Moravec (ancien professeur au Robotics Institute de Carnegie Mellon) soulignent combien la motricité et la physique intuitive résistent au seul langage. Côté cycle d'adoption, après avoir décrit en août 2025 le glissement de l'IA générative dans le creux de désillusion, Gartner présente en juillet 2026 les LLM comme la brique GenAI la plus mature, les assistants et applications approchant du plateau de productivité.`,
+        sources: `<a href="https://siliconcarne.substack.com/p/insiders-lepisode-4-est-en-ligne" target="_blank" rel="noopener noreferrer">Silicon Carne — INSIDERS #4</a> · <a href="https://ai.meta.com/blog/yann-lecun-advances-in-ai-research/" target="_blank" rel="noopener noreferrer">Meta AI — JEPA / Yann LeCun</a> · <a href="https://frc.ri.cmu.edu/~hpm/hpm.cv.html" target="_blank" rel="noopener noreferrer">Hans Moravec (CMU)</a> · <a href="https://www.gartner.com/en/articles/hype-cycle-for-genai" target="_blank" rel="noopener noreferrer">Gartner Hype Cycle for GenAI (juil. 2026)</a>`
       },
       {
         id: `fc-9`,
         episode: 4,
         topicCategory: `Robotique & Sécurité`,
         title: `Hacker Houses et valorisations géantes sans produit`,
-        verdict: `Taux d'échec plus élevé`,
-        videoClaim: `Les Hacker Houses comme The Bridge fabriquent des startups en 8 semaines et des labos comme Thinking Machines lèvent 2 Md$ avant même d'avoir un produit.`,
-        scienceFact: `Les données de PitchBook indiquent que les équipes formées artificiellement sur un temps très court en Hacker House présentent un taux de dissolution supérieur aux équipes ayant un historique commun. Quant aux méga-levées pré-produit, elles reflètent une sur-liquidité ponctuelle plus qu'un modèle économique validé.`,
-        sources: `PitchBook · Stanford CASBS (sociologie du surtravail)`
+        verdict: `Sur-liquidité pré-produit, recul limité`,
+        videoClaim: `Les résidences intensives comme The Bridge (8 semaines à San Francisco) visent à faire émerger des startups IA en accéléré, tandis que des labos comme Thinking Machines Lab ont levé 2 Md$ en amorçage avant de lancer leur premier produit.`,
+        scienceFact: `The Bridge (porté par Entrepreneurs First) est une résidence de 8 semaines à San Francisco centrée sur le matching de cofondateurs et la découverte client, avec jusqu'à 250 000 $ pour les meilleures équipes — aucun taux comparatif public de dissolution spécifique aux Hacker Houses n'est toutefois établi par PitchBook. De son côté, Thinking Machines Lab a bien clos un tour d'amorçage d'environ 2 Md$ à 12 Md$ de valorisation en juillet 2025 avant d'annoncer son premier produit, Tinker, le 1er octobre 2025 : un signal de sur-liquidité ponctuelle plus qu'un modèle économique déjà validé.`,
+        sources: `<a href="https://www.join-thebridge.com/faq" target="_blank" rel="noopener noreferrer">The Bridge — FAQ officielle</a> · <a href="https://techcrunch.com/2025/07/15/mira-muratis-thinking-machines-lab-is-worth-12b-in-seed-round/" target="_blank" rel="noopener noreferrer">TechCrunch (juil. 2025)</a> · <a href="https://www.wired.com/story/thinking-machines-lab-first-product-fine-tune/" target="_blank" rel="noopener noreferrer">WIRED — Tinker (oct. 2025)</a>`
       },
       {
         id: `fc-10`,
         episode: 5,
         topicCategory: `Robotique & Sécurité`,
-        title: `Probabilité d'extinction (pDO) par les LLM actuels`,
+        title: `Probabilité d'extinction — p(doom) — par les LLM actuels`,
         verdict: `Débat très polarisé`,
         videoClaim: `Des chercheurs de premier plan et le CAIS alertent sur le risque existentiel d'une superintelligence échappant au contrôle humain.`,
-        scienceFact: `Si le Stanford AI Index confirme la réalité immédiate des risques de cybersécurité, de sycophantie et de désinformation, des pionniers comme Yann LeCun jugent le scénario d'extinction par des LLM dénués de modèle physique comme irréaliste à court terme. Le consensus au MIT et à UC Berkeley porte surtout sur l'absence de preuve mathématique d'alignement et le besoin d'audits indépendants.`,
-        sources: `Stanford HAI & AI Index · MIT · UC Berkeley · Center for AI Safety · Meta AI`
+        scienceFact: `Le Stanford AI Index 2026 documente des incidents réels et mesure les écarts de cybersécurité (Cybench), de fiabilité, d'hallucinations et de confusion entre croyance et fait (KaBLE), tandis que la déclaration du Center for AI Safety (CAIS, mai 2023) appelle à traiter le risque d'extinction comme une priorité mondiale. À l'inverse, des pionniers comme Yann LeCun jugent le scénario d'extinction par des LLM purement textuels irréaliste à court terme. De nombreux chercheurs (notamment au MIT et à UC Berkeley) convergent toutefois sur l'absence de garantie mathématique d'alignement et la nécessité d'audits indépendants.`,
+        sources: `<a href="https://hai.stanford.edu/ai-index/2026-ai-index-report" target="_blank" rel="noopener noreferrer">Stanford HAI — AI Index Report 2026</a> · <a href="https://aistatement.com/work/statement-on-ai-extinction-risk" target="_blank" rel="noopener noreferrer">Center for AI Safety (mai 2023)</a> · <a href="https://ai.meta.com/blog/yann-lecun-advances-in-ai-research/" target="_blank" rel="noopener noreferrer">Meta AI / Yann LeCun</a>`
       },
       {
         id: `fc-11`,
@@ -327,9 +327,9 @@ const EPISODES = [
         topicCategory: `Emploi & LLM`,
         title: `Assistants vocaux IA, rétention économique et équilibre relationnel`,
         verdict: `Usage à équilibrer`,
-        videoClaim: `Les agents conversationnels vocaux (ChatGPT, GPT-4o) et les interfaces d'assistance personnelle transforment les habitudes de communication quotidienne et réduisent le recours aux permanences universitaires (Office Hours) à Stanford.`,
-        scienceFact: `Les applications d'assistance IA personnelle nécessitent un niveau élevé de rétention des utilisateurs pour pérenniser leurs modèles d'abonnement face aux coûts d'infrastructure du calcul vocal. Par ailleurs, une étude conjointe du MIT Media Lab et d'OpenAI souligne l'importance d'équilibrer l'usage des assistants virtuels avec des interactions interpersonnelles régulières, tandis que les études universitaires du MIT analysent les effets à long terme de la médiation numérique sur la communication humaine.`,
-        sources: `<a href="https://www.media.mit.edu/" target="_blank" rel="noopener noreferrer">MIT Media Lab</a> · <a href="https://openai.com/" target="_blank" rel="noopener noreferrer">OpenAI</a> · <a href="https://www.mit.edu/" target="_blank" rel="noopener noreferrer">MIT</a> · <a href="https://www.stanford.edu/" target="_blank" rel="noopener noreferrer">Université Stanford</a>`
+        videoClaim: `Les agents conversationnels vocaux (ChatGPT, introduit en mode vocal avec GPT-4o) et les interfaces d'assistance personnelle transforment les habitudes de communication quotidienne et réduisent le recours aux permanences universitaires (Office Hours) à Stanford.`,
+        scienceFact: `L'étude conjointe du MIT Media Lab et d'OpenAI (mars 2025, « Early methods for studying affective use and emotional wellbeing in ChatGPT ») souligne l'importance d'équilibrer l'usage d'assistants conversationnels avec des relations interpersonnelles régulières. Sur le campus de Stanford, le recul des permanences universitaires est bien documenté (AP / ABC News, déc. 2026 : 24 % des étudiants de première année fréquentaient régulièrement les Office Hours, contre près de la moitié deux ans plus tôt), mais les enseignants cités l'attribuent aux assistants IA en général — en particulier Claude — et non au seul ChatGPT.`,
+        sources: `<a href="https://www.media.mit.edu/posts/openai-mit-research-collaboration-affective-use-and-emotional-wellbeing-in-ChatGPT/" target="_blank" rel="noopener noreferrer">MIT Media Lab &amp; OpenAI (mars 2025)</a> · <a href="https://abcnews.com/Technology/wireStory/ai-changing-life-college-campuses-adding-concerns-student-138965127" target="_blank" rel="noopener noreferrer">AP / ABC News — Stanford Office Hours (déc. 2026)</a> · <a href="https://stanforddaily.com/2026/10/19/ai-policies/" target="_blank" rel="noopener noreferrer">The Stanford Daily (oct. 2026)</a>`
       },
       {
         id: `fc-12`,
@@ -337,9 +337,9 @@ const EPISODES = [
         topicCategory: `Régulation & Défense`,
         title: `Rythme 996 en Silicon Valley et encadrement des assistants IA`,
         verdict: `Sous surveillance réglementaire`,
-        videoClaim: `Des startups IA de San Francisco adoptent le rythme de travail intensif 996 (9h-21h, 6j/7) venu de Chine pour accélérer le développement, tandis que la collecte de données d'interaction par les assistants virtuels s'intensifie.`,
-        scienceFact: `La pratique des horaires 996 fait l'objet d'analyses sur la santé au travail dans le secteur technologique, et la Brookings Institution étudie les facteurs de compétitivité industrielle entre les grands écosystèmes technologiques internationaux. Sur le plan réglementaire, l'EU AI Act définit des exigences spécifiques pour les systèmes d'IA interagissant directement avec les personnes physiques, et la Federal Trade Commission (FTC) surveille la transparence des services d'assistance automatisés aux États-Unis.`,
-        sources: `<a href="https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai" target="_blank" rel="noopener noreferrer">EU AI Act</a> · <a href="https://www.ftc.gov/" target="_blank" rel="noopener noreferrer">Federal Trade Commission (FTC)</a> · <a href="https://www.brookings.edu/" target="_blank" rel="noopener noreferrer">Brookings Institution</a>`
+        videoClaim: `Certaines startups IA de San Francisco adoptent le rythme de travail intensif 996 (9h-21h, 6j/7) venu de Chine pour accélérer le développement, tandis que la collecte de données d'interaction par les assistants virtuels s'intensifie.`,
+        scienceFact: `Le rythme 996 (9h-21h, 6j/7) est effectivement revendiqué par une minorité visible de startups IA de la Bay Area (WIRED, juil. 2025 ; San Francisco Standard, sept. 2025), mais reste marginal à l'échelle du marché : une analyse de novembre 2026 (InsiderJobs) ne recense que 67 offres d'emploi (dans 26 entreprises) exigeant explicitement ce rythme sur ~5 960 annonces (~1 sur 90). Sur le plan réglementaire, l'EU AI Act impose des obligations de transparence aux systèmes interagissant directement avec des personnes physiques, tandis qu'aux États-Unis la FTC poursuit les allégations d'IA trompeuses (Operation AI Comply, sept. 2024).`,
+        sources: `<a href="https://www.wired.com/story/silicon-valley-china-996-work-schedule/" target="_blank" rel="noopener noreferrer">WIRED (juil. 2025)</a> · <a href="https://insiderjobs.substack.com/p/996-is-loud-on-x-in-job-posts-its" target="_blank" rel="noopener noreferrer">InsiderJobs (nov. 2026)</a> · <a href="https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai" target="_blank" rel="noopener noreferrer">EU AI Act (Commission européenne)</a> · <a href="https://www.ftc.gov/news-events/news/press-releases/2024/09/ftc-announces-crackdown-deceptive-ai-claims-schemes" target="_blank" rel="noopener noreferrer">FTC — Operation AI Comply (sept. 2024)</a>`
       },
       {
         id: `fc-13`,
@@ -348,8 +348,8 @@ const EPISODES = [
         title: `Machine cognitive vs conscience et productivité du solopreneur augmenté`,
         verdict: `Outil prédictif sans conscience`,
         videoClaim: `Des flottes d'agents autonomes permettent à un fondateur unique de gérer des opérations d'entreprise à grande échelle, posant la question de la nature cognitive de ces systèmes.`,
-        scienceFact: `Le Prof. Emmanuel Candès (Stanford) établit une distinction nette entre calcul automatisé et pensée humaine : l'IA est une « machine cognitive » dédiée au traitement algorithmique de symboles et de données vectorielles. Les modèles de langage reposent sur des architectures prédictives statistiques (Stochastic Parrot) sans représentation interne du monde physique, et Yann LeCun rappelle la différence entre optimisation d'information et motivation propre. Sur le plan économique, Goldman Sachs évalue l'impact du déploiement des agents IA sur les gains de productivité sectoriels.`,
-        sources: `<a href="https://profiles.stanford.edu/emmanuel-candes" target="_blank" rel="noopener noreferrer">Prof. Emmanuel Candès (Stanford)</a> · <a href="https://www.linkedin.com/in/yann-lecun" target="_blank" rel="noopener noreferrer">Yann LeCun</a> · <a href="https://www.goldmansachs.com/" target="_blank" rel="noopener noreferrer">Goldman Sachs</a>`
+        scienceFact: `Dans INSIDERS #6, le Prof. Emmanuel Candès (Stanford) distingue calcul automatisé et pensée humaine en qualifiant l'IA de « machine cognitive » dédiée au traitement d'information ; ses travaux publiés (Quanta Magazine, nov. 2024) portent plus précisément sur la science de la prédiction et les limites du « pattern matching » statistique. La métaphore critique du « Stochastic Parrot » (Bender, Gebru et al., 2021) souligne que les LLM prédisent des séquences sans compréhension humaine — un débat scientifique actif, l'AI Index 2026 montrant des capacités croissantes mais inégales sur les tâches physiques et agentiques — tandis que Yann LeCun distingue optimisation d'information et motivation propre. Côté économie, Goldman Sachs (juil. 2025) estime que les agents IA peuvent doper la productivité et élargir le marché logiciel.`,
+        sources: `<a href="https://www.quantamagazine.org/how-is-ai-changing-the-science-of-prediction-20241107/" target="_blank" rel="noopener noreferrer">Emmanuel Candès — Quanta Magazine (nov. 2024)</a> · <a href="https://faculty.washington.edu/ebender/stochasticparrots/" target="_blank" rel="noopener noreferrer">Bender &amp; Gebru (2021)</a> · <a href="https://ai.meta.com/blog/yann-lecun-advances-in-ai-research/" target="_blank" rel="noopener noreferrer">Yann LeCun (Meta AI)</a> · <a href="https://www.goldmansachs.com/insights/articles/ai-agents-to-boost-productivity-and-size-of-software-market" target="_blank" rel="noopener noreferrer">Goldman Sachs (juil. 2025)</a>`
       }
     ];
 
@@ -382,12 +382,12 @@ const EPISODES = [
   {"name":"Lina Khan","sortKey":"Khan","type":"person","episodes":[1,2,3],"role":"Présidente de la Federal Trade Commission (FTC)","url":"linkedin.com/in/lina-khan-b2034057","platform":"LinkedIn","country":"US"},
   {"name":"Guillaume Verdon","sortKey":"Verdon","type":"person","episodes":[1,3],"role":"Physicien et fondateur du mouvement e/acc (Beff Jezos)","url":"linkedin.com/in/gverdon","platform":"LinkedIn","country":"CA-US"},
   {"name":"Nicolas Dessaigne","sortKey":"Dessaigne","type":"person","episodes":[4],"role":"Partner chez Y Combinator, co-fondateur d'Algolia","url":"x.com/dessaigne","platform":"X Officiel","country":"FR-US"},
-  {"name":"Jennifer Prenky","sortKey":"Prenky","type":"person","episodes":[4],"role":"Chercheuse en IA, fondatrice de labo, ex-Google DeepMind","url":"linkedin.com/in/jenniferprenky","platform":"LinkedIn","country":"FR-US"},
+  {"name":"Jennifer Prendki","sortKey":"Prendki","type":"person","episodes":[4],"role":"Chercheuse en IA, fondatrice de Dyssonance AI, ex-Google DeepMind","url":"linkedin.com/in/jennifer-prendki","platform":"LinkedIn","country":"FR-US"},
   {"name":"Mira Murati","sortKey":"Murati","type":"person","episodes":[4],"role":"Fondatrice de Thinking Machines, ex-CTO d'OpenAI","url":"linkedin.com/in/miramurati","platform":"LinkedIn","country":"US"},
   {"name":"Sam Altman","sortKey":"Altman","type":"person","episodes":[2,4,5,6],"role":"Co-fondateur et PDG d'OpenAI","url":"linkedin.com/in/samaltman","platform":"LinkedIn","country":"US"},
   {"name":"Paul Graham","sortKey":"Graham","type":"person","episodes":[4],"role":"Co-fondateur de Y Combinator et essayiste","url":"linkedin.com/in/paulgraham","platform":"LinkedIn","country":"US"},
-  {"name":"Yann LeCun","sortKey":"LeCun","type":"person","episodes":[1,4,5,6],"role":"Chief AI Scientist chez Meta, Prix Turing","url":"linkedin.com/in/yann-lecun","platform":"LinkedIn","country":"FR-US"},
-  {"name":"Hans Moravec","sortKey":"Moravec","type":"person","episodes":[4],"role":"Roboticien à Carnegie Mellon, théoricien du paradoxe éponyme","url":"cmu.edu/robotics-institute","platform":"Carnegie Mellon","country":"CA-US"},
+  {"name":"Yann LeCun","sortKey":"LeCun","type":"person","episodes":[1,4,5,6],"role":"Ex-Chief AI Scientist chez Meta, Prix Turing, promoteur des World Models (JEPA)","url":"linkedin.com/in/yann-lecun","platform":"LinkedIn","country":"FR-US"},
+  {"name":"Hans Moravec","sortKey":"Moravec","type":"person","episodes":[4],"role":"Roboticien, ancien professeur au Robotics Institute de Carnegie Mellon, théoricien du paradoxe éponyme","url":"frc.ri.cmu.edu/~hpm/hpm.cv.html","platform":"Carnegie Mellon","country":"CA-US"},
   {"name":"Dan Hendrycks","sortKey":"Hendrycks","type":"person","episodes":[5],"role":"Directeur du Center for AI Safety (CAIS)","url":"linkedin.com/in/dan-hendrycks","platform":"LinkedIn","country":"US"},
   {"name":"Stuart Russell","sortKey":"Russell","type":"person","episodes":[5],"role":"Professeur d'informatique à UC Berkeley, auteur de Human Compatible","url":"linkedin.com/in/stuart-russell","platform":"LinkedIn","country":"GB-US"},
   {"name":"Max Tegmark","sortKey":"Tegmark","type":"person","episodes":[5],"role":"Professeur au MIT, Président du Future of Life Institute","url":"space.mit.edu/people/max-tegmark/","platform":"MIT","country":"SE-US"},
@@ -416,8 +416,8 @@ const EPISODES = [
   {"name":"SpaceX & Starlink","type":"company","episodes":[2,3],"role":"Aérospatiale et réseau mondial de connectivité par satellite","url":"spacex.com","platform":"Site officiel","country":"US"},
   {"name":"Tesla","type":"company","episodes":[2,3],"role":"Véhicules électriques, conduite autonome et robotique","url":"tesla.com","platform":"Site officiel","country":"US"},
   {"name":"Cursor","type":"company","episodes":[1,2],"role":"Éditeur de code assisté par intelligence artificielle","url":"cursor.com","platform":"Site officiel","country":"US"},
-  {"name":"The Bridge","type":"company","episodes":[4],"role":"Hacker House et programme d'immersion pour fondateurs européens à SF","url":"join-thebridge.com","platform":"Site officiel","country":"FR-US"},
-  {"name":"Thinking Machines","type":"company","episodes":[4],"role":"Laboratoire d'IA fondé par Mira Murati","url":"thinkingmachines.ai","platform":"Site officiel","country":"US"},
+  {"name":"The Bridge","type":"company","episodes":[4],"role":"Résidence intensive de 8 semaines (Entrepreneurs First) pour fondateurs à San Francisco","url":"join-thebridge.com","platform":"Site officiel","country":"FR-US"},
+  {"name":"Thinking Machines","type":"company","episodes":[4],"role":"Laboratoire d'IA fondé par Mira Murati (Thinking Machines Lab, produit Tinker)","url":"thinkingmachines.ai","platform":"Site officiel","country":"US"},
   {"name":"Safe Superintelligence (SSI)","type":"company","episodes":[4,5],"role":"Laboratoire fondé par Ilya Sutskever dédié à la superintelligence sûre","url":"ssi.inc","platform":"Site officiel","country":"US"},
   {"name":"Hugging Face","type":"company","episodes":[2],"role":"Plateforme collaborative mondiale de modèles IA Open Source","url":"huggingface.co","platform":"Site officiel","country":"FR-US"},
   {"name":"Blast","type":"company","episodes":[1,2,4],"role":"Club d'investissement ouvrant le capital-risque aux particuliers","url":"blast.club","platform":"Site officiel","country":"FR"},
@@ -558,11 +558,11 @@ const EPISODES = [
     // =========================================================================
     const GLOSSARY = [
       {
-        term: `pDO (Probability of Doom)`,
+        term: `p(doom) (Probability of Doom)`,
         category: `Sécurité & Éthique`,
-        aka: `Probabilité de catastrophe liée à l'AGI`,
+        aka: `Aussi noté pDO · Probabilité de catastrophe liée à l'AGI`,
         definition: `Une estimation personnelle, exprimée en pourcentage, du risque qu'une intelligence artificielle future devienne incontrôlable et mette en danger l'humanité.`,
-        example: `Dans INSIDERS #1 et #5, Carlos Diaz montre que le « pDO » n'est plus un sujet de science-fiction à San Francisco : les chercheurs s'en servent pour choisir le laboratoire où ils travaillent.`
+        example: `Dans INSIDERS #1 et #5, Carlos Diaz montre que le « p(doom) » n'est plus un sujet de science-fiction à San Francisco : les chercheurs s'en servent pour choisir le laboratoire où ils travaillent.`
       },
       {
         term: `Agentic Workflows`,
@@ -604,7 +604,7 @@ const EPISODES = [
         category: `Technique & Modèles`,
         aka: `Embodied AI / Architecture JEPA`,
         definition: `Des systèmes d'IA qui apprennent directement les lois de la gravité, de l'espace et du mouvement par l'observation visuelle et physique, sans passer par le texte ou les mots.`,
-        example: `INSIDERS #4 : c'est la piste défendue par Jennifer Prenky (ex-Google DeepMind) et Yann LeCun (Meta) pour dépasser les limites des LLM actuels.`
+        example: `INSIDERS #4 : c'est la piste défendue par Jennifer Prendki (ex-Google DeepMind) et Yann LeCun (architecture JEPA développée au sein de Meta AI) pour dépasser les limites des LLM actuels.`
       },
       {
         term: `Financement Circulaire (Round-Tripping)`,
@@ -1218,7 +1218,7 @@ const BRAZIL_MIRROR = {
       "rows": [
         [
           "<strong>INSIDERS #1</strong>",
-          "San Francisco, origines militaires, agents autonomes, emplois juniors et débat pDO",
+          "San Francisco, origines militaires, agents autonomes, emplois juniors et débat p(doom)",
           "<strong>Grand écart d'usage vs d'échelle</strong> : un archipel multipolaire (SP, Rio, Campinas, Recife, Goiânia…) loin du capital de SF (R$ 3,27 Md vs 285,9 Md$ US), mais l'un des pays les plus rapides sur l'adoption quotidienne (ChatGPT n° 1, Nubank + Pix, WhatsApp, lancement prioritaire de <strong>Meta Muse</strong>)."
         ],
         [
@@ -1289,7 +1289,7 @@ const BRAZIL_MIRROR = {
         },
         {
           "num": 5,
-          "title": "Fracture pDO entre « Doomers » et « e/acc »",
+          "title": "Fracture p(doom) entre « Doomers » et « e/acc »",
           "svHtml": "Guerre idéologique entre catastrophistes (<em>Doomers</em>) et accélérationnistes (<em>e/acc</em>).",
           "statusKey": "different",
           "statusLabel": "Quasi inexistant",
@@ -1525,7 +1525,7 @@ const BRAZIL_MIRROR = {
         {
           "num": 2,
           "title": "L'adoption des rythmes de travail intensifs (996) dans les startups",
-          "svHtml": "Retour du « 996 » (9h–21h, 6 jours sur 7) dans les startups IA de San Francisco.",
+          "svHtml": "Retour du « 996 » (9h–21h, 6 jours sur 7) dans certaines startups IA de San Francisco.",
           "statusKey": "different",
           "statusLabel": "Exact contre-pied culturel et légal",
           "brHtml": "Alors que San Francisco glorifie la semaine de 6 jours, le Brésil a officialisé en <strong>octobre–novembre 2026 la fin de l'échelle de travail 6×1</strong> (<a href=\"https://g1.globo.com/trabalho-e-carreira/noticia/2026/11/21/fim-da-escala-6x1-veja-o-que-muda-nas-folgas-horas-extras-e-jornadas-apos-decreto-de-lula.ghtml\" target=\"_blank\" rel=\"noopener noreferrer\">G1</a>). Dans les entreprises brésiliennes, l'IA est vendue comme un levier pour <strong>produire mieux sans sacrifier la vie personnelle</strong> plutôt que comme un moteur de surmenage."

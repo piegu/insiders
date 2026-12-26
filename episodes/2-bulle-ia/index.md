@@ -26,7 +26,7 @@ Site créé le 24 décembre 2026 · Mis à jour le 26 décembre 2026
 
 - INSIDERS #2 : La bulle de l'IA va-t-elle exploser ? — 25:13, 156K vues.
 
-- Cinq thèses : Une « bulle d'infrastructure nécessaire » ; Le piège du Financement Circulaire et des Neo-Clouds ; Découplage entre revenus actuels et CapEx ; Crise du Compute universitaire à Stanford ; Le Pari de Pascal et l'écart culturel US-Europe. 2 fiches de fact-checking (Risque financier élevé confirmé ; Comparaison vérifiée).
+- Cinq thèses : Une « bulle d'infrastructure nécessaire » ; Le piège du Financement Circulaire et des Neo-Clouds ; Découplage entre revenus actuels et CapEx ; Crise du Compute universitaire à Stanford ; Le Pari de Pascal et l'écart culturel US-Europe. 2 fiches de fact-checking (Risque financier élevé ; Ordres de grandeur comparables, rentabilité inégale).
 
 - Miroir Brésil : Une « bulle d'infrastructure nécessaire » (Autre moteur, atout énergétique majeur) ; Le piège du financement circulaire et des Neo-Clouds (Subi plutôt que pratiqué) ; Découplage entre revenus actuels et CapEx (Discipline financière beaucoup plus stricte).
 
@@ -89,7 +89,7 @@ Les fonds levés repartent aussitôt en location de calcul vers les hyperscalers
 3
 
 Découplage entre revenus actuels et CapEx
-L'IA génère ~150 Md$ d'ARR contre 2 500 Md$ nécessaires dans 5 ans pour rentabiliser les investissements (×16) — moins que les médicaments anti-obésité GLP-1.
+L'IA génère ~150 Md$ d'ARR contre 2 500 Md$ nécessaires dans 5 ans pour rentabiliser les investissements (×16), mis en regard des revenus très rentables des médicaments anti-obésité GLP-1.
 
 -
 4
@@ -232,7 +232,7 @@ Professeur à Stanford alertant sur la perte d'indépendance académique.
 Augustin Sayer
 Partner chez OVNI Capital sur l'écart culturel d'ambition entre France et États-Unis.
 
-Fact-Checking · 2 fiches vérifiées
+Fact-Checking · 2 fiches sourcées
 
 ## Vérifications scientifiques de INSIDERS #2
 
@@ -242,25 +242,25 @@ Fact-Checking · 2 fiches vérifiées
 
 ### Viabilité des « Neo-Clouds » GPU et du financement circulaire
 
-Risque financier élevé confirmé
+Risque financier élevé
 
 Dans la vidéo : Des acteurs spécialisés comme CoreWeave lèvent des milliards en dette pour louer des GPU aux startups financées par les mêmes géants, tout en comparant cela à la pose bénéfique de la fibre optique en 2000.
 
-Vérification : PitchBook, JPMorgan et Sequoia Capital (David Cahn : "mur des 600 Md$") confirment la fragilité extrême du levier : des puces H100 se déprécient en 3 ans face aux générations Blackwell, exposant les Neo-Clouds surendettés à l'insolvabilité au moindre ralentissement. Parallèlement, la SEC et des auditeurs (PwC, EY) scrutent le round-tripping comptable.
+Vérification : PitchBook documente l'essor du financement par dette adossée à des GPU (dont un prêt à terme CoreWeave de 2,6 Md$ clos fin juillet 2026 avec JPMorgan comme arrangeur), tandis que David Cahn (Sequoia Capital, juin 2024) chiffrait déjà à 600 Md$/an l'écart de revenus à combler (« AI's $600B Question »). La durée de vie des GPU fait débat : CoreWeave retient 6 ans en comptabilité (Form 10-K 2025), quand des analystes et critiques (dont Michael Burry fin 2025) évoquent une obsolescence économique plus rapide de 2 à 4 ans face aux générations Blackwell. Côté comptabilité, Reuters (nov. 2026) rapporte que la SEC examine des pratiques liées aux financements circulaires chez NVIDIA.
 
-Sources : Sequoia Capital (David Cahn) · PitchBook · JPMorgan · SEC · PwC / EY · [Lien direct vers la fiche →](../../fact-checking/#fc-4)
+Sources : [CoreWeave Form 10-K 2025 (SEC)](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm) · [Sequoia Capital — AI's $600B Question (juin 2024)](https://sequoiacap.com/article/ais-600b-question) · [PitchBook (juil. 2026)](https://pitchbook.com/news/articles/coreweave-completes-2-6b-term-loan-after-raising-the-spread-and-yield) · [CNBC (nov. 2025)](https://www.cnbc.com/2025/11/14/ai-gpu-depreciation-coreweave-nvidia-michael-burry.html) · [Reuters / Investing (nov. 2026)](https://www.investing.com/news/economy-news/exclusiveus-secs-nvidia-probe-is-examining-potential-accounting-issues-says-5042460) · [Lien direct vers la fiche →](../../fact-checking/#fc-4)
 
 Économie & Bulle
 
 ### Chiffre d'affaires réel : IA générative vs médicaments GLP-1
 
-Comparaison vérifiée
+Ordres de grandeur comparables, rentabilité inégale
 
 Dans la vidéo : Les traitements anti-obésité (Ozempic, Mounjaro) génèrent autant ou davantage de revenus réels et rentables que l'ensemble des grands laboratoires d'IA.
 
-Vérification : Les données financières de Novo Nordisk et Eli Lilly confirment une rentabilité nette exceptionnelle des agonistes GLP-1 (70 à 150 Md$ d'ARR en trajectoire), alors que les laboratoires d'IA restent lourdement déficitaires en raison des milliards dépensés en compute pour chaque dollar facturé. Gartner prévoit l'abandon de 30 % des projets d'IA générative après preuve de concept.
+Vérification : Les comptes publiés confirment la rentabilité massive des GLP-1 : chez Eli Lilly, Mounjaro (22,97 Md$) et Zepbound (13,54 Md$) en 2025 — puis 10,72 Md$ et 5,35 Md$ au seul T3 2026 (CA 2026 relevé à 91–92 Md$ tous produits) — rivalisent en ordre de grandeur avec les revenus trimestriels estimés des grands labos d'IA (a16z, nov. 2026), sans que les comptes privés d'OpenAI permettent une comparaison nette consolidée ; chez Novo Nordisk, Ozempic (127,1 Md DKK) et les soins de l'obésité (82,3 Md DKK) pèsent sur 309,1 Md DKK de ventes 2025. Parallèlement, après avoir prévu en juillet 2024 l'abandon d'au moins 30 % des projets GenAI après preuve de concept d'ici fin 2025, Gartner estime en janvier 2026 qu'au moins 50 % avaient effectivement été abandonnés à fin 2025.
 
-Sources : Novo Nordisk · Eli Lilly · Gartner · Federal Reserve (effet richesse 401k) · [Lien direct vers la fiche →](../../fact-checking/#fc-5)
+Sources : [Eli Lilly Q3 2026](https://investor.lilly.com/news-releases/news-release-details/lilly-reports-third-quarter-2026-financial-results-raises-full) · [Novo Nordisk Annual Report 2025](https://annualreport.novonordisk.com/2025/strategic-aspirations/financial-performance.html) · [a16z (nov. 2026)](https://a16z.com/big-pharma-can-rival-big-software/) · [Gartner (janv. 2026)](https://www.gartner.com/en/articles/genai-project-failure) · [Lien direct vers la fiche →](../../fact-checking/#fc-5)
 
 Mise en perspective chiffrée
 

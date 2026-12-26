@@ -22,13 +22,13 @@ Les 17 concepts techniques, économiques et éthiques essentiels évoqués dans 
 
 Sécurité & Éthique
 
-## pDO (Probability of Doom)
+## p(doom) (Probability of Doom)
 
-Probabilité de catastrophe liée à l'AGI
+Aussi noté pDO · Probabilité de catastrophe liée à l'AGI
 
 Une estimation personnelle, exprimée en pourcentage, du risque qu'une intelligence artificielle future devienne incontrôlable et mette en danger l'humanité.
 
-Dans INSIDERS #1 et #5, Carlos Diaz montre que le « pDO » n'est plus un sujet de science-fiction à San Francisco : les chercheurs s'en servent pour choisir le laboratoire où ils travaillent.
+Dans INSIDERS #1 et #5, Carlos Diaz montre que le « p(doom) » n'est plus un sujet de science-fiction à San Francisco : les chercheurs s'en servent pour choisir le laboratoire où ils travaillent.
 
 Technique & Modèles
 
@@ -88,7 +88,7 @@ Embodied AI / Architecture JEPA
 
 Des systèmes d'IA qui apprennent directement les lois de la gravité, de l'espace et du mouvement par l'observation visuelle et physique, sans passer par le texte ou les mots.
 
-INSIDERS #4 : c'est la piste défendue par Jennifer Prenky (ex-Google DeepMind) et Yann LeCun (Meta) pour dépasser les limites des LLM actuels.
+INSIDERS #4 : c'est la piste défendue par Jennifer Prendki (ex-Google DeepMind) et Yann LeCun (architecture JEPA développée au sein de Meta AI) pour dépasser les limites des LLM actuels.
 
 Économie & Stratégie
 

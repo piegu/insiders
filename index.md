@@ -93,7 +93,7 @@ INSIDERS #4
 
 ### La fabrique des géants de demain
 
-Immersion chez Y Combinator et la Hacker House The Bridge, essor de la robotique et remise en cause des LLM par Jennifer Prenky.
+Immersion chez Y Combinator et la Hacker House The Bridge, essor de la robotique et remise en cause des LLM par Jennifer Prendki.
 
 Explorer INSIDERS #4→
 

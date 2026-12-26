@@ -99,7 +99,7 @@
         },
         {
           "id": "factcheck",
-          "title": "Fact-Checking INSIDERS : 13 fiches vérifiées sur l'IA",
+          "title": "Fact-Checking INSIDERS : 13 fiches sourcées sur l'IA",
           "description": "Vérification scientifique des 13 affirmations clés de la série INSIDERS : MIT, Stanford HAI, NBER, PitchBook, CSIS, Gartner et Goldman Sachs par thème.",
           "html": "https://piegu.github.io/insiders/fact-checking/",
           "markdown": "https://piegu.github.io/insiders/fact-checking/index.md"

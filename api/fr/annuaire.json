@@ -431,8 +431,8 @@
       "lang": "fr"
     },
     {
-      "name": "Jennifer Prenky",
-      "role": "Chercheuse en IA, fondatrice de labo, ex-Google DeepMind",
+      "name": "Jennifer Prendki",
+      "role": "Chercheuse en IA, fondatrice de Dyssonance AI, ex-Google DeepMind",
       "type": "person",
       "country": "FR-US",
       "episodes": [
@@ -441,7 +441,7 @@
       "episodeLabels": [
         "INSIDERS #4"
       ],
-      "url": "https://linkedin.com/in/jenniferprenky",
+      "url": "https://linkedin.com/in/jennifer-prendki",
       "platform": "LinkedIn",
       "lang": "fr"
     },
@@ -498,7 +498,7 @@
     },
     {
       "name": "Yann LeCun",
-      "role": "Chief AI Scientist chez Meta, Prix Turing",
+      "role": "Ex-Chief AI Scientist chez Meta, Prix Turing, promoteur des World Models (JEPA)",
       "type": "person",
       "country": "FR-US",
       "episodes": [
@@ -519,7 +519,7 @@
     },
     {
       "name": "Hans Moravec",
-      "role": "Roboticien à Carnegie Mellon, théoricien du paradoxe éponyme",
+      "role": "Roboticien, ancien professeur au Robotics Institute de Carnegie Mellon, théoricien du paradoxe éponyme",
       "type": "person",
       "country": "CA-US",
       "episodes": [
@@ -528,7 +528,7 @@
       "episodeLabels": [
         "INSIDERS #4"
       ],
-      "url": "https://cmu.edu/robotics-institute",
+      "url": "https://frc.ri.cmu.edu/~hpm/hpm.cv.html",
       "platform": "Carnegie Mellon",
       "lang": "fr"
     },
@@ -1028,7 +1028,7 @@
     },
     {
       "name": "The Bridge",
-      "role": "Hacker House et programme d'immersion pour fondateurs européens à SF",
+      "role": "Résidence intensive de 8 semaines (Entrepreneurs First) pour fondateurs à San Francisco",
       "type": "company",
       "country": "FR-US",
       "episodes": [
@@ -1043,7 +1043,7 @@
     },
     {
       "name": "Thinking Machines",
-      "role": "Laboratoire d'IA fondé par Mira Murati",
+      "role": "Laboratoire d'IA fondé par Mira Murati (Thinking Machines Lab, produit Tinker)",
       "type": "company",
       "country": "US",
       "episodes": [

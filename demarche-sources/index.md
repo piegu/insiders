@@ -44,7 +44,7 @@ Références croisées
 
 ## Sources institutionnelles & académiques
 
-- Recherche & économie (US / International) : MIT, Stanford HAI (AI Index), NBER (Daron Acemoglu), Brookings Institution, CSIS, FTC.
+- Recherche & économie (US / International) : MIT Media Lab, Stanford HAI (AI Index), NBER (Daron Acemoglu), CSIS, CSET Georgetown, PIIE, SEC, FTC, Human Rights Watch.
 
 - Marchés & capital-risque : PitchBook, Sequoia Capital, Gartner, Goldman Sachs Global Investment Research.
 

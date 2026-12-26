@@ -18,7 +18,7 @@
       "views": "197K vues",
       "hosts": "Carlos Diaz et Chloé Roumengas",
       "hook": "San Francisco, ses origines militaires oubliées, les agents autonomes et le choc entre accélérationnistes et « Doomers ».",
-      "summary": "Ce premier épisode immerge le spectateur au cœur de l'écosystème de San Francisco pour décrypter le paradoxe fondamental de l'intelligence artificielle. Animé par Carlos Diaz et Chloé Roumengas, le reportage croise le regard d'historiens (Charles Petersen), de chercheurs (Joff Angelino), d'investisseurs (Anthony Bourbon) et de créateurs (Ben Serra) autour de l'essor des Agentic Workflows et des risques existentiels (pDO).",
+      "summary": "Ce premier épisode immerge le spectateur au cœur de l'écosystème de San Francisco pour décrypter le paradoxe fondamental de l'intelligence artificielle. Animé par Carlos Diaz et Chloé Roumengas, le reportage croise le regard d'historiens (Charles Petersen), de chercheurs (Joff Angelino), d'investisseurs (Anthony Bourbon) et de créateurs (Ben Serra) autour de l'essor des Agentic Workflows et des risques existentiels (p(doom)).",
       "youtube": "https://www.youtube.com/watch?v=9Lj1GbOhiM4&list=PLWOBH7lXDKns&index=6",
       "theses": [
         {
@@ -38,13 +38,13 @@
           "description": "Les tâches d'entrée de gamme (code, droit, comptabilité, rédaction) sont directement exposées à l'automatisation par les LLM."
         },
         {
-          "title": "Fracture pDO entre « Doomers » et « e/acc »",
+          "title": "Fracture p(doom) entre « Doomers » et « e/acc »",
           "description": "La communauté Tech se déchire entre ceux qui estiment un risque d'extinction de 10 à 20 % et les accélérationnistes partisans d'une innovation sans frein."
         }
       ],
       "business": [
         {
-          "title": "Startups 1-Click (Paulia)",
+          "title": "Startups 1-Click (Polsia)",
           "description": "Plateformes générant une entreprise complète (juridique, marketing, code) grâce à des agents IA."
         },
         {
@@ -81,7 +81,7 @@
           "context": "Historien à Cornell sur la genèse étatique de la Silicon Valley."
         },
         {
-          "quote": "Ce qui fait peur avec le pDO, ce n'est pas que l'IA devienne méchante, c'est qu'elle devienne si compétente que nos objectifs deviennent obsolètes.",
+          "quote": "Ce qui fait peur avec le p(doom), ce n'est pas que l'IA devienne méchante, c'est qu'elle devienne si compétente que nos objectifs deviennent obsolètes.",
           "author": "Joff Angelino",
           "context": "Chercheur en IA sur le véritable enjeu du contrôle algorithmique."
         },
@@ -129,7 +129,7 @@
           },
           {
             "num": 5,
-            "title": "Fracture pDO entre « Doomers » et « e/acc »",
+            "title": "Fracture p(doom) entre « Doomers » et « e/acc »",
             "siliconValley": "Guerre idéologique entre catastrophistes (Doomers) et accélérationnistes (e/acc).",
             "status": "Quasi inexistant",
             "bresil": "Le débat brésilien est résolument pragmatique : comment réduire le « custo Brasil », automatiser le service client sur WhatsApp, former des ingénieurs et éviter les fraudes Pix, plutôt que de débattre d'une extinction existentielle."
@@ -205,7 +205,7 @@
         },
         {
           "title": "Découplage entre revenus actuels et CapEx",
-          "description": "L'IA génère ~150 Md$ d'ARR contre 2 500 Md$ nécessaires dans 5 ans pour rentabiliser les investissements (×16) — moins que les médicaments anti-obésité GLP-1."
+          "description": "L'IA génère ~150 Md$ d'ARR contre 2 500 Md$ nécessaires dans 5 ans pour rentabiliser les investissements (×16), mis en regard des revenus très rentables des médicaments anti-obésité GLP-1."
         },
         {
           "title": "Crise du Compute universitaire à Stanford",
@@ -521,8 +521,8 @@
       "duration": "20:47",
       "views": "129K vues",
       "hosts": "Chloé Roumengas & Carlos Diaz",
-      "hook": "Immersion chez Y Combinator et la Hacker House The Bridge, essor de la robotique et remise en cause des LLM par Jennifer Prenky.",
-      "summary": "Ce quatrième épisode pénètre dans les incubateurs et laboratoires de la Silicon Valley pour comprendre comment naissent les géants de l'IA et de la robotique. Visite chez Y Combinator avec Nicolas Dessaigne, immersion dans la Hacker House The Bridge avec de jeunes fondateurs européens, puis échange décisif avec Jennifer Prenky (ex-Google DeepMind) sur les limites des modèles de langage face au monde physique.",
+      "hook": "Immersion chez Y Combinator et la Hacker House The Bridge, essor de la robotique et remise en cause des LLM par Jennifer Prendki.",
+      "summary": "Ce quatrième épisode pénètre dans les incubateurs et laboratoires de la Silicon Valley pour comprendre comment naissent les géants de l'IA et de la robotique. Visite chez Y Combinator avec Nicolas Dessaigne, immersion dans la Hacker House The Bridge avec de jeunes fondateurs européens, puis échange décisif avec Jennifer Prendki (ex-Google DeepMind) sur les limites des modèles de langage face au monde physique.",
       "youtube": "https://www.youtube.com/watch?v=g-Q29MjfSzI&list=PLWOBH7lXDKns&index=3",
       "theses": [
         {
@@ -539,7 +539,7 @@
         },
         {
           "title": "L'impasse du tout-langage et les World Models",
-          "description": "Selon Jennifer Prenky, les lois de la physique ne s'expriment pas par des mots : il faut des modèles de monde physiques."
+          "description": "Selon Jennifer Prendki, les lois de la physique ne s'expriment pas par des mots : il faut des modèles de monde physiques."
         },
         {
           "title": "Enfermement financier dans les LLM",
@@ -575,7 +575,7 @@
         },
         {
           "title": "Intégrité scientifique vs pression financière",
-          "description": "Départ de chercheurs seniors refusant l'enfermement stratégique imposé par des levées pré-produit (Thinking Machines à 2 Md$)."
+          "description": "Départ de chercheurs seniors refusant l'enfermement stratégique imposé par des levées pré-produit (Thinking Machines Lab : 2 Md$ en juil. 2025 avant le lancement de Tinker en oct. 2025)."
         }
       ],
       "verbatims": [
@@ -586,12 +586,12 @@
         },
         {
           "quote": "Si je lâche un œuf sur la moquette, les lois de la physique ne sont pas représentées par du langage. On ne peut pas tout résoudre avec des mots et des LLMs.",
-          "author": "Jennifer Prenky",
+          "author": "Jennifer Prendki",
           "context": "Chercheuse ex-Google DeepMind expliquant l'essor des World Models."
         },
         {
           "quote": "Quand tu as mis 10 milliards dans les LLM, tu ne veux pas entendre qu'il y a une alternative plus puissante. Les investisseurs s'enferment dans leur déni.",
-          "author": "Jennifer Prenky",
+          "author": "Jennifer Prendki",
           "context": "Critique de la dépendance financière des capitaux-risqueurs aux architectures textuelles."
         },
         {
@@ -653,7 +653,7 @@
             "num": 1,
             "title": "Station F & écoles d'ingénieurs face à Y Combinator",
             "status": "Vivier de rang mondial",
-            "siliconValley": "Y Combinator et les Hacker Houses de San Francisco fabriquent des startups IA en quelques semaines.",
+            "siliconValley": "Y Combinator et les résidences intensives de San Francisco (8 semaines) accompagnent la formation rapide d'équipes IA.",
             "france": "À Paris, Station F (plus de 1 000 startups, programmes IA avec Meta, Microsoft, Mistral AI) joue un rôle de catalyseur, alimenté par un vivier académique exceptionnel : ENS-PSL, Institut Polytechnique de Paris (X), Hi! PARIS, Inria et CNRS."
           },
           {
@@ -847,7 +847,7 @@
       "duration": "23:45",
       "views": "Épisode final",
       "hosts": "Chloé Roumengas & Carlos Diaz",
-      "hook": "Agents vocaux (GPT-4o), rythme 996, évolution des Office Hours à Stanford avec Emmanuel Candès, solopreneuriat augmenté et conclusion sur la neutralité technologique.",
+      "hook": "Agents vocaux (ChatGPT / GPT-4o), rythme 996, évolution des Office Hours à Stanford avec Emmanuel Candès, solopreneuriat augmenté et conclusion sur la neutralité technologique.",
       "summary": "Ce sixième et dernier épisode de la série d'investigation INSIDERS conclut l'enquête au cœur de la Silicon Valley en examinant les impacts sociétaux et individuels de l'intelligence artificielle sur l'humain. Guidé par Chloé Roumengas et Carlos Diaz, le reportage explore l'émergence des agents conversationnels vocaux (ChatGPT, GPT-4o), le développement d'interfaces d'assistance personnelle, l'adoption du rythme de travail 996 venu de Chine, et la transformation des interactions pédagogiques à l'Université Stanford documentée par le professeur Emmanuel Candès. L'épisode apporte la conclusion générale de la série : l'écosystème de la Silicon Valley agit comme un moteur technologique neutre guidé par la dynamique industrielle, plaçant les citoyens et les décideurs devant la responsabilité d'accompagner activement cette transition.",
       "youtube": "https://www.youtube.com/watch?v=jRnnzd_s3d0&list=PLWOBH7lXDKns&index=1",
       "theses": [
@@ -857,7 +857,7 @@
         },
         {
           "title": "L'adoption des rythmes de travail intensifs (996) dans les startups",
-          "description": "L'écosystème de San Francisco adopte des horaires de travail étendus (9h-21h, 6j/7) pour accélérer le développement des technologies d'IA."
+          "description": "Une minorité visible de startups IA de San Francisco adopte des horaires de travail étendus (9h-21h, 6j/7) pour accélérer le développement des technologies d'IA."
         },
         {
           "title": "L'évolution des méthodes d'apprentissage à l'université",
@@ -893,7 +893,7 @@
       "governance": [
         {
           "title": "Normes du travail & modèle 996 (US-Chine)",
-          "description": "Rapprochement des pratiques de production logicielle intensives (9h-21h, 6j/7) entre pôles asiatiques et Bay Area, au cœur des analyses sur la santé au travail et la compétitivité (Brookings Institution)."
+          "description": "Rapprochement des pratiques de production logicielle intensives (9h-21h, 6j/7) entre pôles asiatiques et Bay Area, au cœur des analyses sur la santé au travail et la régulation des plateformes."
         },
         {
           "title": "Protection des données d'interaction (EU AI Act & FTC)",
@@ -934,7 +934,7 @@
           {
             "num": 2,
             "title": "L'adoption des rythmes de travail intensifs (996) dans les startups",
-            "siliconValley": "Retour du « 996 » (9h–21h, 6 jours sur 7) dans les startups IA de San Francisco.",
+            "siliconValley": "Retour du « 996 » (9h–21h, 6 jours sur 7) dans certaines startups IA de San Francisco.",
             "status": "Exact contre-pied culturel et légal",
             "bresil": "Alors que San Francisco glorifie la semaine de 6 jours, le Brésil a officialisé en octobre–novembre 2026 la fin de l'échelle de travail 6×1 (G1). Dans les entreprises brésiliennes, l'IA est vendue comme un levier pour produire mieux sans sacrifier la vie personnelle plutôt que comme un moteur de surmenage."
           },

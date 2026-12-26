@@ -18,7 +18,7 @@ INSIDERS #1 · Durée 24:48 · 197K vues
 
 # INSIDERS #1 : On a enquêté au cœur de la Silicon Valley !
 
-Ce premier épisode immerge le spectateur au cœur de l'écosystème de San Francisco pour décrypter le paradoxe fondamental de l'intelligence artificielle. Animé par Carlos Diaz et Chloé Roumengas, le reportage croise le regard d'historiens (Charles Petersen), de chercheurs (Joff Angelino), d'investisseurs (Anthony Bourbon) et de créateurs (Ben Serra) autour de l'essor des Agentic Workflows et des risques existentiels (pDO).
+Ce premier épisode immerge le spectateur au cœur de l'écosystème de San Francisco pour décrypter le paradoxe fondamental de l'intelligence artificielle. Animé par Carlos Diaz et Chloé Roumengas, le reportage croise le regard d'historiens (Charles Petersen), de chercheurs (Joff Angelino), d'investisseurs (Anthony Bourbon) et de créateurs (Ben Serra) autour de l'essor des Agentic Workflows et des risques existentiels (p(doom)).
 
 ## En bref
 
@@ -26,7 +26,7 @@ Site créé le 24 décembre 2026 · Mis à jour le 26 décembre 2026
 
 - INSIDERS #1 : On a enquêté au cœur de la Silicon Valley ! — 24:48, 197K vues.
 
-- Cinq thèses : San Francisco reste l'épicentre mondial irremplaçable ; L'État américain a bâti la Silicon Valley ; Passage aux agents autonomes (Agentic Workflows) ; Menace sur le travail intellectuel junior ; Fracture pDO entre « Doomers » et « e/acc ». 3 fiches de fact-checking (Nuancé par les données ; Impact plus graduel qu'annoncé ; Diagnostic incomplet).
+- Cinq thèses : San Francisco reste l'épicentre mondial irremplaçable ; L'État américain a bâti la Silicon Valley ; Passage aux agents autonomes (Agentic Workflows) ; Menace sur le travail intellectuel junior ; Fracture p(doom) entre « Doomers » et « e/acc ». 3 fiches de fact-checking (Nuancé par les données ; Impact plus graduel qu'annoncé ; Diagnostic incomplet).
 
 - Miroir Brésil : San Francisco, épicentre mondial irremplaçable (Différent) ; L'État américain a bâti la Silicon Valley (Existe aussi, par des canaux civils) ; Passage aux agents autonomes (*Agentic Workflows*) (En avance sur l'usage grand public et WhatsApp).
 
@@ -53,7 +53,7 @@ Réalisation & animation : Carlos Diaz et Chloé Roumengas
 
 Business
 
-- Startups 1-Click (Paulia) : Plateformes générant une entreprise complète (juridique, marketing, code) grâce à des agents IA.
+- Startups 1-Click (Polsia) : Plateformes générant une entreprise complète (juridique, marketing, code) grâce à des agents IA.
 
 - Économie Agent-to-Agent (A2A) : Marché où les agents logiciels d'entreprises distinctes négocient et achètent des services entre eux.
 
@@ -102,7 +102,7 @@ Les tâches d'entrée de gamme (code, droit, comptabilité, rédaction) sont dir
 -
 5
 
-Fracture pDO entre « Doomers » et « e/acc »
+Fracture p(doom) entre « Doomers » et « e/acc »
 La communauté Tech se déchire entre ceux qui estiment un risque d'extinction de 10 à 20 % et les accélérationnistes partisans d'une innovation sans frein.
 
 Miroir Brésil · Le regard de Pierre Guillou (Brasília)
@@ -149,7 +149,7 @@ Au Brésil (Pierre, Brasília) : Le phénomène frappe déjà le droit de masse 
 
 -
 
-5. Fracture pDO entre « Doomers » et « e/acc »
+5. Fracture p(doom) entre « Doomers » et « e/acc »
 Quasi inexistant
 
 Silicon Valley (INSIDERS #1) : Guerre idéologique entre catastrophistes (Doomers) et accélérationnistes (e/acc).
@@ -219,7 +219,7 @@ Parole directe · INSIDERS #1
 Charles Petersen
 Historien à Cornell sur la genèse étatique de la Silicon Valley.
 
-« Ce qui fait peur avec le pDO, ce n'est pas que l'IA devienne méchante, c'est qu'elle devienne si compétente que nos objectifs deviennent obsolètes. »
+« Ce qui fait peur avec le p(doom), ce n'est pas que l'IA devienne méchante, c'est qu'elle devienne si compétente que nos objectifs deviennent obsolètes. »
 
 Joff Angelino
 Chercheur en IA sur le véritable enjeu du contrôle algorithmique.
@@ -234,7 +234,7 @@ Constat sur la transformation rapide des compétences professionnelles.
 Chloé Roumengas
 Mise en garde sur l'angle mort juridique des startups automatisées.
 
-Fact-Checking · 3 fiches vérifiées
+Fact-Checking · 3 fiches sourcées
 
 ## Vérifications scientifiques de INSIDERS #1
 
@@ -246,11 +246,11 @@ Emploi & LLM
 
 Nuancé par les données
 
-Dans la vidéo : Des plateformes comme Paulia promettent de créer une entreprise complète en un clic grâce à des agents IA autonomes gérant code, juridique et marketing.
+Dans la vidéo : Des plateformes comme Polsia promettent de créer et faire tourner une entreprise complète en quelques clics grâce à des agents IA autonomes gérant code, juridique et marketing.
 
-Vérification : Si des outils de « vibe coding » (Cursor, Replit) accélèrent le prototypage, les études de GitLab et du NBER montrent que 90 % de la valeur d'une entreprise vient de la distribution, de la conformité et de l'exécution humaine. Automatiser le code ne garantit ni clients ni Product-Market Fit.
+Vérification : Si des outils de « vibe coding » (Cursor, Replit) accélèrent le prototypage, le Global DevSecOps Report de GitLab (nov. 2025, 3 266 professionnels) relève que 73 % des répondants ont rencontré des problèmes avec du code généré par « vibe coding » et que 70 % jugent que l'IA complique la conformité. Le mémo interne Google « We Have No Moat » (2023) souligne par ailleurs l'érosion rapide de l'avantage purement technique face à l'open source : automatiser le code ne garantit ni conformité, ni distribution, ni Product-Market Fit.
 
-Sources : NBER · GitLab DevSecOps Report · Google Memo "We Have No Moat" · [Lien direct vers la fiche →](../../fact-checking/#fc-1)
+Sources : [Polsia](https://www.polsia.com/) · [GitLab Global DevSecOps Report (nov. 2025)](https://about.gitlab.com/press/releases/2025-11-10-gitlab-survey-reveals-the-ai-paradox/) · [Google Memo « We Have No Moat » (SemiAnalysis, 2023)](https://www.semianalysis.com/p/google-we-have-no-moat-and-neither) · [Lien direct vers la fiche →](../../fact-checking/#fc-1)
 
 Emploi & LLM
 
@@ -260,7 +260,11 @@ Impact plus graduel qu'annoncé
 
 Dans la vidéo : L'IA menace directement et massivement les emplois intellectuels (développeurs juniors, juristes, comptables), avec un risque de crise immédiate pour les diplômés.
 
-Vérification : Les travaux du Prix Nobel d'Économie 2024 Daron Acemoglu (MIT) estiment que l'effet macroéconomique de l'IA générative sur le PIB et la productivité globale sur 10 ans restera modéré (Régulation & Défense
+Vérification : Dans son document de travail « The Simple Macroeconomics of AI » (NBER w32487, mai 2024), l'économiste du MIT Daron Acemoglu (lauréat du Prix Nobel d'Économie 2024 pour ses travaux sur les institutions et la prospérité) estime que sur 10 ans, dans le scénario de référence, la productivité totale des facteurs (TFP) augmenterait d'au plus 0,66 % et le PIB de 0,93 % à 1,16 % (jusqu'à ~1,4–1,56 % avec une réponse d'investissement renforcée) — un effet macroéconomique graduel, car de nombreuses tâches exigent une responsabilité légale et un jugement contextuel humain.
+
+Sources : [Daron Acemoglu — NBER w32487 (mai 2024)](https://www.nber.org/papers/w32487) · [Prix Nobel d'Économie 2024](https://www.nobelprize.org/prizes/economic-sciences/2024/acemoglu/facts/) · [Lien direct vers la fiche →](../../fact-checking/#fc-2)
+
+Régulation & Défense
 
 ### L'EU AI Act comme frein principal à l'innovation européenne
 
@@ -268,9 +272,9 @@ Diagnostic incomplet
 
 Dans la vidéo : L'Europe étouffe ses startups par l'hyper-régulation (EU AI Act) face à une Amérique libre d'expérimenter sans entraves.
 
-Vérification : Les analyses du Centre for European Reform (CER) et le rapport Draghi soulignent que le retard européen tient d'abord au déficit massif de capitaux privés (VC) et d'infrastructures de calcul (GPU), bien plus qu'à la seule réglementation.
+Vérification : Le rapport Draghi (sept. 2024) et le Centre for European Reform (CER, sept. 2023) montrent que le retard européen cumule deux familles de causes : un déficit massif de capitaux privés (VC) et d'infrastructures de calcul (GPU), mais aussi des chevauchements réglementaires (RGPD / AI Act) lorsque les règles pèsent sur les usages à faible risque. Côté américain, l'expérimentation n'est pas sans entraves : contrôles d'exportation de puces, règles fédérales d'acquisition (FAR) et actions de la FTC (Operation AI Comply, sept. 2024) encadrent aussi le marché.
 
-Sources : Centre for European Reform (CER) · Rapport Mario Draghi · [Lien direct vers la fiche →](../../fact-checking/#fc-3)
+Sources : [Rapport Mario Draghi (sept. 2024)](https://commission.europa.eu/topics/eu-competitiveness/draghi-report_en) · [Centre for European Reform (sept. 2023)](https://www.cer.eu/publications/archive/policy-brief/2023/how-europe-can-make-most-ai) · [FTC — Operation AI Comply (2024)](https://www.ftc.gov/news-events/news/press-releases/2024/09/ftc-announces-crackdown-deceptive-ai-claims-schemes) · [Lien direct vers la fiche →](../../fact-checking/#fc-3)
 
 Une source vérifiable, un chiffre récent ou un complément utile sur cette page ? Toutes les propositions sont relues et vérifiées par Pierre Guillou avant publication.
 

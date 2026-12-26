@@ -838,7 +838,7 @@ INSIDERS #1, #4, #5, #6
 
 ## 🌐Yann LeCun
 
-Chief AI Scientist chez Meta, Prix Turing
+Ex-Chief AI Scientist chez Meta, Prix Turing, promoteur des World Models (JEPA)
 
 [linkedin.com/in/yann-lecun](https://linkedin.com/in/yann-lecun)
 
@@ -1045,9 +1045,9 @@ INSIDERS #4
 
 ## 🌐Hans Moravec
 
-Roboticien à Carnegie Mellon, théoricien du paradoxe éponyme
+Roboticien, ancien professeur au Robotics Institute de Carnegie Mellon, théoricien du paradoxe éponyme
 
-[cmu.edu/robotics-institute](https://cmu.edu/robotics-institute)
+[frc.ri.cmu.edu/~hpm/hpm.cv.html](https://frc.ri.cmu.edu/~hpm/hpm.cv.html)
 
 LinkedIn
 INSIDERS #4
@@ -1274,11 +1274,11 @@ Parc technologique et hub d'innovation numérique du Nordeste (Recife)
 LinkedIn
 INSIDERS #4
 
-## 🌐Jennifer Prenky
+## 🌐Jennifer Prendki
 
-Chercheuse en IA, fondatrice de labo, ex-Google DeepMind
+Chercheuse en IA, fondatrice de Dyssonance AI, ex-Google DeepMind
 
-[linkedin.com/in/jenniferprenky](https://linkedin.com/in/jenniferprenky)
+[linkedin.com/in/jennifer-prendki](https://linkedin.com/in/jennifer-prendki)
 
 Portail officiel
 Miroir Brésil
@@ -1516,7 +1516,7 @@ INSIDERS #4
 
 ## 🌐The Bridge
 
-Hacker House et programme d'immersion pour fondateurs européens à SF
+Résidence intensive de 8 semaines (Entrepreneurs First) pour fondateurs à San Francisco
 
 [join-thebridge.com](https://join-thebridge.com)
 
@@ -1543,7 +1543,7 @@ INSIDERS #4
 
 ## 🇺🇸Thinking Machines
 
-Laboratoire d'IA fondé par Mira Murati
+Laboratoire d'IA fondé par Mira Murati (Thinking Machines Lab, produit Tinker)
 
 [thinkingmachines.ai](https://thinkingmachines.ai)
 

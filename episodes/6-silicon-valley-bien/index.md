@@ -45,7 +45,7 @@ YouTube · 16:9
 Dans le documentaire · INSIDERS #6 · FINAL (23:45)
 Épisode final
 
-Agents vocaux (GPT-4o), rythme 996, évolution des Office Hours à Stanford avec Emmanuel Candès, solopreneuriat augmenté et conclusion sur la neutralité technologique.
+Agents vocaux (ChatGPT / GPT-4o), rythme 996, évolution des Office Hours à Stanford avec Emmanuel Candès, solopreneuriat augmenté et conclusion sur la neutralité technologique.
 
 Réalisation & animation : Chloé Roumengas & Carlos Diaz
 
@@ -65,7 +65,7 @@ Business
 
 Cadre
 
-- Normes du travail & modèle 996 (US-Chine) : Rapprochement des pratiques de production logicielle intensives (9h-21h, 6j/7) entre pôles asiatiques et Bay Area, au cœur des analyses sur la santé au travail et la compétitivité (Brookings Institution).
+- Normes du travail & modèle 996 (US-Chine) : Rapprochement des pratiques de production logicielle intensives (9h-21h, 6j/7) entre pôles asiatiques et Bay Area, au cœur des analyses sur la santé au travail et la régulation des plateformes.
 
 - Protection des données d'interaction (EU AI Act & FTC) : L'EU AI Act définit des exigences spécifiques pour les systèmes d'IA interagissant directement avec les personnes physiques, tandis que la FTC surveille la transparence des services d'assistance automatisés aux États-Unis.
 
@@ -85,7 +85,7 @@ L'utilisation des modèles d'IA conversationnelle comme assistants personnels of
 2
 
 L'adoption des rythmes de travail intensifs (996) dans les startups
-L'écosystème de San Francisco adopte des horaires de travail étendus (9h-21h, 6j/7) pour accélérer le développement des technologies d'IA.
+Une minorité visible de startups IA de San Francisco adopte des horaires de travail étendus (9h-21h, 6j/7) pour accélérer le développement des technologies d'IA.
 
 -
 3
@@ -125,7 +125,7 @@ Au Brésil (Pierre, Brasília) : Les Brésiliens sont déjà parmi les plus gros
 2. L'adoption des rythmes de travail intensifs (996) dans les startups
 Exact contre-pied culturel et légal
 
-Silicon Valley (INSIDERS #6) : Retour du « 996 » (9h–21h, 6 jours sur 7) dans les startups IA de San Francisco.
+Silicon Valley (INSIDERS #6) : Retour du « 996 » (9h–21h, 6 jours sur 7) dans certaines startups IA de San Francisco.
 
 Au Brésil (Pierre, Brasília) : Alors que San Francisco glorifie la semaine de 6 jours, le Brésil a officialisé en octobre–novembre 2026 la fin de l'échelle de travail 6×1 ([G1](https://g1.globo.com/trabalho-e-carreira/noticia/2026/11/21/fim-da-escala-6x1-veja-o-que-muda-nas-folgas-horas-extras-e-jornadas-apos-decreto-de-lula.ghtml)). Dans les entreprises brésiliennes, l'IA est vendue comme un levier pour produire mieux sans sacrifier la vie personnelle plutôt que comme un moteur de surmenage.
 
@@ -210,7 +210,7 @@ Précision scientifique sur la responsabilité de l'utilisateur face aux outils 
 Chloé Roumengas
 Réflexion de conclusion de la série d'investigation INSIDERS.
 
-Fact-Checking · 3 fiches vérifiées
+Fact-Checking · 3 fiches sourcées
 
 ## Vérifications scientifiques de INSIDERS #6
 
@@ -222,11 +222,11 @@ Emploi & LLM
 
 Usage à équilibrer
 
-Dans la vidéo : Les agents conversationnels vocaux (ChatGPT, GPT-4o) et les interfaces d'assistance personnelle transforment les habitudes de communication quotidienne et réduisent le recours aux permanences universitaires (Office Hours) à Stanford.
+Dans la vidéo : Les agents conversationnels vocaux (ChatGPT, introduit en mode vocal avec GPT-4o) et les interfaces d'assistance personnelle transforment les habitudes de communication quotidienne et réduisent le recours aux permanences universitaires (Office Hours) à Stanford.
 
-Vérification : Les applications d'assistance IA personnelle nécessitent un niveau élevé de rétention des utilisateurs pour pérenniser leurs modèles d'abonnement face aux coûts d'infrastructure du calcul vocal. Par ailleurs, une étude conjointe du MIT Media Lab et d'OpenAI souligne l'importance d'équilibrer l'usage des assistants virtuels avec des interactions interpersonnelles régulières, tandis que les études universitaires du MIT analysent les effets à long terme de la médiation numérique sur la communication humaine.
+Vérification : L'étude conjointe du MIT Media Lab et d'OpenAI (mars 2025, « Early methods for studying affective use and emotional wellbeing in ChatGPT ») souligne l'importance d'équilibrer l'usage d'assistants conversationnels avec des relations interpersonnelles régulières. Sur le campus de Stanford, le recul des permanences universitaires est bien documenté (AP / ABC News, déc. 2026 : 24 % des étudiants de première année fréquentaient régulièrement les Office Hours, contre près de la moitié deux ans plus tôt), mais les enseignants cités l'attribuent aux assistants IA en général — en particulier Claude — et non au seul ChatGPT.
 
-Sources : [MIT Media Lab](https://www.media.mit.edu/) · [OpenAI](https://openai.com/) · [MIT](https://www.mit.edu/) · [Université Stanford](https://www.stanford.edu/) · [Lien direct vers la fiche →](../../fact-checking/#fc-11)
+Sources : [MIT Media Lab & OpenAI (mars 2025)](https://www.media.mit.edu/posts/openai-mit-research-collaboration-affective-use-and-emotional-wellbeing-in-ChatGPT/) · [AP / ABC News — Stanford Office Hours (déc. 2026)](https://abcnews.com/Technology/wireStory/ai-changing-life-college-campuses-adding-concerns-student-138965127) · [The Stanford Daily (oct. 2026)](https://stanforddaily.com/2026/10/19/ai-policies/) · [Lien direct vers la fiche →](../../fact-checking/#fc-11)
 
 Régulation & Défense
 
@@ -234,11 +234,11 @@ Régulation & Défense
 
 Sous surveillance réglementaire
 
-Dans la vidéo : Des startups IA de San Francisco adoptent le rythme de travail intensif 996 (9h-21h, 6j/7) venu de Chine pour accélérer le développement, tandis que la collecte de données d'interaction par les assistants virtuels s'intensifie.
+Dans la vidéo : Certaines startups IA de San Francisco adoptent le rythme de travail intensif 996 (9h-21h, 6j/7) venu de Chine pour accélérer le développement, tandis que la collecte de données d'interaction par les assistants virtuels s'intensifie.
 
-Vérification : La pratique des horaires 996 fait l'objet d'analyses sur la santé au travail dans le secteur technologique, et la Brookings Institution étudie les facteurs de compétitivité industrielle entre les grands écosystèmes technologiques internationaux. Sur le plan réglementaire, l'EU AI Act définit des exigences spécifiques pour les systèmes d'IA interagissant directement avec les personnes physiques, et la Federal Trade Commission (FTC) surveille la transparence des services d'assistance automatisés aux États-Unis.
+Vérification : Le rythme 996 (9h-21h, 6j/7) est effectivement revendiqué par une minorité visible de startups IA de la Bay Area (WIRED, juil. 2025 ; San Francisco Standard, sept. 2025), mais reste marginal à l'échelle du marché : une analyse de novembre 2026 (InsiderJobs) ne recense que 67 offres d'emploi (dans 26 entreprises) exigeant explicitement ce rythme sur ~5 960 annonces (~1 sur 90). Sur le plan réglementaire, l'EU AI Act impose des obligations de transparence aux systèmes interagissant directement avec des personnes physiques, tandis qu'aux États-Unis la FTC poursuit les allégations d'IA trompeuses (Operation AI Comply, sept. 2024).
 
-Sources : [EU AI Act](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) · [Federal Trade Commission (FTC)](https://www.ftc.gov/) · [Brookings Institution](https://www.brookings.edu/) · [Lien direct vers la fiche →](../../fact-checking/#fc-12)
+Sources : [WIRED (juil. 2025)](https://www.wired.com/story/silicon-valley-china-996-work-schedule/) · [InsiderJobs (nov. 2026)](https://insiderjobs.substack.com/p/996-is-loud-on-x-in-job-posts-its) · [EU AI Act (Commission européenne)](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) · [FTC — Operation AI Comply (sept. 2024)](https://www.ftc.gov/news-events/news/press-releases/2024/09/ftc-announces-crackdown-deceptive-ai-claims-schemes) · [Lien direct vers la fiche →](../../fact-checking/#fc-12)
 
 Robotique & Sécurité
 
@@ -248,9 +248,9 @@ Outil prédictif sans conscience
 
 Dans la vidéo : Des flottes d'agents autonomes permettent à un fondateur unique de gérer des opérations d'entreprise à grande échelle, posant la question de la nature cognitive de ces systèmes.
 
-Vérification : Le Prof. Emmanuel Candès (Stanford) établit une distinction nette entre calcul automatisé et pensée humaine : l'IA est une « machine cognitive » dédiée au traitement algorithmique de symboles et de données vectorielles. Les modèles de langage reposent sur des architectures prédictives statistiques (Stochastic Parrot) sans représentation interne du monde physique, et Yann LeCun rappelle la différence entre optimisation d'information et motivation propre. Sur le plan économique, Goldman Sachs évalue l'impact du déploiement des agents IA sur les gains de productivité sectoriels.
+Vérification : Dans INSIDERS #6, le Prof. Emmanuel Candès (Stanford) distingue calcul automatisé et pensée humaine en qualifiant l'IA de « machine cognitive » dédiée au traitement d'information ; ses travaux publiés (Quanta Magazine, nov. 2024) portent plus précisément sur la science de la prédiction et les limites du « pattern matching » statistique. La métaphore critique du « Stochastic Parrot » (Bender, Gebru et al., 2021) souligne que les LLM prédisent des séquences sans compréhension humaine — un débat scientifique actif, l'AI Index 2026 montrant des capacités croissantes mais inégales sur les tâches physiques et agentiques — tandis que Yann LeCun distingue optimisation d'information et motivation propre. Côté économie, Goldman Sachs (juil. 2025) estime que les agents IA peuvent doper la productivité et élargir le marché logiciel.
 
-Sources : [Prof. Emmanuel Candès (Stanford)](https://profiles.stanford.edu/emmanuel-candes) · [Yann LeCun](https://www.linkedin.com/in/yann-lecun) · [Goldman Sachs](https://www.goldmansachs.com/) · [Lien direct vers la fiche →](../../fact-checking/#fc-13)
+Sources : [Emmanuel Candès — Quanta Magazine (nov. 2024)](https://www.quantamagazine.org/how-is-ai-changing-the-science-of-prediction-20241107/) · [Bender & Gebru (2021)](https://faculty.washington.edu/ebender/stochasticparrots/) · [Yann LeCun (Meta AI)](https://ai.meta.com/blog/yann-lecun-advances-in-ai-research/) · [Goldman Sachs (juil. 2025)](https://www.goldmansachs.com/insights/articles/ai-agents-to-boost-productivity-and-size-of-software-market) · [Lien direct vers la fiche →](../../fact-checking/#fc-13)
 
 Une source vérifiable, un chiffre récent ou un complément utile sur cette page ? Toutes les propositions sont relues et vérifiées par Pierre Guillou avant publication.
 

@@ -8,11 +8,11 @@
   "count": 17,
   "terms": [
     {
-      "term": "pDO (Probability of Doom)",
+      "term": "p(doom) (Probability of Doom)",
       "category": "Sécurité & Éthique",
-      "aka": "Probabilité de catastrophe liée à l'AGI",
+      "aka": "Aussi noté pDO · Probabilité de catastrophe liée à l'AGI",
       "definition": "Une estimation personnelle, exprimée en pourcentage, du risque qu'une intelligence artificielle future devienne incontrôlable et mette en danger l'humanité.",
-      "example": "Dans INSIDERS #1 et #5, Carlos Diaz montre que le « pDO » n'est plus un sujet de science-fiction à San Francisco : les chercheurs s'en servent pour choisir le laboratoire où ils travaillent.",
+      "example": "Dans INSIDERS #1 et #5, Carlos Diaz montre que le « p(doom) » n'est plus un sujet de science-fiction à San Francisco : les chercheurs s'en servent pour choisir le laboratoire où ils travaillent.",
       "lang": "fr",
       "alternates": {}
     },
@@ -66,7 +66,7 @@
       "category": "Technique & Modèles",
       "aka": "Embodied AI / Architecture JEPA",
       "definition": "Des systèmes d'IA qui apprennent directement les lois de la gravité, de l'espace et du mouvement par l'observation visuelle et physique, sans passer par le texte ou les mots.",
-      "example": "INSIDERS #4 : c'est la piste défendue par Jennifer Prenky (ex-Google DeepMind) et Yann LeCun (Meta) pour dépasser les limites des LLM actuels.",
+      "example": "INSIDERS #4 : c'est la piste défendue par Jennifer Prendki (ex-Google DeepMind) et Yann LeCun (architecture JEPA développée au sein de Meta AI) pour dépasser les limites des LLM actuels.",
       "lang": "fr",
       "alternates": {}
     },

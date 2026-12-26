@@ -215,7 +215,7 @@ Ex-co-responsable du Superalignment chez OpenAI expliquant son départ chez Anth
 Yoshua Bengio
 Prix Turing plaidant pour des instituts de contrôle indépendants.
 
-Fact-Checking · 1 fiche vérifiée
+Fact-Checking · 1 fiche sourcée
 
 ## Vérifications scientifiques de INSIDERS #5
 
@@ -223,15 +223,15 @@ Fact-Checking · 1 fiche vérifiée
 
 Robotique & Sécurité
 
-### Probabilité d'extinction (pDO) par les LLM actuels
+### Probabilité d'extinction — p(doom) — par les LLM actuels
 
 Débat très polarisé
 
 Dans la vidéo : Des chercheurs de premier plan et le CAIS alertent sur le risque existentiel d'une superintelligence échappant au contrôle humain.
 
-Vérification : Si le Stanford AI Index confirme la réalité immédiate des risques de cybersécurité, de sycophantie et de désinformation, des pionniers comme Yann LeCun jugent le scénario d'extinction par des LLM dénués de modèle physique comme irréaliste à court terme. Le consensus au MIT et à UC Berkeley porte surtout sur l'absence de preuve mathématique d'alignement et le besoin d'audits indépendants.
+Vérification : Le Stanford AI Index 2026 documente des incidents réels et mesure les écarts de cybersécurité (Cybench), de fiabilité, d'hallucinations et de confusion entre croyance et fait (KaBLE), tandis que la déclaration du Center for AI Safety (CAIS, mai 2023) appelle à traiter le risque d'extinction comme une priorité mondiale. À l'inverse, des pionniers comme Yann LeCun jugent le scénario d'extinction par des LLM purement textuels irréaliste à court terme. De nombreux chercheurs (notamment au MIT et à UC Berkeley) convergent toutefois sur l'absence de garantie mathématique d'alignement et la nécessité d'audits indépendants.
 
-Sources : Stanford HAI & AI Index · MIT · UC Berkeley · Center for AI Safety · Meta AI · [Lien direct vers la fiche →](../../fact-checking/#fc-10)
+Sources : [Stanford HAI — AI Index Report 2026](https://hai.stanford.edu/ai-index/2026-ai-index-report) · [Center for AI Safety (mai 2023)](https://aistatement.com/work/statement-on-ai-extinction-risk) · [Meta AI / Yann LeCun](https://ai.meta.com/blog/yann-lecun-advances-in-ai-research/) · [Lien direct vers la fiche →](../../fact-checking/#fc-10)
 
 Une source vérifiable, un chiffre récent ou un complément utile sur cette page ? Toutes les propositions sont relues et vérifiées par Pierre Guillou avant publication.
 

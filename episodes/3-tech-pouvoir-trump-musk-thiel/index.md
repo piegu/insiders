@@ -217,7 +217,7 @@ Partner chez Craft Ventures justifiant le ralliement financier des VCs.
 Carlos Diaz
 Constat du passage de l'influence indirecte à la gouvernance directe.
 
-Fact-Checking · 2 fiches vérifiées
+Fact-Checking · 2 fiches sourcées
 
 ## Vérifications scientifiques de INSIDERS #3
 
@@ -231,9 +231,9 @@ Bruit médiatique vs part de marché
 
 Dans la vidéo : Des startups comme Anduril et Palantir remplacent les géants militaires traditionnels grâce aux systèmes autonomes guidés par IA.
 
-Vérification : Selon le Center for Strategic and International Studies (CSIS), malgré des valorisations spectaculaires (> 14 Md$ pour Anduril), les startups de Defense Tech captent encore moins de 3 % du budget d'approvisionnement du Pentagone, toujours verrouillé par les règles FAR au profit de Lockheed Martin et Raytheon. Human Rights Watch alerte aussi sur le vide juridique des ciblages autonomes sous la Convention de Genève.
+Vérification : Malgré des valorisations spectaculaires (61 Md$ pour Anduril après sa Série H de 5 Md$ en mai 2026, contre 14 Md$ en 2024), le Center for Strategic and International Studies (CSIS, janv. 2025) souligne que l'ensemble des entreprises financées par capital-risque a capté moins de 1 % des 411 Md$ de contrats du Pentagone en 2023 (un précédent rapport CSIS de 2021 recommandait de porter un prélèvement d'innovation à 3 %). L'essentiel des achats fédéraux, régis par le Federal Acquisition Regulation (FAR), reste dominé par les grands maîtres d'œuvre historiques comme Lockheed Martin et RTX (ex-Raytheon). Human Rights Watch alerte par ailleurs sur un déficit de responsabilité (« accountability gap ») concernant l'application du droit international humanitaire (Conventions de Genève) aux systèmes d'armes autonomes.
 
-Sources : CSIS · Federal Acquisition Regulation (FAR) · Brookings Institution · Human Rights Watch · [Lien direct vers la fiche →](../../fact-checking/#fc-6)
+Sources : [Anduril Series H (mai 2026)](https://www.anduril.com/news/anduril-announces-usd5b-series-h-raise) · [CSIS (janv. 2025)](https://www.csis.org/analysis/how-ukraine-rebuilt-its-military-acquisition-system-around-commercial-technology) · [CSIS (2021)](https://www.csis.org/analysis/national-security-and-innovation-ecosystem) · [Federal Acquisition Regulation (FAR)](https://www.acquisition.gov/browse/index/far) · [Human Rights Watch](https://www.hrw.org/news/2015/04/08/killer-robots-accountability-gap) · [Lien direct vers la fiche →](../../fact-checking/#fc-6)
 
 Régulation & Défense
 
@@ -243,9 +243,9 @@ Effet boomerang partiel
 
 Dans la vidéo : Bloquer l'exportation des puces NVIDIA et des machines ASML maintient l'hégémonie absolue des États-Unis sur l'IA mondiale.
 
-Vérification : Les travaux du Peterson Institute for International Economics (PIIE) montrent que les sanctions ont accéléré l'effort de souveraineté chinois : Huawei et SMIC développent leurs propres accélérateurs (Ascend 910B), réduisant à long terme le contrôle américain sur la chaîne mondiale.
+Vérification : Le Peterson Institute for International Economics (PIIE, déc. 2023) estime que les contrôles d'exportation ne constituent qu'une solution de court terme face aux progrès chinois, tandis que le CSET Georgetown (juin 2024) documente concrètement la fabrication par Huawei et SMIC de la série d'accélérateurs Ascend 910B — malgré des limites de rendement — illustrant l'accélération de l'effort chinois de souveraineté matérielle.
 
-Sources : Peterson Institute (PIIE) · CSET Georgetown · Stanford Digital Economy Lab · [Lien direct vers la fiche →](../../fact-checking/#fc-7)
+Sources : [Peterson Institute — PIIE (déc. 2023)](https://www.piie.com/commentary/op-eds/2024/export-controls-are-only-short-term-solution-chinas-chip-progress) · [CSET Georgetown (juin 2024)](https://cset.georgetown.edu/publication/pushing-the-limits-huaweis-ai-chip-tests-u-s-export-controls/) · [Lien direct vers la fiche →](../../fact-checking/#fc-7)
 
 Une source vérifiable, un chiffre récent ou un complément utile sur cette page ? Toutes les propositions sont relues et vérifiées par Pierre Guillou avant publication.
 
