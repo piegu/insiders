@@ -24,3 +24,45 @@ Les 14 pages sont pré-rendues en HTML statique. La version intégrale du conten
 ## Optional
 
 - [Version intégrale (llms-full.txt)](https://piegu.github.io/insiders/llms-full.txt): Contenu éditorial complet en Markdown : accueil, 6 épisodes et leurs miroirs Brésil, dossiers Brésil et France, 13 fact-checks, glossaire et démarche.
+
+## Langue active : Français (fr)
+
+Langue publiée : français (fr). Structure prête pour le portugais du Brésil (pt-BR) et l’anglais (en), qui seront ajoutés plus tard sous /api/pt-BR/ et /api/en/, avec leurs propres miroirs Markdown. Aucune traduction n’est publiée pour l’instant.
+
+### Manifeste
+
+- [Manifeste JSON](https://piegu.github.io/insiders/api/index.json): langues disponibles et prévues, 14 pages (HTML + Markdown) et endpoints de la langue active.
+
+### Endpoints JSON (fr)
+
+- [episodes.json](https://piegu.github.io/insiders/api/fr/episodes.json): INSIDERS #1 à #6, thèses, verbatims, miroirs Brésil et France.
+- [factcheck.json](https://piegu.github.io/insiders/api/fr/factcheck.json): 13 fiches de fact-checking.
+- [annuaire.json](https://piegu.github.io/insiders/api/fr/annuaire.json): annuaire A–Z des acteurs.
+- [glossaire.json](https://piegu.github.io/insiders/api/fr/glossaire.json): définitions du glossaire IA.
+- [miroir-bresil.json](https://piegu.github.io/insiders/api/fr/miroir-bresil.json): dossier Miroir Brésil.
+- [miroir-france.json](https://piegu.github.io/insiders/api/fr/miroir-france.json): dossier Miroir France.
+
+### Miroirs Markdown (fr)
+
+- [INSIDERS — IA dans la Silicon Valley, Brésil & France](https://piegu.github.io/insiders/index.md): version Markdown de https://piegu.github.io/insiders/
+- [Les 6 épisodes d'INSIDERS Silicon Valley — Guide complet](https://piegu.github.io/insiders/episodes/index.md): version Markdown de https://piegu.github.io/insiders/episodes/
+- [INSIDERS #1 : Au cœur de la Silicon Valley (2026)](https://piegu.github.io/insiders/episodes/1-au-coeur-silicon-valley/index.md): version Markdown de https://piegu.github.io/insiders/episodes/1-au-coeur-silicon-valley/
+- [INSIDERS #2 : Bulle IA, CapEx et revenus réels](https://piegu.github.io/insiders/episodes/2-bulle-ia/index.md): version Markdown de https://piegu.github.io/insiders/episodes/2-bulle-ia/
+- [INSIDERS #3 : Trump, Musk, Thiel et pouvoir Tech](https://piegu.github.io/insiders/episodes/3-tech-pouvoir-trump-musk-thiel/index.md): version Markdown de https://piegu.github.io/insiders/episodes/3-tech-pouvoir-trump-musk-thiel/
+- [INSIDERS #4 : La fabrique des géants de demain](https://piegu.github.io/insiders/episodes/4-fabrique-geants-demain/index.md): version Markdown de https://piegu.github.io/insiders/episodes/4-fabrique-geants-demain/
+- [INSIDERS #5 : L'IA est-elle un danger humain ?](https://piegu.github.io/insiders/episodes/5-ia-danger-humanite/index.md): version Markdown de https://piegu.github.io/insiders/episodes/5-ia-danger-humanite/
+- [INSIDERS #6 : Silicon Valley et l'intérêt commun](https://piegu.github.io/insiders/episodes/6-silicon-valley-bien/index.md): version Markdown de https://piegu.github.io/insiders/episodes/6-silicon-valley-bien/
+- [Miroir Brésil IA : 8 dossiers, usages, startups et lois](https://piegu.github.io/insiders/miroir-bresil/index.md): version Markdown de https://piegu.github.io/insiders/miroir-bresil/
+- [Miroir France IA : usages, investissements, AI Act & Hub](https://piegu.github.io/insiders/miroir-france/index.md): version Markdown de https://piegu.github.io/insiders/miroir-france/
+- [Fact-Checking INSIDERS : 13 fiches vérifiées sur l'IA](https://piegu.github.io/insiders/fact-checking/index.md): version Markdown de https://piegu.github.io/insiders/fact-checking/
+- [Annuaire INSIDERS : 194 intervenants, startups et labos](https://piegu.github.io/insiders/annuaire/index.md): version Markdown de https://piegu.github.io/insiders/annuaire/
+- [Glossaire IA INSIDERS : 17 définitions clés expliquées](https://piegu.github.io/insiders/glossaire-ia/index.md): version Markdown de https://piegu.github.io/insiders/glossaire-ia/
+- [Démarche, sources et crédits — INSIDERS par Pierre Guillou](https://piegu.github.io/insiders/demarche-sources/index.md): version Markdown de https://piegu.github.io/insiders/demarche-sources/
+
+### Paramètres d’URL
+
+- `?q=` : recherche Spotlight sur toutes les pages ; sur /annuaire/, filtre aussi l’annuaire. Exemple : /episodes/1-au-coeur-silicon-valley/?q=Nubank
+- `?pays=` : filtre pays de l’annuaire, insensible à la casse et aux accents (Brésil, bresil, France, usa). Exemple : /annuaire/?pays=Brésil
+- `?ep=` : filtre du fact-checking par épisode, de 1 à 6. Exemple : /fact-checking/?ep=2
+- `?theme=` : filtre du fact-checking par thème.
+- `?cat=` : filtre du glossaire par catégorie. Exemple : /glossaire-ia/?cat=Sécurité

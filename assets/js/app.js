@@ -777,26 +777,106 @@ document.addEventListener('DOMContentLoaded', function () {
     'fr-sec-geo', 'fr-sec-law'
   ]);
 
-  // Paramètres URL sur Fact-Checking (?ep=N) et Annuaire (?q=...)
+  applyUrlQueryParams();
+});
+
+function normalizeQueryValue(value) {
+  return String(value || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+}
+
+function applyUrlQueryParams() {
   const params = new URLSearchParams(window.location.search);
+  const qParam = params.get('q');
+  if (qParam) {
+    const spotlight = document.getElementById('spotlight-search') || document.getElementById('spotlight-input');
+    if (spotlight) {
+      spotlight.value = qParam;
+      if (typeof handleSpotlightInput === 'function') handleSpotlightInput(qParam);
+    }
+    const dirSearch = document.getElementById('dir-search');
+    if (dirSearch) {
+      dirSearch.value = qParam;
+      if (typeof updateDirectoryUI === 'function') updateDirectoryUI();
+    }
+  }
+
+  if (document.getElementById('directory-grid')) {
+    const pays = params.get('pays');
+    const countryEl = document.getElementById('dir-country-select');
+    if (pays && countryEl) {
+      const wanted = normalizeQueryValue(pays);
+      const aliases = {
+        bresil: 'BR', brazil: 'BR', br: 'BR',
+        france: 'FR', fr: 'FR',
+        'etats unis': 'US', usa: 'US', us: 'US', 'united states': 'US', eua: 'US',
+        canada: 'CA', ca: 'CA',
+        'royaume uni': 'GB', uk: 'GB', gb: 'GB',
+        'pays bas': 'NL', nl: 'NL',
+        italie: 'IT', italy: 'IT', it: 'IT',
+        taiwan: 'TW', tw: 'TW'
+      };
+      const aliasCode = aliases[wanted] || null;
+      let matched = null;
+      Array.from(countryEl.options).forEach(opt => {
+        if (matched || opt.value === 'all') return;
+        const label = normalizeQueryValue(opt.textContent);
+        const val = normalizeQueryValue(opt.value);
+        if (aliasCode && opt.value === aliasCode) matched = opt.value;
+        else if (!aliasCode && (val === wanted || label === wanted || label.indexOf(wanted) !== -1)) matched = opt.value;
+      });
+      if (!matched && aliasCode) {
+        Array.from(countryEl.options).forEach(opt => {
+          if (!matched && opt.value === aliasCode) matched = opt.value;
+        });
+      }
+      if (matched) {
+        countryEl.value = matched;
+        updateDirectoryUI();
+      }
+    }
+  }
+
   if (document.getElementById('factcheck-list')) {
     const epParam = params.get('ep');
     if (epParam && /^[1-6]$/.test(epParam)) {
       state.fcEpisode = epParam;
       updateFactCheckUI();
     }
-  }
-  if (document.getElementById('directory-grid')) {
-    const qParam = params.get('q');
-    if (qParam) {
-      const qInput = document.getElementById('dir-search');
-      if (qInput) {
-        qInput.value = qParam;
-        updateDirectoryUI();
+    const themeParam = params.get('theme');
+    if (themeParam) {
+      const wanted = normalizeQueryValue(themeParam);
+      let matched = null;
+      document.querySelectorAll('[data-fc-topic]').forEach(btn => {
+        const topic = btn.getAttribute('data-fc-topic');
+        if (!topic || topic === 'all' || matched) return;
+        const norm = normalizeQueryValue(topic);
+        if (norm === wanted || norm.indexOf(wanted) !== -1 || wanted.indexOf(norm) !== -1) matched = topic;
+      });
+      if (matched) {
+        state.fcTopic = matched;
+        updateFactCheckUI();
       }
     }
   }
-});
+
+  const catParam = params.get('cat');
+  if (catParam && document.getElementById('glossary-cat-tabs')) {
+    const wanted = normalizeQueryValue(catParam);
+    let matched = null;
+    document.querySelectorAll('[data-glossary-cat]').forEach(btn => {
+      const cat = btn.getAttribute('data-glossary-cat');
+      if (!cat || cat === 'all' || matched) return;
+      const norm = normalizeQueryValue(cat);
+      if (norm === wanted || norm.indexOf(wanted) !== -1 || wanted.indexOf(norm) !== -1) matched = cat;
+    });
+    if (matched && typeof setGlossaryCat === 'function') setGlossaryCat(matched);
+  }
+}
 
 
 // =========================================================================
@@ -908,37 +988,93 @@ function scrollToAnchorCleanly(hash, behavior) {
   const id = decodeURIComponent(hash.slice(1));
   const target = document.getElementById(id);
   if (!target) return;
-  const topbar = document.querySelector('.site-topbar');
-  const subnav = document.getElementById('page-subnav');
-  const topbarH = topbar ? Math.round(topbar.getBoundingClientRect().height || 58) : 58;
-  const stuckSubnavH = subnav ? (subnav.classList.contains('is-stuck') ? Math.round(subnav.getBoundingClientRect().height) : 56) : 0;
-  const offset = topbarH + 4 + stuckSubnavH + 16;
 
-  // If subnav is not stuck yet and target is below it, collapsing .page-subnav-head reduces page height
-  let collapseDelta = 0;
-  if (subnav && !subnav.classList.contains('is-stuck')) {
-    const head = subnav.querySelector('.page-subnav-head');
-    if (head) {
-      const headRect = head.getBoundingClientRect();
-      if (headRect.height > 0) collapseDelta = Math.round(headRect.height + 16);
-    }
+  const gap = 12;
+  function headingOf(el) {
+    if (/^H[1-6]$/.test(el.tagName)) return el;
+    return el.querySelector('h1, h2, h3, h4, h5, h6') || el;
+  }
+  function coverBottom() {
+    const topbar = document.querySelector('.site-topbar');
+    const subnav = document.getElementById('page-subnav');
+    let bottom = topbar ? topbar.getBoundingClientRect().bottom : 0;
+    if (subnav) bottom = Math.max(bottom, subnav.getBoundingClientRect().bottom);
+    return bottom;
+  }
+  function gapNow() {
+    return headingOf(target).getBoundingClientRect().top - coverBottom();
+  }
+  function jump(y) {
+    const maxScroll = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+    window.scrollTo({ top: Math.max(0, Math.min(maxScroll, Math.round(y))), behavior: 'instant' });
+  }
+  function wait(ms) {
+    return new Promise(resolve => window.setTimeout(resolve, ms));
   }
 
-  const rawTop = target.getBoundingClientRect().top + window.scrollY - offset - collapseDelta;
-  const destY = Math.max(0, Math.round(rawTop));
-  const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  window.scrollTo({ top: destY, behavior: reduced ? 'auto' : (behavior || 'smooth') });
+  const token = (scrollToAnchorCleanly._token = (scrollToAnchorCleanly._token || 0) + 1);
 
-  // Second-pass precision adjustment once sticky state settles
-  window.setTimeout(() => {
-    const navRect = subnav ? subnav.getBoundingClientRect() : null;
-    const tbRect = topbar ? topbar.getBoundingClientRect() : null;
-    const minVisibleTop = (navRect && subnav.classList.contains('is-stuck') ? navRect.bottom : (tbRect ? tbRect.bottom : 64)) + 14;
-    const curTop = target.getBoundingClientRect().top;
-    if (curTop < minVisibleTop - 2) {
-      window.scrollBy({ top: Math.round(curTop - minVisibleTop), behavior: 'auto' });
+  (async function settle() {
+    // Le menu interne change de hauteur en devenant sticky, et html a scroll-behavior:smooth.
+    // On cherche donc, par dichotomie et en saut instantané, le plus grand défilement
+    // où le titre reste sous la barre interne.
+    jump(window.scrollY + target.getBoundingClientRect().top - (coverBottom() + gap));
+    await wait(90);
+    if (token !== scrollToAnchorCleanly._token) return;
+
+    const maxScroll = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+    let lo = 0;
+    let hi = maxScroll;
+    let best = null;
+    for (let i = 0; i < 18; i++) {
+      if (token !== scrollToAnchorCleanly._token) return;
+      const mid = (lo + hi) / 2;
+      jump(mid);
+      await wait(70);
+      if (token !== scrollToAnchorCleanly._token) return;
+      const g = gapNow();
+      if (g >= gap) {
+        best = window.scrollY;
+        lo = mid;
+      } else {
+        hi = mid;
+      }
+      if (hi - lo < 2) break;
     }
-  }, 420);
+    if (best == null) {
+      // Aucun cran ne laisse la marge souhaitée : garder le plus grand défilement
+      // où le titre n'est pas caché, sinon le haut de page.
+      lo = 0;
+      hi = maxScroll;
+      for (let i = 0; i < 16; i++) {
+        if (token !== scrollToAnchorCleanly._token) return;
+        const mid = (lo + hi) / 2;
+        jump(mid);
+        await wait(70);
+        if (gapNow() >= -2) {
+          best = window.scrollY;
+          lo = mid;
+        } else {
+          hi = mid;
+        }
+        if (hi - lo < 2) break;
+      }
+    }
+    if (token !== scrollToAnchorCleanly._token) return;
+    jump(best == null ? 0 : best);
+    await wait(90);
+    if (token !== scrollToAnchorCleanly._token) return;
+    // Ajustement final si la barre sticky s'est recalée.
+    if (gapNow() < -2) {
+      jump(Math.max(0, window.scrollY - Math.ceil(-gapNow() + gap)));
+      await wait(90);
+    } else if (gapNow() < gap && gapNow() >= -2) {
+      // déjà visible, marge un peu courte : remonter légèrement si possible
+      jump(Math.max(0, window.scrollY - Math.ceil(gap - gapNow())));
+      await wait(80);
+      if (gapNow() < -2) jump(Math.max(0, window.scrollY - Math.ceil(-gapNow() + gap)));
+    }
+  })();
 }
 
 function initCleanAnchorScroll() {

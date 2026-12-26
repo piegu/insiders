@@ -1,0 +1,2713 @@
+{
+  "lang": "fr",
+  "alternates": {},
+  "count": 194,
+  "entities": [
+    {
+      "name": "Chloé Roumengas",
+      "role": "Co-animatrice d'INSIDERS, journaliste & co-fondatrice de The Roum",
+      "type": "person",
+      "country": "FR-US",
+      "episodes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #2",
+        "INSIDERS #3",
+        "INSIDERS #4",
+        "INSIDERS #5",
+        "INSIDERS #6"
+      ],
+      "url": "https://linkedin.com/in/chlo%C3%A9-roumengas-2227491a9",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Carlos Diaz",
+      "role": "Co-animateur d'INSIDERS, entrepreneur & hôte de Silicon Carne à San Francisco",
+      "type": "person",
+      "country": "FR-US",
+      "episodes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #2",
+        "INSIDERS #3",
+        "INSIDERS #4",
+        "INSIDERS #5",
+        "INSIDERS #6"
+      ],
+      "url": "https://linkedin.com/in/carlosdiazprofile",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Charles Petersen",
+      "role": "Historien de la Silicon Valley et chercheur à l'Université Cornell",
+      "type": "person",
+      "country": "US",
+      "episodes": [
+        1,
+        3
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #3"
+      ],
+      "url": "https://linkedin.com/in/charles-petersen-5988365",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Anthony Bourbon",
+      "role": "Fondateur de Feed. et du club d'investissement Blast",
+      "type": "person",
+      "country": "FR",
+      "episodes": [
+        1,
+        2,
+        4
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #2",
+        "INSIDERS #4"
+      ],
+      "url": "https://linkedin.com/in/anthonybourbon",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Joff Angelino",
+      "role": "Chercheur et expert en intelligence artificielle en Californie",
+      "type": "person",
+      "country": "FR-US",
+      "episodes": [
+        1
+      ],
+      "episodeLabels": [
+        "INSIDERS #1"
+      ],
+      "url": "https://linkedin.com/in/joff-angelino",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Mat Liber",
+      "role": "Entrepreneur, podcasteur et producteur Tech (Intervenant INSIDERS #1)",
+      "type": "person",
+      "country": "FR-US",
+      "episodes": [
+        1
+      ],
+      "episodeLabels": [
+        "INSIDERS #1"
+      ],
+      "url": null,
+      "platform": "Intervenant INSIDERS #1",
+      "lang": "fr"
+    },
+    {
+      "name": "Ben Serra",
+      "role": "Journaliste, créateur et vidéo-reporter",
+      "type": "person",
+      "country": "FR-US",
+      "episodes": [
+        1
+      ],
+      "episodeLabels": [
+        "INSIDERS #1"
+      ],
+      "url": "https://linkedin.com/in/benserra",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Juan Pablo Zurcher",
+      "role": "Partner chez Velo Partners, ex-Head of Global Supercharger chez Tesla",
+      "type": "person",
+      "country": "US",
+      "episodes": [
+        2
+      ],
+      "episodeLabels": [
+        "INSIDERS #2"
+      ],
+      "url": null,
+      "platform": "Intervenant INSIDERS #2",
+      "lang": "fr"
+    },
+    {
+      "name": "Frédéric Rombaut",
+      "role": "Managing Partner & investisseur Tech, ex-Rothschild & Co",
+      "type": "person",
+      "country": "FR-US",
+      "episodes": [
+        2
+      ],
+      "episodeLabels": [
+        "INSIDERS #2"
+      ],
+      "url": "https://linkedin.com/in/rombaut",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Augustin Sayer",
+      "role": "Partner chez OVNI Capital (capital-risque transatlantique)",
+      "type": "person",
+      "country": "FR",
+      "episodes": [
+        2
+      ],
+      "episodeLabels": [
+        "INSIDERS #2"
+      ],
+      "url": "https://linkedin.com/in/gussayer",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Emmanuel Candès",
+      "role": "Professeur de statistique et mathématiques appliquées à Stanford",
+      "type": "person",
+      "country": "FR-US",
+      "episodes": [
+        2,
+        6
+      ],
+      "episodeLabels": [
+        "INSIDERS #2",
+        "INSIDERS #6"
+      ],
+      "url": "https://profiles.stanford.edu/emmanuel-candes",
+      "platform": "Stanford",
+      "lang": "fr"
+    },
+    {
+      "name": "Ben Asparov",
+      "role": "Investisseur chez Founders Fund",
+      "type": "person",
+      "country": "US",
+      "episodes": [
+        2
+      ],
+      "episodeLabels": [
+        "INSIDERS #2"
+      ],
+      "url": "https://foundersfund.com",
+      "platform": "Founders Fund",
+      "lang": "fr"
+    },
+    {
+      "name": "Peter Thiel",
+      "role": "Co-fondateur de PayPal, Palantir et Founders Fund",
+      "type": "person",
+      "country": "US",
+      "episodes": [
+        1,
+        2,
+        3
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #2",
+        "INSIDERS #3"
+      ],
+      "url": "https://linkedin.com/in/pthiel",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Elon Musk",
+      "role": "PDG de Tesla, SpaceX, xAI et propriétaire de X",
+      "type": "person",
+      "country": "US",
+      "episodes": [
+        1,
+        2,
+        3
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #2",
+        "INSIDERS #3"
+      ],
+      "url": "https://linkedin.com/in/elonmusk",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Donald Trump",
+      "role": "45e et 47e Président des États-Unis",
+      "type": "person",
+      "country": "US",
+      "episodes": [
+        1,
+        3
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #3"
+      ],
+      "url": "https://x.com/realDonaldTrump",
+      "platform": "X Officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "JD Vance",
+      "role": "Vice-Président des États-Unis, ancien investisseur (Mithril Capital)",
+      "type": "person",
+      "country": "US",
+      "episodes": [
+        3
+      ],
+      "episodeLabels": [
+        "INSIDERS #3"
+      ],
+      "url": "https://x.com/JDVance",
+      "platform": "X Officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Garry Tan",
+      "role": "Président et PDG de Y Combinator",
+      "type": "person",
+      "country": "US",
+      "episodes": [
+        1,
+        3,
+        4
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #3",
+        "INSIDERS #4"
+      ],
+      "url": "https://linkedin.com/in/garrytan",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "David Sacks",
+      "role": "Partner chez Craft Ventures, co-hôte du podcast All-In",
+      "type": "person",
+      "country": "US",
+      "episodes": [
+        3
+      ],
+      "episodeLabels": [
+        "INSIDERS #3"
+      ],
+      "url": "https://linkedin.com/in/david-sacks-75924",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Marc Andreessen",
+      "role": "Co-fondateur d'Andreessen Horowitz (a16z)",
+      "type": "person",
+      "country": "US",
+      "episodes": [
+        3
+      ],
+      "episodeLabels": [
+        "INSIDERS #3"
+      ],
+      "url": "https://linkedin.com/in/marcandreessen",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Ben Horowitz",
+      "role": "Co-fondateur d'Andreessen Horowitz (a16z)",
+      "type": "person",
+      "country": "US",
+      "episodes": [
+        3
+      ],
+      "episodeLabels": [
+        "INSIDERS #3"
+      ],
+      "url": "https://linkedin.com/in/benhorowitz",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Palmer Luckey",
+      "role": "Fondateur d'Anduril Industries et créateur d'Oculus",
+      "type": "person",
+      "country": "US",
+      "episodes": [
+        3
+      ],
+      "episodeLabels": [
+        "INSIDERS #3"
+      ],
+      "url": "https://linkedin.com/in/palmer-luckey-21a16959",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Joe Lonsdale",
+      "role": "Co-fondateur de Palantir et Managing Partner chez 8VC",
+      "type": "person",
+      "country": "US",
+      "episodes": [
+        3
+      ],
+      "episodeLabels": [
+        "INSIDERS #3"
+      ],
+      "url": "https://linkedin.com/in/joelonsdale",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Lina Khan",
+      "role": "Présidente de la Federal Trade Commission (FTC)",
+      "type": "person",
+      "country": "US",
+      "episodes": [
+        1,
+        2,
+        3
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #2",
+        "INSIDERS #3"
+      ],
+      "url": "https://linkedin.com/in/lina-khan-b2034057",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Guillaume Verdon",
+      "role": "Physicien et fondateur du mouvement e/acc (Beff Jezos)",
+      "type": "person",
+      "country": "CA-US",
+      "episodes": [
+        1,
+        3
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #3"
+      ],
+      "url": "https://linkedin.com/in/gverdon",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Nicolas Dessaigne",
+      "role": "Partner chez Y Combinator, co-fondateur d'Algolia",
+      "type": "person",
+      "country": "FR-US",
+      "episodes": [
+        4
+      ],
+      "episodeLabels": [
+        "INSIDERS #4"
+      ],
+      "url": "https://x.com/dessaigne",
+      "platform": "X Officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Jennifer Prenky",
+      "role": "Chercheuse en IA, fondatrice de labo, ex-Google DeepMind",
+      "type": "person",
+      "country": "FR-US",
+      "episodes": [
+        4
+      ],
+      "episodeLabels": [
+        "INSIDERS #4"
+      ],
+      "url": "https://linkedin.com/in/jenniferprenky",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Mira Murati",
+      "role": "Fondatrice de Thinking Machines, ex-CTO d'OpenAI",
+      "type": "person",
+      "country": "US",
+      "episodes": [
+        4
+      ],
+      "episodeLabels": [
+        "INSIDERS #4"
+      ],
+      "url": "https://linkedin.com/in/miramurati",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Sam Altman",
+      "role": "Co-fondateur et PDG d'OpenAI",
+      "type": "person",
+      "country": "US",
+      "episodes": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "episodeLabels": [
+        "INSIDERS #2",
+        "INSIDERS #4",
+        "INSIDERS #5",
+        "INSIDERS #6"
+      ],
+      "url": "https://linkedin.com/in/samaltman",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Paul Graham",
+      "role": "Co-fondateur de Y Combinator et essayiste",
+      "type": "person",
+      "country": "US",
+      "episodes": [
+        4
+      ],
+      "episodeLabels": [
+        "INSIDERS #4"
+      ],
+      "url": "https://linkedin.com/in/paulgraham",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Yann LeCun",
+      "role": "Chief AI Scientist chez Meta, Prix Turing",
+      "type": "person",
+      "country": "FR-US",
+      "episodes": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #4",
+        "INSIDERS #5",
+        "INSIDERS #6"
+      ],
+      "url": "https://linkedin.com/in/yann-lecun",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Hans Moravec",
+      "role": "Roboticien à Carnegie Mellon, théoricien du paradoxe éponyme",
+      "type": "person",
+      "country": "CA-US",
+      "episodes": [
+        4
+      ],
+      "episodeLabels": [
+        "INSIDERS #4"
+      ],
+      "url": "https://cmu.edu/robotics-institute",
+      "platform": "Carnegie Mellon",
+      "lang": "fr"
+    },
+    {
+      "name": "Dan Hendrycks",
+      "role": "Directeur du Center for AI Safety (CAIS)",
+      "type": "person",
+      "country": "US",
+      "episodes": [
+        5
+      ],
+      "episodeLabels": [
+        "INSIDERS #5"
+      ],
+      "url": "https://linkedin.com/in/dan-hendrycks",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Stuart Russell",
+      "role": "Professeur d'informatique à UC Berkeley, auteur de Human Compatible",
+      "type": "person",
+      "country": "GB-US",
+      "episodes": [
+        5
+      ],
+      "episodeLabels": [
+        "INSIDERS #5"
+      ],
+      "url": "https://linkedin.com/in/stuart-russell",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Max Tegmark",
+      "role": "Professeur au MIT, Président du Future of Life Institute",
+      "type": "person",
+      "country": "SE-US",
+      "episodes": [
+        5
+      ],
+      "episodeLabels": [
+        "INSIDERS #5"
+      ],
+      "url": "https://space.mit.edu/people/max-tegmark/",
+      "platform": "MIT",
+      "lang": "fr"
+    },
+    {
+      "name": "Dario Amodei",
+      "role": "Co-fondateur et PDG d'Anthropic",
+      "type": "person",
+      "country": "US",
+      "episodes": [
+        5
+      ],
+      "episodeLabels": [
+        "INSIDERS #5"
+      ],
+      "url": "https://linkedin.com/in/dario-amodei",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Geoffrey Hinton",
+      "role": "Prix Turing et Prix Nobel de Physique 2024",
+      "type": "person",
+      "country": "GB-CA",
+      "episodes": [
+        5
+      ],
+      "episodeLabels": [
+        "INSIDERS #5"
+      ],
+      "url": "https://linkedin.com/in/geoffreyhinton",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Yoshua Bengio",
+      "role": "Directeur scientifique de MILA, Prix Turing",
+      "type": "person",
+      "country": "CA",
+      "episodes": [
+        5
+      ],
+      "episodeLabels": [
+        "INSIDERS #5"
+      ],
+      "url": "https://linkedin.com/in/yoshuabengio",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Jan Leike",
+      "role": "VP AI Safety chez Anthropic, ex-Superalignment Co-Lead OpenAI",
+      "type": "person",
+      "country": "DE-US",
+      "episodes": [
+        5
+      ],
+      "episodeLabels": [
+        "INSIDERS #5"
+      ],
+      "url": "https://linkedin.com/in/jan-leike",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Ilya Sutskever",
+      "role": "Co-fondateur d'OpenAI et fondateur de Safe Superintelligence",
+      "type": "person",
+      "country": "CA-US",
+      "episodes": [
+        4,
+        5
+      ],
+      "episodeLabels": [
+        "INSIDERS #4",
+        "INSIDERS #5"
+      ],
+      "url": "https://linkedin.com/in/ilya-sutskever",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Demis Hassabis",
+      "role": "Fondateur & PDG de Google DeepMind, Prix Nobel de Chimie 2024",
+      "type": "person",
+      "country": "GB",
+      "episodes": [
+        1,
+        5
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #5"
+      ],
+      "url": "https://linkedin.com/in/demishassabis",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Daron Acemoglu",
+      "role": "Économiste au MIT, Prix Nobel d'Économie 2024",
+      "type": "person",
+      "country": "US",
+      "episodes": [
+        1,
+        2,
+        5
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #2",
+        "INSIDERS #5"
+      ],
+      "url": "https://linkedin.com/in/daron-acemoglu-49b06222",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "David Cahn",
+      "role": "Partner chez Sequoia Capital, auteur de l'analyse sur les 600 Md$",
+      "type": "person",
+      "country": "US",
+      "episodes": [
+        1,
+        2
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #2"
+      ],
+      "url": "https://linkedin.com/in/davidcahn",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Chris Miller",
+      "role": "Historien et auteur de Chip War",
+      "type": "person",
+      "country": "US",
+      "episodes": [
+        1,
+        2
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #2"
+      ],
+      "url": "https://linkedin.com/in/chris-miller-7a710a30",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Mario Draghi",
+      "role": "Auteur du rapport européen sur la compétitivité",
+      "type": "person",
+      "country": "IT",
+      "episodes": [
+        2,
+        4
+      ],
+      "episodeLabels": [
+        "INSIDERS #2",
+        "INSIDERS #4"
+      ],
+      "url": "https://x.com/mariodraghi",
+      "platform": "X Officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Silicon Carne",
+      "role": "Média d'investigation Tech à San Francisco co-producteur d'INSIDERS",
+      "type": "company",
+      "country": "FR-US",
+      "episodes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #2",
+        "INSIDERS #3",
+        "INSIDERS #4",
+        "INSIDERS #5",
+        "INSIDERS #6"
+      ],
+      "url": "https://siliconcarne.fr",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "OpenAI",
+      "role": "Laboratoire d'IA créateur de ChatGPT, GPT-4 et Sora",
+      "type": "company",
+      "country": "US",
+      "episodes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #2",
+        "INSIDERS #3",
+        "INSIDERS #4",
+        "INSIDERS #5",
+        "INSIDERS #6"
+      ],
+      "url": "https://openai.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Anthropic",
+      "role": "Entreprise de recherche et sécurité en IA (modèles Claude & RSP)",
+      "type": "company",
+      "country": "US",
+      "episodes": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #2",
+        "INSIDERS #4",
+        "INSIDERS #5"
+      ],
+      "url": "https://anthropic.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Y Combinator",
+      "role": "Accélérateur de startups emblématique basé à San Francisco",
+      "type": "company",
+      "country": "US",
+      "episodes": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #2",
+        "INSIDERS #3",
+        "INSIDERS #4"
+      ],
+      "url": "https://ycombinator.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "NVIDIA",
+      "role": "Leader mondial des puces graphiques (GPU) et calculateurs IA",
+      "type": "company",
+      "country": "US",
+      "episodes": [
+        1,
+        2,
+        3
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #2",
+        "INSIDERS #3"
+      ],
+      "url": "https://nvidia.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "CoreWeave",
+      "role": "Hyperscaler Neo-Cloud spécialisé dans la location d'infrastructures GPU",
+      "type": "company",
+      "country": "US",
+      "episodes": [
+        2
+      ],
+      "episodeLabels": [
+        "INSIDERS #2"
+      ],
+      "url": "https://coreweave.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Founders Fund",
+      "role": "Fonds de capital-risque majeur fondé par Peter Thiel",
+      "type": "company",
+      "country": "US",
+      "episodes": [
+        2,
+        3
+      ],
+      "episodeLabels": [
+        "INSIDERS #2",
+        "INSIDERS #3"
+      ],
+      "url": "https://foundersfund.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Andreessen Horowitz (a16z)",
+      "role": "Société de capital-risque de référence de la Silicon Valley",
+      "type": "company",
+      "country": "US",
+      "episodes": [
+        1,
+        3
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #3"
+      ],
+      "url": "https://a16z.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Anduril Industries",
+      "role": "Startup phare de la Defense Tech (systèmes de défense autonomes)",
+      "type": "company",
+      "country": "US",
+      "episodes": [
+        3
+      ],
+      "episodeLabels": [
+        "INSIDERS #3"
+      ],
+      "url": "https://anduril.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Palantir Technologies",
+      "role": "Logiciels d'analyse de données massives et d'IA militaire",
+      "type": "company",
+      "country": "US",
+      "episodes": [
+        3
+      ],
+      "episodeLabels": [
+        "INSIDERS #3"
+      ],
+      "url": "https://palantir.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Google DeepMind",
+      "role": "Division de recherche fondamentale en IA d'Alphabet (AlphaFold, Gemini)",
+      "type": "company",
+      "country": "GB-US",
+      "episodes": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #2",
+        "INSIDERS #4",
+        "INSIDERS #5"
+      ],
+      "url": "https://deepmind.google",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Meta",
+      "role": "Conglomérat technologique et créateur des modèles Open Source Llama",
+      "type": "company",
+      "country": "US",
+      "episodes": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #2",
+        "INSIDERS #3",
+        "INSIDERS #4",
+        "INSIDERS #5"
+      ],
+      "url": "https://www.meta.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "SpaceX & Starlink",
+      "role": "Aérospatiale et réseau mondial de connectivité par satellite",
+      "type": "company",
+      "country": "US",
+      "episodes": [
+        2,
+        3
+      ],
+      "episodeLabels": [
+        "INSIDERS #2",
+        "INSIDERS #3"
+      ],
+      "url": "https://spacex.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Tesla",
+      "role": "Véhicules électriques, conduite autonome et robotique",
+      "type": "company",
+      "country": "US",
+      "episodes": [
+        2,
+        3
+      ],
+      "episodeLabels": [
+        "INSIDERS #2",
+        "INSIDERS #3"
+      ],
+      "url": "https://tesla.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Cursor",
+      "role": "Éditeur de code assisté par intelligence artificielle",
+      "type": "company",
+      "country": "US",
+      "episodes": [
+        1,
+        2
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #2"
+      ],
+      "url": "https://cursor.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "The Bridge",
+      "role": "Hacker House et programme d'immersion pour fondateurs européens à SF",
+      "type": "company",
+      "country": "FR-US",
+      "episodes": [
+        4
+      ],
+      "episodeLabels": [
+        "INSIDERS #4"
+      ],
+      "url": "https://join-thebridge.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Thinking Machines",
+      "role": "Laboratoire d'IA fondé par Mira Murati",
+      "type": "company",
+      "country": "US",
+      "episodes": [
+        4
+      ],
+      "episodeLabels": [
+        "INSIDERS #4"
+      ],
+      "url": "https://thinkingmachines.ai",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Safe Superintelligence (SSI)",
+      "role": "Laboratoire fondé par Ilya Sutskever dédié à la superintelligence sûre",
+      "type": "company",
+      "country": "US",
+      "episodes": [
+        4,
+        5
+      ],
+      "episodeLabels": [
+        "INSIDERS #4",
+        "INSIDERS #5"
+      ],
+      "url": "https://ssi.inc",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Hugging Face",
+      "role": "Plateforme collaborative mondiale de modèles IA Open Source",
+      "type": "company",
+      "country": "FR-US",
+      "episodes": [
+        2
+      ],
+      "episodeLabels": [
+        "INSIDERS #2"
+      ],
+      "url": "https://huggingface.co",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Blast",
+      "role": "Club d'investissement ouvrant le capital-risque aux particuliers",
+      "type": "company",
+      "country": "FR",
+      "episodes": [
+        1,
+        2,
+        4
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #2",
+        "INSIDERS #4"
+      ],
+      "url": "https://blast.club",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "OVNI Capital",
+      "role": "Fonds de capital-risque transatlantique deeptech",
+      "type": "company",
+      "country": "FR",
+      "episodes": [
+        2
+      ],
+      "episodeLabels": [
+        "INSIDERS #2"
+      ],
+      "url": "https://ovni.vc",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Sequoia Capital",
+      "role": "Fonds de capital-risque historique de la Silicon Valley",
+      "type": "company",
+      "country": "US",
+      "episodes": [
+        1,
+        2
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #2"
+      ],
+      "url": "https://sequoiacap.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "TSMC",
+      "role": "Premier fondeur mondial de semi-conducteurs basé à Taïwan",
+      "type": "company",
+      "country": "TW",
+      "episodes": [
+        1
+      ],
+      "episodeLabels": [
+        "INSIDERS #1"
+      ],
+      "url": "https://tsmc.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "ASML",
+      "role": "Équipementier néerlandais unique pour la lithographie extrême UV",
+      "type": "company",
+      "country": "NL",
+      "episodes": [
+        3
+      ],
+      "episodeLabels": [
+        "INSIDERS #3"
+      ],
+      "url": "https://asml.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "The Roum",
+      "role": "Organisme de formation et d'acculturation à l'IA co-fondé par Chloé Roumengas",
+      "type": "company",
+      "country": "FR-US",
+      "episodes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #2",
+        "INSIDERS #3",
+        "INSIDERS #4",
+        "INSIDERS #5",
+        "INSIDERS #6"
+      ],
+      "url": "https://theroum.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Waymo",
+      "role": "Entreprise spécialisée dans les véhicules autonomes et flottes de robotaxis",
+      "type": "company",
+      "country": "US",
+      "episodes": [
+        6
+      ],
+      "episodeLabels": [
+        "INSIDERS #6"
+      ],
+      "url": "https://waymo.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Goldman Sachs",
+      "role": "Banque d'investissement évaluant l'impact des agents IA sur la productivité sectorielle",
+      "type": "company",
+      "country": "US",
+      "episodes": [
+        6
+      ],
+      "episodeLabels": [
+        "INSIDERS #6"
+      ],
+      "url": "https://goldmansachs.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Université Stanford",
+      "role": "Université de recherche au cœur de la Silicon Valley & Stanford HAI",
+      "type": "org",
+      "country": "US",
+      "episodes": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "episodeLabels": [
+        "INSIDERS #2",
+        "INSIDERS #4",
+        "INSIDERS #5",
+        "INSIDERS #6"
+      ],
+      "url": "https://stanford.edu",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "MIT",
+      "role": "Massachusetts Institute of Technology — recherche économique et IA",
+      "type": "org",
+      "country": "US",
+      "episodes": [
+        1,
+        5,
+        6
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #5",
+        "INSIDERS #6"
+      ],
+      "url": "https://mit.edu",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "UC Berkeley",
+      "role": "Université californienne de référence en sécurité de l'IA",
+      "type": "org",
+      "country": "US",
+      "episodes": [
+        5
+      ],
+      "episodeLabels": [
+        "INSIDERS #5"
+      ],
+      "url": "https://berkeley.edu",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Center for AI Safety (CAIS)",
+      "role": "Organisation dédiée à la réduction des risques majeurs de l'IA",
+      "type": "org",
+      "country": "US",
+      "episodes": [
+        5
+      ],
+      "episodeLabels": [
+        "INSIDERS #5"
+      ],
+      "url": "https://safe.ai",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "US AI Safety Institute (NIST)",
+      "role": "Organisme public américain d'audit des modèles de frontière",
+      "type": "org",
+      "country": "US",
+      "episodes": [
+        5
+      ],
+      "episodeLabels": [
+        "INSIDERS #5"
+      ],
+      "url": "https://nist.gov/caisi",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "DARPA",
+      "role": "Agence américaine de recherche de défense à l'origine d'Internet",
+      "type": "org",
+      "country": "US",
+      "episodes": [
+        1
+      ],
+      "episodeLabels": [
+        "INSIDERS #1"
+      ],
+      "url": "https://darpa.mil",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Federal Trade Commission (FTC)",
+      "role": "Agence fédérale américaine de concurrence et d'antitrust",
+      "type": "org",
+      "country": "US",
+      "episodes": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #2",
+        "INSIDERS #3",
+        "INSIDERS #6"
+      ],
+      "url": "https://ftc.gov",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Future of Life Institute",
+      "role": "Institut consacré à la gouvernance des technologies de rupture",
+      "type": "org",
+      "country": "US",
+      "episodes": [
+        1,
+        5
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #5"
+      ],
+      "url": "https://futureoflife.org",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "MIT Media Lab",
+      "role": "Laboratoire de recherche du MIT ayant mené avec OpenAI une étude sur les assistants virtuels",
+      "type": "org",
+      "country": "US",
+      "episodes": [
+        6
+      ],
+      "episodeLabels": [
+        "INSIDERS #6"
+      ],
+      "url": "https://media.mit.edu",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Brookings Institution",
+      "role": "Think tank étudiant les facteurs de compétitivité industrielle entre écosystèmes technologiques internationaux",
+      "type": "org",
+      "country": "US",
+      "episodes": [
+        6
+      ],
+      "episodeLabels": [
+        "INSIDERS #6"
+      ],
+      "url": "https://brookings.edu",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Tractian",
+      "role": "Licorne brésilienne d'IA industrielle et capteurs de maintenance prédictive (São Paulo)",
+      "type": "company",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://tractian.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Enter",
+      "role": "Licorne brésilienne d'IA juridique (ex-Talisman), gestion de contentieux de masse (São Paulo)",
+      "type": "company",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://getenter.ai",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Unico",
+      "role": "Licorne brésilienne d'identité numérique, biométrie IA et Human Token (São Paulo)",
+      "type": "company",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://unico.io",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "CloudWalk / InfinitePay",
+      "role": "Licorne brésilienne de paiements IA et créateur de l'assistant IA JIM (São Paulo)",
+      "type": "company",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://cloudwalk.io",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Blip",
+      "role": "Scale-up brésilienne leader de l'IA conversationnelle sur WhatsApp (Belo Horizonte)",
+      "type": "company",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://blip.ai",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Solinftec",
+      "role": "Pionnier brésilien de la Physical AI et robotique agricole autonome (Araçatuba)",
+      "type": "company",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://solinftec.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Tako",
+      "role": "Startup IA RH & paie, lauréate CB Insights AI 100 2026 (São Paulo)",
+      "type": "company",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://tako.ai",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Luria",
+      "role": "Plateforme brésilienne d'agents IA d'entreprise, lauréate classements IA 2026 (Rio de Janeiro)",
+      "type": "company",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://luria.ai",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Pix Force",
+      "role": "Startup brésilienne de vision par ordinateur et IA industrielle, 100 Open Startups (Porto Alegre)",
+      "type": "company",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://pixforce.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Decade",
+      "role": "Startup IA brésilienne de gestion de patrimoine personnel (seed record 85 M$)",
+      "type": "company",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://br.linkedin.com/company/decade-wealth",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Pax",
+      "role": "Startup brésilienne d'IA pour la sécurité publique et les forces de l'ordre (São Paulo)",
+      "type": "company",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://pax.ai",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Music.AI (Moises)",
+      "role": "IA audio et séparation de pistes musicales née à João Pessoa, rayonnement mondial",
+      "type": "company",
+      "country": "BR-US",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://music.ai",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Arvo",
+      "role": "Startup brésilienne d'audit médical et détection de fraudes santé par IA (São Paulo)",
+      "type": "company",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://arvo.com.br",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Lastro",
+      "role": "Startup brésilienne d'IA dédiée au marché immobilier (assistant Lais, São Paulo)",
+      "type": "company",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://lastro.co",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Uncover",
+      "role": "Startup brésilienne d'IA pour la mesure et l'optimisation des investissements marketing (São Paulo)",
+      "type": "company",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://uncover.co",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Gabriel",
+      "role": "Startup brésilienne de Physical AI et caméras intelligentes de sécurité urbaine (Rio de Janeiro)",
+      "type": "company",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://gabriel.com.br",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Maritaca AI",
+      "role": "Startup brésilienne de modèles de langage souverains PT-BR (famille Sabiá, Campinas)",
+      "type": "company",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://maritaca.ai",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "WideLabs",
+      "role": "Fonderie d'IA souveraine brésilienne, créatrice d'Amazônia IA (Porto Alegre)",
+      "type": "company",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://widelabs.com.br",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Magie",
+      "role": "Agent IA financier sur WhatsApp et Pix surnommé « la banque sur WhatsApp » (São Paulo)",
+      "type": "company",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://magie.com.br",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Tucano (tucano.sh)",
+      "role": "Agent personnel IA brésilien natif sur WhatsApp",
+      "type": "company",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://tucano.sh",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Kaszek",
+      "role": "Principal fonds de capital-risque d'Amérique latine (fonds early-stage record de 650 M$)",
+      "type": "company",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://kaszek.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Canary",
+      "role": "Fonds VC early-stage parmi les plus actifs en IA au Brésil (São Paulo)",
+      "type": "company",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://canary.com.br",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Latitud",
+      "role": "Accélérateur et fonds early-stage, équivalent latino-américain de Y Combinator (São Paulo)",
+      "type": "company",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://latitud.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Monashees",
+      "role": "Fonds de capital-risque brésilien historique actif dans la tech et l'IA (São Paulo)",
+      "type": "company",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://monashees.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Norte Ventures",
+      "role": "Fonds VC brésilien early-stage très actif dans les startups IA (São Paulo)",
+      "type": "company",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://norte.ventures",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Cubo Itaú",
+      "role": "Hub d'entrepreneuriat phare d'Amérique latine et programme AI Native Founders (São Paulo)",
+      "type": "company",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://cubo.network",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "CEIA-UFG (Université fédérale de Goiás)",
+      "role": "Centre d'excellence en IA & incubateur / pépinière de startups IA, dirigé par le Prof. Anderson Soares (Goiânia)",
+      "type": "org",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://ceia.ufg.br",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "USP — Universidade de São Paulo (C4AI)",
+      "role": "Premier pôle universitaire IA d'Amérique latine, hôte du C4AI (USP / IBM / FAPESP)",
+      "type": "org",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://c4ai.inova.usp.br",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Unicamp (Recod.ai & Abaporu)",
+      "role": "Université d'État de Campinas : licence IA, supercalculateur Abaporu et berceau de Maritaca AI",
+      "type": "org",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://unicamp.br",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "ITA — Instituto Tecnológico de Aeronáutica",
+      "role": "Grande école fédérale d'ingénierie de pointe et IA embarquée (São José dos Campos)",
+      "type": "org",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://www.ita.br",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "CIn-UFPE — Centro de Informática (UFPE)",
+      "role": "Centre d'informatique de l'UFPE : Bacharelado en IA, adossé à Porto Digital et l'INIA (Recife)",
+      "type": "org",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://portal.cin.ufpe.br",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "UFMG — Universidade Federal de Minas Gerais",
+      "role": "Département d'informatique (DCC) de référence en apprentissage automatique (Belo Horizonte)",
+      "type": "org",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://ufmg.br",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "IMPA / IMPA Tech",
+      "role": "Institut de mathématiques pures et appliquées et licence mathématiques & IA (Rio de Janeiro)",
+      "type": "org",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://impa.br",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Insper",
+      "role": "École supérieure d'ingénierie, data science et IA (São Paulo)",
+      "type": "org",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://insper.edu.br",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "FGV — Fundação Getulio Vargas",
+      "role": "Institution de référence en mathématiques appliquées (EMAp), droit numérique et IA (Rio / SP)",
+      "type": "org",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://portal.fgv.br",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "PUC-Rio",
+      "role": "Université pontificale catholique de Rio de Janeiro, pôle informatique et IA",
+      "type": "org",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://puc-rio.br",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "UFRGS",
+      "role": "Université fédérale du Rio Grande do Sul, pôle de recherche en IA (Porto Alegre)",
+      "type": "org",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://www.ufrgs.br",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Porto Digital",
+      "role": "Parc technologique et hub d'innovation numérique du Nordeste (Recife)",
+      "type": "org",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://portodigital.org",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "MCTI — Ministère des Sciences & Innovation (PBIA)",
+      "role": "Ministère fédéral pilote du Plan Brésilien d'Intelligence Artificielle (Brasília)",
+      "type": "org",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://gov.br/mcti",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Tucano 3 (Polygl0t)",
+      "role": "Initiative open-source de modèles de langage portugais (Université de Bonn / Brésil)",
+      "type": "org",
+      "country": "BR-DE",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://huggingface.co/collections/Polygl0t/tucano-3-think",
+      "platform": "Hugging Face",
+      "lang": "fr"
+    },
+    {
+      "name": "Mistral AI",
+      "role": "Champion européen des modèles IA frontière et open-weight, valorisé > 21 Md € (Paris)",
+      "type": "company",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://mistral.ai",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Photoroom",
+      "role": "Studio visuel IA générative pour l'e-commerce et les créateurs (Paris)",
+      "type": "company",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://photoroom.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Dust",
+      "role": "Plateforme collaborative d'agents IA d'entreprise multi-modèles (Paris)",
+      "type": "company",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://dust.tt",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Poolside",
+      "role": "Modèles IA dédiés au génie logiciel par renforcement, hub R&D majeur à Paris",
+      "type": "company",
+      "country": "FR-US",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://poolside.ai",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Kyutai",
+      "role": "Laboratoire IA open-science à but non lucratif, créateur de Moshi et de la spin-off Gradium (Paris)",
+      "type": "org",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://kyutai.org",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Station F",
+      "role": "Plus grand campus de startups au monde, programmes IA dédiés (Paris)",
+      "type": "org",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://stationf.co",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Inria",
+      "role": "Institut national de recherche en sciences et technologies du numérique, pilote recherche IA",
+      "type": "org",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://inria.fr",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "CNRS",
+      "role": "Centre national de la recherche scientifique, co-pilote du PEPR IA France 2030",
+      "type": "org",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://cnrs.fr",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Institut PR[AI]RIE-PSAI",
+      "role": "Institut interdisciplinaire d'IA à Paris (ENS-PSL, CNRS, Inria, Univ. Paris Cité — IA-Cluster)",
+      "type": "org",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://prairie-psai.fr",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Institut Polytechnique de Paris & Hi! PARIS",
+      "role": "Pôle Grandes Écoles (X, ENSAE, Télécom Paris) et centre IA Hi! PARIS avec HEC Paris (Saclay)",
+      "type": "org",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://ip-paris.fr",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Prof. Anderson Soares",
+      "role": "Directeur du CEIA-UFG, créateur du 1er Bacharelado en IA du Brésil (Goiânia)",
+      "type": "person",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://br.linkedin.com/in/andersonsoares-ia",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Igor Marinelli",
+      "role": "Co-fondateur et CEO de Tractian (IA industrielle & maintenance prédictive)",
+      "type": "person",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://linkedin.com/in/igmarinelli",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Gabriel Lameirinhas",
+      "role": "Co-fondateur de Tractian (licorne brésilienne d'IA industrielle)",
+      "type": "person",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://linkedin.com/in/glameirinhas",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Mateus Costa-Ribeiro",
+      "role": "Co-fondateur et CEO d'Enter (licorne brésilienne d'IA juridique)",
+      "type": "person",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://linkedin.com/in/mateus-costa-ribeiro-456475195",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Diego Martins",
+      "role": "Co-fondateur et CEO d'Unico (identité numérique & biométrie IA)",
+      "type": "person",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://unico.io",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Luis Silva",
+      "role": "Fondateur et CEO de CloudWalk / InfinitePay (paiements IA & assistant JIM)",
+      "type": "person",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://br.linkedin.com/in/luisbebop",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Roberto Oliveira",
+      "role": "Co-fondateur et CEO de Blip (IA conversationnelle sur WhatsApp)",
+      "type": "person",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://br.linkedin.com/in/robertoblip",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Britaldo Hernandez",
+      "role": "Fondateur et CEO de Solinftec (Physical AI & robotique agricole)",
+      "type": "person",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://br.linkedin.com/in/britaldo-hernandez-00577815a",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Fernando Gadotti",
+      "role": "Co-fondateur et CEO de Tako (agents IA RH, CB Insights AI 100)",
+      "type": "person",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://br.linkedin.com/in/fgadotti",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Allan Miranda",
+      "role": "Co-fondateur de Luria (plateforme brésilienne d'agents IA d'entreprise)",
+      "type": "person",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://br.linkedin.com/in/allan-miranda-luria",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Renato Couto Gomes",
+      "role": "Co-fondateur de Pix Force (vision par ordinateur & IA industrielle)",
+      "type": "person",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://br.linkedin.com/in/renato-couto-gomes-6681581",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Vitor Olivier",
+      "role": "Co-fondateur et CEO de Decade (ex-CTO de Nubank, gestion de patrimoine IA)",
+      "type": "person",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://br.linkedin.com/in/vitor-olivier",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "David Peixoto",
+      "role": "Co-fondateur de Pax (plateforme d'IA pour la sécurité publique)",
+      "type": "person",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://pax.ai/en/about-us",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Geraldo Ramos",
+      "role": "Co-fondateur et CEO de Music.AI / Moises (IA audio née à João Pessoa)",
+      "type": "person",
+      "country": "BR-US",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://linkedin.com/in/geraldoramos",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "David Robert",
+      "role": "Dirigeant et co-fondateur chez Arvo (audit médical & détection de fraudes IA)",
+      "type": "person",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://br.linkedin.com/in/davidrobert",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Allan Paladino",
+      "role": "Co-fondateur et CEO de Lastro (IA dédiée au marché immobilier)",
+      "type": "person",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://br.linkedin.com/in/allan-paladino",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Daniel Guinezi",
+      "role": "Co-fondateur et CEO d'Uncover (IA de mesure et d'optimisation marketing)",
+      "type": "person",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://br.linkedin.com/in/daniel-guinezi",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Erick Coser",
+      "role": "Co-fondateur et CEO de Gabriel (Physical AI & sécurité urbaine)",
+      "type": "person",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://br.linkedin.com/in/erickcoser",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Rodrigo Nogueira",
+      "role": "Co-fondateur de Maritaca AI (modèles de langage souverains PT-BR Sabiá)",
+      "type": "person",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://br.linkedin.com/in/rodrigo-nogueira-730ba431",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Roberto Lotufo",
+      "role": "Co-fondateur de Maritaca AI et professeur à l'Unicamp",
+      "type": "person",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://br.linkedin.com/in/robertoalotufo",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Nelson Leoni",
+      "role": "Co-fondateur et CEO de WideLabs (fonderie d'IA souveraine Amazônia IA)",
+      "type": "person",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://br.linkedin.com/in/nelsonleoni",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Luiz Ramalho",
+      "role": "Fondateur et CEO de Magie (agent IA financier sur WhatsApp & Pix)",
+      "type": "person",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://br.linkedin.com/in/luiz-ramalho-8b7a337a",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Nicholas Kluge Corrêa",
+      "role": "Chercheur IA (Univ. de Bonn) et créateur des modèles open-source Tucano 3 (Polygl0t)",
+      "type": "person",
+      "country": "BR-DE",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://de.linkedin.com/in/nicholaskluge",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Hernán Kazah",
+      "role": "Co-fondateur de Kaszek (principal fonds VC d'Amérique latine)",
+      "type": "person",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://uy.linkedin.com/in/hernan-kazah-95810",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Marcos Toledo",
+      "role": "Co-fondateur de Canary (fonds VC early-stage IA, São Paulo)",
+      "type": "person",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://br.linkedin.com/in/marcost1",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Brian Requarth",
+      "role": "Co-fondateur de Latitud (accélérateur et VC, équivalent YC en Amérique latine)",
+      "type": "person",
+      "country": "BR-US",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://linkedin.com/in/brianrequarth",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Marcelo Lima",
+      "role": "Partner chez Monashees (fonds VC brésilien historique)",
+      "type": "person",
+      "country": "BR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://br.linkedin.com/in/marcelo-lima-78106b17",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Jensen Huang",
+      "role": "Co-fondateur et CEO de NVIDIA (architecte de l'infrastructure GPU de l'IA)",
+      "type": "person",
+      "country": "US",
+      "episodes": [
+        1,
+        2,
+        3
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #2",
+        "INSIDERS #3"
+      ],
+      "url": "https://linkedin.com/in/jenhsunhuang",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Mark Zuckerberg",
+      "role": "Co-fondateur et CEO de Meta (stratégie open-weight Llama & IA)",
+      "type": "person",
+      "country": "US",
+      "episodes": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #2",
+        "INSIDERS #3",
+        "INSIDERS #4",
+        "INSIDERS #5"
+      ],
+      "url": "https://www.facebook.com/zuck",
+      "platform": "Profil officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Michael Truell",
+      "role": "Co-fondateur et CEO d'Anysphere / Cursor (éditeur de code IA)",
+      "type": "person",
+      "country": "US",
+      "episodes": [
+        1,
+        2
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #2"
+      ],
+      "url": "https://x.com/mntruell",
+      "platform": "X Officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Michael Intrator",
+      "role": "Co-fondateur et CEO de CoreWeave (cloud GPU spécialisé IA)",
+      "type": "person",
+      "country": "US",
+      "episodes": [
+        2
+      ],
+      "episodeLabels": [
+        "INSIDERS #2"
+      ],
+      "url": "https://linkedin.com/in/michael-intrator-2383aa57",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Brian Venturo",
+      "role": "Co-fondateur et Chief Strategy Officer de CoreWeave",
+      "type": "person",
+      "country": "US",
+      "episodes": [
+        2
+      ],
+      "episodeLabels": [
+        "INSIDERS #2"
+      ],
+      "url": "https://linkedin.com/in/brian-venturo-6719b812",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Alex Karp",
+      "role": "Co-fondateur et CEO de Palantir Technologies (IA défense & data)",
+      "type": "person",
+      "country": "US",
+      "episodes": [
+        3
+      ],
+      "episodeLabels": [
+        "INSIDERS #3"
+      ],
+      "url": "https://www.palantir.com/newsroom/letters/",
+      "platform": "Palantir",
+      "lang": "fr"
+    },
+    {
+      "name": "Daniela Amodei",
+      "role": "Co-fondatrice et présidente d'Anthropic (Claude)",
+      "type": "person",
+      "country": "US",
+      "episodes": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #2",
+        "INSIDERS #4",
+        "INSIDERS #5"
+      ],
+      "url": "https://linkedin.com/in/daniela-amodei-790bb22a",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Greg Brockman",
+      "role": "Co-fondateur et président d'OpenAI",
+      "type": "person",
+      "country": "US",
+      "episodes": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "episodeLabels": [
+        "INSIDERS #1",
+        "INSIDERS #2",
+        "INSIDERS #4",
+        "INSIDERS #5"
+      ],
+      "url": "https://linkedin.com/in/thegdb",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Clément Delangue",
+      "role": "Co-fondateur et CEO de Hugging Face (plateforme mondiale de l'IA open-source)",
+      "type": "person",
+      "country": "FR-US",
+      "episodes": [
+        2
+      ],
+      "episodeLabels": [
+        "INSIDERS #2"
+      ],
+      "url": "https://linkedin.com/in/clementdelangue",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Julien Chaumond",
+      "role": "Co-fondateur et CTO de Hugging Face",
+      "type": "person",
+      "country": "FR-US",
+      "episodes": [
+        2
+      ],
+      "episodeLabels": [
+        "INSIDERS #2"
+      ],
+      "url": "https://linkedin.com/in/julienchaumond",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Thomas Wolf",
+      "role": "Co-fondateur et Chief Science Officer de Hugging Face",
+      "type": "person",
+      "country": "FR-US",
+      "episodes": [
+        2
+      ],
+      "episodeLabels": [
+        "INSIDERS #2"
+      ],
+      "url": "https://uk.linkedin.com/in/thom-wolf",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Sebastian Thrun",
+      "role": "Fondateur du projet de conduite autonome Google / Waymo",
+      "type": "person",
+      "country": "DE-US",
+      "episodes": [
+        6
+      ],
+      "episodeLabels": [
+        "INSIDERS #6"
+      ],
+      "url": "https://linkedin.com/in/sebastian-thrun-59a0b273",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Dmitri Dolgov",
+      "role": "Co-CEO de Waymo (pionnier des robotaxis autonomes)",
+      "type": "person",
+      "country": "US",
+      "episodes": [
+        6
+      ],
+      "episodeLabels": [
+        "INSIDERS #6"
+      ],
+      "url": "https://linkedin.com/in/dmitri-dolgov",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Arthur Mensch",
+      "role": "Co-fondateur et CEO de Mistral AI (Paris)",
+      "type": "person",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://fr.linkedin.com/in/arthur-mensch",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Guillaume Lample",
+      "role": "Co-fondateur et Chief Scientist de Mistral AI (Paris)",
+      "type": "person",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://fr.linkedin.com/in/guillaume-lample-7821095b",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Timothée Lacroix",
+      "role": "Co-fondateur et CTO de Mistral AI (Paris)",
+      "type": "person",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://fr.linkedin.com/in/timothee-lacroix-59517977",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Matthieu Rouif",
+      "role": "Co-fondateur et CEO de Photoroom (studio visuel IA, Paris)",
+      "type": "person",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://fr.linkedin.com/in/matthieurouif",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Eliot Andres",
+      "role": "Co-fondateur et CTO de Photoroom (Paris)",
+      "type": "person",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://fr.linkedin.com/in/eliotandres",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Stanislas Polu",
+      "role": "Co-fondateur de Dust (plateforme d'agents IA d'entreprise, Paris)",
+      "type": "person",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://fr.linkedin.com/in/spolu",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Gabriel Hubert",
+      "role": "Co-fondateur de Dust (plateforme d'agents IA d'entreprise, Paris)",
+      "type": "person",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://fr.linkedin.com/in/gabhubert",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Patrick Pérez",
+      "role": "CEO de Kyutai (laboratoire IA open-science, Paris)",
+      "type": "person",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://kyutai.org/team/",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Xavier Niel",
+      "role": "Fondateur d'Iliad / Station F et co-fondateur de Kyutai",
+      "type": "person",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://fr.linkedin.com/in/xavier-niel-7661aa43",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Roxanne Varza",
+      "role": "Directrice de Station F (plus grand campus de startups au monde, Paris)",
+      "type": "person",
+      "country": "FR-US",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://fr.linkedin.com/in/roxannevarza",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Jason Warner",
+      "role": "Co-fondateur et CEO de Poolside (IA génie logiciel, hub R&D à Paris)",
+      "type": "person",
+      "country": "US",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://linkedin.com/in/jcw148",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Eiso Kant",
+      "role": "Co-fondateur et CTO de Poolside (IA génie logiciel, hub R&D à Paris)",
+      "type": "person",
+      "country": "NL",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://x.com/eisokant",
+      "platform": "X Officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Bioptimus",
+      "role": "Startup parisienne de modèles de fondation IA pour la biologie, 76 M$ levés (janv. 2025)",
+      "type": "company",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://bioptimus.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Owkin",
+      "role": "IA pour la recherche biomédicale, fondée à Paris en 2016 (Paris / New York)",
+      "type": "company",
+      "country": "FR-US",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://owkin.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Nabla",
+      "role": "Assistant IA des médecins (documentation clinique ambiante), fondée à Paris en 2018",
+      "type": "company",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://nabla.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Bpifrance",
+      "role": "Banque publique d'investissement : 240 M€ investis en capital développement dans l'IA en 2025",
+      "type": "org",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://bpifrance.fr",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "CNIL",
+      "role": "Commission nationale de l'informatique et des libertés, autorité de référence pour l'AI Act en France",
+      "type": "org",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://cnil.fr",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "ANITI — IA Cluster Toulouse",
+      "role": "Institut interdisciplinaire d'IA et IA-Cluster France 2030 (Université de Toulouse)",
+      "type": "org",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://aniti.univ-toulouse.fr",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "MIAI Cluster (Grenoble)",
+      "role": "Institut multidisciplinaire en IA et IA-Cluster France 2030 (Université Grenoble Alpes)",
+      "type": "org",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://miai-cluster.univ-grenoble-alpes.fr",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "3IA Côte d'Azur",
+      "role": "Institut interdisciplinaire d'IA et IA-Cluster France 2030 (Université Côte d'Azur, Nice / Sophia Antipolis)",
+      "type": "org",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://3ia.univ-cotedazur.eu",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Jean-Philippe Vert",
+      "role": "Co-fondateur et CEO de Bioptimus (modèles de fondation IA pour la biologie)",
+      "type": "person",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://fr.linkedin.com/in/djipay",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Alexandre Lebrun",
+      "role": "Co-fondateur de Nabla (assistant IA des médecins)",
+      "type": "person",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://fr.linkedin.com/in/alexandrelebrun",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Thomas Clozel",
+      "role": "Co-fondateur et CEO d'Owkin (IA pour la recherche biomédicale)",
+      "type": "person",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://linkedin.com/in/thomas-clozel-408a9321",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    }
+  ]
+}

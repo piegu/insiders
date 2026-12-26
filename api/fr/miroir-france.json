@@ -1,0 +1,540 @@
+{
+  "lang": "fr",
+  "alternates": {},
+  "html": "https://piegu.github.io/insiders/miroir-france/",
+  "markdown": "https://piegu.github.io/insiders/miroir-france/index.md",
+  "title": "Miroir France IA : usages, investissements, AI Act & Hub",
+  "description": "Dossier complet sur l'IA en France : adoption, levées, startups (Mistral, Poolside), institutions, pôles régionaux, AI Act et 6 tableaux comparatifs.",
+  "kicker": "Bonus éditorial · 🇫🇷 Regard d'un Français installé à Brasília",
+  "lead": "Parce que ce dossier est rédigé par un Français vivant à Brasília, impossible d'observer la Silicon Valley et le Brésil sans un regard analytique sur la France. Paris s'est imposé comme le premier pôle IA d'Europe continentale grâce à son école de mathématiques, à une diaspora française omniprésente dans la Silicon Valley (Yann LeCun, Nicolas Dessaigne, Julien Chaumond, Clément Delangue, Carlos Diaz) et à une stratégie assumée de modèles open-weight et d'infrastructures souveraines. Cette section suit la même ossature que le Miroir Brésil : synthèse, usages, investissements, startups, géographie académique et réglementation.",
+  "kpis": [
+    {
+      "value": "109 Md €",
+      "label": "Engagements IA annoncés",
+      "sub": "Sommet pour l'action sur l'IA de Paris (fév. 2025)"
+    },
+    {
+      "value": "18 %",
+      "label": "Entreprises utilisant l'IA",
+      "sub": "10 salariés et plus, 2025 (INSEE, juil. 2026) — contre 10 % en 2024"
+    },
+    {
+      "value": "> 21 Md €",
+      "label": "Valorisation Mistral AI",
+      "sub": "Série D de 3 Md € (sept. 2026) après ASML (2025)"
+    },
+    {
+      "value": "9",
+      "label": "IA-Clusters France 2030",
+      "sub": "Paris, Saclay, Grenoble, Toulouse, Nice, Rennes, Lorraine (360 M€)"
+    }
+  ],
+  "summary": {
+    "headers": [
+      "Dimension",
+      "Forces structurelles de la France",
+      "Défis face à la Silicon Valley"
+    ],
+    "rows": [
+      [
+        "<strong>Talents &amp; recherche</strong>",
+        "École mathématique de rang mondial (médailles Fields, ENS, Polytechnique) ; Inria, CNRS et 9 IA-Clusters France 2030.",
+        "Fuite et attraction des talents : une partie des meilleurs chercheurs français travaille dans la Silicon Valley ou pour des groupes américains."
+      ],
+      [
+        "<strong>Énergie &amp; compute</strong>",
+        "Électricité très largement bas carbone (plus de 95 % en 2025, dont 68,3 % de nucléaire selon RTE) : un atout pour les data centers IA.",
+        "Capacités de calcul encore modestes face aux méga-clusters américains ; projets de data centers dépendants des délais de raccordement."
+      ],
+      [
+        "<strong>Modèles &amp; stratégie</strong>",
+        "Stratégie assumée de modèles ouverts (open-weight) portée par Mistral AI et de laboratoires open-science comme Kyutai.",
+        "Écart de moyens : les tours de table américains se comptent en dizaines de milliards de dollars."
+      ],
+      [
+        "<strong>Capital</strong>",
+        "Bpifrance a investi 240 M€ en capital développement dans l'IA en 2025 (contre 17 M€ en 2024) ; écosystème Station F.",
+        "Capital late-stage plus rare qu'aux États-Unis ; dépendance aux fonds américains pour les très grosses levées."
+      ],
+      [
+        "<strong>Marché</strong>",
+        "Marché français solvable, grands groupes industriels et secteur public engagés dans l'IA.",
+        "Fragmentation du marché européen (langues, réglementations nationales, marchés publics)."
+      ],
+      [
+        "<strong>Diaspora &amp; ponts</strong>",
+        "Diaspora française très présente dans la Silicon Valley (recherche, Y Combinator, Hugging Face, Silicon Carne).",
+        "Risque de voir la valeur créée par les fondateurs français captée ailleurs (ex. rachat de Hugging Face par Nvidia annoncé en sept. 2026, 12,9 Md$)."
+      ]
+    ]
+  },
+  "usage": {
+    "headers": [
+      "Indicateur",
+      "Chiffre vérifié",
+      "Source"
+    ],
+    "rows": [
+      [
+        "Entreprises (10 salariés et plus) utilisant l'IA",
+        "<strong>18 %</strong> en 2025, contre 10 % en 2024 et environ 6 % en 2023 (proportion quasi triplée en deux ans)",
+        "<a href=\"https://www.insee.fr/en/statistiques/9031103\" target=\"_blank\" rel=\"noopener noreferrer\">INSEE, Insee Première n° 2120 (juil. 2026)</a>"
+      ],
+      [
+        "Comparaison européenne",
+        "Proche de la moyenne de l'Union européenne (<strong>20 %</strong>)",
+        "INSEE, juil. 2026"
+      ],
+      [
+        "Grandes entreprises (250 salariés et plus)",
+        "<strong>58 %</strong> utilisent l'IA",
+        "INSEE, juil. 2026"
+      ],
+      [
+        "Petites entreprises (10 à 49 salariés)",
+        "<strong>15 %</strong> utilisent l'IA",
+        "INSEE, juil. 2026"
+      ],
+      [
+        "Secteur information &amp; communication",
+        "<strong>59 %</strong> utilisent l'IA",
+        "INSEE, juil. 2026"
+      ],
+      [
+        "Freins déclarés (entreprises non utilisatrices)",
+        "71 % n'y voient pas d'utilité ; 54 % citent un manque d'expertise",
+        "INSEE, juil. 2026"
+      ]
+    ],
+    "note": "<strong>Lecture :</strong> l'adoption progresse vite mais reste très inégale selon la taille : plus d'une grande entreprise sur deux utilise l'IA, contre environ une petite entreprise sur sept. Le manque d'expertise est le frein le plus cité par les grandes entreprises."
+  },
+  "investments": {
+    "headers": [
+      "Levier",
+      "Repère vérifié (2025–2026)",
+      "Lecture"
+    ],
+    "rows": [
+      [
+        "Sommet pour l'action sur l'IA (Paris, fév. 2025)",
+        "<strong>109 Md €</strong> d'investissements annoncés en France",
+        "Signal politique majeur ; une partie correspond à des engagements pluriannuels d'acteurs étrangers (data centers, cloud)."
+      ],
+      [
+        "Supercalculateur Jean Zay (IDRIS-CNRS)",
+        "4ᵉ extension : puissance de calcul <strong>multipliée par 4</strong> (mai 2025)",
+        "Socle public du calcul IA pour la recherche française."
+      ],
+      [
+        "AI Factory France (EuroHPC)",
+        "Projet lauréat du programme européen EuroHPC, lancé en 2025",
+        "Ouvrir le calcul IA à la recherche, à l'industrie et aux services publics."
+      ],
+      [
+        "Bpifrance",
+        "<strong>240 M€</strong> investis en capital développement dans l'IA en 2025 (17 M€ en 2024) ; engagement annoncé de 10 Md€ dans l'IA sur cinq ans (fév. 2025)",
+        "Bras financier public de la stratégie IA française."
+      ],
+      [
+        "Infrastructure privée souveraine",
+        "Mistral AI : prêt bancaire de <strong>229 M€</strong> pour son centre de données aux Ulis (Essonne), déc. 2026",
+        "Les champions français investissent désormais dans leur propre compute."
+      ],
+      [
+        "IA-Clusters France 2030",
+        "<strong>9</strong> clusters labellisés, <strong>360 M€</strong> au total",
+        "Maillage territorial de la recherche et de la formation en IA."
+      ]
+    ]
+  },
+  "startupsTable": {
+    "headers": [
+      "Startup / Labo",
+      "Domaine IA",
+      "Fondateurs clés",
+      "Repères vérifiés (2025–2026)"
+    ],
+    "rows": [
+      [
+        "<strong>Mistral AI</strong> (Paris)",
+        "Modèles frontière & open-weight",
+        "Arthur Mensch, Guillaume Lample, Timothée Lacroix",
+        "Série C de 1,7 Md € menée par ASML (sept. 2025), puis Série D de 3 Md € valorisant l'entreprise à plus de 21 Md € (sept. 2026)."
+      ],
+      [
+        "<strong>Hugging Face</strong> (Paris / New York)",
+        "Plateforme mondiale de l'IA open-source",
+        "Clément Delangue, Julien Chaumond, Thomas Wolf",
+        "Fondée par trois Français ; Nvidia a annoncé son rachat pour 12,9 Md$ (sept. 2026), opération soumise à l'examen de la Commission européenne."
+      ],
+      [
+        "<strong>Photoroom</strong> (Paris)",
+        "Studio visuel IA générative",
+        "Matthieu Rouif, Eliot Andres",
+        "Application mondiale d'édition photo IA pour e-commerce et créateurs ; 43 M$ levés à 500 M$ de valorisation."
+      ],
+      [
+        "<strong>Dust</strong> (Paris)",
+        "Agents IA d'entreprise multi-modèles",
+        "Stanislas Polu, Gabriel Hubert",
+        "Plateforme collaborative d'agents IA connectés aux connaissances internes ; Série B de 40 M$ (Abstract & Sequoia)."
+      ],
+      [
+        "<strong>Kyutai</strong> (Paris)",
+        "Laboratoire IA open-science",
+        "Xavier Niel, Rodolphe Saadé, Eric Schmidt (dir. Patrick Pérez)",
+        "Labo à but non lucratif doté d'environ 300 M€ ; créateur du modèle vocal temps réel Moshi et de la spin-off Gradium (70 M$ seed, déc. 2025)."
+      ],
+      [
+        "<strong>Poolside</strong> (Paris / US)",
+        "IA dédiée au génie logiciel",
+        "Jason Warner, Eiso Kant",
+        "Modèles de programmation par renforcement ; 500 M$ levés en Série B (eBay, Nvidia…) avec un hub R&D majeur à Paris."
+      ],
+      [
+        "<strong>Owkin</strong> (Paris / New York)",
+        "IA pour la recherche biomédicale",
+        "Thomas Clozel, Gilles Wainrib",
+        "Fondée à Paris en 2016 ; plus de 308 M$ levés ; modèles de raisonnement biologique (OwkinZero) et collaboration avec Nvidia."
+      ],
+      [
+        "<strong>Nabla</strong> (Paris)",
+        "Assistant IA des médecins",
+        "Alexandre Lebrun, Delphine Groll, Martin Raison",
+        "Fondée en 2018 ; Série C de 70 M$ (juin 2025), 120 M$ levés au total ; direction générale confiée à Brian Manning en 2026."
+      ],
+      [
+        "<strong>Bioptimus</strong> (Paris)",
+        "Modèles de fondation pour la biologie",
+        "Jean-Philippe Vert (co-fondateur & CEO)",
+        "Fondée en 2024 par des scientifiques issus de Google DeepMind et d'Owkin ; 76 M$ levés au total (janv. 2025) pour un « GPT de la biologie »."
+      ]
+    ]
+  },
+  "institutions": [
+    {
+      "region": "🇫🇷 National · Recherche numérique",
+      "name": "Inria",
+      "badge": "Pilote recherche IA",
+      "points": [
+        "Institut national de recherche en sciences et technologies du numérique, au cœur de la stratégie nationale IA.",
+        "Joue un rôle moteur dans le transfert technologique et l'essaimage de startups deep tech IA en France."
+      ]
+    },
+    {
+      "region": "🇫🇷 National · Recherche fondamentale",
+      "name": "CNRS",
+      "badge": "PEPR IA · France 2030",
+      "points": [
+        "Centre national de la recherche scientifique, co-pilote du programme prioritaire de recherche (PEPR IA) France 2030.",
+        "Opère via l'IDRIS le supercalculateur Jean Zay, dont la puissance IA a été multipliée par 4 en 2025."
+      ]
+    },
+    {
+      "region": "🇫🇷 Paris · IA-Cluster France 2030",
+      "name": "Institut PR[AI]RIE-PSAI",
+      "badge": "75 M€ France 2030",
+      "points": [
+        "Porté par l'ENS-PSL, le CNRS, Inria et l'Université Paris Cité, avec des partenaires industriels internationaux.",
+        "Devenu PR[AI]RIE-PSAI (dotation 75 M€) pour former et retenir les chercheurs IA de rang mondial à Paris."
+      ]
+    },
+    {
+      "region": "🇫🇷 Saclay · Grandes Écoles",
+      "name": "Institut Polytechnique de Paris (X) & Hi! PARIS",
+      "badge": "Vivier de fondateurs",
+      "points": [
+        "École polytechnique, ENSAE, Télécom Paris et centre interdisciplinaire Hi! PARIS (avec HEC Paris).",
+        "Fournit une part majeure des chercheurs et co-fondateurs des licornes IA françaises et franco-américaines."
+      ]
+    },
+    {
+      "region": "🇫🇷 Paris 13e · Campus startups",
+      "name": "Station F",
+      "badge": "Plus grand campus mondial",
+      "points": [
+        "Fondé par Xavier Niel et dirigé par Roxanne Varza, rassemblant plus de 1 000 startups au cœur de Paris.",
+        "Accueille des programmes dédiés à l'IA (Meta, Microsoft, Mistral AI…) et fait le pont avec les VC internationaux."
+      ]
+    }
+  ],
+  "geography": {
+    "headers": [
+      "Pôle",
+      "IA-Cluster / acteurs clés",
+      "Spécialité"
+    ],
+    "rows": [
+      [
+        "<strong>Paris</strong>",
+        "PR[AI]RIE-PSAI (PSL), PostGenAI@PARIS (Sorbonne), Station F, sièges de Mistral AI, Kyutai, Dust, Photoroom",
+        "Cœur de l'écosystème : recherche, startups et capital"
+      ],
+      [
+        "<strong>Paris-Saclay</strong>",
+        "Hi! PARIS Cluster 2030 (Institut Polytechnique de Paris), DATAIA-Cluster (Université Paris-Saclay), IDRIS / Jean Zay",
+        "Grandes écoles, mathématiques appliquées et supercalcul"
+      ],
+      [
+        "<strong>Grenoble</strong>",
+        "MIAI Cluster (Université Grenoble Alpes)",
+        "IA et systèmes embarqués, lien avec la microélectronique"
+      ],
+      [
+        "<strong>Toulouse</strong>",
+        "ANITI IA Cluster (Université de Toulouse)",
+        "IA de confiance pour l'aéronautique, l'espace et les transports"
+      ],
+      [
+        "<strong>Nice / Sophia Antipolis</strong>",
+        "3IA Côte d'Azur 2030 (Université Côte d'Azur), lancé en mars 2025",
+        "IA interdisciplinaire, santé et territoires"
+      ],
+      [
+        "<strong>Rennes &amp; Lorraine</strong>",
+        "SequoIA (Université de Rennes), ENACT (Université de Lorraine)",
+        "Pôles régionaux du réseau des 9 IA-Clusters"
+      ]
+    ],
+    "note": "<strong>Une géographie multipolaire, comme au Brésil :</strong> Paris et Saclay concentrent l'essentiel des moyens, mais France 2030 a labellisé 9 IA-Clusters répartis sur tout le territoire (360 M€)."
+  },
+  "regulation": {
+    "headers": [
+      "Dimension",
+      "Union européenne / France (EU AI Act)",
+      "États-Unis",
+      "Brésil (PL 2338)"
+    ],
+    "rows": [
+      [
+        "Approche",
+        "Règlement horizontal fondé sur les risques (interdit, haut risque, transparence, risque minimal)",
+        "Pas de loi fédérale générale : décret exécutif de déc. 2025 contre les lois des États, contentieux en cours",
+        "Projet de loi inspiré de l'approche européenne par niveaux de risque"
+      ],
+      [
+        "Calendrier",
+        "Obligations des modèles à usage général depuis le 2 août 2025 ; obligations « haut risque » de l'annexe III reportées au <strong>2 déc. 2027</strong> par le Digital Omnibus (règlement (UE) 2026/1744)",
+        "Dérégulation fédérale affichée ; initiatives des États (Californie, Colorado) contestées",
+        "Urgence votée à la Chambre en déc. 2026 ; vote final reporté à février 2027"
+      ],
+      [
+        "Autorités",
+        "AI Office européen ; en France, la <strong>CNIL</strong> comme autorité de référence dans un schéma réparti entre plusieurs régulateurs",
+        "Agences fédérales sectorielles",
+        "Gouvernance en cours de définition par le texte"
+      ],
+      [
+        "Point de vigilance",
+        "Articulation avec le RGPD, dont la CNIL est aussi l'autorité de contrôle",
+        "Compétition entre États et gouvernement fédéral",
+        "Texte encore en discussion fin 2026"
+      ]
+    ]
+  },
+  "bridgeNote": "<strong>Le pont Silicon Valley ↔ France ↔ Brésil :</strong> la France brille par ses modèles fondamentaux, ses talents mathématiques et son électricité bas carbone ; la Silicon Valley par son capital-risque démesuré et sa vitesse d'exécution ; le Brésil par l'échelle de son marché intérieur (212 M d'habitants), son adoption mobile massive (WhatsApp, Pix) et ses champions verticaux. Trois modèles complémentaires, aucun n'étant la simple copie d'un autre.",
+  "episodeMirrors": {
+    "1": {
+      "id": 1,
+      "summary": "Paris premier pôle IA d'Europe continentale, 18 % des entreprises françaises équipées (INSEE 2026) et stratégie open-weight.",
+      "points": [
+        {
+          "num": 1,
+          "title": "Paris & 9 IA-Clusters face à San Francisco",
+          "statusKey": "different",
+          "statusLabel": "Pôle européen multipolaire",
+          "svHtml": "San Francisco concentre une densité unique de capitaux, de chercheurs et de fondateurs IA.",
+          "frHtml": "Paris s'est imposé comme premier pôle IA d'Europe continentale (Station F, Mistral AI, Kyutai, Dust, Photoroom), adossé à <strong>9 IA-Clusters France 2030</strong> dotés de <strong>360 M€</strong> (Paris, Saclay, Grenoble, Toulouse, Nice, Rennes, Lorraine) et à une école mathématique de rang mondial (ENS, Polytechnique, Inria, CNRS)."
+        },
+        {
+          "num": 2,
+          "title": "Rôle moteur de l'État & du calcul public",
+          "statusKey": "exists",
+          "statusLabel": "Fort levier public",
+          "svHtml": "La Silicon Valley s'est construite sur les commandes publiques américaines (DARPA, NASA).",
+          "frHtml": "En France, l'État structure la base de calcul et de financement : 4ᵉ extension du supercalculateur <strong>Jean Zay</strong> (puissance IA multipliée par 4 en mai 2025), projet <strong>AI Factory France</strong> (EuroHPC) et <strong>Bpifrance</strong> (240 M€ investis en capital développement IA en 2025, contre 17 M€ en 2024)."
+        },
+        {
+          "num": 3,
+          "title": "Adoption IA en entreprise et agents collaboratifs",
+          "statusKey": "exists",
+          "statusLabel": "Accélération rapide",
+          "svHtml": "Bascule rapide vers les agents autonomes dans les entreprises américaines.",
+          "frHtml": "Selon l'<strong>INSEE</strong> (juil. 2026), <strong>18 %</strong> des entreprises françaises de 10 salariés et plus utilisaient l'IA en 2025 (contre 10 % en 2024), dont <strong>58 %</strong> des grandes entreprises et <strong>59 %</strong> dans l'information-communication. Des startups parisiennes comme <strong>Dust</strong> (40 M$ en Série B) déploient des agents IA multi-modèles."
+        },
+        {
+          "num": 4,
+          "title": "EU AI Act & CNIL : réguler sans bloquer",
+          "statusKey": "different",
+          "statusLabel": "Cadre européen échelonné",
+          "svHtml": "Les États-Unis privilégient la dérégulation fédérale et contestent les lois d'États.",
+          "frHtml": "La France applique l'<strong>EU AI Act</strong> avec la <strong>CNIL</strong> comme autorité de référence : obligations sur les modèles à usage général depuis août 2025, mais report au <strong>2 décembre 2027</strong> des obligations « haut risque » de l'annexe III (Digital Omnibus, règlement UE 2026/1744)."
+        }
+      ],
+      "takeaway": "La France combine recherche mathématique de pointe, électricité bas carbone (&gt; 95 % en 2025 selon RTE) et champions open-weight, mais reste confrontée à la rareté du capital late-stage face à la Silicon Valley."
+    },
+    "2": {
+      "id": 2,
+      "summary": "109 Md€ annoncés au Sommet de Paris, Mistral AI valorisé > 21 Md€ et prêt de 229 M€ pour son data center aux Ulis.",
+      "points": [
+        {
+          "num": 1,
+          "title": "Engagements d'infrastructure & atout nucléaire",
+          "statusKey": "exists",
+          "statusLabel": "Atout énergétique majeur",
+          "svHtml": "Les hyperscalers américains déploient des centaines de milliards en CapEx et cherchent de l'électricité.",
+          "frHtml": "Le Sommet pour l'action sur l'IA de Paris (fév. 2025) a annoncé <strong>109 Md€</strong> d'engagements pluriannuels en France. L'électricité française à <strong>plus de 95 % bas carbone</strong> (dont 68,3 % de nucléaire en 2025 selon RTE) constitue un avantage décisif pour les data centers, même si les délais de raccordement restent un défi."
+        },
+        {
+          "num": 2,
+          "title": "Échelle des levées : Mistral AI et le capital late-stage",
+          "statusKey": "different",
+          "statusLabel": "Écart de moyens face aux US",
+          "svHtml": "Les tours de table californiens se chiffrent en dizaines de milliards et le financement circulaire s'intensifie.",
+          "frHtml": "<strong>Mistral AI</strong> a levé 1,7 Md€ en Série C (menée par ASML, sept. 2025) puis <strong>3 Md€ en Série D</strong> à plus de <strong>21 Md€</strong> de valorisation (sept. 2026), et sécurisé un prêt bancaire de <strong>229 M€</strong> pour son data center aux Ulis (déc. 2026). Au-delà des leaders, le capital late-stage reste plus rare qu'aux États-Unis."
+        },
+        {
+          "num": 3,
+          "title": "Compute universitaire : Jean Zay face à la pénurie",
+          "statusKey": "exists",
+          "statusLabel": "Réponse publique structurée",
+          "svHtml": "À Stanford, les laboratoires universitaires peinent à rivaliser avec les budgets GPU du privé.",
+          "frHtml": "La France s'appuie sur le supercalculateur public <strong>Jean Zay</strong> (IDRIS-CNRS), dont la puissance IA a été <strong>multipliée par 4</strong> en mai 2025, complété par <strong>AI Factory France</strong> (EuroHPC) pour ouvrir le calcul aux chercheurs, industriels et services publics."
+        },
+        {
+          "num": 4,
+          "title": "Adoption PME : le fossé d'expertise",
+          "statusKey": "different",
+          "statusLabel": "Frein de compétences",
+          "svHtml": "La Silicon Valley parie sur un ROI massif d'ici 5 ans pour justifier le CapEx.",
+          "frHtml": "En France, l'adoption reste très polarisée : <strong>58 %</strong> dans les grandes entreprises contre <strong>15 %</strong> dans les petites entreprises (10 à 49 salariés, INSEE 2026). Parmi les non-utilisatrices, <strong>71 %</strong> n'y voient pas d'utilité et <strong>54 %</strong> citent un manque d'expertise."
+        }
+      ],
+      "takeaway": "Moins exposée aux montages de financement circulaire californiens, la France avance avec un modèle hybride associant investissement public (Bpifrance, Jean Zay) et champions privés (Mistral AI)."
+    },
+    "3": {
+      "id": 3,
+      "summary": "Souveraineté numérique, stratégie open-weight, diaspora franco-californienne et examen européen du rachat d'Hugging Face.",
+      "points": [
+        {
+          "num": 1,
+          "title": "Souveraineté technologique plutôt que techno-conservatisme",
+          "statusKey": "different",
+          "statusLabel": "Ligne souveraine européenne",
+          "svHtml": "Bascule politique de barons de la Silicon Valley vers le camp conservateur et dérégulation fédérale.",
+          "frHtml": "En France, le débat politique autour de l'IA est dominé par la <strong>souveraineté numérique et industrielle</strong> : soutien public via France 2030 (360 M€ pour 9 IA-Clusters), engagement annoncé de <strong>10 Md€ de Bpifrance sur 5 ans</strong> et défense d'une autonomie européenne en calcul et modèles."
+        },
+        {
+          "num": 2,
+          "title": "Open-weight et open-science comme levier géopolitique",
+          "statusKey": "exists",
+          "statusLabel": "Positionnement assumé",
+          "svHtml": "Débat vif entre défenseurs de l'open source et partisans d'un contrôle propriétaire.",
+          "frHtml": "La France a fait des modèles ouverts un axe stratégique : <strong>Mistral AI</strong> sur l'open-weight, le laboratoire à but non lucratif <strong>Kyutai</strong> (~300 M€, créateur du modèle vocal Moshi et de la spin-off Gradium) sur l'open-science, et <strong>Hugging Face</strong> comme plateforme mondiale."
+        },
+        {
+          "num": 3,
+          "title": "Diaspora française & captation de valeur (Hugging Face)",
+          "statusKey": "different",
+          "statusLabel": "Enjeu de contrôle antitrust",
+          "svHtml": "Révolte de la Silicon Valley contre l'antitrust (FTC) et concentration autour des géants américains.",
+          "frHtml": "La diaspora française irrigue la Silicon Valley (Yann LeCun, Nicolas Dessaigne, Clément Delangue, Julien Chaumond, Carlos Diaz), mais la valeur créée risque d'être captée hors d'Europe : l'annonce du rachat d'<strong>Hugging Face par Nvidia pour 12,9 Md$</strong> (sept. 2026) est soumise à l'examen de la Commission européenne."
+        }
+      ],
+      "takeaway": "Face au duo Washington–Silicon Valley, la France joue la carte de l'open-weight, du calcul public européen (EuroHPC) et du contrôle concurrentiel au niveau de l'Union européenne."
+    },
+    "4": {
+      "id": 4,
+      "summary": "Station F, vivier Polytechnique/ENS/Inria, champions de la biologie IA (Owkin, Bioptimus) et du code (Poolside).",
+      "points": [
+        {
+          "num": 1,
+          "title": "Station F & écoles d'ingénieurs face à Y Combinator",
+          "statusKey": "exists",
+          "statusLabel": "Vivier de rang mondial",
+          "svHtml": "Y Combinator et les Hacker Houses de San Francisco fabriquent des startups IA en quelques semaines.",
+          "frHtml": "À Paris, <strong>Station F</strong> (plus de 1 000 startups, programmes IA avec Meta, Microsoft, Mistral AI) joue un rôle de catalyseur, alimenté par un vivier académique exceptionnel : <strong>ENS-PSL</strong>, <strong>Institut Polytechnique de Paris (X)</strong>, <strong>Hi! PARIS</strong>, <strong>Inria</strong> et <strong>CNRS</strong>."
+        },
+        {
+          "num": 2,
+          "title": "Au-delà du texte : biologie IA, voix temps réel & code",
+          "statusKey": "exists",
+          "statusLabel": "Spécialités deep tech",
+          "svHtml": "Des chercheurs alertent sur l'enfermement dans les LLM texte et misent sur les World Models.",
+          "frHtml": "L'écosystème parisien se distingue déjà hors du simple texte : <strong>Bioptimus</strong> (76 M$ levés, fondé par des anciens de DeepMind et d'Owkin pour un « GPT de la biologie »), <strong>Owkin</strong> (&gt; 308 M$, raisonnement biologique), <strong>Kyutai / Gradium</strong> (voix temps réel, 70 M$ seed), <strong>Photoroom</strong> (500 M$ de valo) et <strong>Poolside</strong> (500 M$ Série B, hub R&D à Paris)."
+        },
+        {
+          "num": 3,
+          "title": "Ancrage territorial des 9 IA-Clusters",
+          "statusKey": "different",
+          "statusLabel": "Maillage national",
+          "svHtml": "Hyper-concentration géographique dans la baie de San Francisco.",
+          "frHtml": "Si Paris et Saclay concentrent l'essentiel du capital, les pôles spécialisés structurent le territoire : <strong>Grenoble</strong> (MIAI, microélectronique et systèmes embarqués), <strong>Toulouse</strong> (ANITI, aéronautique et IA de confiance) et <strong>Nice / Sophia Antipolis</strong> (3IA Côte d'Azur)."
+        }
+      ],
+      "takeaway": "La France produit des fondateurs deep tech reconnus mondialement ; son défi principal reste le passage à l'échelle commerciale sur un marché européen encore fragmenté."
+    },
+    "5": {
+      "id": 5,
+      "summary": "Approche européenne par les risques (EU AI Act), IA de confiance (ANITI Toulouse) et régulation CNIL / AI Office.",
+      "points": [
+        {
+          "num": 1,
+          "title": "Gouvernance des risques : AI Office & EU AI Act",
+          "statusKey": "different",
+          "statusLabel": "Cadre contraignant par risques",
+          "svHtml": "Les laboratoires californiens s'appuient surtout sur des engagements volontaires (RSP) avec moins de 2 % du compute alloué à la sécurité.",
+          "frHtml": "En France et dans l'Union européenne, la maîtrise des risques passe par un <strong>règlement horizontal fondé sur les risques</strong> (usages interdits, haut risque, transparence) supervisé par l'<strong>AI Office européen</strong> et, en France, par la <strong>CNIL</strong> dans un schéma multi-régulateurs."
+        },
+        {
+          "num": 2,
+          "title": "Recherche académique sur l'IA de confiance",
+          "statusKey": "exists",
+          "statusLabel": "Expertise industrielle dédiée",
+          "svHtml": "Débat polarisé entre « Doomers » et accélérationnistes sur la sûreté de l'AGI.",
+          "frHtml": "La recherche française aborde la sûreté par l'ingénierie des systèmes critiques : l'<strong>ANITI IA Cluster à Toulouse</strong> travaille spécifiquement sur l'<strong>IA de confiance</strong> pour l'aéronautique, l'espace et les transports, tandis que <strong>PR[AI]RIE-PSAI</strong> (75 M€) fédère la recherche fondamentale."
+        },
+        {
+          "num": 3,
+          "title": "Open-science et transparence des modèles",
+          "statusKey": "exists",
+          "statusLabel": "Transparence vérifiable",
+          "svHtml": "Appel d'experts à des audits indépendants face à l'opacité des modèles propriétaires.",
+          "frHtml": "Des acteurs français comme <strong>Kyutai</strong> (recherche ouverte à but non lucratif) et l'articulation stricte avec le <strong>RGPD</strong> portée par la CNIL renforcent les exigences de transparence, de traçabilité et de protection des données."
+        }
+      ],
+      "takeaway": "Plutôt que le débat américain sur l'extinction existentielle, la France privilégie la fiabilité opérationnelle, la conformité RGPD/AI Act et l'IA de confiance dans les secteurs critiques."
+    },
+    "6": {
+      "id": 6,
+      "summary": "Assistants IA métiers (Nabla en santé, Dust en entreprise), cadre social français face au 996 et formation universitaire.",
+      "points": [
+        {
+          "num": 1,
+          "title": "Assistants IA concrets : santé et travail quotidien",
+          "statusKey": "exists",
+          "statusLabel": "Usages métiers solvables",
+          "svHtml": "Essor des compagnons vocaux grand public et interrogation sur la dépendance relationnelle.",
+          "frHtml": "En France, les déploiements les plus visibles ciblent l'assistance professionnelle : <strong>Nabla</strong> (120 M$ levés au total, Série C de 70 M$ en juin 2025) équipe les médecins d'un assistant clinique IA, tandis que <strong>Dust</strong> connecte des agents collaboratifs aux connaissances d'entreprise."
+        },
+        {
+          "num": 2,
+          "title": "Droit du travail & cadre social face au rythme « 996 »",
+          "statusKey": "different",
+          "statusLabel": "Modèle social protecteur",
+          "svHtml": "Certaines startups IA de San Francisco adoptent le rythme extrême 996 (9 h–21 h, 6 j/7).",
+          "frHtml": "Le cadre juridique et culturel français (code du travail, protection des données sous contrôle de la <strong>CNIL</strong>) s'oppose frontalement au modèle 996. La compétitivité française repose sur la productivité des équipes, la formation d'ingénieurs et l'intégration raisonnée de l'IA."
+        },
+        {
+          "num": 3,
+          "title": "Formation & résorption du déficit d'expertise",
+          "statusKey": "exists",
+          "statusLabel": "Priorité nationale",
+          "svHtml": "L'IA bouleverse les méthodes d'apprentissage à l'université et le solopreneuriat.",
+          "frHtml": "Alors que <strong>54 %</strong> des entreprises françaises non utilisatrices invoquent le manque d'expertise (INSEE 2026), les <strong>9 IA-Clusters France 2030</strong> (360 M€) et les grandes écoles (Polytechnique, ENS, universités de Paris-Saclay, Grenoble, Toulouse, Rennes, Lorraine) montent en puissance pour former les talents."
+        }
+      ],
+      "takeaway": "Entre la vitesse californienne et l'adoption mobile brésilienne, la France cherche une troisième voie centrée sur les usages professionnels vérifiés, la souveraineté et la protection des personnes."
+    }
+  }
+}

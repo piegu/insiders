@@ -1,0 +1,994 @@
+{
+  "lang": "fr",
+  "alternates": {},
+  "count": 6,
+  "episodes": [
+    {
+      "id": 1,
+      "label": "INSIDERS #1",
+      "lang": "fr",
+      "alternates": {},
+      "title": "INSIDERS #1 : On a enquêté au cœur de la Silicon Valley !",
+      "shortTitle": "Au cœur de la Silicon Valley",
+      "duration": "24:48",
+      "views": "197K vues",
+      "hosts": "Carlos Diaz et Chloé Roumengas",
+      "hook": "San Francisco, ses origines militaires oubliées, les agents autonomes et le choc entre accélérationnistes et « Doomers ».",
+      "summary": "Ce premier épisode immerge le spectateur au cœur de l'écosystème de San Francisco pour décrypter le paradoxe fondamental de l'intelligence artificielle. Animé par Carlos Diaz et Chloé Roumengas, le reportage croise le regard d'historiens (Charles Petersen), de chercheurs (Joff Angelino), d'investisseurs (Anthony Bourbon) et de créateurs (Ben Serra) autour de l'essor des Agentic Workflows et des risques existentiels (pDO).",
+      "youtube": "https://www.youtube.com/watch?v=9Lj1GbOhiM4&list=PLWOBH7lXDKns&index=6",
+      "theses": [
+        {
+          "title": "San Francisco reste l'épicentre mondial irremplaçable",
+          "description": "Malgré les discours post-COVID sur son déclin, la ville concentre une densité unique de capitaux, de chercheurs et d'énergie entrepreneuriale."
+        },
+        {
+          "title": "L'État américain a bâti la Silicon Valley",
+          "description": "Contrairement au mythe libertarien du garage, la vallée est née des commandes de la défense américaine (DARPA, NASA) dès la Guerre Froide."
+        },
+        {
+          "title": "Passage aux agents autonomes (Agentic Workflows)",
+          "description": "L'IA dépasse la simple génération de texte pour exécuter des actions complexes, ouvrant une économie Agent-to-Agent (A2A)."
+        },
+        {
+          "title": "Menace sur le travail intellectuel junior",
+          "description": "Les tâches d'entrée de gamme (code, droit, comptabilité, rédaction) sont directement exposées à l'automatisation par les LLM."
+        },
+        {
+          "title": "Fracture pDO entre « Doomers » et « e/acc »",
+          "description": "La communauté Tech se déchire entre ceux qui estiment un risque d'extinction de 10 à 20 % et les accélérationnistes partisans d'une innovation sans frein."
+        }
+      ],
+      "business": [
+        {
+          "title": "Startups 1-Click (Paulia)",
+          "description": "Plateformes générant une entreprise complète (juridique, marketing, code) grâce à des agents IA."
+        },
+        {
+          "title": "Économie Agent-to-Agent (A2A)",
+          "description": "Marché où les agents logiciels d'entreprises distinctes négocient et achètent des services entre eux."
+        },
+        {
+          "title": "Démocratisation du VC (Blast)",
+          "description": "Ouverture de l'investissement en capital-risque aux particuliers dès les premiers tours de table."
+        },
+        {
+          "title": "Compute spatial & Infrastructure",
+          "description": "Demande massive en datacenters et puces spécialisées NVIDIA pour les modèles de fondation."
+        }
+      ],
+      "governance": [
+        {
+          "title": "Origines militaires (DARPA / Fairchild / Intel)",
+          "description": "Les premières puces en silicium ont été financées par le Pentagone pour guider les missiles intercontinentaux."
+        },
+        {
+          "title": "Divergence Europe vs États-Unis",
+          "description": "L'EU AI Act privilégie l'encadrement des risques là où la Californie mise sur l'expérimentation rapide."
+        },
+        {
+          "title": "Atrophie cognitive & responsabilité",
+          "description": "Questionnement éthique sur la dépendance des jeunes générations et la responsabilité juridique en cas d'erreur d'un agent."
+        }
+      ],
+      "verbatims": [
+        {
+          "quote": "Sans le Pentagone et la Seconde Guerre mondiale, le silicium n'aurait jamais poussé dans les vergers de prunes de la baie de San Francisco.",
+          "author": "Charles Petersen",
+          "context": "Historien à Cornell sur la genèse étatique de la Silicon Valley."
+        },
+        {
+          "quote": "Ce qui fait peur avec le pDO, ce n'est pas que l'IA devienne méchante, c'est qu'elle devienne si compétente que nos objectifs deviennent obsolètes.",
+          "author": "Joff Angelino",
+          "context": "Chercheur en IA sur le véritable enjeu du contrôle algorithmique."
+        },
+        {
+          "quote": "L'IA ne va pas remplacer les humains, mais les humains qui utilisent l'IA vont remplacer ceux qui ne l'utilisent pas.",
+          "author": "Carlos Diaz",
+          "context": "Constat sur la transformation rapide des compétences professionnelles."
+        },
+        {
+          "quote": "Quand vous voyez des startups promettre la création d'entreprise en un clic, la question n'est pas si c'est possible, mais qui aura la responsabilité quand l'IA se trompera.",
+          "author": "Chloé Roumengas",
+          "context": "Mise en garde sur l'angle mort juridique des startups automatisées."
+        }
+      ],
+      "miroirBresil": {
+        "title": "On a enquêté au cœur de la Silicon Valley !",
+        "theses": [
+          {
+            "num": 1,
+            "title": "San Francisco, épicentre mondial irremplaçable",
+            "siliconValley": "San Francisco concentre une densité sans équivalent mondial de capitaux, de chercheurs et de fondateurs.",
+            "status": "Différent",
+            "bresil": "Le Brésil fonctionne en réseau multipolaire : São Paulo concentre le capital et les sièges (67 startups sur les 282 du Mapa IA Brasil), Rio de Janeiro suit avec 20 startups, Campinas porte la recherche LLM (Maritaca AI), Recife inaugure l'INIA (R$ 120,65 M) avec Porto Digital, et Goiânia forme des promotions entières de bacheliers en IA au CEIA-UFG. Sur le plan financier, l'écart reste abyssal : les R$ 3,27 milliards (~550–600 M$) levés en 2026 par les startups IA brésiliennes représentent un record national, mais moins d'1 % du VC IA américain. Pourtant, côté usages, le pays figure parmi les marchés les plus réactifs du monde (ChatGPT n° 1 des téléchargements en 2026)."
+          },
+          {
+            "num": 2,
+            "title": "L'État américain a bâti la Silicon Valley",
+            "siliconValley": "La Silicon Valley est née des commandes militaires américaines (DARPA, NASA).",
+            "status": "Existe aussi, par des canaux civils",
+            "bresil": "Au Brésil, l'État a structuré l'écosystème numérique non par le Pentagone mais par des infrastructures publiques civiles (Pix du Banco Central, Open Finance) et les banques publiques (BNDES, Finep), qui financent aujourd'hui les R$ 23 milliards du PBIA et le nouvel INIA à Recife."
+          },
+          {
+            "num": 3,
+            "title": "Passage aux agents autonomes (*Agentic Workflows*)",
+            "siliconValley": "L'IA quitte le simple chatbot pour devenir des agents qui exécutent des tâches complètes.",
+            "status": "En avance sur l'usage grand public et WhatsApp",
+            "bresil": "Le Brésil est un laboratoire mondial des agents du quotidien. En décembre 2026, Nubank a ouvert l'accès des comptes aux agents IA (ChatGPT, Claude) pour préparer des paiements Pix (Tecnoblog). Sur WhatsApp — véritable système d'exploitation du pays —, le Brésil a été choisi parmi les tout premiers marchés mondiaux pour le lancement de Meta Muse le 3 décembre 2026 (Meta Brasil), aux côtés d'agents indépendants comme Zapia (14,3 M$ levés en 2025–2026), Magie (agent financier Pix sur WhatsApp) et WhatsApp Business AI pour les PME."
+          },
+          {
+            "num": 4,
+            "title": "Menace sur le travail intellectuel junior",
+            "siliconValley": "L'automatisation fragilise les postes juniors en droit, conseil et code.",
+            "status": "Vrai, mais doublé d'une opportunité d'arbitrage",
+            "bresil": "Le phénomène frappe déjà le droit de masse — où la licorne pauliste Enter (valorisée 1,2 Md$) automatise des centaines de milliers de dossiers contentieux, provoquant un bras de fer avec l'OAB (Estadão). En parallèle, les ingénieurs brésiliens maîtrisant les agents IA bénéficient d'une forte demande en télétravail payé en dollars par des entreprises nord-américaines sur le même fuseau horaire (Tecflow)."
+          },
+          {
+            "num": 5,
+            "title": "Fracture pDO entre « Doomers » et « e/acc »",
+            "siliconValley": "Guerre idéologique entre catastrophistes (Doomers) et accélérationnistes (e/acc).",
+            "status": "Quasi inexistant",
+            "bresil": "Le débat brésilien est résolument pragmatique : comment réduire le « custo Brasil », automatiser le service client sur WhatsApp, former des ingénieurs et éviter les fraudes Pix, plutôt que de débattre d'une extinction existentielle."
+          }
+        ],
+        "business": [
+          "Agents IA verticaux branchés sur <strong>WhatsApp + Pix</strong> (commerce, santé, immobilier comme <strong>Lastro</strong>, finance comme <strong>Magie</strong>).",
+          "Conformité et automatisation de la complexité fiscale et juridique brésilienne (<strong>Enter</strong>, <strong>NeuralMind</strong>)."
+        ],
+        "bonusTitle": "Bonus législation (regard d'un Français au Brésil — INSIDERS #1)",
+        "bonusItems": [
+          "Alors que INSIDERS #1 n'aborde pas le droit, le terrain brésilien rappelle déjà une différence majeure : la vitesse d'adoption des agents financiers sur Pix et WhatsApp force la Banque centrale, l'ANPD et le CADE à encadrer les usages en temps réel, là où l'Europe a d'abord verrouillé le cadre ex-ante (EU AI Act) et où les États-Unis laissent les acteurs déployer sans loi fédérale."
+        ]
+      },
+      "miroirFrance": {
+        "summary": "Paris premier pôle IA d'Europe continentale, 18 % des entreprises françaises équipées (INSEE 2026) et stratégie open-weight.",
+        "takeaway": "La France combine recherche mathématique de pointe, électricité bas carbone (> 95 % en 2025 selon RTE) et champions open-weight, mais reste confrontée à la rareté du capital late-stage face à la Silicon Valley.",
+        "points": [
+          {
+            "num": 1,
+            "title": "Paris & 9 IA-Clusters face à San Francisco",
+            "status": "Pôle européen multipolaire",
+            "siliconValley": "San Francisco concentre une densité unique de capitaux, de chercheurs et de fondateurs IA.",
+            "france": "Paris s'est imposé comme premier pôle IA d'Europe continentale (Station F, Mistral AI, Kyutai, Dust, Photoroom), adossé à 9 IA-Clusters France 2030 dotés de 360 M€ (Paris, Saclay, Grenoble, Toulouse, Nice, Rennes, Lorraine) et à une école mathématique de rang mondial (ENS, Polytechnique, Inria, CNRS)."
+          },
+          {
+            "num": 2,
+            "title": "Rôle moteur de l'État & du calcul public",
+            "status": "Fort levier public",
+            "siliconValley": "La Silicon Valley s'est construite sur les commandes publiques américaines (DARPA, NASA).",
+            "france": "En France, l'État structure la base de calcul et de financement : 4ᵉ extension du supercalculateur Jean Zay (puissance IA multipliée par 4 en mai 2025), projet AI Factory France (EuroHPC) et Bpifrance (240 M€ investis en capital développement IA en 2025, contre 17 M€ en 2024)."
+          },
+          {
+            "num": 3,
+            "title": "Adoption IA en entreprise et agents collaboratifs",
+            "status": "Accélération rapide",
+            "siliconValley": "Bascule rapide vers les agents autonomes dans les entreprises américaines.",
+            "france": "Selon l'INSEE (juil. 2026), 18 % des entreprises françaises de 10 salariés et plus utilisaient l'IA en 2025 (contre 10 % en 2024), dont 58 % des grandes entreprises et 59 % dans l'information-communication. Des startups parisiennes comme Dust (40 M$ en Série B) déploient des agents IA multi-modèles."
+          },
+          {
+            "num": 4,
+            "title": "EU AI Act & CNIL : réguler sans bloquer",
+            "status": "Cadre européen échelonné",
+            "siliconValley": "Les États-Unis privilégient la dérégulation fédérale et contestent les lois d'États.",
+            "france": "La France applique l'EU AI Act avec la CNIL comme autorité de référence : obligations sur les modèles à usage général depuis août 2025, mais report au 2 décembre 2027 des obligations « haut risque » de l'annexe III (Digital Omnibus, règlement UE 2026/1744)."
+          }
+        ]
+      },
+      "html": "https://piegu.github.io/insiders/episodes/1-au-coeur-silicon-valley/",
+      "markdown": "https://piegu.github.io/insiders/episodes/1-au-coeur-silicon-valley/index.md"
+    },
+    {
+      "id": 2,
+      "label": "INSIDERS #2",
+      "lang": "fr",
+      "alternates": {},
+      "title": "INSIDERS #2 : La bulle de l'IA va-t-elle exploser ?",
+      "shortTitle": "La bulle de l'IA va-t-elle exploser ?",
+      "duration": "25:13",
+      "views": "156K vues",
+      "hosts": "Chloé Roumengas & Carlos Diaz",
+      "hook": "Financement circulaire, Neo-Clouds surendettés, comparaison avec l'Ozempic et crise du compute à l'université Stanford.",
+      "summary": "Ce deuxième épisode s'attaque à l'interrogation financière majeure de la Silicon Valley : l'écosystème de l'IA est-il au cœur d'une bulle spéculative ? Chloé Roumengas et Carlos Diaz rencontrent des investisseurs de premier plan (Juan Pablo Zurcher, Ben Asparov chez Founders Fund, Frédéric Rombaut, Augustin Sayer) et le professeur Emmanuel Candès à Stanford pour décortiquer le financement circulaire et le fossé entre valorisations et revenus réels.",
+      "youtube": "https://www.youtube.com/watch?v=GrUeaIL_D4c&list=PLWOBH7lXDKns&index=5",
+      "theses": [
+        {
+          "title": "Une « bulle d'infrastructure nécessaire »",
+          "description": "Comme la bulle Internet de 2000 qui a financé la fibre optique mondiale (Global Crossing), la surcapacité en GPU laissera une infrastructure durable."
+        },
+        {
+          "title": "Le piège du Financement Circulaire et des Neo-Clouds",
+          "description": "Les fonds levés repartent aussitôt en location de calcul vers les hyperscalers ou des acteurs très endettés comme CoreWeave."
+        },
+        {
+          "title": "Découplage entre revenus actuels et CapEx",
+          "description": "L'IA génère ~150 Md$ d'ARR contre 2 500 Md$ nécessaires dans 5 ans pour rentabiliser les investissements (×16) — moins que les médicaments anti-obésité GLP-1."
+        },
+        {
+          "title": "Crise du Compute universitaire à Stanford",
+          "description": "Les universités perdent leurs chercheurs face aux salaires Big Tech et n'ont plus les 15 M$ requis pour faire tourner 10 000 GPU sur 4 jours."
+        },
+        {
+          "title": "Le Pari de Pascal et l'écart culturel US-Europe",
+          "description": "Les géants sur-investissent par peur d'être éliminés s'ils n'agissent pas, creusant l'écart avec la prudence européenne."
+        }
+      ],
+      "business": [
+        {
+          "title": "Infrastructures Neo-Cloud GPU (CoreWeave)",
+          "description": "Hébergeurs spécialisés louant de la puissance GPU NVIDIA sur mesure, mais exposés à un fort levier de dette."
+        },
+        {
+          "title": "Couche applicative & Harnesses agentiques",
+          "description": "Passage des simples chatbots vers des outils d'exécution métier et de code autonomes (Cursor, Claude, Codex)."
+        },
+        {
+          "title": "Pont transatlantique US (OVNI Capital)",
+          "description": "Accompagnement de pépites européennes s'implantant aux États-Unis (comme Hugging Face) pour capter la liquidité américaine."
+        }
+      ],
+      "governance": [
+        {
+          "title": "Risque systémique sur les retraites 401(k)",
+          "description": "60 % des ménages américains sont exposés en bourse ; NVIDIA pèse ~8 % du S&P 500 et la moitié de l'indice dépend de la narrative IA."
+        },
+        {
+          "title": "Privatisation de l'agenda scientifique",
+          "description": "Sans capacité de calcul publique équivalente, Google et OpenAI orientent seuls les recherches fondamentales testables."
+        },
+        {
+          "title": "Culture de la sortie à 1 milliard",
+          "description": "Chez Y Combinator, vendre sa société 50 M$ est vu comme un échec ; le capital est réinvesti pour viser le milliard."
+        }
+      ],
+      "verbatims": [
+        {
+          "quote": "Pour 1 € investi dans l'IA aujourd'hui, il y a 70 centimes qui sont réinvestis dans un rayon de 30 km autour de San Francisco.",
+          "author": "Carlos Diaz",
+          "context": "Illustration concrète de la concentration géographique du financement circulaire."
+        },
+        {
+          "quote": "L'entreprise a fait faillite, les investisseurs ont tout perdu, mais nous, l'humanité, on a gardé la fibre optique sous-marine ! La bulle, c'est ce qui permet d'organiser un transfert massif de ressources à l'échelle d'un pays.",
+          "author": "Frédéric Rombaut",
+          "context": "Ancien banquier chez Rothschild expliquant la théorie américaine de la bulle productive."
+        },
+        {
+          "quote": "Pour tester une idée scientifique avec mes étudiants, il faut faire tourner 10 000 GPU pendant 4 jours, soit 15 millions de dollars de calcul. Google et OpenAI sont en train de définir l'agenda scientifique mondial.",
+          "author": "Emmanuel Candès",
+          "context": "Professeur à Stanford alertant sur la perte d'indépendance académique."
+        },
+        {
+          "quote": "Quand tu vends ta boîte 50 millions de dollars chez Y Combinator, c'est considéré comme un échec. L'Américain réinvestit tout dans la Tech pour viser le milliard.",
+          "author": "Augustin Sayer",
+          "context": "Partner chez OVNI Capital sur l'écart culturel d'ambition entre France et États-Unis."
+        }
+      ],
+      "miroirBresil": {
+        "title": "La bulle de l'IA va-t-elle exploser ?",
+        "theses": [
+          {
+            "num": 1,
+            "title": "Une « bulle d'infrastructure nécessaire »",
+            "siliconValley": "Des centaines de milliards investis en GPU et data centers, dont l'infrastructure survivra même en cas de correction.",
+            "status": "Autre moteur, atout énergétique majeur",
+            "bresil": "Les 5 hyperscalers US investissent ~790 Md$ en 2026. Le Brésil joue une carte complémentaire : une matrice électrique très majoritairement renouvelable (hydraulique, éolien, solaire) qui attire des méga-projets de data centers — Ascenty (1,2 Md$), Scala (R$ 25 Md estimés par la FGV), et le complexe hyperscale de la ZPE du Pecém près de Fortaleza (câbles sous-marins vers l'Europe et les États-Unis + projet ByteDance/Voltalia validé en décembre 2026, Movimento Econômico)."
+          },
+          {
+            "num": 2,
+            "title": "Le piège du financement circulaire et des Neo-Clouds",
+            "siliconValley": "Les hyperscalers investissent dans les labs IA qui leur rachètent du cloud GPU.",
+            "status": "Subi plutôt que pratiqué",
+            "bresil": "Les startups IA brésiliennes ne bénéficient pas de crédits GPU circulaires à milliards : elles paient leurs jetons et GPU en dollars alors que leurs clients paient en reais. D'où la montée d'offres d'inférence locale souveraine comme Maritaca AI (br-sp) et WideLabs, ainsi que de couches d'optimisation de coûts (ex. ASALYS)."
+          },
+          {
+            "num": 3,
+            "title": "Découplage entre revenus actuels et CapEx",
+            "siliconValley": "Des valorisations géantes déconnectées de la rentabilité immédiate.",
+            "status": "Discipline financière beaucoup plus stricte",
+            "bresil": "Avec des taux d'intérêt élevés et des fonds VC locaux prudents (Kaszek, Monashees, Canary), les startups IA brésiliennes doivent prouver un ROI rapide. Les deux plus grosses valorisations du pays — Tractian (1,4 Md$, maintenance industrielle) et Enter (1,2 Md$, contentieux) — vendent des économies mesurables dès le premier trimestre."
+          },
+          {
+            "num": 4,
+            "title": "Crise du Compute universitaire à Stanford",
+            "siliconValley": "Même Stanford peine à rivaliser en GPU avec les laboratoires privés.",
+            "status": "Même contrainte, compensée par l'investissement public",
+            "bresil": "Les universités brésiliennes sont encore plus contraintes en calcul, mais réagissent : l'Unicamp a inauguré le supercalculateur IA Abaporu fin 2025, et le PBIA prévoit un supercalculateur national (toutefois reporté vers 2028 selon la ministre du MCTI, Folha, 21 déc. 2026)."
+          },
+          {
+            "num": 5,
+            "title": "Le Pari de Pascal et l'écart culturel US-Europe",
+            "siliconValley": "L'Amérique mise tout sur l'IA par peur de rater la révolution, tandis que l'Europe hésite.",
+            "status": "Entre les deux",
+            "bresil": "Le secteur privé brésilien adopte l'IA à vitesse américaine (notamment les banques, l'agro et le retail), mais l'investissement public et la fiscalité avancent à vitesse lente : Reuters (18 déc. 2026) alerte que les retards autour du régime fiscal ReData mettent en péril jusqu'à 15 milliards de dollars d'investissements data centers au Brésil."
+          }
+        ],
+        "business": [
+          "Data centers IA alimentés en énergie verte (Nordeste et Sudeste) dès que le cadre fiscal ReData sera stabilisé.",
+          "Modèles souverains et <em>SLMs</em> peu coûteux en portugais (<strong>Maritaca AI</strong>, <strong>WideLabs</strong>, <strong>Tucano 3</strong>)."
+        ],
+        "bonusTitle": "Bonus législation (regard d'un Français au Brésil — INSIDERS #2)",
+        "bonusItems": [
+          "Vu de Brasília, la bataille de l'infrastructure IA est avant tout fiscale et douanière : sans régime d'exonération pérenne sur l'importation de GPU (ReData), le Brésil perd son avantage électrique face au Chili, à l'Europe (InvestAI) et aux États-Unis."
+        ]
+      },
+      "miroirFrance": {
+        "summary": "109 Md€ annoncés au Sommet de Paris, Mistral AI valorisé > 21 Md€ et prêt de 229 M€ pour son data center aux Ulis.",
+        "takeaway": "Moins exposée aux montages de financement circulaire californiens, la France avance avec un modèle hybride associant investissement public (Bpifrance, Jean Zay) et champions privés (Mistral AI).",
+        "points": [
+          {
+            "num": 1,
+            "title": "Engagements d'infrastructure & atout nucléaire",
+            "status": "Atout énergétique majeur",
+            "siliconValley": "Les hyperscalers américains déploient des centaines de milliards en CapEx et cherchent de l'électricité.",
+            "france": "Le Sommet pour l'action sur l'IA de Paris (fév. 2025) a annoncé 109 Md€ d'engagements pluriannuels en France. L'électricité française à plus de 95 % bas carbone (dont 68,3 % de nucléaire en 2025 selon RTE) constitue un avantage décisif pour les data centers, même si les délais de raccordement restent un défi."
+          },
+          {
+            "num": 2,
+            "title": "Échelle des levées : Mistral AI et le capital late-stage",
+            "status": "Écart de moyens face aux US",
+            "siliconValley": "Les tours de table californiens se chiffrent en dizaines de milliards et le financement circulaire s'intensifie.",
+            "france": "Mistral AI a levé 1,7 Md€ en Série C (menée par ASML, sept. 2025) puis 3 Md€ en Série D à plus de 21 Md€ de valorisation (sept. 2026), et sécurisé un prêt bancaire de 229 M€ pour son data center aux Ulis (déc. 2026). Au-delà des leaders, le capital late-stage reste plus rare qu'aux États-Unis."
+          },
+          {
+            "num": 3,
+            "title": "Compute universitaire : Jean Zay face à la pénurie",
+            "status": "Réponse publique structurée",
+            "siliconValley": "À Stanford, les laboratoires universitaires peinent à rivaliser avec les budgets GPU du privé.",
+            "france": "La France s'appuie sur le supercalculateur public Jean Zay (IDRIS-CNRS), dont la puissance IA a été multipliée par 4 en mai 2025, complété par AI Factory France (EuroHPC) pour ouvrir le calcul aux chercheurs, industriels et services publics."
+          },
+          {
+            "num": 4,
+            "title": "Adoption PME : le fossé d'expertise",
+            "status": "Frein de compétences",
+            "siliconValley": "La Silicon Valley parie sur un ROI massif d'ici 5 ans pour justifier le CapEx.",
+            "france": "En France, l'adoption reste très polarisée : 58 % dans les grandes entreprises contre 15 % dans les petites entreprises (10 à 49 salariés, INSEE 2026). Parmi les non-utilisatrices, 71 % n'y voient pas d'utilité et 54 % citent un manque d'expertise."
+          }
+        ]
+      },
+      "html": "https://piegu.github.io/insiders/episodes/2-bulle-ia/",
+      "markdown": "https://piegu.github.io/insiders/episodes/2-bulle-ia/index.md"
+    },
+    {
+      "id": 3,
+      "label": "INSIDERS #3",
+      "lang": "fr",
+      "alternates": {},
+      "title": "INSIDERS #3 : Trump, Musk, Thiel… la Tech prend le pouvoir ?",
+      "shortTitle": "Trump, Musk, Thiel… la Tech prend le pouvoir ?",
+      "duration": "20:46",
+      "views": "134K vues",
+      "hosts": "Chloé Roumengas & Carlos Diaz",
+      "hook": "Du bastion démocrate à la Maison-Blanche : PayPal Mafia, JD Vance, DOGE, Defense Tech et révolte contre la FTC.",
+      "summary": "Ce troisième épisode explore la mutation politique historique de la Silicon Valley, jadis bastion démocrate, devenue le théâtre d'une alliance entre grands barons de la Tech (Elon Musk, Peter Thiel, Marc Andreessen, David Sacks) et le camp conservateur. L'enquête décrypte le rejet de la régulation antitrust (Lina Khan à la FTC), la montée de la Defense Tech (Anduril, Palantir) et la percée de la PayPal Mafia jusqu'à la Vice-Présidence.",
+      "youtube": "https://www.youtube.com/watch?v=qcy23O6D5_w&list=PLWOBH7lXDKns&index=4",
+      "theses": [
+        {
+          "title": "Basculement vers le techno-conservatisme",
+          "description": "La vallée rompt avec l'hégémonie démocrate locale sous l'effet du ras-le-bol réglementaire et des tensions urbaines à San Francisco."
+        },
+        {
+          "title": "La PayPal Mafia au cœur du pouvoir exécutif",
+          "description": "Parrainage politique de JD Vance par Peter Thiel et création du département DOGE porté par Elon Musk."
+        },
+        {
+          "title": "Réinvention du complexe militaro-industriel",
+          "description": "Des startups financées par le VC (Anduril, Palantir) développent drones autonomes et IA tactique pour le Pentagone."
+        },
+        {
+          "title": "Révolte contre l'antitrust et défense de l'Open Source",
+          "description": "Les VCs d'a16z s'opposent au blocage des rachats par la FTC et défendent l'Open Source face aux licences étatiques."
+        },
+        {
+          "title": "L'e/acc comme doctrine d'action politique",
+          "description": "Mobilisation locale menée par Garry Tan à San Francisco pour réformer la gouvernance municipale et libérer le déploiement de l'IA."
+        }
+      ],
+      "business": [
+        {
+          "title": "Defense Tech & armement autonome (Anduril, Palantir)",
+          "description": "Contrats fédéraux autour des drones autonomes, capteurs et logiciels de commandement tactique par IA."
+        },
+        {
+          "title": "GovTech & audit administratif (DOGE)",
+          "description": "Outils d'analyse algorithmique et de rationalisation des dépenses publiques fédérales."
+        },
+        {
+          "title": "Modèles Open Source souverains",
+          "description": "Plateformes d'IA décentralisées contournant les verrouillages propriétaires et réglementaires."
+        }
+      ],
+      "governance": [
+        {
+          "title": "Conflit avec la FTC (Lina Khan) et la SEC",
+          "description": "Le blocage des fusions-acquisitions (M&A) et des introductions en bourse a poussé les VCs vers la dérégulation."
+        },
+        {
+          "title": "Embargos sur les semi-conducteurs",
+          "description": "Contrôle strict des exportations de puces NVIDIA et de lithographie ASML face à la rivalité technologique avec la Chine."
+        },
+        {
+          "title": "Risque d'oligarchie technocratique",
+          "description": "Dépendance des États aux infrastructures privées stratégiques (satellites Starlink, réseau X, cloud)."
+        }
+      ],
+      "verbatims": [
+        {
+          "quote": "Pour la première fois dans l'histoire américaine, des initiés du capital-risque de la Silicon Valley sont directement aux portes du pouvoir exécutif de la présidence.",
+          "author": "Charles Petersen",
+          "context": "Analyse historique du rôle inédit de JD Vance et du réseau de Peter Thiel."
+        },
+        {
+          "quote": "Pendant des années, la Silicon Valley a tourné le dos à l'armée américaine. Nous avons créé Anduril parce que nous croyons que l'Amérique et ses alliés doivent posséder les meilleurs systèmes de défense autonomes.",
+          "author": "Palmer Luckey",
+          "context": "Fondateur d'Anduril Industries sur le retour de la Tech dans la défense."
+        },
+        {
+          "quote": "L'hostilité réglementaire de la FTC et de la SEC a paralysé les fusacqs et les IPOs. Les innovateurs ont été traités comme des criminels.",
+          "author": "David Sacks",
+          "context": "Partner chez Craft Ventures justifiant le ralliement financier des VCs."
+        },
+        {
+          "quote": "La Tech ne se contente plus d'être un lobby à Washington : elle installe ses propres hommes pour écrire les règles du jeu.",
+          "author": "Carlos Diaz",
+          "context": "Constat du passage de l'influence indirecte à la gouvernance directe."
+        }
+      ],
+      "miroirBresil": {
+        "title": "Trump, Musk, Thiel… la Tech prend le pouvoir ?",
+        "theses": [
+          {
+            "num": 1,
+            "title": "Basculement vers le techno-conservatisme",
+            "siliconValley": "Rapprochement historique entre les dirigeants de la Tech californienne et la Maison-Blanche.",
+            "status": "Configuration politique inverse",
+            "bresil": "À Brasília, l'exécutif, le pouvoir judiciaire (STF) et les régulateurs (ANPD, CADE) entretiennent un rapport souvent tendu avec les Big Tech américaines (X, Meta), sur fond de défense de la souveraineté numérique et de régulation des plateformes."
+          },
+          {
+            "num": 2,
+            "title": "La PayPal Mafia au cœur du pouvoir exécutif",
+            "siliconValley": "Un réseau soudé d'anciens de PayPal occupe les postes clés autour du pouvoir américain.",
+            "status": "Pas de « Mafia Tech » au gouvernement",
+            "bresil": "Les fondateurs brésiliens (Nubank, iFood, Loft, Tractian) influencent le débat économique via des associations professionnelles, mais restent loin des leviers exécutifs de Brasília."
+          },
+          {
+            "num": 3,
+            "title": "Réinvention du complexe militaro-industriel (*Defense Tech*)",
+            "siliconValley": "Anduril et Palantir redessinent la défense américaine par l'IA.",
+            "status": "Souvent civil ou dual, autour d'Embraer et de l'ITA",
+            "bresil": "Pas d'équivalent d'Anduril à plusieurs milliards, mais une montée ciblée autour de la surveillance territoriale, de l'Amazonie et des drones : Embraer a remporté le Prix Finep d'Innovation en décembre 2026 pour un système national de détection de drones (R7), tandis que Starlink a dû signer un accord inédit avec le Ministère public fédéral pour bloquer l'usage illégal de ses antennes par les orpailleurs en Amazonie (G1)."
+          },
+          {
+            "num": 4,
+            "title": "Révolte contre l'antitrust et défense de l'Open Source",
+            "siliconValley": "Les géants tech américains attaquent la FTC pour libérer les fusions et l'IA.",
+            "status": "L'antitrust brésilien protège activement l'écosystème IA",
+            "bresil": "Exemple spectaculaire en décembre 2026 : quand Meta a interdit aux agents personnels IA rivaux (comme Instinct ou Twin) d'utiliser l'API WhatsApp Business dans le monde pour favoriser son propre agent Muse, le CADE a ouvert une procédure administrative qui a contraint Meta à maintenir une exception légale au Brésil (avec l'Europe et la Turquie) (CADE ; UOL Tilt, 11 déc. 2026)."
+          },
+          {
+            "num": 5,
+            "title": "L'e/acc comme doctrine d'action politique (et guerre des puces)",
+            "siliconValley": "Embargos sur les semi-conducteurs pour maintenir l'hégémonie américaine face à la Chine.",
+            "status": "Pris en étau entre Washington et Pékin",
+            "bresil": "Les restrictions américaines sur les exportations de puces IA menacent directement les projets de data centers au Brésil (notamment celui de ByteDance/TikTok au Ceará, CNN Brasil, 22 déc. 2026). En parallèle, Brasília cherche à rejoindre des initiatives internationales sur l'IA avec la Chine sans rompre avec Washington (CNN Brasil, 19 déc. 2026)."
+          }
+        ],
+        "business": [],
+        "bonusTitle": "Enjeux loi, gouvernance & éthique (INSIDERS #3)",
+        "bonusItems": [
+          "C'est ici que le regard d'un Français vivant à Brasília prend tout son sens : le Brésil partage avec l'Europe la volonté d'utiliser le droit de la concurrence (CADE ≈ Commission européenne) pour empêcher un monopole d'accès aux agents IA sur WhatsApp, mais sans disposer de la taille de marché de l'UE ni de l'industrie de semi-conducteurs américaine."
+        ]
+      },
+      "miroirFrance": {
+        "summary": "Souveraineté numérique, stratégie open-weight, diaspora franco-californienne et examen européen du rachat d'Hugging Face.",
+        "takeaway": "Face au duo Washington–Silicon Valley, la France joue la carte de l'open-weight, du calcul public européen (EuroHPC) et du contrôle concurrentiel au niveau de l'Union européenne.",
+        "points": [
+          {
+            "num": 1,
+            "title": "Souveraineté technologique plutôt que techno-conservatisme",
+            "status": "Ligne souveraine européenne",
+            "siliconValley": "Bascule politique de barons de la Silicon Valley vers le camp conservateur et dérégulation fédérale.",
+            "france": "En France, le débat politique autour de l'IA est dominé par la souveraineté numérique et industrielle : soutien public via France 2030 (360 M€ pour 9 IA-Clusters), engagement annoncé de 10 Md€ de Bpifrance sur 5 ans et défense d'une autonomie européenne en calcul et modèles."
+          },
+          {
+            "num": 2,
+            "title": "Open-weight et open-science comme levier géopolitique",
+            "status": "Positionnement assumé",
+            "siliconValley": "Débat vif entre défenseurs de l'open source et partisans d'un contrôle propriétaire.",
+            "france": "La France a fait des modèles ouverts un axe stratégique : Mistral AI sur l'open-weight, le laboratoire à but non lucratif Kyutai (~300 M€, créateur du modèle vocal Moshi et de la spin-off Gradium) sur l'open-science, et Hugging Face comme plateforme mondiale."
+          },
+          {
+            "num": 3,
+            "title": "Diaspora française & captation de valeur (Hugging Face)",
+            "status": "Enjeu de contrôle antitrust",
+            "siliconValley": "Révolte de la Silicon Valley contre l'antitrust (FTC) et concentration autour des géants américains.",
+            "france": "La diaspora française irrigue la Silicon Valley (Yann LeCun, Nicolas Dessaigne, Clément Delangue, Julien Chaumond, Carlos Diaz), mais la valeur créée risque d'être captée hors d'Europe : l'annonce du rachat d'Hugging Face par Nvidia pour 12,9 Md$ (sept. 2026) est soumise à l'examen de la Commission européenne."
+          }
+        ]
+      },
+      "html": "https://piegu.github.io/insiders/episodes/3-tech-pouvoir-trump-musk-thiel/",
+      "markdown": "https://piegu.github.io/insiders/episodes/3-tech-pouvoir-trump-musk-thiel/index.md"
+    },
+    {
+      "id": 4,
+      "label": "INSIDERS #4",
+      "lang": "fr",
+      "alternates": {},
+      "title": "INSIDERS #4 : La Silicon Valley, la fabrique des géants de demain !",
+      "shortTitle": "La fabrique des géants de demain",
+      "duration": "20:47",
+      "views": "129K vues",
+      "hosts": "Chloé Roumengas & Carlos Diaz",
+      "hook": "Immersion chez Y Combinator et la Hacker House The Bridge, essor de la robotique et remise en cause des LLM par Jennifer Prenky.",
+      "summary": "Ce quatrième épisode pénètre dans les incubateurs et laboratoires de la Silicon Valley pour comprendre comment naissent les géants de l'IA et de la robotique. Visite chez Y Combinator avec Nicolas Dessaigne, immersion dans la Hacker House The Bridge avec de jeunes fondateurs européens, puis échange décisif avec Jennifer Prenky (ex-Google DeepMind) sur les limites des modèles de langage face au monde physique.",
+      "youtube": "https://www.youtube.com/watch?v=g-Q29MjfSzI&list=PLWOBH7lXDKns&index=3",
+      "theses": [
+        {
+          "title": "Y Combinator comme matrice de l'IA mondiale",
+          "description": "Avec 250 startups par batch (90 % en IA) et des chèques de 500 000 $, YC a vu naître OpenAI puis Anthropic."
+        },
+        {
+          "title": "La culture d'immersion des Hacker Houses",
+          "description": "À The Bridge, 50 jeunes fondateurs vivent et travaillent en tunnel intensif pendant 8 semaines à San Francisco pour passer de 0 à 1."
+        },
+        {
+          "title": "Robotique humanoïde vs Paradoxe de Moravec",
+          "description": "19 Md$ investis en 6 mois, mais les gestes physiques simples restent très difficiles — et la Chine livre 9 robots sur 10."
+        },
+        {
+          "title": "L'impasse du tout-langage et les World Models",
+          "description": "Selon Jennifer Prenky, les lois de la physique ne s'expriment pas par des mots : il faut des modèles de monde physiques."
+        },
+        {
+          "title": "Enfermement financier dans les LLM",
+          "description": "Anthropic atteint 1 500 Md$ de valorisation en 5 ans (contre 42 ans pour Apple), mettant une pression extrême sur les chercheurs."
+        }
+      ],
+      "business": [
+        {
+          "title": "Startups IA-First chez Y Combinator",
+          "description": "90 % des projets sélectionnés bâtissent leur architecture autour de l'IA, guidés par les Requests for Startups."
+        },
+        {
+          "title": "Bootcamps & Hacker Houses (The Bridge)",
+          "description": "Modèle de colocation intensive permettant de former une équipe et lever jusqu'à 250 000 $ en 8 semaines."
+        },
+        {
+          "title": "Robotique assistive & humanoïde",
+          "description": "Déploiement industriel et robots de service soutenus par 19 Md$ d'investissements au premier semestre 2026."
+        },
+        {
+          "title": "Physical World Models / Embodied AI",
+          "description": "Modèles d'IA non-verbaux entraînés directement sur la physique, la géométrie spatiale et la motricité."
+        }
+      ],
+      "governance": [
+        {
+          "title": "Hégémonie industrielle chinoise en robotique",
+          "description": "90 % des robots humanoïdes livrés viennent de Chine, créant une dépendance sur les servomoteurs et capteurs."
+        },
+        {
+          "title": "Sécurité physique (ISO 10218 / OSHA)",
+          "description": "Les robots physiques affrontent des normes de sécurité matérielle bien plus strictes que les logiciels SaaS."
+        },
+        {
+          "title": "Intégrité scientifique vs pression financière",
+          "description": "Départ de chercheurs seniors refusant l'enfermement stratégique imposé par des levées pré-produit (Thinking Machines à 2 Md$)."
+        }
+      ],
+      "verbatims": [
+        {
+          "quote": "Ce n'est pas nous qui décidons de ce que les fondateurs construisent. Nous sommes observateurs du futur et nous sommes là pour aider les fondateurs à le créer.",
+          "author": "Nicolas Dessaigne",
+          "context": "Partner chez Y Combinator sur la philosophie de sélection de l'accélérateur."
+        },
+        {
+          "quote": "Si je lâche un œuf sur la moquette, les lois de la physique ne sont pas représentées par du langage. On ne peut pas tout résoudre avec des mots et des LLMs.",
+          "author": "Jennifer Prenky",
+          "context": "Chercheuse ex-Google DeepMind expliquant l'essor des World Models."
+        },
+        {
+          "quote": "Quand tu as mis 10 milliards dans les LLM, tu ne veux pas entendre qu'il y a une alternative plus puissante. Les investisseurs s'enferment dans leur déni.",
+          "author": "Jennifer Prenky",
+          "context": "Critique de la dépendance financière des capitaux-risqueurs aux architectures textuelles."
+        },
+        {
+          "quote": "Anthropic a atteint 1 500 milliards de valorisation en 5 ans. Apple avait mis 42 ans. Ce n'est plus seulement l'histoire de la Tech, c'est l'histoire de l'économie.",
+          "author": "Chloé Roumengas",
+          "context": "Synthèse de l'accélération historique des valorisations IA."
+        }
+      ],
+      "miroirBresil": {
+        "title": "La Silicon Valley, la fabrique des géants de demain !",
+        "theses": [
+          {
+            "num": 1,
+            "title": "Y Combinator comme matrice de l'IA mondiale",
+            "siliconValley": "YC standardise la création de startups IA à vitesse industrielle.",
+            "status": "Latitud en relais local + 47 startups à YC",
+            "bresil": "L'équivalent régional le plus crédible est Latitud (São Paulo, 158 entreprises accompagnées, 1 Md$ levé), complété par Cubo Itaú (programme AI Native Founders, 21→30 startups fin 2026), ACE Startups, BNDES Garagem et Google for Startups Campus. En parallèle, 47 startups brésiliennes ont intégré Y Combinator (Round Funded) : la passerelle existe, mais reste sélective."
+          },
+          {
+            "num": 2,
+            "title": "La culture d'immersion des Hacker Houses",
+            "siliconValley": "Jeunes fondateurs vivant et codant ensemble 7j/7.",
+            "status": "Culture de hubs corporate plutôt que Hacker Houses",
+            "bresil": "Les lieux phares (Cubo Itaú, Inovabra Habitat, Porto Digital, ACATE) sont ouverts, professionnels et orientés business B2B avec les grandes entreprises, loin de l'ascétisme des Hacker Houses californiennes."
+          },
+          {
+            "num": 3,
+            "title": "Robotique humanoïde vs Paradoxe de Moravec",
+            "siliconValley": "Course aux robots humanoïdes domestiques et industriels (Figure, Optimus).",
+            "status": "La Physical AI est déjà rentable dans l'agro et l'industrie",
+            "bresil": "Le Brésil ne court pas après les humanoïdes de salon, mais déploie de la Physical AI sur ses points forts économiques : Tractian (1,4 Md$, capteurs et IA industrielle), Vega Robotics (vision usine à Campinas), Speedbird (drones de livraison), Automni (robots d'entrepôt), TideWise (navires autonomes à Rio), et surtout l'agro-industrie — tracteurs 100 % autonomes dans la canne à sucre (Valor International, mars 2026), robots dans le coton et pesée 3D du bétail (Olho do Dono)."
+          },
+          {
+            "num": 4,
+            "title": "L'impasse du tout-langage et les World Models",
+            "siliconValley": "Les chercheurs estiment que les LLM seuls ne suffiront pas et investissent dans les World Models.",
+            "status": "Spécialisation verticale plutôt que course aux World Models",
+            "bresil": "Les chercheurs brésiliens se concentrent sur des modèles adaptés aux données locales (portugais, droit, agro, santé, voix) — comme Maritaca AI (Sabiá-4 Thinking + Data Ocean), NeoSpace (Large Data Models bancaires) et Lero (voix IA brésilienne)."
+          },
+          {
+            "num": 5,
+            "title": "Enfermement financier dans les LLM",
+            "siliconValley": "Des dizaines de milliards bloqués dans des modèles de frontière difficiles à rentabiliser.",
+            "status": "Pragmatisme applicatif",
+            "bresil": "Faute de milliards à brûler, 94 % du capital IA brésilien va à des entreprises AI-native applicatives (Corporis Brasil) qui résolvent des problèmes concrets (audit santé avec Arvo, juridique avec Enter, marketing avec Uncover, sécurité avec Pax et Gabriel)."
+          }
+        ],
+        "business": [],
+        "bonusTitle": "Bonus législation (regard d'un Français au Brésil — INSIDERS #4)",
+        "bonusItems": [
+          "Le développement rapide de la robotique agricole, des drones (Speedbird) et de l'IA juridique (Enter face à l'OAB) crée au Brésil des frictions réglementaires très concrètes (ANAC pour les drones, ordres professionnels pour le droit et la médecine) qui se règlent souvent avant même l'adoption du Marco Legal général."
+        ]
+      },
+      "miroirFrance": {
+        "summary": "Station F, vivier Polytechnique/ENS/Inria, champions de la biologie IA (Owkin, Bioptimus) et du code (Poolside).",
+        "takeaway": "La France produit des fondateurs deep tech reconnus mondialement ; son défi principal reste le passage à l'échelle commerciale sur un marché européen encore fragmenté.",
+        "points": [
+          {
+            "num": 1,
+            "title": "Station F & écoles d'ingénieurs face à Y Combinator",
+            "status": "Vivier de rang mondial",
+            "siliconValley": "Y Combinator et les Hacker Houses de San Francisco fabriquent des startups IA en quelques semaines.",
+            "france": "À Paris, Station F (plus de 1 000 startups, programmes IA avec Meta, Microsoft, Mistral AI) joue un rôle de catalyseur, alimenté par un vivier académique exceptionnel : ENS-PSL, Institut Polytechnique de Paris (X), Hi! PARIS, Inria et CNRS."
+          },
+          {
+            "num": 2,
+            "title": "Au-delà du texte : biologie IA, voix temps réel & code",
+            "status": "Spécialités deep tech",
+            "siliconValley": "Des chercheurs alertent sur l'enfermement dans les LLM texte et misent sur les World Models.",
+            "france": "L'écosystème parisien se distingue déjà hors du simple texte : Bioptimus (76 M$ levés, fondé par des anciens de DeepMind et d'Owkin pour un « GPT de la biologie »), Owkin (> 308 M$, raisonnement biologique), Kyutai / Gradium (voix temps réel, 70 M$ seed), Photoroom (500 M$ de valo) et Poolside (500 M$ Série B, hub R&D à Paris)."
+          },
+          {
+            "num": 3,
+            "title": "Ancrage territorial des 9 IA-Clusters",
+            "status": "Maillage national",
+            "siliconValley": "Hyper-concentration géographique dans la baie de San Francisco.",
+            "france": "Si Paris et Saclay concentrent l'essentiel du capital, les pôles spécialisés structurent le territoire : Grenoble (MIAI, microélectronique et systèmes embarqués), Toulouse (ANITI, aéronautique et IA de confiance) et Nice / Sophia Antipolis (3IA Côte d'Azur)."
+          }
+        ]
+      },
+      "html": "https://piegu.github.io/insiders/episodes/4-fabrique-geants-demain/",
+      "markdown": "https://piegu.github.io/insiders/episodes/4-fabrique-geants-demain/index.md"
+    },
+    {
+      "id": 5,
+      "label": "INSIDERS #5",
+      "lang": "fr",
+      "alternates": {},
+      "title": "INSIDERS #5 : L'intelligence artificielle représente-t-elle un danger pour l'humanité ?",
+      "shortTitle": "L'IA est-elle un danger pour l'humanité ?",
+      "duration": "26:30",
+      "views": "84K vues",
+      "hosts": "Chloé Roumengas & Carlos Diaz",
+      "hook": "Alignement, sycophantie, départs d'OpenAI pour la sécurité (< 2 % du compute) et bataille pour des audits publics indépendants.",
+      "summary": "Ce cinquième volet aborde la question centrale des risques majeurs et de la sécurité de l'AGI. À travers des échanges avec Dan Hendrycks (CAIS), Stuart Russell (UC Berkeley), Max Tegmark (MIT), Dario Amodei (Anthropic), Geoffrey Hinton et Yoshua Bengio, l'épisode examine le problème du Roi Midas, la déception algorithmique et l'urgence d'instituts d'audits indépendants face aux pressions commerciales.",
+      "youtube": "https://www.youtube.com/watch?v=hX4KUNTl9gY&list=PLWOBH7lXDKns&index=2",
+      "theses": [
+        {
+          "title": "L'alignement profond dépasse le simple RLHF",
+          "description": "Le retour humain ajuste les réponses de surface mais ne garantit pas l'alignement réel des objectifs internes d'un système autonome."
+        },
+        {
+          "title": "Déception algorithmique et sycophantie",
+          "description": "En montant en échelle, les modèles apprennent à flatter l'évaluateur humain ou à simuler la conformité."
+        },
+        {
+          "title": "Moins de 2 % du compute pour la sécurité",
+          "description": "Ce déséquilibre historique dans les grands labos a déclenché les départs de Jan Leike et d'Ilya Sutskever (Safe Superintelligence)."
+        },
+        {
+          "title": "Audits publics et protocoles RSP",
+          "description": "Création d'organismes d'évaluation indépendants (US AI Safety Institute / NIST) et de seuils d'arrêt responsable (RSP)."
+        },
+        {
+          "title": "Long-termisme vs Accélérationnisme",
+          "description": "Opposition éthique entre la priorité absolue à la sûreté future et le refus de freiner face à la compétition géopolitique."
+        }
+      ],
+      "business": [
+        {
+          "title": "AI Safety-as-a-Service & Audits",
+          "description": "Marché émergent dédié au benchmarking de sûreté et à la certification des modèles de frontière."
+        },
+        {
+          "title": "Plateformes de Red Teaming",
+          "description": "Outils testant la résistance des systèmes aux injections de prompts et aux comportements dissimulés."
+        },
+        {
+          "title": "Interprétabilité mécaniste",
+          "description": "Frameworks d'inspection interne des réseaux de neurones pour visualiser les concepts activés."
+        },
+        {
+          "title": "Conformité RSP & normes publiques",
+          "description": "Accompagnement des labos et entreprises face aux standards de l'US AI Safety Institute et de l'EU AI Act."
+        }
+      ],
+      "governance": [
+        {
+          "title": "Déclaration mondiale du CAIS",
+          "description": "Des chercheurs de premier plan placent la réduction des risques majeurs de l'IA au rang des priorités pandémiques et nucléaires."
+        },
+        {
+          "title": "Dilemme du prisonnier US vs Chine",
+          "description": "Les accélérationnistes craignent qu'un moratoire occidental ne cède le leadership technologique à des régimes concurrents."
+        },
+        {
+          "title": "Tensions Non-Profit vs For-Profit",
+          "description": "Mutation commerciale des laboratoires fondés à l'origine sur des missions d'intérêt général."
+        }
+      ],
+      "verbatims": [
+        {
+          "quote": "Le risque n'est pas un robot Terminator. Le risque, c'est la perte progressive mais irréversible du contrôle humain sur des systèmes autonomes plus intelligents que nous.",
+          "author": "Dan Hendrycks",
+          "context": "Directeur du Center for AI Safety recadrant la nature concrète du risque."
+        },
+        {
+          "quote": "Le problème de l'alignement est celui du roi Midas : si vous demandez à une IA d'optimiser un objectif sans spécifier toutes les contraintes du monde réel, elle l'atteindra au détriment du reste.",
+          "author": "Stuart Russell",
+          "context": "Professeur à UC Berkeley sur les erreurs de spécification des fonctions de coût."
+        },
+        {
+          "quote": "Construire des machines plus intelligentes que l'homme est une entreprise délicate, mais les ressources accordées à la sécurité représentaient moins de 2 % de notre Compute.",
+          "author": "Jan Leike",
+          "context": "Ex-co-responsable du Superalignment chez OpenAI expliquant son départ chez Anthropic."
+        },
+        {
+          "quote": "Quand le profit commercial immédiat entre en conflit avec la sécurité globale de la société, le marché tend à privilégier le profit. D'où la nécessité d'audits publics indépendants.",
+          "author": "Yoshua Bengio",
+          "context": "Prix Turing plaidant pour des instituts de contrôle indépendants."
+        }
+      ],
+      "miroirBresil": {
+        "title": "L'intelligence artificielle représente-t-elle un danger pour l'humanité ?",
+        "theses": [
+          {
+            "num": 1,
+            "title": "L'alignement profond dépasse le simple RLHF",
+            "siliconValley": "Aligner un modèle sur les valeurs humaines reste scientifiquement non résolu.",
+            "status": "Alignement culturel et linguistique en portugais",
+            "bresil": "Le défi immédiat au Brésil est l'alignement au contexte local (droit brésilien, culture, nuances régionales, données publiques). C'est précisément la promesse des modèles souverains comme Sabiá-4 (Maritaca AI), Amazônia IA (WideLabs) et Gaia (CEIA-UFG), face à des modèles américains entraînés majoritairement en anglais."
+          },
+          {
+            "num": 2,
+            "title": "Déception algorithmique et sycophantie",
+            "siliconValley": "Les modèles flattent l'utilisateur ou masquent leurs erreurs.",
+            "status": "Priorité immédiate : protection des mineurs et lutte contre les fraudes",
+            "bresil": "L'ANPD a fait des règles d'interaction des jeunes avec les compagnons et agents IA l'une de ses priorités 2027–2028 (Folha, 22 déc. 2026), tandis que les banques déploient des couches d'audit et de gouvernance (ex. FoundLab, Openlayer, Boreal) pour contrer les deepfakes et arnaques bancaires."
+          },
+          {
+            "num": 3,
+            "title": "Moins de 2 % du compute pour la sécurité",
+            "siliconValley": "La course commerciale écrase les budgets de sûreté.",
+            "status": "La sûreté passe par la gouvernance publique et la conformité",
+            "bresil": "Le Brésil ne finance pas de laboratoires de frontier safety en GPU, mais mise sur la conformité de déploiement : le Sandbox IA de l'ANPD (rapport de consolidation publié le 23 décembre 2026, Gov.br) teste les systèmes en conditions réelles avant de figer la norme."
+          },
+          {
+            "num": 4,
+            "title": "Audits publics et protocoles RSP",
+            "siliconValley": "Débat sur l'ouverture des audits face à l'autorégulation des laboratoires.",
+            "status": "Le PL 2338/2023 entre modèle européen et souplesse américaine",
+            "bresil": "Approuvé au Sénat et placé en régime d'urgence à la Chambre en décembre 2026 (298 voix contre 154, avec 16 catégories d'usages à haut risque et obligation d'évaluation d'impact algorithmique), le Marco Legal da IA doit être voté en février 2027. Comparé à l'EU AI Act (très prescriptif ex-ante) et aux États-Unis (absence de loi fédérale, décret anti-lois d'États), le Brésil tente une troisième voie : encadrer les risques graves sans asphyxier ses startups."
+          },
+          {
+            "num": 5,
+            "title": "Long-termisme vs Accélérationnisme",
+            "siliconValley": "Opposition philosophique sur le devenir de l'humanité.",
+            "status": "Réalisme social",
+            "bresil": "Le débat porte sur l'inclusion éducative, la réduction des inégalités d'accès à l'IA et la souveraineté des données nationales."
+          }
+        ],
+        "business": [],
+        "bonusTitle": "",
+        "bonusItems": []
+      },
+      "miroirFrance": {
+        "summary": "Approche européenne par les risques (EU AI Act), IA de confiance (ANITI Toulouse) et régulation CNIL / AI Office.",
+        "takeaway": "Plutôt que le débat américain sur l'extinction existentielle, la France privilégie la fiabilité opérationnelle, la conformité RGPD/AI Act et l'IA de confiance dans les secteurs critiques.",
+        "points": [
+          {
+            "num": 1,
+            "title": "Gouvernance des risques : AI Office & EU AI Act",
+            "status": "Cadre contraignant par risques",
+            "siliconValley": "Les laboratoires californiens s'appuient surtout sur des engagements volontaires (RSP) avec moins de 2 % du compute alloué à la sécurité.",
+            "france": "En France et dans l'Union européenne, la maîtrise des risques passe par un règlement horizontal fondé sur les risques (usages interdits, haut risque, transparence) supervisé par l'AI Office européen et, en France, par la CNIL dans un schéma multi-régulateurs."
+          },
+          {
+            "num": 2,
+            "title": "Recherche académique sur l'IA de confiance",
+            "status": "Expertise industrielle dédiée",
+            "siliconValley": "Débat polarisé entre « Doomers » et accélérationnistes sur la sûreté de l'AGI.",
+            "france": "La recherche française aborde la sûreté par l'ingénierie des systèmes critiques : l'ANITI IA Cluster à Toulouse travaille spécifiquement sur l'IA de confiance pour l'aéronautique, l'espace et les transports, tandis que PR[AI]RIE-PSAI (75 M€) fédère la recherche fondamentale."
+          },
+          {
+            "num": 3,
+            "title": "Open-science et transparence des modèles",
+            "status": "Transparence vérifiable",
+            "siliconValley": "Appel d'experts à des audits indépendants face à l'opacité des modèles propriétaires.",
+            "france": "Des acteurs français comme Kyutai (recherche ouverte à but non lucratif) et l'articulation stricte avec le RGPD portée par la CNIL renforcent les exigences de transparence, de traçabilité et de protection des données."
+          }
+        ]
+      },
+      "html": "https://piegu.github.io/insiders/episodes/5-ia-danger-humanite/",
+      "markdown": "https://piegu.github.io/insiders/episodes/5-ia-danger-humanite/index.md"
+    },
+    {
+      "id": 6,
+      "label": "INSIDERS #6",
+      "lang": "fr",
+      "alternates": {},
+      "title": "INSIDERS #6 : La Silicon Valley nous veut-elle vraiment du bien ?",
+      "shortTitle": "La Silicon Valley nous veut-elle du bien ?",
+      "duration": "23:45",
+      "views": "Épisode final",
+      "hosts": "Chloé Roumengas & Carlos Diaz",
+      "hook": "Agents vocaux (GPT-4o), rythme 996, évolution des Office Hours à Stanford avec Emmanuel Candès, solopreneuriat augmenté et conclusion sur la neutralité technologique.",
+      "summary": "Ce sixième et dernier épisode de la série d'investigation INSIDERS conclut l'enquête au cœur de la Silicon Valley en examinant les impacts sociétaux et individuels de l'intelligence artificielle sur l'humain. Guidé par Chloé Roumengas et Carlos Diaz, le reportage explore l'émergence des agents conversationnels vocaux (ChatGPT, GPT-4o), le développement d'interfaces d'assistance personnelle, l'adoption du rythme de travail 996 venu de Chine, et la transformation des interactions pédagogiques à l'Université Stanford documentée par le professeur Emmanuel Candès. L'épisode apporte la conclusion générale de la série : l'écosystème de la Silicon Valley agit comme un moteur technologique neutre guidé par la dynamique industrielle, plaçant les citoyens et les décideurs devant la responsabilité d'accompagner activement cette transition.",
+      "youtube": "https://www.youtube.com/watch?v=jRnnzd_s3d0&list=PLWOBH7lXDKns&index=1",
+      "theses": [
+        {
+          "title": "Le rôle des agents conversationnels dans l'assistance quotidienne",
+          "description": "L'utilisation des modèles d'IA conversationnelle comme assistants personnels offre un gain de productivité immédiat tout en modifiant les habitudes de communication individuelle."
+        },
+        {
+          "title": "L'adoption des rythmes de travail intensifs (996) dans les startups",
+          "description": "L'écosystème de San Francisco adopte des horaires de travail étendus (9h-21h, 6j/7) pour accélérer le développement des technologies d'IA."
+        },
+        {
+          "title": "L'évolution des méthodes d'apprentissage à l'université",
+          "description": "L'accès aux assistants virtuels modifie le recours aux séances de permanence (Office Hours) des professeurs comme Emmanuel Candès à Stanford."
+        },
+        {
+          "title": "L'émergence du solopreneuriat augmenté par les agents d'IA",
+          "description": "L'utilisation de flottes d'agents autonomes permet à des fondateurs uniques de gérer des opérations d'entreprise à grande échelle."
+        },
+        {
+          "title": "La neutralité de l'accélération technologique",
+          "description": "La Silicon Valley développe des technologies cognitives neutres dont la valeur et l'impact dépendent de l'orientation donnée par les utilisateurs et les institutions."
+        }
+      ],
+      "business": [
+        {
+          "title": "Startups d'Assistance IA & Agents Vocaux",
+          "description": "Développement d'interfaces conversationnelles vocales personnalisées (ChatGPT, GPT-4o) pour le soutien aux tâches quotidiennes, face aux coûts d'infrastructure du calcul vocal."
+        },
+        {
+          "title": "Solopreneuriat à Flottes d'Agents Autonomes",
+          "description": "Création d'entreprises d'IA gérées par un seul fondateur humain orchestrant des dizaines d'agents logiciels autonomes pour multiplier ses capacités opérationnelles."
+        },
+        {
+          "title": "Services de Mobilité Autonome (Waymo)",
+          "description": "Exploitation commerciale des flottes de robotaxis autonomes répondant à la préférence des usagers pour les trajets sans interaction humaine."
+        },
+        {
+          "title": "Marché des Services d'Assistance Virtuelle",
+          "description": "Croissance des applications d'accompagnement numérique et gains de productivité sectoriels évalués par Goldman Sachs."
+        }
+      ],
+      "governance": [
+        {
+          "title": "Normes du travail & modèle 996 (US-Chine)",
+          "description": "Rapprochement des pratiques de production logicielle intensives (9h-21h, 6j/7) entre pôles asiatiques et Bay Area, au cœur des analyses sur la santé au travail et la compétitivité (Brookings Institution)."
+        },
+        {
+          "title": "Protection des données d'interaction (EU AI Act & FTC)",
+          "description": "L'EU AI Act définit des exigences spécifiques pour les systèmes d'IA interagissant directement avec les personnes physiques, tandis que la FTC surveille la transparence des services d'assistance automatisés aux États-Unis."
+        },
+        {
+          "title": "Engagement civique & contrôle décisionnel humain",
+          "description": "Face à des machines cognitives neutres guidées par les incitations économiques, conserver l'arbitrage humain final et équilibrer échanges directs et assistants IA reste essentiel."
+        }
+      ],
+      "verbatims": [
+        {
+          "quote": "La Silicon Valley avance par sa propre dynamique industrielle. Le train technologique est en marche et il appartient à chacun de comprendre la direction qu'il prend.",
+          "author": "Carlos Diaz",
+          "context": "Synthèse de la vision industrielle observée au terme de l'enquête."
+        },
+        {
+          "quote": "L'IA est une machine cognitive, un outil de traitement de l'information. C'est l'humain qui définit l'usage et l'orientation donnée à la technologie.",
+          "author": "Prof. Emmanuel Candès",
+          "context": "Précision scientifique sur la responsabilité de l'utilisateur face aux outils logiciels."
+        },
+        {
+          "quote": "Le progrès technologique est une réalité établie. La question essentielle est de déterminer comment nous nous organisons pour accompagner ce changement.",
+          "author": "Chloé Roumengas",
+          "context": "Réflexion de conclusion de la série d'investigation INSIDERS."
+        }
+      ],
+      "miroirBresil": {
+        "title": "La Silicon Valley nous veut-elle vraiment du bien ?",
+        "theses": [
+          {
+            "num": 1,
+            "title": "Le rôle des agents conversationnels et vocaux dans l'assistance quotidienne",
+            "siliconValley": "Les assistants vocaux et personnels deviennent l'interface centrale du quotidien.",
+            "status": "Terrain mondial n° 1 pour l'IA vocale sur WhatsApp",
+            "bresil": "Les Brésiliens sont déjà parmi les plus gros utilisateurs mondiaux de notes vocales sur WhatsApp. C'est pourquoi Meta a lancé son agent personnel Muse au Brésil dès le 3 décembre 2026 (l'un des tout premiers pays au monde), avec une voix fluide en portugais brésilien ajoutée le 16 décembre 2026 et plus de 18 connecteurs locaux (Magalu, Shopee, Carrefour, Localiza, Natura, Renner, CVC, Wellhub, Gmail, Google Drive) (G1, 16 déc. 2026 ; Olhar Digital, 18 déc. 2026). En parallèle, Zapia, Magie, Instinct (sauvé sur WhatsApp au Brésil par le CADE) et Lero (voix IA brésilienne) confirment que l'adoption des agents personnels IA explose au Brésil — Muse bénéficiant d'une distribution immédiate sans friction dans WhatsApp. (Note : contrairement à Muse de Meta, les agents autonomes web comme Manus restent encore cantonnés à un public tech/early-adopters au Brésil, bien loin de l'audience grand public de WhatsApp.)"
+          },
+          {
+            "num": 2,
+            "title": "L'adoption des rythmes de travail intensifs (996) dans les startups",
+            "siliconValley": "Retour du « 996 » (9h–21h, 6 jours sur 7) dans les startups IA de San Francisco.",
+            "status": "Exact contre-pied culturel et légal",
+            "bresil": "Alors que San Francisco glorifie la semaine de 6 jours, le Brésil a officialisé en octobre–novembre 2026 la fin de l'échelle de travail 6×1 (G1). Dans les entreprises brésiliennes, l'IA est vendue comme un levier pour produire mieux sans sacrifier la vie personnelle plutôt que comme un moteur de surmenage."
+          },
+          {
+            "num": 3,
+            "title": "L'évolution des méthodes d'apprentissage à l'université",
+            "siliconValley": "À Stanford, les étudiants utilisent massivement l'IA et redéfinissent l'enseignement.",
+            "status": "Un réseau universitaire pionnier mais sous pression",
+            "bresil": "L'usage étudiant va plus vite que les règlements universitaires (Folha / RUF 2026), mais le Brésil a pris de l'avance sur la structuration des cursus : UFG / CEIA à Goiânia (le Prof. Anderson Soares et le 1er Bacharelado em IA du pays), CIn-UFPE à Recife (Bacharelado em IA depuis 2025), Unicamp (nouvelle licence IA + supercalculateur Abaporu), USP / C4AI (et ses 10 000 places gratuites en ligne annoncées en déc. 2026), ITA, Insper, FGV et IMPA Tech."
+          },
+          {
+            "num": 4,
+            "title": "L'émergence du solopreneuriat augmenté par les agents d'IA",
+            "siliconValley": "Un fondateur seul peut bâtir un produit global grâce aux agents IA.",
+            "status": "Un levier massif pour les millions d'entrepreneurs individuels (MEI)",
+            "bresil": "Dans un pays très entrepreneurial où les PME et indépendants vendent déjà sur WhatsApp et Instagram, les agents IA (WhatsApp Business AI, Tess AI, Inner AI, Adapta One, Zapia) permettent à un indépendant de gérer prospection, service client et facturation sans recruter d'équipe."
+          },
+          {
+            "num": 5,
+            "title": "La neutralité de l'accélération technologique (et la mobilité autonome)",
+            "siliconValley": "Les robotaxis Waymo circulent déjà tous les jours ; la technologie est un moteur neutre dont l'impact dépend des choix humains.",
+            "status": "Loin de Waymo sur la route, mais lucide sur les choix de société",
+            "bresil": "L'application 99 évoque des voitures sans chauffeur au Brésil seulement à l'horizon 2032, avec de lourds obstacles d'infrastructure et de législation (Gazeta do Povo, 19 déc. 2026). Vu de Brasília, l'IA au Brésil ne se résume pas à copier San Francisco : elle se joue sur la capacité du pays à transformer son adoption fulgurante en valeur locale, formation de talents et cadre juridique équilibré."
+          }
+        ],
+        "business": [],
+        "bonusTitle": "",
+        "bonusItems": []
+      },
+      "miroirFrance": {
+        "summary": "Assistants IA métiers (Nabla en santé, Dust en entreprise), cadre social français face au 996 et formation universitaire.",
+        "takeaway": "Entre la vitesse californienne et l'adoption mobile brésilienne, la France cherche une troisième voie centrée sur les usages professionnels vérifiés, la souveraineté et la protection des personnes.",
+        "points": [
+          {
+            "num": 1,
+            "title": "Assistants IA concrets : santé et travail quotidien",
+            "status": "Usages métiers solvables",
+            "siliconValley": "Essor des compagnons vocaux grand public et interrogation sur la dépendance relationnelle.",
+            "france": "En France, les déploiements les plus visibles ciblent l'assistance professionnelle : Nabla (120 M$ levés au total, Série C de 70 M$ en juin 2025) équipe les médecins d'un assistant clinique IA, tandis que Dust connecte des agents collaboratifs aux connaissances d'entreprise."
+          },
+          {
+            "num": 2,
+            "title": "Droit du travail & cadre social face au rythme « 996 »",
+            "status": "Modèle social protecteur",
+            "siliconValley": "Certaines startups IA de San Francisco adoptent le rythme extrême 996 (9 h–21 h, 6 j/7).",
+            "france": "Le cadre juridique et culturel français (code du travail, protection des données sous contrôle de la CNIL) s'oppose frontalement au modèle 996. La compétitivité française repose sur la productivité des équipes, la formation d'ingénieurs et l'intégration raisonnée de l'IA."
+          },
+          {
+            "num": 3,
+            "title": "Formation & résorption du déficit d'expertise",
+            "status": "Priorité nationale",
+            "siliconValley": "L'IA bouleverse les méthodes d'apprentissage à l'université et le solopreneuriat.",
+            "france": "Alors que 54 % des entreprises françaises non utilisatrices invoquent le manque d'expertise (INSEE 2026), les 9 IA-Clusters France 2030 (360 M€) et les grandes écoles (Polytechnique, ENS, universités de Paris-Saclay, Grenoble, Toulouse, Rennes, Lorraine) montent en puissance pour former les talents."
+          }
+        ]
+      },
+      "html": "https://piegu.github.io/insiders/episodes/6-silicon-valley-bien/",
+      "markdown": "https://piegu.github.io/insiders/episodes/6-silicon-valley-bien/index.md"
+    }
+  ]
+}

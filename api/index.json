@@ -1,0 +1,166 @@
+{
+  "site": {
+    "name": "INSIDERS — IA dans la Silicon Valley, Brésil & France",
+    "url": "https://piegu.github.io/insiders/",
+    "description": "Exploration et fact-checking sourcé par Pierre Guillou sur la réalité de l'IA présentée dans les 6 épisodes d'INSIDERS (Silicon Carne, Nov./Déc. 2026) et Miroir Brésil-France: startups, pouvoir et enjeux."
+  },
+  "author": {
+    "name": "Pierre Guillou",
+    "description": "Français vivant à Brasília",
+    "url": "https://www.linkedin.com/in/pierreguillou/"
+  },
+  "defaultLang": "fr",
+  "languages": {
+    "available": [
+      "fr"
+    ],
+    "planned": [
+      "pt-BR",
+      "en"
+    ]
+  },
+  "locales": {
+    "fr": {
+      "lang": "fr",
+      "pages": [
+        {
+          "id": "home",
+          "title": "INSIDERS — IA dans la Silicon Valley, Brésil & France",
+          "description": "Exploration et fact-checking sourcé par Pierre Guillou sur la réalité de l'IA présentée dans les 6 épisodes d'INSIDERS (Silicon Carne, Nov./Déc. 2026) et Miroir Brésil-France: startups, pouvoir et enjeux.",
+          "html": "https://piegu.github.io/insiders/",
+          "markdown": "https://piegu.github.io/insiders/index.md"
+        },
+        {
+          "id": "episodes",
+          "title": "Les 6 épisodes d'INSIDERS Silicon Valley — Guide complet",
+          "description": "Accédez aux 6 épisodes d'INSIDERS (Silicon Carne) : vidéos intégrées, 30 thèses, opportunités business, verbatims et miroirs Brésil et France.",
+          "html": "https://piegu.github.io/insiders/episodes/",
+          "markdown": "https://piegu.github.io/insiders/episodes/index.md"
+        },
+        {
+          "id": "ep1",
+          "title": "INSIDERS #1 : Au cœur de la Silicon Valley (2026)",
+          "description": "Analyse de INSIDERS #1 : 5 thèses sur l'IA à San Francisco, opportunités, lois, verbatims, fact-checking et miroirs Brésil & France.",
+          "html": "https://piegu.github.io/insiders/episodes/1-au-coeur-silicon-valley/",
+          "markdown": "https://piegu.github.io/insiders/episodes/1-au-coeur-silicon-valley/index.md"
+        },
+        {
+          "id": "ep2",
+          "title": "INSIDERS #2 : Bulle IA, CapEx et revenus réels",
+          "description": "Décryptage de INSIDERS #2 : revenus IA face aux 2 500 Md$ de CapEx, CoreWeave, graphique, fact-checking et miroirs Brésil & France.",
+          "html": "https://piegu.github.io/insiders/episodes/2-bulle-ia/",
+          "markdown": "https://piegu.github.io/insiders/episodes/2-bulle-ia/index.md"
+        },
+        {
+          "id": "ep3",
+          "title": "INSIDERS #3 : Trump, Musk, Thiel et pouvoir Tech",
+          "description": "Analyse de INSIDERS #3 : influence politique de la Silicon Valley, Trump, Musk, Thiel, défense IA et miroirs Brésil & France.",
+          "html": "https://piegu.github.io/insiders/episodes/3-tech-pouvoir-trump-musk-thiel/",
+          "markdown": "https://piegu.github.io/insiders/episodes/3-tech-pouvoir-trump-musk-thiel/index.md"
+        },
+        {
+          "id": "ep4",
+          "title": "INSIDERS #4 : La fabrique des géants de demain",
+          "description": "Décryptage de INSIDERS #4 : capital-risque, vitesse de valorisation des startups IA, graphique et miroirs Brésil & France (20 min).",
+          "html": "https://piegu.github.io/insiders/episodes/4-fabrique-geants-demain/",
+          "markdown": "https://piegu.github.io/insiders/episodes/4-fabrique-geants-demain/index.md"
+        },
+        {
+          "id": "ep5",
+          "title": "INSIDERS #5 : L'IA est-elle un danger humain ?",
+          "description": "Analyse de INSIDERS #5 : alignement, sûreté IA, budget sécurité < 2 %, risques existentiels, fact-checking et miroirs Brésil & France.",
+          "html": "https://piegu.github.io/insiders/episodes/5-ia-danger-humanite/",
+          "markdown": "https://piegu.github.io/insiders/episodes/5-ia-danger-humanite/index.md"
+        },
+        {
+          "id": "ep6",
+          "title": "INSIDERS #6 : Silicon Valley et l'intérêt commun",
+          "description": "Décryptage de INSIDERS #6 : utopie tech, impact social et travail (996), verbatims, fact-checking et miroirs Brésil & France.",
+          "html": "https://piegu.github.io/insiders/episodes/6-silicon-valley-bien/",
+          "markdown": "https://piegu.github.io/insiders/episodes/6-silicon-valley-bien/index.md"
+        },
+        {
+          "id": "brazil",
+          "title": "Miroir Brésil IA : 8 dossiers, usages, startups et lois",
+          "description": "Dossier complet sur l'IA au Brésil par Pierre Guillou (Brasília) : usages, PBIA, PL 2338, startups, data centers, universités, 9 tableaux et graphique.",
+          "html": "https://piegu.github.io/insiders/miroir-bresil/",
+          "markdown": "https://piegu.github.io/insiders/miroir-bresil/index.md"
+        },
+        {
+          "id": "france",
+          "title": "Miroir France IA : usages, investissements, AI Act & Hub",
+          "description": "Dossier complet sur l'IA en France : adoption, levées, startups (Mistral, Poolside), institutions, pôles régionaux, AI Act et 6 tableaux comparatifs.",
+          "html": "https://piegu.github.io/insiders/miroir-france/",
+          "markdown": "https://piegu.github.io/insiders/miroir-france/index.md"
+        },
+        {
+          "id": "factcheck",
+          "title": "Fact-Checking INSIDERS : 13 fiches vérifiées sur l'IA",
+          "description": "Vérification scientifique des 13 affirmations clés de la série INSIDERS : MIT, Stanford HAI, NBER, PitchBook, CSIS, Gartner et Goldman Sachs par thème.",
+          "html": "https://piegu.github.io/insiders/fact-checking/",
+          "markdown": "https://piegu.github.io/insiders/fact-checking/index.md"
+        },
+        {
+          "id": "directory",
+          "title": "Annuaire INSIDERS : 194 intervenants, startups et labos",
+          "description": "Index complet A–Z des 194 personnalités, entreprises, fonds et institutions cités dans INSIDERS (Silicon Valley, Brésil, France), filtrable par pays.",
+          "html": "https://piegu.github.io/insiders/annuaire/",
+          "markdown": "https://piegu.github.io/insiders/annuaire/index.md"
+        },
+        {
+          "id": "glossary",
+          "title": "Glossaire IA INSIDERS : 17 définitions clés expliquées",
+          "description": "17 définitions claires et illustrées des concepts clés d'INSIDERS : AGI, p(doom), paradoxe de Moravec, agents IA, CapEx, alignement et souveraineté.",
+          "html": "https://piegu.github.io/insiders/glossaire-ia/",
+          "markdown": "https://piegu.github.io/insiders/glossaire-ia/index.md"
+        },
+        {
+          "id": "demarche",
+          "title": "Démarche, sources et crédits — INSIDERS par Pierre Guillou",
+          "description": "Méthodologie de vérification, profil de Pierre Guillou (Français vivant à Brasília), sources institutionnelles, crédits Silicon Carne et formulaire.",
+          "html": "https://piegu.github.io/insiders/demarche-sources/",
+          "markdown": "https://piegu.github.io/insiders/demarche-sources/index.md"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "episodes",
+          "url": "https://piegu.github.io/insiders/api/fr/episodes.json",
+          "description": "Les 6 épisodes INSIDERS #1 à #6, avec miroirs Brésil et France."
+        },
+        {
+          "id": "factcheck",
+          "url": "https://piegu.github.io/insiders/api/fr/factcheck.json",
+          "description": "Les 13 fiches de fact-checking."
+        },
+        {
+          "id": "annuaire",
+          "url": "https://piegu.github.io/insiders/api/fr/annuaire.json",
+          "description": "Annuaire A–Z des acteurs cités."
+        },
+        {
+          "id": "glossaire",
+          "url": "https://piegu.github.io/insiders/api/fr/glossaire.json",
+          "description": "Définitions du glossaire IA."
+        },
+        {
+          "id": "miroir-bresil",
+          "url": "https://piegu.github.io/insiders/api/fr/miroir-bresil.json",
+          "description": "Dossier Miroir Brésil."
+        },
+        {
+          "id": "miroir-france",
+          "url": "https://piegu.github.io/insiders/api/fr/miroir-france.json",
+          "description": "Dossier Miroir France."
+        }
+      ],
+      "queryParams": {
+        "q": "Terme de recherche. Renseigne la recherche Spotlight sur toute page, et le filtre de l’annuaire sur /annuaire/. Exemple : /episodes/1-au-coeur-silicon-valley/?q=Nubank",
+        "pays": "Pays de l’annuaire, insensible à la casse et aux accents. Exemples : /annuaire/?pays=Brésil, /annuaire/?pays=bresil, /annuaire/?pays=France, /annuaire/?pays=usa",
+        "ep": "Numéro d’épisode de 1 à 6, filtre du fact-checking. Exemple : /fact-checking/?ep=2",
+        "theme": "Thème du fact-checking. Exemple : /fact-checking/?theme=Économie%20%26%20Bulle",
+        "cat": "Catégorie du glossaire. Exemple : /glossaire-ia/?cat=Sécurité%20%26%20Éthique"
+      }
+    }
+  }
+}
