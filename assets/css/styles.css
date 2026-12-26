@@ -4289,3 +4289,15 @@ a.ep-hub-link .ep-slide-actions {
     transition: none;
   }
 }
+
+
+/* Offset uniforme pour toutes les ancres sous topbar + sous-menu sticky */
+html {
+  scroll-padding-top: calc(var(--topbar-h, 58px) + 76px);
+}
+main [id],
+section[id],
+aside[id],
+article[id] {
+  scroll-margin-top: calc(var(--topbar-h, 58px) + 76px);
+}

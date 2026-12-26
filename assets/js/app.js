@@ -902,8 +902,72 @@ function initStickySubnavAndBackToTop() {
   }
 }
 
+
+function scrollToAnchorCleanly(hash, behavior) {
+  if (!hash || hash.length < 2) return;
+  const id = decodeURIComponent(hash.slice(1));
+  const target = document.getElementById(id);
+  if (!target) return;
+  const topbar = document.querySelector('.site-topbar');
+  const subnav = document.getElementById('page-subnav');
+  const topbarH = topbar ? Math.round(topbar.getBoundingClientRect().height || 58) : 58;
+  const stuckSubnavH = subnav ? (subnav.classList.contains('is-stuck') ? Math.round(subnav.getBoundingClientRect().height) : 56) : 0;
+  const offset = topbarH + 4 + stuckSubnavH + 16;
+
+  // If subnav is not stuck yet and target is below it, collapsing .page-subnav-head reduces page height
+  let collapseDelta = 0;
+  if (subnav && !subnav.classList.contains('is-stuck')) {
+    const head = subnav.querySelector('.page-subnav-head');
+    if (head) {
+      const headRect = head.getBoundingClientRect();
+      if (headRect.height > 0) collapseDelta = Math.round(headRect.height + 16);
+    }
+  }
+
+  const rawTop = target.getBoundingClientRect().top + window.scrollY - offset - collapseDelta;
+  const destY = Math.max(0, Math.round(rawTop));
+  const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  window.scrollTo({ top: destY, behavior: reduced ? 'auto' : (behavior || 'smooth') });
+
+  // Second-pass precision adjustment once sticky state settles
+  window.setTimeout(() => {
+    const navRect = subnav ? subnav.getBoundingClientRect() : null;
+    const tbRect = topbar ? topbar.getBoundingClientRect() : null;
+    const minVisibleTop = (navRect && subnav.classList.contains('is-stuck') ? navRect.bottom : (tbRect ? tbRect.bottom : 64)) + 14;
+    const curTop = target.getBoundingClientRect().top;
+    if (curTop < minVisibleTop - 2) {
+      window.scrollBy({ top: Math.round(curTop - minVisibleTop), behavior: 'auto' });
+    }
+  }, 420);
+}
+
+function initCleanAnchorScroll() {
+  const subnav = document.getElementById('page-subnav');
+  if (subnav) {
+    subnav.addEventListener('click', (e) => {
+      const link = e.target.closest('a[href^="#"]');
+      if (!link) return;
+      const href = link.getAttribute('href');
+      if (!href || href.length < 2) return;
+      const target = document.getElementById(decodeURIComponent(href.slice(1)));
+      if (!target) return;
+      e.preventDefault();
+      if (history && history.pushState) {
+        history.pushState(null, '', href);
+      } else {
+        location.hash = href;
+      }
+      scrollToAnchorCleanly(href, 'smooth');
+    });
+  }
+  if (location.hash && location.hash.length > 1) {
+    window.setTimeout(() => scrollToAnchorCleanly(location.hash, 'auto'), 120);
+  }
+}
+
 document.addEventListener('DOMContentLoaded', function () {
   initReadingProgress();
   initPageSubnavSpy();
   initStickySubnavAndBackToTop();
+  initCleanAnchorScroll();
 });
