@@ -100,7 +100,7 @@
             "title": "San Francisco, épicentre mondial irremplaçable",
             "siliconValley": "San Francisco concentre une densité sans équivalent mondial de capitaux, de chercheurs et de fondateurs.",
             "status": "Différent",
-            "bresil": "Le Brésil fonctionne en réseau multipolaire : São Paulo concentre le capital et les sièges (67 startups sur les 282 du Mapa IA Brasil), Rio de Janeiro suit avec 20 startups, Campinas porte la recherche LLM (Maritaca AI), Recife inaugure l'INIA (R$ 120,65 M) avec Porto Digital, et Goiânia forme des promotions entières de bacheliers en IA au CEIA-UFG. Sur le plan financier, l'écart reste abyssal : les R$ 3,27 milliards (~550–600 M$) levés en 2026 par les startups IA brésiliennes représentent un record national, mais moins d'1 % du VC IA américain. Pourtant, côté usages, le pays figure parmi les marchés les plus réactifs du monde (ChatGPT n° 1 des téléchargements en 2026)."
+            "bresil": "Le Brésil fonctionne en réseau multipolaire : São Paulo concentre le capital et les sièges (68 startups sur les 189 localisées du Mapa IA Brasil, 282 au total), Rio de Janeiro suit avec 22 startups, Campinas porte la recherche LLM (Maritaca AI), Recife inaugure l'INIA (R$ 120,65 M) avec Porto Digital, et Goiânia forme des promotions entières de bacheliers en IA au CEIA-UFG. Sur le plan financier, l'écart reste abyssal : les R$ 3,27 milliards (~550–600 M$) levés en 2026 par les startups IA brésiliennes représentent un record national, mais moins d'1 % du VC IA américain. Pourtant, côté usages, le pays figure parmi les marchés les plus réactifs du monde (ChatGPT n° 1 des téléchargements en 2026)."
           },
           {
             "num": 2,
@@ -142,21 +142,21 @@
       },
       "miroirFrance": {
         "summary": "Paris premier pôle IA d'Europe continentale, 18 % des entreprises françaises équipées (INSEE 2026) et stratégie open-weight.",
-        "takeaway": "La France combine recherche mathématique de pointe, électricité bas carbone (> 95 % en 2025 selon RTE) et champions open-weight, mais reste confrontée à la rareté du capital late-stage face à la Silicon Valley.",
+        "takeaway": "La France combine recherche mathématique de pointe, électricité bas carbone (95,2 % dont 68,1 % de nucléaire en 2025 selon RTE) et champions open-weight, mais reste confrontée à la rareté du capital late-stage face à la Silicon Valley.",
         "points": [
           {
             "num": 1,
             "title": "Paris & 9 IA-Clusters face à San Francisco",
             "status": "Pôle européen multipolaire",
             "siliconValley": "San Francisco concentre une densité unique de capitaux, de chercheurs et de fondateurs IA.",
-            "france": "Paris s'est imposé comme premier pôle IA d'Europe continentale (Station F, Mistral AI, Kyutai, Dust, Photoroom), adossé à 9 IA-Clusters France 2030 dotés de 360 M€ (Paris, Saclay, Grenoble, Toulouse, Nice, Rennes, Lorraine) et à une école mathématique de rang mondial (ENS, Polytechnique, Inria, CNRS)."
+            "france": "Paris s'est imposé comme premier pôle IA d'Europe continentale (Station F, Mistral AI, Kyutai, Dust, Photoroom), adossé à 9 IA-Clusters France 2030 dotés de 360 M€ (2 à Paris, 2 à Saclay, Grenoble, Toulouse, Nice, Rennes, Lorraine) et à une école mathématique de rang mondial (ENS, Polytechnique, Inria, CNRS)."
           },
           {
             "num": 2,
             "title": "Rôle moteur de l'État & du calcul public",
             "status": "Fort levier public",
             "siliconValley": "La Silicon Valley s'est construite sur les commandes publiques américaines (DARPA, NASA).",
-            "france": "En France, l'État structure la base de calcul et de financement : 4ᵉ extension du supercalculateur Jean Zay (puissance IA multipliée par 4 en mai 2025), projet AI Factory France (EuroHPC) et Bpifrance (240 M€ investis en capital développement IA en 2025, contre 17 M€ en 2024)."
+            "france": "En France, l'État structure la base de calcul et de financement : 4ᵉ extension du supercalculateur Jean Zay (puissance IA multipliée par 4 en mai 2025), projet AI Factory France (EuroHPC) et Bpifrance (240 M€ investis en capital développement dans 9 sociétés IA en 2025 selon son bilan, contre 17 M€ en 2024)."
           },
           {
             "num": 3,
@@ -170,7 +170,7 @@
             "title": "EU AI Act & CNIL : réguler sans bloquer",
             "status": "Cadre européen échelonné",
             "siliconValley": "Les États-Unis privilégient la dérégulation fédérale et contestent les lois d'États.",
-            "france": "La France applique l'EU AI Act avec la CNIL comme autorité de référence : obligations sur les modèles à usage général depuis août 2025, mais report au 2 décembre 2027 des obligations « haut risque » de l'annexe III (Digital Omnibus, règlement UE 2026/1744)."
+            "france": "La France applique l'EU AI Act (obligations modèles à usage général depuis août 2025 ; report au 2 décembre 2027 des obligations « haut risque » de l'annexe III par le Digital Omnibus, règlement UE 2026/1744) ; la CNIL, compétente au titre du RGPD, est pressentie comme autorité de référence (texte adopté par le Sénat en fév. 2026, non encore promulgué fin 2026)."
           }
         ]
       },
@@ -270,7 +270,7 @@
             "title": "Une « bulle d'infrastructure nécessaire »",
             "siliconValley": "Des centaines de milliards investis en GPU et data centers, dont l'infrastructure survivra même en cas de correction.",
             "status": "Autre moteur, atout énergétique majeur",
-            "bresil": "Les 5 hyperscalers US investissent ~790 Md$ en 2026. Le Brésil joue une carte complémentaire : une matrice électrique très majoritairement renouvelable (hydraulique, éolien, solaire) qui attire des méga-projets de data centers — Ascenty (1,2 Md$), Scala (R$ 25 Md estimés par la FGV), et le complexe hyperscale de la ZPE du Pecém près de Fortaleza (câbles sous-marins vers l'Europe et les États-Unis + projet ByteDance/Voltalia validé en décembre 2026, Movimento Econômico)."
+            "bresil": "Un consensus FactSet (Jefferies / Al Jazeera, déc. 2026) estime à ~790 Md$ le CapEx 2026 des 5 principaux hyperscalers US. Le Brésil joue une carte complémentaire : une matrice électrique très majoritairement renouvelable (hydraulique, éolien, solaire) qui attire des méga-projets de data centers — Ascenty (1,2 Md$), une étude FGV commandée par Scala (jusqu'à R$ 25 Md et 37 200 emplois mobilisables pour 100 MW), et le complexe hyperscale de la ZPE du Pecém près de Fortaleza (câbles sous-marins vers l'Europe et les États-Unis + projet ByteDance/Voltalia de R$ 181,7 Md avalisé en décembre 2026, Movimento Econômico)."
           },
           {
             "num": 2,
@@ -298,7 +298,7 @@
             "title": "Le Pari de Pascal et l'écart culturel US-Europe",
             "siliconValley": "L'Amérique mise tout sur l'IA par peur de rater la révolution, tandis que l'Europe hésite.",
             "status": "Entre les deux",
-            "bresil": "Le secteur privé brésilien adopte l'IA à vitesse américaine (notamment les banques, l'agro et le retail), mais l'investissement public et la fiscalité avancent à vitesse lente : Reuters (18 déc. 2026) alerte que les retards autour du régime fiscal ReData mettent en péril jusqu'à 15 milliards de dollars d'investissements data centers au Brésil."
+            "bresil": "Le secteur privé brésilien adopte l'IA à vitesse américaine (notamment les banques, l'agro et le retail), mais l'investissement public et la fiscalité avancent à vitesse lente : Reuters (18 déc. 2026, citant la Brasscom) alerte que les retards autour du régime fiscal ReData mettent en péril jusqu'à 15 milliards de dollars d'investissements data centers au Brésil (~5 Md$ déjà perdus et 10 Md$ encore à risque)."
           }
         ],
         "business": [
@@ -311,7 +311,7 @@
         ]
       },
       "miroirFrance": {
-        "summary": "109 Md€ annoncés au Sommet de Paris, Mistral AI valorisé > 21 Md€ et prêt de 229 M€ pour son data center aux Ulis.",
+        "summary": "109 Md€ d'engagements privés pluriannuels annoncés au Sommet de Paris, Mistral AI valorisé > 21 Md€ et prêt de 229 M€ pour son data center aux Ulis.",
         "takeaway": "Moins exposée aux montages de financement circulaire californiens, la France avance avec un modèle hybride associant investissement public (Bpifrance, Jean Zay) et champions privés (Mistral AI).",
         "points": [
           {
@@ -319,7 +319,7 @@
             "title": "Engagements d'infrastructure & atout nucléaire",
             "status": "Atout énergétique majeur",
             "siliconValley": "Les hyperscalers américains déploient des centaines de milliards en CapEx et cherchent de l'électricité.",
-            "france": "Le Sommet pour l'action sur l'IA de Paris (fév. 2025) a annoncé 109 Md€ d'engagements pluriannuels en France. L'électricité française à plus de 95 % bas carbone (dont 68,3 % de nucléaire en 2025 selon RTE) constitue un avantage décisif pour les data centers, même si les délais de raccordement restent un défi."
+            "france": "Le Sommet pour l'action sur l'IA de Paris (fév. 2025) a annoncé 109 Md€ d'engagements privés pluriannuels en France (en grande partie des data centers, non encore décaissés). L'électricité française à 95,2 % bas carbone (dont 68,1 % de nucléaire en 2025 selon le bilan RTE) constitue un avantage décisif pour les data centers, même si les délais de raccordement restent un défi."
           },
           {
             "num": 2,
@@ -461,7 +461,7 @@
             "title": "Révolte contre l'antitrust et défense de l'Open Source",
             "siliconValley": "Les géants tech américains attaquent la FTC pour libérer les fusions et l'IA.",
             "status": "L'antitrust brésilien protège activement l'écosystème IA",
-            "bresil": "Exemple spectaculaire en décembre 2026 : quand Meta a interdit aux agents personnels IA rivaux (comme Instinct ou Twin) d'utiliser l'API WhatsApp Business dans le monde pour favoriser son propre agent Muse, le CADE a ouvert une procédure administrative qui a contraint Meta à maintenir une exception légale au Brésil (avec l'Europe et la Turquie) (CADE ; UOL Tilt, 11 déc. 2026)."
+            "bresil": "Exemple spectaculaire en décembre 2026 : quand Meta a interdit aux agents personnels IA rivaux (comme Instinct ou Twin) d'utiliser l'API WhatsApp Business dans le monde pour favoriser son propre agent Muse, le CADE a ordonné par mesure préventive (confirmée par le Tribunal) de rétablir l'accès et ouvert le 11 déc. 2026 un processus administratif contre Meta (procédure en cours, contestée par Meta) (CADE ; UOL Tilt, 11 déc. 2026)."
           },
           {
             "num": 5,
@@ -500,7 +500,7 @@
             "title": "Diaspora française & captation de valeur (Hugging Face)",
             "status": "Enjeu de contrôle antitrust",
             "siliconValley": "Révolte de la Silicon Valley contre l'antitrust (FTC) et concentration autour des géants américains.",
-            "france": "La diaspora française irrigue la Silicon Valley (Yann LeCun, Nicolas Dessaigne, Clément Delangue, Julien Chaumond, Carlos Diaz), mais la valeur créée risque d'être captée hors d'Europe : l'annonce du rachat d'Hugging Face par Nvidia pour 12,9 Md$ (sept. 2026) est soumise à l'examen de la Commission européenne."
+            "france": "La diaspora française irrigue la Silicon Valley (Yann LeCun, Nicolas Dessaigne, Clément Delangue, Julien Chaumond, Carlos Diaz), mais la valeur créée risque d'être captée hors d'Europe : l'annonce du rachat d'Hugging Face par Nvidia pour 12,93 Md$ (~12,9 Md$, sept. 2026, opération non encore close — closing prévu au S1 2027) est soumise à l'examen de la Commission européenne."
           }
         ]
       },
@@ -604,7 +604,7 @@
             "title": "Y Combinator comme matrice de l'IA mondiale",
             "siliconValley": "YC standardise la création de startups IA à vitesse industrielle.",
             "status": "Latitud en relais local + 47 startups à YC",
-            "bresil": "L'équivalent régional le plus crédible est Latitud (São Paulo, 158 entreprises accompagnées, 1 Md$ levé), complété par Cubo Itaú (programme AI Native Founders, 21→30 startups fin 2026), ACE Startups, BNDES Garagem et Google for Startups Campus. En parallèle, 47 startups brésiliennes ont intégré Y Combinator (Round Funded) : la passerelle existe, mais reste sélective."
+            "bresil": "L'équivalent régional le plus crédible est Latitud (São Paulo, 158 startups en portefeuille ayant levé 1 Md$ au total tous investisseurs confondus), complété par Cubo Itaú (programme AI Native Founders, 21→30 startups fin 2026), ACE Startups, BNDES Garagem et Google for Startups Campus. En parallèle, 47 startups brésiliennes ont intégré Y Combinator (Round Funded) : la passerelle existe, mais reste sélective."
           },
           {
             "num": 2,
@@ -642,7 +642,7 @@
         ]
       },
       "miroirFrance": {
-        "summary": "Station F, vivier Polytechnique/ENS/Inria, champions de la biologie IA (Owkin, Bioptimus) et du code (Poolside).",
+        "summary": "Station F, vivier Polytechnique/ENS/Inria, champions de la biologie IA (Owkin, Bioptimus), de la voix (Kyutai/Gradium) et de la création visuelle (Photoroom).",
         "takeaway": "La France produit des fondateurs deep tech reconnus mondialement ; son défi principal reste le passage à l'échelle commerciale sur un marché européen encore fragmenté.",
         "points": [
           {
@@ -657,7 +657,7 @@
             "title": "Au-delà du texte : biologie IA, voix temps réel & code",
             "status": "Spécialités deep tech",
             "siliconValley": "Des chercheurs alertent sur l'enfermement dans les LLM texte et misent sur les World Models.",
-            "france": "L'écosystème parisien se distingue déjà hors du simple texte : Bioptimus (76 M$ levés, fondé par des anciens de DeepMind et d'Owkin pour un « GPT de la biologie »), Owkin (> 308 M$, raisonnement biologique), Kyutai / Gradium (voix temps réel, 70 M$ seed), Photoroom (500 M$ de valo) et Poolside (500 M$ Série B, hub R&D à Paris)."
+            "france": "L'écosystème parisien se distingue déjà hors du simple texte : Bioptimus (76 M$ levés, fondé par des anciens de DeepMind et d'Owkin pour un « GPT de la biologie »), Owkin (304,1 M$ levés selon son kit presse, raisonnement biologique), Kyutai / Gradium (voix temps réel, 70 M$ seed) et Photoroom (Série B de 43 M$ à 500 M$ de valo en fév. 2024, 64 M$ levés au total) ; côté code, la société américaine Poolside (500 M$ Série B, oct. 2024) garde des semaines d'équipe mensuelles à Paris mais une présence locale réduite en 2026."
           },
           {
             "num": 3,
@@ -789,7 +789,7 @@
             "title": "Audits publics et protocoles RSP",
             "siliconValley": "Débat sur l'ouverture des audits face à l'autorégulation des laboratoires.",
             "status": "Le PL 2338/2023 entre modèle européen et souplesse américaine",
-            "bresil": "Approuvé au Sénat et placé en régime d'urgence à la Chambre en décembre 2026 (298 voix contre 154, avec 16 catégories d'usages à haut risque et obligation d'évaluation d'impact algorithmique), le Marco Legal da IA doit être voté en février 2027. Comparé à l'EU AI Act (très prescriptif ex-ante) et aux États-Unis (absence de loi fédérale, décret anti-lois d'États), le Brésil tente une troisième voie : encadrer les risques graves sans asphyxier ses startups."
+            "bresil": "Approuvé au Sénat en déc. 2024 (vote symbolique, 4 votes contraires) et placé en régime d'urgence à la Chambre en décembre 2026 (298 voix contre 154, Câmara dos Deputados), le Marco Legal da IA doit être voté en février 2027. Comparé à l'EU AI Act (très prescriptif ex-ante) et aux États-Unis (absence de loi fédérale, décret anti-lois d'États), le Brésil tente une troisième voie : encadrer les risques graves sans asphyxier ses startups."
           },
           {
             "num": 5,
@@ -812,7 +812,7 @@
             "title": "Gouvernance des risques : AI Office & EU AI Act",
             "status": "Cadre contraignant par risques",
             "siliconValley": "Les laboratoires californiens s'appuient surtout sur des engagements volontaires (RSP) avec moins de 2 % du compute alloué à la sécurité.",
-            "france": "En France et dans l'Union européenne, la maîtrise des risques passe par un règlement horizontal fondé sur les risques (usages interdits, haut risque, transparence) supervisé par l'AI Office européen et, en France, par la CNIL dans un schéma multi-régulateurs."
+            "france": "En France et dans l'Union européenne, la maîtrise des risques passe par un règlement horizontal fondé sur les risques (usages interdits, haut risque, transparence) supervisé par l'AI Office européen ; en France, aucun texte en vigueur ne désigne encore les autorités nationales fin 2026, la CNIL (compétente au titre du RGPD) étant pressentie dans le texte adopté par le Sénat en fév. 2026."
           },
           {
             "num": 2,
@@ -939,7 +939,7 @@
             "title": "L'évolution des méthodes d'apprentissage à l'université",
             "siliconValley": "À Stanford, les étudiants utilisent massivement l'IA et redéfinissent l'enseignement.",
             "status": "Un réseau universitaire pionnier mais sous pression",
-            "bresil": "L'usage étudiant va plus vite que les règlements universitaires (Folha / RUF 2026), mais le Brésil a pris de l'avance sur la structuration des cursus : UFG / CEIA à Goiânia (le Prof. Anderson Soares et le 1er Bacharelado em IA du pays), CIn-UFPE à Recife (Bacharelado em IA depuis 2025), Unicamp (nouvelle licence IA + supercalculateur Abaporu), USP / C4AI (et ses 10 000 places gratuites en ligne annoncées en déc. 2026), ITA, Insper, FGV et IMPA Tech."
+            "bresil": "L'usage étudiant va plus vite que les règlements universitaires (Folha / RUF 2026), mais le Brésil a pris de l'avance sur la structuration des cursus : UFG / CEIA à Goiânia (le Prof. Anderson Soares et le 1er Bacharelado em IA du pays), CIn-UFPE à Recife (Bacharelado em IA depuis 2025), Unicamp (nouvelle licence IA + supercalculateur Abaporu), USP / C4AI (et ses 2 cours d'extension en ligne gratuits de 5 h avec certificat — 10 000 places au S1 2027), ITA, Insper, FGV et IMPA Tech."
           },
           {
             "num": 4,
@@ -983,7 +983,7 @@
             "title": "Formation & résorption du déficit d'expertise",
             "status": "Priorité nationale",
             "siliconValley": "L'IA bouleverse les méthodes d'apprentissage à l'université et le solopreneuriat.",
-            "france": "Alors que 54 % des entreprises françaises non utilisatrices invoquent le manque d'expertise (INSEE 2026), les 9 IA-Clusters France 2030 (360 M€) et les grandes écoles (Polytechnique, ENS, universités de Paris-Saclay, Grenoble, Toulouse, Rennes, Lorraine) montent en puissance pour former les talents."
+            "france": "Alors que 54 % des entreprises françaises non utilisatrices invoquent le manque d'expertise (INSEE 2026), les 9 IA-Clusters France 2030 (360 M€) et les grandes écoles (Polytechnique, ENS, universités de Paris-Saclay, Grenoble, Toulouse, Nice, Rennes, Lorraine) montent en puissance pour former les talents."
           }
         ]
       },

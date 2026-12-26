@@ -17,7 +17,7 @@ Index complet A–Z · 194 entités vérifiées
 Retrouvez les profils LinkedIn/X et sites officiels des personnalités, entreprises, fonds VC et laboratoires cités dans la série INSIDERS et dans les dossiers Miroir Brésil et Miroir France.
 
 Tous les pays (194)
-🇧🇷 Brésil (62)🇺🇸 États-Unis (60)🇫🇷 France (32)🌐 FR-US (20)🌐 CA-US (3)🌐 BR-US (3)🇳🇱 Pays-Bas (2)🌐 BR-DE (2)🌐 GB-US (2)🌐 DE-US (2)🇨🇦 Canada (1)🇮🇹 Italie (1)🇬🇧 Royaume-Uni (1)🌐 GB-CA (1)🌐 SE-US (1)🇹🇼 Taïwan (1)
+🇧🇷 Brésil (62)🇺🇸 États-Unis (61)🇫🇷 France (32)🌐 FR-US (19)🌐 CA-US (3)🌐 BR-US (3)🇳🇱 Pays-Bas (2)🌐 BR-DE (2)🌐 GB-US (2)🌐 DE-US (2)🇨🇦 Canada (1)🇮🇹 Italie (1)🇬🇧 Royaume-Uni (1)🌐 GB-CA (1)🌐 SE-US (1)🇹🇼 Taïwan (1)
 
 Tous les épisodes
 INSIDERS #1INSIDERS #2INSIDERS #3INSIDERS #4INSIDERS #5INSIDERS #6
@@ -213,7 +213,7 @@ Miroir France
 
 ## 🇫🇷Bpifrance
 
-Banque publique d'investissement : 240 M€ investis en capital développement dans l'IA en 2025
+Banque publique d'investissement : 240 M€ investis en capital développement dans 9 sociétés IA en 2025 (bilan Bpifrance)
 
 [bpifrance.fr](https://bpifrance.fr)
 
@@ -264,14 +264,14 @@ Professeur de statistique et mathématiques appliquées à Stanford
 
 [profiles.stanford.edu/emmanuel-candes](https://profiles.stanford.edu/emmanuel-candes)
 
-Portail officiel
+UFG / Jornal UFG
 Miroir Brésil
 
 ## 🇧🇷CEIA-UFG (Université fédérale de Goiás)
 
 Centre d'excellence en IA & incubateur / pépinière de startups IA, dirigé par le Prof. Anderson Soares (Goiânia)
 
-[ceia.ufg.br](https://ceia.ufg.br)
+[jornal.ufg.br/n/119862-ufg-cria-a-primeira-graduacao-em-inteligencia-artificial-do-pais](https://jornal.ufg.br/n/119862-ufg-cria-a-primeira-graduacao-em-inteligencia-artificial-do-pais)
 
 Portail officiel
 INSIDERS #5
@@ -323,7 +323,7 @@ Miroir France
 
 ## 🇫🇷CNIL
 
-Commission nationale de l'informatique et des libertés, autorité de référence pour l'AI Act en France
+Commission nationale de l'informatique et des libertés (autorité RGPD, pressentie pour l'AI Act en France)
 
 [cnil.fr](https://cnil.fr)
 
@@ -724,7 +724,7 @@ Miroir France
 
 ## 🇳🇱Eiso Kant
 
-Co-fondateur et CTO de Poolside (IA génie logiciel, hub R&D à Paris)
+Co-fondateur et co-CEO / CTO de Poolside (modèles IA de génie logiciel)
 
 [x.com/eisokant](https://x.com/eisokant)
 
@@ -1252,9 +1252,9 @@ Co-fondateur de Dust (plateforme d'agents IA d'entreprise, Paris)
 Site officiel
 Miroir France
 
-## 🌐Poolside
+## 🇺🇸Poolside
 
-Modèles IA dédiés au génie logiciel par renforcement, hub R&D majeur à Paris
+Société américaine de modèles IA dédiés au génie logiciel par renforcement (Série B 500 M$, oct. 2024)
 
 [poolside.ai](https://poolside.ai)
 
@@ -1456,7 +1456,7 @@ Miroir France
 
 ## 🇫🇷Station F
 
-Plus grand campus de startups au monde, programmes IA dédiés (Paris)
+Campus parisien emblématique rassemblant plus de 1 000 startups et des programmes IA dédiés (Paris)
 
 [stationf.co](https://stationf.co)
 
@@ -1714,7 +1714,7 @@ Miroir France
 
 ## 🌐Roxanne Varza
 
-Directrice de Station F (plus grand campus de startups au monde, Paris)
+Directrice de Station F (campus parisien de plus de 1 000 startups)
 
 [fr.linkedin.com/in/roxannevarza](https://fr.linkedin.com/in/roxannevarza)
 
@@ -1752,7 +1752,7 @@ Miroir France
 
 ## 🇺🇸Jason Warner
 
-Co-fondateur et CEO de Poolside (IA génie logiciel, hub R&D à Paris)
+Co-fondateur et co-CEO de Poolside (modèles IA de génie logiciel, États-Unis)
 
 [linkedin.com/in/jcw148](https://linkedin.com/in/jcw148)
 

@@ -139,7 +139,7 @@ L'antitrust brésilien protège activement l'écosystème IA
 
 Silicon Valley (INSIDERS #3) : Les géants tech américains attaquent la FTC pour libérer les fusions et l'IA.
 
-Au Brésil (Pierre, Brasília) : Exemple spectaculaire en décembre 2026 : quand Meta a interdit aux agents personnels IA rivaux (comme Instinct ou Twin) d'utiliser l'API WhatsApp Business dans le monde pour favoriser son propre agent Muse, le CADE a ouvert une procédure administrative qui a contraint Meta à maintenir une exception légale au Brésil (avec l'Europe et la Turquie) ([CADE](https://www.gov.br/cade/pt-br/assuntos/noticias/cade-instaura-processo-administrativo-contra-a-meta-por-restricoes-a-oferta-de-servicos-de-inteligencia-artificial-no-whatsapp) ; [UOL Tilt, 11 déc. 2026](https://www.uol.com.br/tilt/noticias/redacao/2026/12/11/whatsapp-restringe-agentes-de-ia-de-terceiros-enquanto-meta-expande-o-muse.ghtm)).
+Au Brésil (Pierre, Brasília) : Exemple spectaculaire en décembre 2026 : quand Meta a interdit aux agents personnels IA rivaux (comme Instinct ou Twin) d'utiliser l'API WhatsApp Business dans le monde pour favoriser son propre agent Muse, le CADE a ordonné par mesure préventive (confirmée par le Tribunal) de rétablir l'accès et ouvert le 11 déc. 2026 un processus administratif contre Meta (procédure en cours, contestée par Meta) ([CADE](https://www.gov.br/cade/pt-br/assuntos/noticias/cade-instaura-processo-administrativo-contra-a-meta-por-restricoes-a-oferta-de-servicos-de-inteligencia-artificial-no-whatsapp) ; [UOL Tilt, 11 déc. 2026](https://www.uol.com.br/tilt/noticias/redacao/2026/12/11/whatsapp-restringe-agentes-de-ia-de-terceiros-enquanto-meta-expande-o-muse.ghtm)).
 
 -
 
@@ -185,7 +185,7 @@ Enjeu de contrôle antitrust
 
 Silicon Valley (INSIDERS #3) : Révolte de la Silicon Valley contre l'antitrust (FTC) et concentration autour des géants américains.
 
-En France (repères vérifiés) : La diaspora française irrigue la Silicon Valley (Yann LeCun, Nicolas Dessaigne, Clément Delangue, Julien Chaumond, Carlos Diaz), mais la valeur créée risque d'être captée hors d'Europe : l'annonce du rachat d'Hugging Face par Nvidia pour 12,9 Md$ (sept. 2026) est soumise à l'examen de la Commission européenne.
+En France (repères vérifiés) : La diaspora française irrigue la Silicon Valley (Yann LeCun, Nicolas Dessaigne, Clément Delangue, Julien Chaumond, Carlos Diaz), mais la valeur créée risque d'être captée hors d'Europe : l'annonce du rachat d'Hugging Face par Nvidia pour 12,93 Md$ (~12,9 Md$, sept. 2026, opération non encore close — closing prévu au S1 2027) est soumise à l'examen de la Commission européenne.
 
 À retenir pour la France (INSIDERS #3) : Face au duo Washington–Silicon Valley, la France joue la carte de l'open-weight, du calcul public européen (EuroHPC) et du contrôle concurrentiel au niveau de l'Union européenne.
 

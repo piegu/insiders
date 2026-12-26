@@ -1,7 +1,7 @@
 ---
 lang: fr
 title: "Miroir France IA : usages, investissements, AI Act & Hub"
-description: "Dossier complet sur l'IA en France : adoption, levées, startups (Mistral, Poolside), institutions, pôles régionaux, AI Act et 6 tableaux comparatifs."
+description: "Dossier complet sur l'IA en France : adoption, levées, startups (Mistral AI, Kyutai, Dust), institutions, pôles régionaux, AI Act et 6 tableaux."
 canonical: https://piegu.github.io/insiders/miroir-france/
 markdown: https://piegu.github.io/insiders/miroir-france/index.md
 json: https://piegu.github.io/insiders/api/fr/miroir-france.json
@@ -26,7 +26,7 @@ Mis à jour le 26 décembre 2026
 
 - > 21 Md € — Valorisation Mistral AI : Série D de 3 Md € (sept. 2026) après ASML (2025).
 
-- 9 — IA-Clusters France 2030 : Paris, Saclay, Grenoble, Toulouse, Nice, Rennes, Lorraine (360 M€).
+- 9 — IA-Clusters France 2030 : 2 à Paris, 2 à Saclay, Grenoble, Toulouse, Nice, Rennes, Lorraine (360 M€).
 
 Synthèse et vérification : Pierre Guillou, Français vivant à Brasília
 
@@ -52,7 +52,7 @@ Série D de 3 Md € (sept. 2026) après ASML (2025)
 
 IA-Clusters France 2030
 
-Paris, Saclay, Grenoble, Toulouse, Nice, Rennes, Lorraine (360 M€)
+2 à Paris, 2 à Saclay, Grenoble, Toulouse, Nice, Rennes, Lorraine (360 M€)
 
 Forces structurelles & défis
 
@@ -61,13 +61,13 @@ Forces structurelles & défis
 | Dimension | Forces structurelles de la France | Défis face à la Silicon Valley |
 | --- | --- | --- |
 | Talents & recherche | École mathématique de rang mondial (médailles Fields, ENS, Polytechnique) ; Inria, CNRS et 9 IA-Clusters France 2030. | Fuite et attraction des talents : une partie des meilleurs chercheurs français travaille dans la Silicon Valley ou pour des groupes américains. |
-| Énergie & compute | Électricité très largement bas carbone (plus de 95 % en 2025, dont 68,3 % de nucléaire selon RTE) : un atout pour les data centers IA. | Capacités de calcul encore modestes face aux méga-clusters américains ; projets de data centers dépendants des délais de raccordement. |
+| Énergie & compute | Électricité très largement bas carbone (95,2 % en 2025, dont 68,1 % de nucléaire — 373,0 TWh sur 547,5 TWh selon le bilan électrique RTE 2025) : un atout pour les data centers IA. | Capacités de calcul encore modestes face aux méga-clusters américains ; projets de data centers dépendants des délais de raccordement. |
 | Modèles & stratégie | Stratégie assumée de modèles ouverts (open-weight) portée par Mistral AI et de laboratoires open-science comme Kyutai. | Écart de moyens : les tours de table américains se comptent en dizaines de milliards de dollars. |
-| Capital | Bpifrance a investi 240 M€ en capital développement dans l'IA en 2025 (contre 17 M€ en 2024) ; écosystème Station F. | Capital late-stage plus rare qu'aux États-Unis ; dépendance aux fonds américains pour les très grosses levées. |
+| Capital | Bpifrance a investi 240 M€ en capital développement dans 9 sociétés IA en 2025 selon son bilan (contre 17 M€ en 2024 ; certaines notes Caisse des Dépôts / presse mentionnent 220 M€) ; écosystème Station F. | Capital late-stage plus rare qu'aux États-Unis ; dépendance aux fonds américains pour les très grosses levées. |
 | Marché | Marché français solvable, grands groupes industriels et secteur public engagés dans l'IA. | Fragmentation du marché européen (langues, réglementations nationales, marchés publics). |
-| Diaspora & ponts | Diaspora française très présente dans la Silicon Valley (recherche, Y Combinator, Hugging Face, Silicon Carne). | Risque de voir la valeur créée par les fondateurs français captée ailleurs (ex. rachat de Hugging Face par Nvidia annoncé en sept. 2026, 12,9 Md$). |
+| Diaspora & ponts | Diaspora française très présente dans la Silicon Valley (recherche, Y Combinator, Hugging Face, Silicon Carne). | Risque de voir la valeur créée par les fondateurs français captée ailleurs (ex. rachat de Hugging Face par Nvidia annoncé en sept. 2026 pour 12,93 Md$ / ~12,9 Md$, closing prévu au S1 2027). |
 
-Le pont Silicon Valley ↔ France ↔ Brésil : la France brille par ses modèles fondamentaux, ses talents mathématiques et son électricité bas carbone ; la Silicon Valley par son capital-risque démesuré et sa vitesse d'exécution ; le Brésil par l'échelle de son marché intérieur (212 M d'habitants), son adoption mobile massive (WhatsApp, Pix) et ses champions verticaux. Trois modèles complémentaires, aucun n'étant la simple copie d'un autre.
+Le pont Silicon Valley ↔ France ↔ Brésil : la France brille par ses modèles fondamentaux, ses talents mathématiques et son électricité bas carbone ; la Silicon Valley par son capital-risque démesuré et sa vitesse d'exécution ; le Brésil par l'échelle de son marché intérieur (214,2 M d'habitants, estimation [IBGE 2026](https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/47878-populacao-estimada-do-pais-chega-a-214-2-milhoes-de-pessoas-em-2026)), son adoption mobile massive (WhatsApp, Pix) et ses champions verticaux. Trois modèles complémentaires, aucun n'étant la simple copie d'un autre.
 
 Entreprises, tailles & secteurs · INSEE 2026
 
@@ -75,7 +75,7 @@ Entreprises, tailles & secteurs · INSEE 2026
 
 | Indicateur | Chiffre vérifié | Source |
 | --- | --- | --- |
-| Entreprises (10 salariés et plus) utilisant l'IA | 18 % en 2025, contre 10 % en 2024 et environ 6 % en 2023 (proportion quasi triplée en deux ans) | INSEE, Insee Première n° 2120 (juil. 2026) |
+| Entreprises (10 salariés et plus) utilisant l'IA | 18 % en 2025, contre 10 % en 2024 et 6 % en 2023 (proportion multipliée par trois en deux ans) | INSEE, Insee Première n° 2120 (FR) · EN |
 | Comparaison européenne | Proche de la moyenne de l'Union européenne (20 %) | INSEE, juil. 2026 |
 | Grandes entreprises (250 salariés et plus) | 58 % utilisent l'IA | INSEE, juil. 2026 |
 | Petites entreprises (10 à 49 salariés) | 15 % utilisent l'IA | INSEE, juil. 2026 |
@@ -90,12 +90,12 @@ Sommet de Paris, supercalculateurs, Bpifrance & data centers
 
 | Levier | Repère vérifié (2025–2026) | Lecture |
 | --- | --- | --- |
-| Sommet pour l'action sur l'IA (Paris, fév. 2025) | 109 Md € d'investissements annoncés en France | Signal politique majeur ; une partie correspond à des engagements pluriannuels d'acteurs étrangers (data centers, cloud). |
+| Sommet pour l'action sur l'IA (Paris, fév. 2025) | 109 Md € d'engagements privés pluriannuels annoncés en France (Vie-publique) | Engagements privés (français et étrangers, en grande partie des data centers) sur plusieurs années, non encore décaissés. |
 | Supercalculateur Jean Zay (IDRIS-CNRS) | 4ᵉ extension : puissance de calcul multipliée par 4 (mai 2025) | Socle public du calcul IA pour la recherche française. |
 | AI Factory France (EuroHPC) | Projet lauréat du programme européen EuroHPC, lancé en 2025 | Ouvrir le calcul IA à la recherche, à l'industrie et aux services publics. |
-| Bpifrance | 240 M€ investis en capital développement dans l'IA en 2025 (17 M€ en 2024) ; engagement annoncé de 10 Md€ dans l'IA sur cinq ans (fév. 2025) | Bras financier public de la stratégie IA française. |
+| Bpifrance | 240 M€ investis en capital développement dans 9 sociétés IA en 2025 (17 M€ en 2024 ; bilan Bpifrance fév. 2026 — certaines notes CDC/presse citent 220 M€) ; engagement annoncé de 10 Md€ dans l'IA sur cinq ans (fév. 2025) | Bras financier public de la stratégie IA française. |
 | Infrastructure privée souveraine | Mistral AI : prêt bancaire de 229 M€ pour son centre de données aux Ulis (Essonne), déc. 2026 | Les champions français investissent désormais dans leur propre compute. |
-| IA-Clusters France 2030 | 9 clusters labellisés, 360 M€ au total | Maillage territorial de la recherche et de la formation en IA. |
+| IA-Clusters France 2030 | 9 clusters labellisés, 360 M€ au total (ANR / France 2030) | Maillage territorial de la recherche et de la formation en IA. |
 
 Données et levées vérifiées 2025–2026
 
@@ -103,13 +103,13 @@ Données et levées vérifiées 2025–2026
 
 | Startup / Labo | Domaine IA | Fondateurs clés | Repères vérifiés (2025–2026) |
 | --- | --- | --- | --- |
-| Mistral AI (Paris) | Modèles frontière & open-weight | Arthur Mensch, Guillaume Lample, Timothée Lacroix | Série C de 1,7 Md € menée par ASML (sept. 2025), puis Série D de 3 Md € valorisant l'entreprise à plus de 21 Md € (sept. 2026). |
-| Hugging Face (Paris / New York) | Plateforme mondiale de l'IA open-source | Clément Delangue, Julien Chaumond, Thomas Wolf | Fondée par trois Français ; Nvidia a annoncé son rachat pour 12,9 Md$ (sept. 2026), opération soumise à l'examen de la Commission européenne. |
-| Photoroom (Paris) | Studio visuel IA générative | Matthieu Rouif, Eliot Andres | Application mondiale d'édition photo IA pour e-commerce et créateurs ; 43 M$ levés à 500 M$ de valorisation. |
+| Mistral AI (Paris) | Modèles frontière & open-weight | Arthur Mensch, Guillaume Lample, Timothée Lacroix | Série C de 1,7 Md € menée par ASML (sept. 2025), puis Série D de 3 Md € valorisant l'entreprise à plus de 21 Md € (sept. 2026 ; Mistral AI). |
+| Hugging Face (Paris / New York) | Plateforme mondiale de l'IA open-source | Clément Delangue, Julien Chaumond, Thomas Wolf | Fondée par trois Français ; Nvidia a annoncé son rachat pour 12,93 Md$ (~12,9 Md$, sept. 2026), opération non encore close (closing prévu au S1 2027, soumise à l'examen de la Commission européenne). |
+| Photoroom (Paris) | Studio visuel IA générative | Matthieu Rouif, Eliot Andres | Application mondiale d'édition photo IA pour e-commerce et créateurs ; Série B de 43 M$ à 500 M$ de valorisation en fév. 2024 (64 M$ levés au total, TechCrunch) ; accélération vidéo et commerce agentique en nov. 2026 (Maddyness). |
 | Dust (Paris) | Agents IA d'entreprise multi-modèles | Stanislas Polu, Gabriel Hubert | Plateforme collaborative d'agents IA connectés aux connaissances internes ; Série B de 40 M$ (Abstract & Sequoia). |
 | Kyutai (Paris) | Laboratoire IA open-science | Xavier Niel, Rodolphe Saadé, Eric Schmidt (dir. Patrick Pérez) | Labo à but non lucratif doté d'environ 300 M€ ; créateur du modèle vocal temps réel Moshi et de la spin-off Gradium (70 M$ seed, déc. 2025). |
-| Poolside (Paris / US) | IA dédiée au génie logiciel | Jason Warner, Eiso Kant | Modèles de programmation par renforcement ; 500 M$ levés en Série B (eBay, Nvidia…) avec un hub R&D majeur à Paris. |
-| Owkin (Paris / New York) | IA pour la recherche biomédicale | Thomas Clozel, Gilles Wainrib | Fondée à Paris en 2016 ; plus de 308 M$ levés ; modèles de raisonnement biologique (OwkinZero) et collaboration avec Nvidia. |
+| Poolside (États-Unis / Europe) | IA dédiée au génie logiciel | Jason Warner, Eiso Kant | Société américaine (Delaware) ; Série B de 500 M$ (oct. 2024, Bain Capital Ventures, eBay, Nvidia ; TechCrunch). Présence française très réduite en 2026 (équipes européennes plus larges à Londres, Amsterdam et Zurich ; semaines d'équipe mensuelles à Paris). |
+| Owkin (Paris / New York) | IA pour la recherche biomédicale | Thomas Clozel, Gilles Wainrib | Fondée à Paris en 2016 ; 304,1 M$ levés selon son kit presse officiel ; modèles de raisonnement biologique (OwkinZero) et collaboration avec Nvidia. |
 | Nabla (Paris) | Assistant IA des médecins | Alexandre Lebrun, Delphine Groll, Martin Raison | Fondée en 2018 ; Série C de 70 M$ (juin 2025), 120 M$ levés au total ; direction générale confiée à Brian Manning en 2026. |
 | Bioptimus (Paris) | Modèles de fondation pour la biologie | Jean-Philippe Vert (co-fondateur & CEO) | Fondée en 2024 par des scientifiques issus de Google DeepMind et d'Owkin ; 76 M$ levés au total (janv. 2025) pour un « GPT de la biologie ». |
 
@@ -161,9 +161,9 @@ Vivier de fondateurs
 
 ### Station F
 
-Plus grand campus mondial
+Plus de 1 000 startups
 
-- Fondé par Xavier Niel et dirigé par Roxanne Varza, rassemblant plus de 1 000 startups au cœur de Paris.
+- Fondé par Xavier Niel et dirigé par Roxanne Varza, rassemblant plus de 1 000 startups au cœur de Paris (présenté à son inauguration en 2017 comme le plus grand campus de startups au monde).
 
 - Accueille des programmes dédiés à l'IA (Meta, Microsoft, Mistral AI…) et fait le pont avec les VC internationaux.
 
@@ -186,7 +186,7 @@ Fin décembre 2026
 | --- | --- | --- | --- |
 | Approche | Règlement horizontal fondé sur les risques (interdit, haut risque, transparence, risque minimal) | Pas de loi fédérale générale : décret exécutif de déc. 2025 contre les lois des États, contentieux en cours | Projet de loi inspiré de l'approche européenne par niveaux de risque |
 | Calendrier | Obligations des modèles à usage général depuis le 2 août 2025 ; obligations « haut risque » de l'annexe III reportées au 2 déc. 2027 par le Digital Omnibus (règlement (UE) 2026/1744) | Dérégulation fédérale affichée ; initiatives des États (Californie, Colorado) contestées | Urgence votée à la Chambre en déc. 2026 ; vote final reporté à février 2027 |
-| Autorités | AI Office européen ; en France, la CNIL comme autorité de référence dans un schéma réparti entre plusieurs régulateurs | Agences fédérales sectorielles | Gouvernance en cours de définition par le texte |
+| Autorités | AI Office européen ; en France, aucun texte en vigueur ne désigne encore les autorités nationales au 26 déc. 2026 — la CNIL (compétente au titre du RGPD) est pressentie dans le texte adopté par le Sénat le 18 fév. 2026 (non encore promulgué) | Agences fédérales sectorielles | Gouvernance en cours de définition par le texte |
 | Point de vigilance | Articulation avec le RGPD, dont la CNIL est aussi l'autorité de contrôle | Compétition entre États et gouvernement fédéral | Texte encore en discussion fin 2026 |
 
 Une source vérifiable, un chiffre récent ou un complément utile sur cette page ? Toutes les propositions sont relues et vérifiées par Pierre Guillou avant publication.

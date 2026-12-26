@@ -26,7 +26,7 @@ Mis à jour le 26 décembre 2026
 
 - Miroir Brésil : Une « bulle d'infrastructure nécessaire » (Autre moteur, atout énergétique majeur) ; Le piège du financement circulaire et des Neo-Clouds (Subi plutôt que pratiqué) ; Découplage entre revenus actuels et CapEx (Discipline financière beaucoup plus stricte).
 
-- Miroir France : 109 Md€ annoncés au Sommet de Paris, Mistral AI valorisé > 21 Md€ et prêt de 229 M€ pour son data center aux Ulis.
+- Miroir France : 109 Md€ d'engagements privés pluriannuels annoncés au Sommet de Paris, Mistral AI valorisé > 21 Md€ et prêt de 229 M€ pour son data center aux Ulis.
 
 Synthèse et vérification : Pierre Guillou, Français vivant à Brasília
 
@@ -112,7 +112,7 @@ Autre moteur, atout énergétique majeur
 
 Silicon Valley (INSIDERS #2) : Des centaines de milliards investis en GPU et data centers, dont l'infrastructure survivra même en cas de correction.
 
-Au Brésil (Pierre, Brasília) : Les 5 hyperscalers US investissent ~790 Md$ en 2026. Le Brésil joue une carte complémentaire : une matrice électrique très majoritairement renouvelable (hydraulique, éolien, solaire) qui attire des méga-projets de data centers — Ascenty (1,2 Md$), Scala (R$ 25 Md estimés par la FGV), et le complexe hyperscale de la ZPE du Pecém près de Fortaleza (câbles sous-marins vers l'Europe et les États-Unis + projet ByteDance/Voltalia validé en décembre 2026, [Movimento Econômico](https://movimentoeconomico.com.br/economia/portos/2026/12/23/data-center-de-r-1817-bi-e-amonia-verde-de-r-55-bi-ganham-aval-na-zpe-do-pecem/)).
+Au Brésil (Pierre, Brasília) : Un consensus FactSet (Jefferies / Al Jazeera, déc. 2026) estime à ~790 Md$ le CapEx 2026 des 5 principaux hyperscalers US. Le Brésil joue une carte complémentaire : une matrice électrique très majoritairement renouvelable (hydraulique, éolien, solaire) qui attire des méga-projets de data centers — Ascenty (1,2 Md$), une étude FGV commandée par Scala (jusqu'à R$ 25 Md et 37 200 emplois mobilisables pour 100 MW), et le complexe hyperscale de la ZPE du Pecém près de Fortaleza (câbles sous-marins vers l'Europe et les États-Unis + projet ByteDance/Voltalia de R$ 181,7 Md avalisé en décembre 2026, [Movimento Econômico](https://movimentoeconomico.com.br/economia/portos/2026/12/23/data-center-de-r-1817-bi-e-amonia-verde-de-r-55-bi-ganham-aval-na-zpe-do-pecem/)).
 
 -
 
@@ -148,7 +148,7 @@ Entre les deux
 
 Silicon Valley (INSIDERS #2) : L'Amérique mise tout sur l'IA par peur de rater la révolution, tandis que l'Europe hésite.
 
-Au Brésil (Pierre, Brasília) : Le secteur privé brésilien adopte l'IA à vitesse américaine (notamment les banques, l'agro et le retail), mais l'investissement public et la fiscalité avancent à vitesse lente : Reuters (18 déc. 2026) alerte que les retards autour du régime fiscal ReData mettent en péril jusqu'à 15 milliards de dollars d'investissements data centers au Brésil.
+Au Brésil (Pierre, Brasília) : Le secteur privé brésilien adopte l'IA à vitesse américaine (notamment les banques, l'agro et le retail), mais l'investissement public et la fiscalité avancent à vitesse lente : Reuters (18 déc. 2026, citant la Brasscom) alerte que les retards autour du régime fiscal ReData mettent en péril jusqu'à 15 milliards de dollars d'investissements data centers au Brésil (~5 Md$ déjà perdus et 10 Md$ encore à risque).
 
 Opportunités IA au Brésil (INSIDERS #2) :
 
@@ -173,7 +173,7 @@ Atout énergétique majeur
 
 Silicon Valley (INSIDERS #2) : Les hyperscalers américains déploient des centaines de milliards en CapEx et cherchent de l'électricité.
 
-En France (repères vérifiés) : Le Sommet pour l'action sur l'IA de Paris (fév. 2025) a annoncé 109 Md€ d'engagements pluriannuels en France. L'électricité française à plus de 95 % bas carbone (dont 68,3 % de nucléaire en 2025 selon RTE) constitue un avantage décisif pour les data centers, même si les délais de raccordement restent un défi.
+En France (repères vérifiés) : Le Sommet pour l'action sur l'IA de Paris (fév. 2025) a annoncé 109 Md€ d'engagements privés pluriannuels en France (en grande partie des data centers, non encore décaissés). L'électricité française à 95,2 % bas carbone (dont 68,1 % de nucléaire en 2025 selon le bilan RTE) constitue un avantage décisif pour les data centers, même si les délais de raccordement restent un défi.
 
 -
 

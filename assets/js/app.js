@@ -1040,120 +1040,97 @@ function initStickySubnavAndBackToTop() {
 
 function scrollToAnchorCleanly(hash, behavior) {
   if (!hash || hash.length < 2) return;
-  const id = decodeURIComponent(hash.slice(1));
+  let id;
+  try { id = decodeURIComponent(hash.slice(1)); } catch (_) { id = hash.slice(1); }
   const target = document.getElementById(id);
   if (!target) return;
 
-  const gap = 12;
-  function headingOf(el) {
-    if (/^H[1-6]$/.test(el.tagName)) return el;
-    return el.querySelector('h1, h2, h3, h4, h5, h6') || el;
-  }
+  const gap = 16;
+  // Bas réel de toutes les barres fixes/collantes visibles en haut de l'écran
+  // (barre du site + sous-menu interne s'il est encore visible).
   function coverBottom() {
+    let bottom = 0;
     const topbar = document.querySelector('.site-topbar');
+    if (topbar) {
+      const r = topbar.getBoundingClientRect();
+      if (r.height > 0 && r.bottom > 0) bottom = Math.max(bottom, r.bottom);
+    }
     const subnav = document.getElementById('page-subnav');
-    let bottom = topbar ? topbar.getBoundingClientRect().bottom : 0;
-    if (subnav) bottom = Math.max(bottom, subnav.getBoundingClientRect().bottom);
+    if (subnav) {
+      const r = subnav.getBoundingClientRect();
+      const cs = getComputedStyle(subnav);
+      const visible = r.height > 0 && r.bottom > 0 && cs.visibility !== 'hidden' && cs.display !== 'none';
+      // Le sous-menu ne compte que s'il est collé juste sous la barre du site.
+      if (visible && r.top <= bottom + 12) bottom = Math.max(bottom, r.bottom);
+    }
     return bottom;
   }
-  function gapNow() {
-    return headingOf(target).getBoundingClientRect().top - coverBottom();
+  // On aligne le haut de l'élément ciblé lui-même (et son titre s'il était plus haut),
+  // jamais un titre intérieur décalé par le padding du bloc (cas du panneau #contact).
+  function alignTop() {
+    const tTop = target.getBoundingClientRect().top;
+    const h = /^H[1-6]$/.test(target.tagName) ? target : target.querySelector('h1, h2, h3, h4, h5, h6');
+    if (!h) return tTop;
+    return Math.min(tTop, h.getBoundingClientRect().top);
   }
   function jump(y) {
     const maxScroll = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
     window.scrollTo({ top: Math.max(0, Math.min(maxScroll, Math.round(y))), behavior: 'instant' });
   }
-  function wait(ms) {
-    return new Promise(resolve => window.setTimeout(resolve, ms));
-  }
 
   const token = (scrollToAnchorCleanly._token = (scrollToAnchorCleanly._token || 0) + 1);
-
-  (async function settle() {
-    // Le menu interne change de hauteur en devenant sticky, et html a scroll-behavior:smooth.
-    // On cherche donc, par dichotomie et en saut instantané, le plus grand défilement
-    // où le titre reste sous la barre interne.
-    jump(window.scrollY + target.getBoundingClientRect().top - (coverBottom() + gap));
-    await wait(90);
+  // Quelques passes suffisent : la hauteur du sous-menu change quand il devient collant.
+  for (let i = 0; i < 4; i++) {
     if (token !== scrollToAnchorCleanly._token) return;
-
-    const maxScroll = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
-    let lo = 0;
-    let hi = maxScroll;
-    let best = null;
-    for (let i = 0; i < 18; i++) {
-      if (token !== scrollToAnchorCleanly._token) return;
-      const mid = (lo + hi) / 2;
-      jump(mid);
-      await wait(70);
-      if (token !== scrollToAnchorCleanly._token) return;
-      const g = gapNow();
-      if (g >= gap) {
-        best = window.scrollY;
-        lo = mid;
-      } else {
-        hi = mid;
-      }
-      if (hi - lo < 2) break;
-    }
-    if (best == null) {
-      // Aucun cran ne laisse la marge souhaitée : garder le plus grand défilement
-      // où le titre n'est pas caché, sinon le haut de page.
-      lo = 0;
-      hi = maxScroll;
-      for (let i = 0; i < 16; i++) {
-        if (token !== scrollToAnchorCleanly._token) return;
-        const mid = (lo + hi) / 2;
-        jump(mid);
-        await wait(70);
-        if (gapNow() >= -2) {
-          best = window.scrollY;
-          lo = mid;
-        } else {
-          hi = mid;
-        }
-        if (hi - lo < 2) break;
-      }
-    }
-    if (token !== scrollToAnchorCleanly._token) return;
-    jump(best == null ? 0 : best);
-    await wait(90);
-    if (token !== scrollToAnchorCleanly._token) return;
-    // Ajustement final si la barre sticky s'est recalée.
-    if (gapNow() < -2) {
-      jump(Math.max(0, window.scrollY - Math.ceil(-gapNow() + gap)));
-      await wait(90);
-    } else if (gapNow() < gap && gapNow() >= -2) {
-      // déjà visible, marge un peu courte : remonter légèrement si possible
-      jump(Math.max(0, window.scrollY - Math.ceil(gap - gapNow())));
-      await wait(80);
-      if (gapNow() < -2) jump(Math.max(0, window.scrollY - Math.ceil(-gapNow() + gap)));
-    }
-  })();
+    const delta = alignTop() - (coverBottom() + gap);
+    if (Math.abs(delta) < 1) break;
+    const before = window.scrollY;
+    jump(before + delta);
+    if (Math.abs(window.scrollY - before) < 1) break; // butée haut/bas de page
+  }
 }
 
 function initCleanAnchorScroll() {
-  const subnav = document.getElementById('page-subnav');
-  if (subnav) {
-    subnav.addEventListener('click', (e) => {
-      const link = e.target.closest('a[href^="#"]');
-      if (!link) return;
-      const href = link.getAttribute('href');
-      if (!href || href.length < 2) return;
-      const target = document.getElementById(decodeURIComponent(href.slice(1)));
-      if (!target) return;
-      e.preventDefault();
-      if (history && history.pushState) {
-        history.pushState(null, '', href);
-      } else {
-        location.hash = href;
-      }
-      scrollToAnchorCleanly(href, 'smooth');
-    });
+  // Tout lien interne vers une ancre de la même page (sous-menu, sommaires, boutons).
+  document.addEventListener('click', (e) => {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const link = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!link) return;
+    const href = link.getAttribute('href');
+    if (!href || href.length < 2) return;
+    let id;
+    try { id = decodeURIComponent(href.slice(1)); } catch (_) { id = href.slice(1); }
+    if (!document.getElementById(id)) return;
+    e.preventDefault();
+    if (history && history.pushState) history.pushState(null, '', href);
+    else location.hash = href;
+    scrollToAnchorCleanly(href, 'smooth');
+  });
+
+  // Arrivée directe par URL avec #ancre : le navigateur saute vers l'ancre après
+  // DOMContentLoaded, parfois après le chargement (polices, images). On recale donc
+  // plusieurs fois, sauf si le visiteur a déjà fait défiler lui-même.
+  let userActed = false;
+  const markUser = () => { userActed = true; };
+  ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(ev => window.addEventListener(ev, markUser, { passive: true }));
+
+  function settleFromUrl() {
+    if (userActed) return;
+    if (location.hash && location.hash.length > 1) scrollToAnchorCleanly(location.hash, 'auto');
+  }
+  function scheduleSettle() {
+    [0, 60, 160, 320, 600, 1000, 1600].forEach(ms => window.setTimeout(settleFromUrl, ms));
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => settleFromUrl());
   }
   if (location.hash && location.hash.length > 1) {
-    window.setTimeout(() => scrollToAnchorCleanly(location.hash, 'auto'), 120);
+    scheduleSettle();
+    window.addEventListener('load', scheduleSettle);
+    window.addEventListener('pageshow', scheduleSettle);
   }
+  window.addEventListener('hashchange', () => {
+    userActed = false;
+    scheduleSettle();
+  });
 }
 
 document.addEventListener('DOMContentLoaded', function () {

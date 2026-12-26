@@ -132,7 +132,7 @@ Un réseau universitaire pionnier mais sous pression
 
 Silicon Valley (INSIDERS #6) : À Stanford, les étudiants utilisent massivement l'IA et redéfinissent l'enseignement.
 
-Au Brésil (Pierre, Brasília) : L'usage étudiant va plus vite que les règlements universitaires ([Folha / RUF 2026](https://ruf.folha.uol.com.br/2026/noticias/uso-de-ia-por-estudantes-avanca-mais-rapido-que-a-regulacao-da-tecnologia-pelas-universidades.shtml)), mais le Brésil a pris de l'avance sur la structuration des cursus : UFG / CEIA à Goiânia (le Prof. Anderson Soares et le 1er Bacharelado em IA du pays), CIn-UFPE à Recife (Bacharelado em IA depuis 2025), Unicamp (nouvelle licence IA + supercalculateur Abaporu), USP / C4AI (et ses 10 000 places gratuites en ligne annoncées en déc. 2026), ITA, Insper, FGV et IMPA Tech.
+Au Brésil (Pierre, Brasília) : L'usage étudiant va plus vite que les règlements universitaires ([Folha / RUF 2026](https://ruf.folha.uol.com.br/2026/noticias/uso-de-ia-por-estudantes-avanca-mais-rapido-que-a-regulacao-da-tecnologia-pelas-universidades.shtml)), mais le Brésil a pris de l'avance sur la structuration des cursus : UFG / CEIA à Goiânia (le Prof. Anderson Soares et le 1er Bacharelado em IA du pays), CIn-UFPE à Recife (Bacharelado em IA depuis 2025), Unicamp (nouvelle licence IA + supercalculateur Abaporu), USP / C4AI (et ses 2 cours d'extension en ligne gratuits de 5 h avec certificat — 10 000 places au S1 2027), ITA, Insper, FGV et IMPA Tech.
 
 -
 
@@ -183,7 +183,7 @@ Priorité nationale
 
 Silicon Valley (INSIDERS #6) : L'IA bouleverse les méthodes d'apprentissage à l'université et le solopreneuriat.
 
-En France (repères vérifiés) : Alors que 54 % des entreprises françaises non utilisatrices invoquent le manque d'expertise (INSEE 2026), les 9 IA-Clusters France 2030 (360 M€) et les grandes écoles (Polytechnique, ENS, universités de Paris-Saclay, Grenoble, Toulouse, Rennes, Lorraine) montent en puissance pour former les talents.
+En France (repères vérifiés) : Alors que 54 % des entreprises françaises non utilisatrices invoquent le manque d'expertise (INSEE 2026), les 9 IA-Clusters France 2030 (360 M€) et les grandes écoles (Polytechnique, ENS, universités de Paris-Saclay, Grenoble, Toulouse, Nice, Rennes, Lorraine) montent en puissance pour former les talents.
 
 À retenir pour la France (INSIDERS #6) : Entre la vitesse californienne et l'adoption mobile brésilienne, la France cherche une troisième voie centrée sur les usages professionnels vérifiés, la souveraineté et la protection des personnes.
 

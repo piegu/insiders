@@ -3599,6 +3599,20 @@ a.pill-tab {
     border-top: 1px solid var(--inv-rule);
   }
 }
+/* Chiffres clés : titres, grands nombres, filets et descriptions alignés d'une carte à l'autre */
+@media (min-width: 601px) {
+  .kpi-strip .kpi-card {
+    display: grid;
+    grid-template-rows: subgrid;
+    grid-row: span 4;
+    align-content: start;
+  }
+  .kpi-strip .kpi-card::before {
+    grid-row: 1;
+    grid-column: 1;
+  }
+}
+
 @media (max-width: 600px) {
   .kpi-strip .kpi-grid {
     grid-template-columns: minmax(0, 1fr);
@@ -3926,7 +3940,7 @@ body {
 #glossary-cat-tabs,
 #glossary-grid,
 #contact {
-  scroll-margin-top: calc(var(--topbar-h, 58px) + 76px);
+  scroll-margin-top: var(--anchor-offset, calc(var(--topbar-h, 58px) + 76px));
 }
 
 /* ---------- 4. Accueil — Grille 2x3 des 6 épisodes (1 seul lien, liseré rouge #d70100) ---------- */
@@ -4293,13 +4307,13 @@ a.ep-hub-link .ep-slide-actions {
 
 /* Offset uniforme pour toutes les ancres sous topbar + sous-menu sticky */
 html {
-  scroll-padding-top: calc(var(--topbar-h, 58px) + 76px);
+  scroll-padding-top: var(--anchor-offset, calc(var(--topbar-h, 58px) + 76px));
 }
 main [id],
 section[id],
 aside[id],
 article[id] {
-  scroll-margin-top: calc(var(--topbar-h, 58px) + 76px);
+  scroll-margin-top: var(--anchor-offset, calc(var(--topbar-h, 58px) + 76px));
 }
 
 /* ---------- Bouton « Proposer une source ou un complément » (bas des pages de contenu) ---------- */
@@ -4373,5 +4387,21 @@ a.suggest-source-btn:focus-visible {
   a.suggest-source-btn {
     width: 100%;
     justify-content: center;
+  }
+}
+
+/* Décalage d'ancre : barre du site (décalée de 4 px) + sous-menu interne collant + marge */
+:root {
+  --anchor-offset: calc(var(--topbar-h, 66px) + 4px + 72px + 16px);
+}
+@media (max-width: 960px) {
+  :root {
+    /* Sans JavaScript le sous-menu interne reste déplié (titre + pastilles sur plusieurs lignes) */
+    --anchor-offset: 300px;
+  }
+}
+@media (max-width: 640px) {
+  :root {
+    --anchor-offset: 440px;
   }
 }

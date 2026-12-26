@@ -141,7 +141,7 @@ Le PL 2338/2023 entre modèle européen et souplesse américaine
 
 Silicon Valley (INSIDERS #5) : Débat sur l'ouverture des audits face à l'autorégulation des laboratoires.
 
-Au Brésil (Pierre, Brasília) : Approuvé au Sénat et placé en régime d'urgence à la Chambre en décembre 2026 (298 voix contre 154, avec 16 catégories d'usages à haut risque et obligation d'évaluation d'impact algorithmique), le Marco Legal da IA doit être voté en février 2027. Comparé à l'EU AI Act (très prescriptif ex-ante) et aux États-Unis (absence de loi fédérale, décret anti-lois d'États), le Brésil tente une troisième voie : encadrer les risques graves sans asphyxier ses startups.
+Au Brésil (Pierre, Brasília) : Approuvé au Sénat en déc. 2024 (vote symbolique, 4 votes contraires) et placé en régime d'urgence à la Chambre en décembre 2026 (298 voix contre 154, [Câmara dos Deputados](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao/?idProposicao=2665839)), le Marco Legal da IA doit être voté en février 2027. Comparé à l'EU AI Act (très prescriptif ex-ante) et aux États-Unis (absence de loi fédérale, décret anti-lois d'États), le Brésil tente une troisième voie : encadrer les risques graves sans asphyxier ses startups.
 
 -
 
@@ -165,7 +165,7 @@ Cadre contraignant par risques
 
 Silicon Valley (INSIDERS #5) : Les laboratoires californiens s'appuient surtout sur des engagements volontaires (RSP) avec moins de 2 % du compute alloué à la sécurité.
 
-En France (repères vérifiés) : En France et dans l'Union européenne, la maîtrise des risques passe par un règlement horizontal fondé sur les risques (usages interdits, haut risque, transparence) supervisé par l'AI Office européen et, en France, par la CNIL dans un schéma multi-régulateurs.
+En France (repères vérifiés) : En France et dans l'Union européenne, la maîtrise des risques passe par un règlement horizontal fondé sur les risques (usages interdits, haut risque, transparence) supervisé par l'AI Office européen ; en France, aucun texte en vigueur ne désigne encore les autorités nationales fin 2026, la CNIL (compétente au titre du RGPD) étant pressentie dans le texte adopté par le Sénat en fév. 2026.
 
 -
 

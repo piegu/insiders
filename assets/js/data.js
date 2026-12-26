@@ -464,7 +464,7 @@ const EPISODES = [
   {"name":"Monashees","type":"company","country":"BR","role":"Fonds de capital-risque brésilien historique actif dans la tech et l'IA (São Paulo)","episodes":[],"section":"Miroir Brésil","url":"monashees.com","platform":"Site officiel"},
   {"name":"Norte Ventures","type":"company","country":"BR","role":"Fonds VC brésilien early-stage très actif dans les startups IA (São Paulo)","episodes":[],"section":"Miroir Brésil","url":"norte.ventures","platform":"Site officiel"},
   {"name":"Cubo Itaú","type":"company","country":"BR","role":"Hub d'entrepreneuriat phare d'Amérique latine et programme AI Native Founders (São Paulo)","episodes":[],"section":"Miroir Brésil","url":"cubo.network","platform":"Site officiel"},
-  {"name":"CEIA-UFG (Université fédérale de Goiás)","type":"org","country":"BR","role":"Centre d'excellence en IA & incubateur / pépinière de startups IA, dirigé par le Prof. Anderson Soares (Goiânia)","episodes":[],"section":"Miroir Brésil","url":"ceia.ufg.br","platform":"Portail officiel"},
+  {"name":"CEIA-UFG (Université fédérale de Goiás)","type":"org","country":"BR","role":"Centre d'excellence en IA & incubateur / pépinière de startups IA, dirigé par le Prof. Anderson Soares (Goiânia)","episodes":[],"section":"Miroir Brésil","url":"jornal.ufg.br/n/119862-ufg-cria-a-primeira-graduacao-em-inteligencia-artificial-do-pais","platform":"UFG / Jornal UFG"},
   {"name":"USP — Universidade de São Paulo (C4AI)","type":"org","country":"BR","role":"Premier pôle universitaire IA d'Amérique latine, hôte du C4AI (USP / IBM / FAPESP)","episodes":[],"section":"Miroir Brésil","url":"c4ai.inova.usp.br","platform":"Portail officiel"},
   {"name":"Unicamp (Recod.ai & Abaporu)","type":"org","country":"BR","role":"Université d'État de Campinas : licence IA, supercalculateur Abaporu et berceau de Maritaca AI","episodes":[],"section":"Miroir Brésil","url":"unicamp.br","platform":"Portail officiel"},
   {"name":"ITA — Instituto Tecnológico de Aeronáutica","type":"org","country":"BR","role":"Grande école fédérale d'ingénierie de pointe et IA embarquée (São José dos Campos)","episodes":[],"section":"Miroir Brésil","url":"www.ita.br","platform":"Portail officiel"},
@@ -481,9 +481,9 @@ const EPISODES = [
   {"name":"Mistral AI","type":"company","country":"FR","role":"Champion européen des modèles IA frontière et open-weight, valorisé > 21 Md € (Paris)","episodes":[],"section":"Miroir France","url":"mistral.ai","platform":"Site officiel"},
   {"name":"Photoroom","type":"company","country":"FR","role":"Studio visuel IA générative pour l'e-commerce et les créateurs (Paris)","episodes":[],"section":"Miroir France","url":"photoroom.com","platform":"Site officiel"},
   {"name":"Dust","type":"company","country":"FR","role":"Plateforme collaborative d'agents IA d'entreprise multi-modèles (Paris)","episodes":[],"section":"Miroir France","url":"dust.tt","platform":"Site officiel"},
-  {"name":"Poolside","type":"company","country":"FR-US","role":"Modèles IA dédiés au génie logiciel par renforcement, hub R&D majeur à Paris","episodes":[],"section":"Miroir France","url":"poolside.ai","platform":"Site officiel"},
+  {"name":"Poolside","type":"company","country":"US","role":"Société américaine de modèles IA dédiés au génie logiciel par renforcement (Série B 500 M$, oct. 2024)","episodes":[],"section":"Miroir France","url":"poolside.ai","platform":"Site officiel"},
   {"name":"Kyutai","type":"org","country":"FR","role":"Laboratoire IA open-science à but non lucratif, créateur de Moshi et de la spin-off Gradium (Paris)","episodes":[],"section":"Miroir France","url":"kyutai.org","platform":"Portail officiel"},
-  {"name":"Station F","type":"org","country":"FR","role":"Plus grand campus de startups au monde, programmes IA dédiés (Paris)","episodes":[],"section":"Miroir France","url":"stationf.co","platform":"Portail officiel"},
+  {"name":"Station F","type":"org","country":"FR","role":"Campus parisien emblématique rassemblant plus de 1 000 startups et des programmes IA dédiés (Paris)","episodes":[],"section":"Miroir France","url":"stationf.co","platform":"Portail officiel"},
   {"name":"Inria","type":"org","country":"FR","role":"Institut national de recherche en sciences et technologies du numérique, pilote recherche IA","episodes":[],"section":"Miroir France","url":"inria.fr","platform":"Portail officiel"},
   {"name":"CNRS","type":"org","country":"FR","role":"Centre national de la recherche scientifique, co-pilote du PEPR IA France 2030","episodes":[],"section":"Miroir France","url":"cnrs.fr","platform":"Portail officiel"},
   {"name":"Institut PR[AI]RIE-PSAI","type":"org","country":"FR","role":"Institut interdisciplinaire d'IA à Paris (ENS-PSL, CNRS, Inria, Univ. Paris Cité — IA-Cluster)","episodes":[],"section":"Miroir France","url":"prairie-psai.fr","platform":"Portail officiel"},
@@ -537,14 +537,14 @@ const EPISODES = [
   {"name":"Gabriel Hubert","sortKey":"Hubert","type":"person","country":"FR","role":"Co-fondateur de Dust (plateforme d'agents IA d'entreprise, Paris)","episodes":[],"section":"Miroir France","url":"fr.linkedin.com/in/gabhubert","platform":"LinkedIn"},
   {"name":"Patrick Pérez","sortKey":"Pérez","type":"person","country":"FR","role":"CEO de Kyutai (laboratoire IA open-science, Paris)","episodes":[],"section":"Miroir France","url":"kyutai.org/team/","platform":"Site officiel"},
   {"name":"Xavier Niel","sortKey":"Niel","type":"person","country":"FR","role":"Fondateur d'Iliad / Station F et co-fondateur de Kyutai","episodes":[],"section":"Miroir France","url":"fr.linkedin.com/in/xavier-niel-7661aa43","platform":"LinkedIn"},
-  {"name":"Roxanne Varza","sortKey":"Varza","type":"person","country":"FR-US","role":"Directrice de Station F (plus grand campus de startups au monde, Paris)","episodes":[],"section":"Miroir France","url":"fr.linkedin.com/in/roxannevarza","platform":"LinkedIn"},
-  {"name":"Jason Warner","sortKey":"Warner","type":"person","country":"US","role":"Co-fondateur et CEO de Poolside (IA génie logiciel, hub R&D à Paris)","episodes":[],"section":"Miroir France","url":"linkedin.com/in/jcw148","platform":"LinkedIn"},
-  {"name":"Eiso Kant","sortKey":"Kant","type":"person","country":"NL","role":"Co-fondateur et CTO de Poolside (IA génie logiciel, hub R&D à Paris)","episodes":[],"section":"Miroir France","url":"x.com/eisokant","platform":"X Officiel"},
+  {"name":"Roxanne Varza","sortKey":"Varza","type":"person","country":"FR-US","role":"Directrice de Station F (campus parisien de plus de 1 000 startups)","episodes":[],"section":"Miroir France","url":"fr.linkedin.com/in/roxannevarza","platform":"LinkedIn"},
+  {"name":"Jason Warner","sortKey":"Warner","type":"person","country":"US","role":"Co-fondateur et co-CEO de Poolside (modèles IA de génie logiciel, États-Unis)","episodes":[],"section":"Miroir France","url":"linkedin.com/in/jcw148","platform":"LinkedIn"},
+  {"name":"Eiso Kant","sortKey":"Kant","type":"person","country":"NL","role":"Co-fondateur et co-CEO / CTO de Poolside (modèles IA de génie logiciel)","episodes":[],"section":"Miroir France","url":"x.com/eisokant","platform":"X Officiel"},
   {"name":"Bioptimus","type":"company","country":"FR","role":"Startup parisienne de modèles de fondation IA pour la biologie, 76 M$ levés (janv. 2025)","episodes":[],"section":"Miroir France","url":"bioptimus.com","platform":"Site officiel"},
   {"name":"Owkin","type":"company","country":"FR-US","role":"IA pour la recherche biomédicale, fondée à Paris en 2016 (Paris / New York)","episodes":[],"section":"Miroir France","url":"owkin.com","platform":"Site officiel"},
   {"name":"Nabla","type":"company","country":"FR","role":"Assistant IA des médecins (documentation clinique ambiante), fondée à Paris en 2018","episodes":[],"section":"Miroir France","url":"nabla.com","platform":"Site officiel"},
-  {"name":"Bpifrance","type":"org","country":"FR","role":"Banque publique d'investissement : 240 M€ investis en capital développement dans l'IA en 2025","episodes":[],"section":"Miroir France","url":"bpifrance.fr","platform":"Portail officiel"},
-  {"name":"CNIL","type":"org","country":"FR","role":"Commission nationale de l'informatique et des libertés, autorité de référence pour l'AI Act en France","episodes":[],"section":"Miroir France","url":"cnil.fr","platform":"Portail officiel"},
+  {"name":"Bpifrance","type":"org","country":"FR","role":"Banque publique d'investissement : 240 M€ investis en capital développement dans 9 sociétés IA en 2025 (bilan Bpifrance)","episodes":[],"section":"Miroir France","url":"bpifrance.fr","platform":"Portail officiel"},
+  {"name":"CNIL","type":"org","country":"FR","role":"Commission nationale de l'informatique et des libertés (autorité RGPD, pressentie pour l'AI Act en France)","episodes":[],"section":"Miroir France","url":"cnil.fr","platform":"Portail officiel"},
   {"name":"ANITI — IA Cluster Toulouse","type":"org","country":"FR","role":"Institut interdisciplinaire d'IA et IA-Cluster France 2030 (Université de Toulouse)","episodes":[],"section":"Miroir France","url":"aniti.univ-toulouse.fr","platform":"Portail officiel"},
   {"name":"MIAI Cluster (Grenoble)","type":"org","country":"FR","role":"Institut multidisciplinaire en IA et IA-Cluster France 2030 (Université Grenoble Alpes)","episodes":[],"section":"Miroir France","url":"miai-cluster.univ-grenoble-alpes.fr","platform":"Portail officiel"},
   {"name":"3IA Côte d'Azur","type":"org","country":"FR","role":"Institut interdisciplinaire d'IA et IA-Cluster France 2030 (Université Côte d'Azur, Nice / Sophia Antipolis)","episodes":[],"section":"Miroir France","url":"3ia.univ-cotedazur.eu","platform":"Portail officiel"},
@@ -687,17 +687,17 @@ const BRAZIL_MIRROR = {
   "positioning": {
     "kicker": "Miroir Brésil · Le regard d'un Français vivant à Brasília",
     "title": "Insider de l'IA au Brésil — Face à la Silicon Valley",
-    "lead": "Face à Carlos Diaz et Chloé Roumengas qui racontent depuis San Francisco comment les Américains investissent et utilisent l'IA, Pierre Guillou porte en miroir depuis Brasília (capitale fédérale) la voix d'un Français vivant au Brésil : une IA cent fois plus sobre en capital mais multipolaire, portée par des universités pionnières, une adoption fulgurante sur WhatsApp (jusqu'au lancement prioritaire de Meta Muse) et un débat réglementaire charnière entre l'EU AI Act et la dérégulation américaine.",
+    "lead": "Face à Carlos Diaz et Chloé Roumengas qui racontent depuis San Francisco comment les Américains investissent et utilisent l'IA, Pierre Guillou porte en miroir depuis Brasília (capitale fédérale) la voix d'un Français vivant au Brésil : une IA près de 500 fois plus sobre en capital (R$ 3,27 Md ≈ 550–600 M$ en 2026 vs 285,9 Md$ US en 2025) mais multipolaire, portée par des universités pionnières, une adoption fulgurante sur WhatsApp (jusqu'au lancement prioritaire de Meta Muse) et un débat réglementaire charnière entre l'EU AI Act et la dérégulation américaine.",
     "kpis": [
       {
         "value": "75,6 %",
         "label": "Adoption IA mobile",
-        "sub": "50,2 M d'utilisateurs (77 % Bain 2026, devant les US)"
+        "sub": "Utilisateurs smartphone IA (Mobile Time, juin 2026) · 50,2 M d'usagers (32 % internautes, TIC Domicílios 2025) · 77 % Bain (mars 2026)"
       },
       {
         "value": "R$ 3,27 Md",
         "label": "VC IA Brésil 2026",
-        "sub": "Record (+129 % vs 2025), 282 startups (Mapa IA Brasil)"
+        "sub": "Record (+129 % vs 2025) · 282 startups recensées au Mapa IA Brasil (146 financées depuis 2022)"
       },
       {
         "value": "2 / 100",
@@ -748,12 +748,12 @@ const BRAZIL_MIRROR = {
         "Autres"
       ],
       "values": [
-        51,
+        50,
         21,
         15,
-        13
+        14
       ],
-      "source": "Part des achats réalisés par agent IA au Brésil début déc. 2026 — Meta Muse n° 1 gratuit sur iPhone dès le 8 déc."
+      "source": "Commerce agentique mondial (étude Forter, 3–9 déc. 2026, 91 % des commandes Muse en Amérique du Nord — non spécifique au Brésil ; CNN Brasil) · Au Brésil, Meta Muse n° 1 gratuit iPhone le 8 déc."
     },
     "grokBotNote": "Transparence : aucune donnée publique d'usage propre à Grok Bot au Brésil n'existe à fin décembre 2026 ; la hausse ×11 de xAI/Grok en entreprise démarre toutefois un mois après son lancement."
   },
@@ -768,9 +768,9 @@ const BRAZIL_MIRROR = {
       "rows": [
         [
           "<strong>Capital-risque (VC) startups IA</strong>",
-          "<strong>2024 : R$ 1,42 Md · 2025 : R$ 1,43 Md · 2026 : R$ 3,27 Md</strong> (~550–600 M$) — record historique, 2026 pesant 43 % des <strong>R$ 7,54 Md</strong> levés depuis 2022 (<a href=\"https://www.sewegroup.com.br/sewe-informa-startups-ia-captacao-recorde-dezembro-2026\" target=\"_blank\" rel=\"noopener noreferrer\">Sewe Group / MSW Capital, déc. 2026</a>). Total depuis 2022 : <strong>> R$ 7,5 Md</strong> sur 282 startups (<a href=\"https://businessmoment.com.br/startups-brasileiras-de-ia-captam-r327-bilhoes-em-2026-mais-do-que-nos-dois-anos-anteriores-somados/\" target=\"_blank\" rel=\"noopener noreferrer\">Mapa IA Brasil / Business Moment, déc. 2026</a>).",
-          "<strong>20,9 Md$</strong> en 2025 (<a href=\"https://evy.so/facts/ai-investment-europe-vs-us/\" target=\"_blank\" rel=\"noopener noreferrer\">Stanford AI Index 2026</a>). En 2026, le VC européen atteint <strong>92,8 Md€</strong> (99,1 Md$), dont <strong>~75 % captés par l'IA</strong> (~53 Md€ de janv. à oct. 2026, ~65–70 Md€ annualisés). <strong>France</strong> : <strong>12,1 Md€</strong> levés par la French Tech en 2026 (mi-décembre), dont <strong>32,5 % pour Mistral AI (3 Md€) et AMI Labs (936 M€)</strong> (<a href=\"https://www.frenchweb.fr/figures/32-5-des-fonds-leves-par-la-french-tech-en-2026-vont-a-mistral-ai-et-ami-labs/0597c957-48d2-4a16-a56d-c78b053878c6\" target=\"_blank\" rel=\"noopener noreferrer\">FrenchWeb, 21 déc. 2026</a> ; <a href=\"https://startups-nation.fr/levees-de-fonds-french-tech-2026-bilan/\" target=\"_blank\" rel=\"noopener noreferrer\">Startups Nation</a>) (<a href=\"https://pitchbook.com/news/articles/europes-vc-surge-has-not-lifted-every-market\" target=\"_blank\" rel=\"noopener noreferrer\">PitchBook</a> ; <a href=\"https://www.comparethecloud.net/news/ai-took-75-of-european-startup-venture-capital-in-2026-with-portugal-at-985-analysis-finds\" target=\"_blank\" rel=\"noopener noreferrer\">Compare the Cloud, déc. 2026</a>).",
-          "<strong>285,9 Md$</strong> en 2025 (13,7× l'Europe, <a href=\"https://evy.so/facts/ai-investment-europe-vs-us/\" target=\"_blank\" rel=\"noopener noreferrer\">Stanford AI Index 2026</a>). En 2026, <strong>OpenAI et Anthropic</strong> ont à eux seuls levé <strong>228 Md$</strong> jusqu'au 7 déc. (70 % des 325 Md$ investis dans les labs de frontière) (<a href=\"https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/\" target=\"_blank\" rel=\"noopener noreferrer\">Crunchbase, 23 déc. 2026</a>). Rien qu'au <strong>T3 2026</strong>, le VC IA américain atteint <strong>91 Md$</strong> (<a href=\"https://aifundingtracker.com/ai-venture-capital-statistics/\" target=\"_blank\" rel=\"noopener noreferrer\">AI Funding Tracker</a>) ; les États-Unis ont investi 5× plus en IA en 9 mois que l'Europe en dix ans (<a href=\"https://www.trendingtopics.eu/state-of-european-tech-2026-us-ai-europe/\" target=\"_blank\" rel=\"noopener noreferrer\">State of European Tech 2026</a>)."
+          "<strong>2024 : R$ 1,42 Md · 2025 : R$ 1,43 Md · 2026 : R$ 3,27 Md</strong> (~550–600 M$) — record historique, 2026 pesant 43 % des <strong>R$ 7,54 Md</strong> levés depuis 2022 (<a href=\"https://www.sewegroup.com.br/sewe-informa-startups-ia-captacao-recorde-dezembro-2026\" target=\"_blank\" rel=\"noopener noreferrer\">Sewe Group / MSW Capital, déc. 2026</a>). Total depuis 2022 : <strong>> R$ 7,5 Md</strong> (203 tours à montant divulgué par 146 startups, sur 282 inscrites au <a href=\"https://mapaiabr.com.br/en/brazilian-ai-startups.html\" target=\"_blank\" rel=\"noopener noreferrer\">Mapa IA Brasil</a> ; <a href=\"https://businessmoment.com.br/startups-brasileiras-de-ia-captam-r327-bilhoes-em-2026-mais-do-que-nos-dois-anos-anteriores-somados/\" target=\"_blank\" rel=\"noopener noreferrer\">Business Moment, déc. 2026</a>).",
+          "<strong>20,9 Md$</strong> en 2025 (<a href=\"https://hai.stanford.edu/ai-index/2026-ai-index-report\" target=\"_blank\" rel=\"noopener noreferrer\">Stanford AI Index 2026</a>). En 2026, le VC européen tous secteurs atteint <strong>92,8 Md€</strong> (99,1 Md$) au 23 déc. (<a href=\"https://pitchbook.com/news/articles/europes-vc-surge-has-not-lifted-every-market\" target=\"_blank\" rel=\"noopener noreferrer\">PitchBook</a>) ; sur une base distincte (1er janv.–12 oct. 2026), l'IA capte <strong>75 % des 70,7 Md€</strong> investis, soit <strong>53,2 Md€</strong> (<a href=\"https://www.comparethecloud.net/news/ai-took-75-of-european-startup-venture-capital-in-2026-with-portugal-at-985-analysis-finds\" target=\"_blank\" rel=\"noopener noreferrer\">Compare the Cloud</a>). <strong>France</strong> : <strong>12,1 Md€</strong> levés par la French Tech à la mi-déc. 2026, dont <strong>32,5 % pour Mistral AI (3 Md€) et AMI Labs (936 M€)</strong> (<a href=\"https://www.frenchweb.fr/figures/32-5-des-fonds-leves-par-la-french-tech-en-2026-vont-a-mistral-ai-et-ami-labs/0597c957-48d2-4a16-a56d-c78b053878c6\" target=\"_blank\" rel=\"noopener noreferrer\">FrenchWeb, 22 déc. 2026</a>).",
+          "<strong>285,9 Md$</strong> en 2025 (13,7× l'Europe, <a href=\"https://hai.stanford.edu/ai-index/2026-ai-index-report\" target=\"_blank\" rel=\"noopener noreferrer\">Stanford AI Index 2026</a>). En 2026, <strong>OpenAI et Anthropic</strong> ont à eux seuls levé <strong>228 Md$</strong> jusqu'au 7 déc. (70 % des 325 Md$ investis dans les labs de frontière) (<a href=\"https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/\" target=\"_blank\" rel=\"noopener noreferrer\">Crunchbase, 23 déc. 2026</a>). Au <strong>T3 2026</strong>, les entreprises américaines lèvent <strong>91 Md$</strong> de VC tous secteurs (~57 % du VC mondial), tandis que le financement IA mondial du trimestre atteint <strong>102 Md$</strong> (<a href=\"https://aifundingtracker.com/ai-venture-capital-statistics/\" target=\"_blank\" rel=\"noopener noreferrer\">AI Funding Tracker</a>) ; les États-Unis ont investi 5× plus en IA en 9 mois que l'Europe en dix ans (<a href=\"https://www.trendingtopics.eu/state-of-european-tech-2026-us-ai-europe/\" target=\"_blank\" rel=\"noopener noreferrer\">State of European Tech 2026</a>)."
         ],
         [
           "<strong>Plans publics & souveraineté</strong>",
@@ -780,14 +780,14 @@ const BRAZIL_MIRROR = {
         ],
         [
           "<strong>CapEx Data Centers / Hyperscalers</strong>",
-          "Pipeline de dizaines de milliards de reais : <strong>Ascenty</strong> (1,2 Md$ / R$ 6 Md, <a href=\"https://tecflow.com.br/2026/11/18/ascenty-data-center-ia-brasil-r6-bilhoes/\" target=\"_blank\" rel=\"noopener noreferrer\">Tecflow</a>), <strong>Scala/FGV</strong> (R$ 25 Md estimés et 37 200 emplois), projet <strong>ByteDance/TikTok–Voltalia</strong> dans la ZPE du Pecém (Ceará, jusqu'à R$ 181,7 Md / 39 Md$ sur plusieurs phases, <a href=\"https://movimentoeconomico.com.br/economia/portos/2026/12/23/data-center-de-r-1817-bi-e-amonia-verde-de-r-55-bi-ganham-aval-na-zpe-do-pecem/\" target=\"_blank\" rel=\"noopener noreferrer\">Movimento Econômico, déc. 2026</a>), <strong>Microsoft : R$ 14,7 Md</strong> (2 data centers IA inaugurés en janv. 2026 à SP, <a href=\"https://g1.globo.com/tecnologia/noticia/2026/02/11/microsoft-inaugura-dois-data-centers-de-ia-no-brasil.ghtml\" target=\"_blank\" rel=\"noopener noreferrer\">G1</a>) ; <strong>AWS : R$ 10,1 Md jusqu'en 2034</strong>, après R$ 19,2 Md investis en 2011–2023 (<a href=\"https://www.cnnbrasil.com.br/economia/negocios/amazon-vai-investir-r-10-bi-no-brasil-para-expansao-de-data-centers/\" target=\"_blank\" rel=\"noopener noreferrer\">CNN Brasil</a>) ; <strong>Google Cloud</strong> : doublement de l'infrastructure brésilienne d'ici 2030, montant non divulgué (<a href=\"https://www.bloomberglinea.com.br/tech/google-cloud-vai-dobrar-infraestrutura-no-brasil-ate-2030-com-aumento-de-demanda-por-ia/\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg Línea, sept. 2026</a>) ; <strong>ByteDance/TikTok au Pecém</strong> : R$ 200 Md prévus (<a href=\"https://www1.folha.uol.com.br/internacional/en/business/2025/12/artificial-intelligence-fuels-multibillion-dollar-investments-in-data-centers-in-brazil.shtml\" target=\"_blank\" rel=\"noopener noreferrer\">Folha, déc. 2025</a>) ; l'ABDC estime à <strong>~20 Md$</strong> les nouveaux projets (+2 000 MW sur 800 MW existants : Scala, Elea, Omnia, Tecto…). <strong>Frein majeur</strong> : jusqu'à <strong>15 Md$</strong> menacés par les retards du régime fiscal <strong>ReData</strong> (<a href=\"https://www.reuters.com/world/americas/brazils-data-centers-face-15-billion-lost-investments-over-tax-incentive-delays-2026-12-18/\" target=\"_blank\" rel=\"noopener noreferrer\">Reuters, 18 déc. 2026</a>).",
+          "Pipeline de dizaines de milliards de reais : <strong>Ascenty</strong> (1,2 Md$ / R$ 6 Md, <a href=\"https://tecflow.com.br/2026/11/18/ascenty-data-center-ia-brasil-r6-bilhoes/\" target=\"_blank\" rel=\"noopener noreferrer\">Tecflow</a>), étude <strong>FGV commandée par Scala</strong> (un data center de 100 MW peut mobiliser jusqu'à R$ 25 Md et 37 200 emplois effets induits compris, <a href=\"https://www.geekzilla.com.br/brasil-ia-23-bilhoes-data-centers-fgv/\" target=\"_blank\" rel=\"noopener noreferrer\">GeekZilla</a>), projet <strong>ByteDance/TikTok–Voltalia</strong> dans la ZPE du Pecém (Ceará : <strong>R$ 181,7 Md</strong> avalisés en déc. 2026, <a href=\"https://movimentoeconomico.com.br/economia/portos/2026/12/23/data-center-de-r-1817-bi-e-amonia-verde-de-r-55-bi-ganham-aval-na-zpe-do-pecem/\" target=\"_blank\" rel=\"noopener noreferrer\">Movimento Econômico</a> ; estimation initiale jusqu'à R$ 200 Md selon <a href=\"https://www1.folha.uol.com.br/internacional/en/business/2025/12/artificial-intelligence-fuels-multibillion-dollar-investments-in-data-centers-in-brazil.shtml\" target=\"_blank\" rel=\"noopener noreferrer\">Folha, déc. 2025</a>), <strong>Microsoft : R$ 14,7 Md</strong> (annoncé en 2024 ; travaux achevés en janv. 2026 à SP, annonce publique le 11 fév. 2026, <a href=\"https://g1.globo.com/tecnologia/noticia/2026/02/11/microsoft-inaugura-dois-data-centers-de-ia-no-brasil.ghtml\" target=\"_blank\" rel=\"noopener noreferrer\">G1</a>) ; <strong>AWS : R$ 10,1 Md jusqu'en 2034</strong>, après R$ 19,2 Md investis en 2011–2023 (<a href=\"https://www.cnnbrasil.com.br/economia/negocios/amazon-vai-investir-r-10-bi-no-brasil-para-expansao-de-data-centers/\" target=\"_blank\" rel=\"noopener noreferrer\">CNN Brasil</a>) ; <strong>Google Cloud</strong> : doublement de l'infrastructure brésilienne d'ici 2030, montant non divulgué (<a href=\"https://www.bloomberglinea.com.br/tech/google-cloud-vai-dobrar-infraestrutura-no-brasil-ate-2030-com-aumento-de-demanda-por-ia/\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg Línea, sept. 2026</a>) ; l'ABDC estime à <strong>~20 Md$</strong> les nouveaux projets (+2 000 MW sur 800 MW existants : Scala, Elea, Omnia, Tecto… ; <a href=\"https://www1.folha.uol.com.br/mercado/2025/12/inteligencia-artificial-cria-negocio-imobiliario-bilionario-no-brasil-com-data-centers.shtml\" target=\"_blank\" rel=\"noopener noreferrer\">Folha, déc. 2025</a>). <strong>Frein majeur</strong> : jusqu'à <strong>15 Md$</strong> menacés par les retards du régime fiscal <strong>ReData</strong> (~5 Md$ déjà perdus et 10 Md$ à risque selon la Brasscom ; <a href=\"https://finance.yahoo.com/energy/articles/brazils-data-centers-face-15-161930232.html\" target=\"_blank\" rel=\"noopener noreferrer\">Reuters / Yahoo Finance, 18 déc. 2026</a>).",
           "Construction progressive d'AI Gigafactories (France, Allemagne, Nordiques) et data centers souverains (Mistral, hyperscalers US en Europe), freinée par le coût de l'électricité et la fragmentation réglementaire.",
-          "Les <strong>5 principaux hyperscalers US</strong> (Microsoft, Alphabet, Amazon, Meta, Oracle) atteignent <strong>~790 Md$ de CapEx sur la seule année 2026</strong> (dont ~175 Md$ pour Microsoft et 135–145 Md$ pour Meta) (<a href=\"https://interactive.aljazeera.com/aje/2026/ai-spend-2026/\" target=\"_blank\" rel=\"noopener noreferrer\">Al Jazeera / FactSet, 23 déc. 2026</a> ; <a href=\"https://marketanalysis.com/ai-capex-tracker-december-2026/\" target=\"_blank\" rel=\"noopener noreferrer\">Market Analysis</a>)."
+          "Le consensus FactSet (cité par Jefferies / <a href=\"https://interactive.aljazeera.com/aje/2026/ai-spend-2026/\" target=\"_blank\" rel=\"noopener noreferrer\">Al Jazeera, 23 déc. 2026</a>) estime à <strong>~790 Md$</strong> le CapEx 2026 des <strong>5 principaux hyperscalers US</strong> (Microsoft, Alphabet, Amazon, Meta, Oracle), avec <strong>175,7 Md$</strong> dépensés par <strong>Amazon</strong> sur les 9 premiers mois de 2026 et un guide annuel de <strong>135–145 Md$</strong> pour Meta."
         ],
         [
           "<strong>Concentration du marché</strong>",
-          "Très concentré : <strong>Tractian</strong> (130 M$ Série D, valorisée 1,4 Md$) pèse <strong>22 %</strong> de tout le capital levé depuis 2022 ; <strong>Enter</strong> (valorisée 1,2 Md$ en mai 2026) est la 1re licorne IA juridique ; 78 % des startups restent en pré-seed/seed.",
-          "Fortement concentré autour de quelques champions (Mistral AI, Wayve, ElevenLabs, Helsing, Poolside) et des hubs Londres / Paris / Munich / Stockholm.",
+          "Très concentré : <strong>Tractian</strong> (130 M$ Série D, valorisée 1,4 Md$) pèse <strong>22 %</strong> de tout le capital levé depuis 2022 ; <strong>Enter</strong> (valorisée 1,2 Md$ en mai 2026) est la 1re licorne IA juridique ; 78 % des 128 startups dont le stade est renseigné (100 sur 128) restent en pré-seed/seed.",
+          "Fortement concentré autour de quelques champions (Mistral AI, Wayve, ElevenLabs, Helsing) et des hubs Londres / Paris / Munich / Stockholm.",
           "Méga-tours sans précédent (OpenAI, Anthropic, xAI, Scale, Databricks) captant plus de 80 % du VC IA mondial."
         ]
       ]
@@ -810,16 +810,16 @@ const BRAZIL_MIRROR = {
         ],
         [
           "<strong>Claude (Anthropic)</strong>",
-          "Pas de part d'usage grand public publiée par enquête brésilienne.",
+          "<strong>7,2 %</strong> des utilisateurs brésiliens d'IA générative (<a href=\"https://pesquisas.mobiletime.com.br/super-panorama-junho-2026/\" target=\"_blank\" rel=\"noopener noreferrer\">Super Panorama Mobile Time / Opinion Box, juin 2026</a>).",
           "<strong>1er fournisseur de LLM payé par les entreprises brésiliennes : 25,9 %</strong> (nov. 2026, contre 3,9 % en nov. 2025) ; <strong>55,6 %</strong> des dépenses IA des entreprises.",
-          "<strong>Brésil = 3e pays au monde en volume d'usage de Claude</strong> (oct. 2026, passé de la 6e place un an plus tôt), <strong>4,3 %</strong> de l'usage mondial ; usage par habitant actif = 1,20× la moyenne mondiale (58e) ; 8,2 % des usages brésiliens = documents juridiques.",
+          "<strong>Brésil = 3e pays au monde en volume d'usage de Claude</strong> (oct. 2026, passé de la 6e place un an plus tôt), <strong>4,3 %</strong> de l'usage mondial ; usage par habitant actif = 1,20× la moyenne mondiale (58e) ; 8,2 % des usages brésiliens liés aux documents juridiques (édition antérieure de l'Anthropic Economic Index, mars 2026).",
           "<a href=\"https://bitsfrombytes.com/claude-ai-statistics/\" target=\"_blank\" rel=\"noopener noreferrer\">BitsFromBytes / Anthropic Economic Index</a> · <a href=\"https://canaltech.com.br/apps/como-brasileiros-usam-o-claude-estudo-da-anthropic-revela-habitos/\" target=\"_blank\" rel=\"noopener noreferrer\">Canaltech, mars 2026</a> · <a href=\"https://www.clara.com/pt-br/ai-latam-monitor-posts/claude-vs-chatgpt\" target=\"_blank\" rel=\"noopener noreferrer\">Clara</a>"
         ],
         [
           "<strong>Grok (xAI)</strong>",
-          "Pas de part grand public brésilienne publiée dans les enquêtes Mobile Time/Bain (qui citent ChatGPT, Gemini, Meta AI, Copilot).",
+          "<strong>7,5 %</strong> des utilisateurs brésiliens d'IA générative (<a href=\"https://pesquisas.mobiletime.com.br/super-panorama-junho-2026/\" target=\"_blank\" rel=\"noopener noreferrer\">Super Panorama Mobile Time / Opinion Box, juin 2026</a>).",
           "<strong>2,2 %</strong> des entreprises brésiliennes paient xAI (nov. 2026), contre 0,9 % en sept. 2026 et 0,2 % en nov. 2025 (<strong>×11 en un an</strong>) ; <strong>0,78 %</strong> des dépenses IA ; 4e fournisseur de LLM en entreprises.",
-          "Dans le commerce « agentique », Grok est <strong>2e avec 21 %</strong> des commandes passées par IA sur la semaine du 3 au 9 déc. 2026 (derrière Muse).",
+          "Signal mondial (reprise CNN Brasil, étude Forter, 3–9 déc. 2026 — majoritairement Amérique du Nord, non spécifique au Brésil) : <strong>2e avec 21 %</strong> des commandes passées par IA (derrière Muse).",
           "<a href=\"https://antihype.com.br/c/ia/xai-grok-empresas-brasileiras-pagantes-clara-monitor-ia/\" target=\"_blank\" rel=\"noopener noreferrer\">Antihype / Clara</a> · <a href=\"https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/agente-da-meta-muse-supera-chatgpt-e-soma-51-das-compras-feitas-por-ia/\" target=\"_blank\" rel=\"noopener noreferrer\">CNN Brasil, 13 déc. 2026</a>"
         ],
         [
@@ -833,7 +833,7 @@ const BRAZIL_MIRROR = {
           "<strong>Meta Muse</strong>",
           "Lancé au Brésil le <strong>3 déc. 2026</strong> ; <strong>n° 1 des apps gratuites iPhone au Brésil le 8 déc.</strong>, devant ChatGPT et Meta AI (note 4,9, ~111 000 avis). <strong>Meta n'a pas publié de nombre de téléchargements propre au Brésil.</strong>",
           "—",
-          "<strong>51 % des achats réalisés par IA</strong> sur la semaine du 3 au 9 déc. 2026 (Grok 21 %, ChatGPT 15 %).",
+          "<strong>Signal mondial / Amérique du Nord</strong> (étude Forter reprise par CNN Brasil, 3–9 déc. 2026 : <strong>50 %</strong> des commandes dans le texte, 51 % dans le titre ; <strong>91 % en Amérique du Nord</strong> — non spécifique au Brésil).",
           "<a href=\"https://gauchazh.clicrbs.com.br/colunistas/rafael-martins/noticia/2026/12/muse-da-meta-vira-febre-no-brasil-e-chega-ao-topo-da-app-store-cmxf2jmas00l6016i7x9lfg7a.html\" target=\"_blank\" rel=\"noopener noreferrer\">GZH, déc. 2026</a> · <a href=\"https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/agente-da-meta-muse-supera-chatgpt-e-soma-51-das-compras-feitas-por-ia/\" target=\"_blank\" rel=\"noopener noreferrer\">CNN Brasil</a>"
         ],
         [
@@ -875,12 +875,12 @@ const BRAZIL_MIRROR = {
       "rows": [
         [
           "<strong>São Paulo</strong> (Faria Lima, Pinheiros, Vila Olímpia)",
-          "<strong>Capitale financière et commerciale</strong> (67 startups recensées sur le Mapa IA Brasil, soit le 1er pôle national). Siège des fonds VC, des grands comptes bancaires/retail et des deux licornes IA.",
+          "<strong>Capitale financière et commerciale</strong> (68 startups sur les 189 localisées du Mapa IA Brasil, soit le 1er pôle national). Siège des fonds VC, des grands comptes bancaires/retail et des deux licornes IA.",
           "<strong>Tractian</strong>, <strong>Enter</strong>, <strong>Inner AI</strong>, <strong>Arvo</strong>, <strong>Pax</strong>, <strong>Jabuti AGI</strong>, <strong>Cubo Itaú</strong> (<em>AI Native Founders</em>), <strong>Inovabra Habitat</strong>, <strong>Google for Startups Campus</strong>, <strong>USP / C4AI</strong>, <strong>Insper</strong>, <strong>FGV</strong>, <strong>FIAP</strong>."
         ],
         [
           "<strong>Rio de Janeiro</strong>",
-          "<strong>2e pôle en nombre de startups IA</strong> (20 startups sur le Mapa IA Brasil). Très fort en IA vocale, modèles spécialisés, sécurité, médias et énergie.",
+          "<strong>2e pôle en nombre de startups IA</strong> (22 startups sur les 189 localisées du Mapa IA Brasil). Très fort en IA vocale, modèles spécialisés, sécurité, médias et énergie.",
           "<strong>Tess AI</strong>, <strong>Dharma AI</strong>, <strong>Lero</strong> (voix IA brésilienne), <strong>Gabriel</strong>, <strong>TideWise</strong>, <strong>Winnin</strong>, <strong>Datamint</strong>, <strong>PUC-Rio</strong>, <strong>UFRJ / COPPE</strong>, <strong>IMPA & IMPA Tech</strong>."
         ],
         [
@@ -957,7 +957,7 @@ const BRAZIL_MIRROR = {
           "<strong>Unico</strong>",
           "São Paulo (SP)",
           "Biométrie & Identité IA",
-          "<strong>Licorne brésilienne</strong> de vérification d'identité par vision par ordinateur. A lancé en oct. 2026 son <strong>Human Token</strong> (brevet US, déployé au Brésil, Mexique, Chine, Nigéria) et gagné 25 % d'efficacité interne grâce à l'IA.",
+          "<strong>Licorne brésilienne</strong> de vérification d'identité par vision par ordinateur. A lancé en oct. 2026 son <strong>Human Token</strong> (brevet US, déployé au Brésil, Mexique, Chine, Nigéria, Philippines et Indonésie) ; a réduit ses effectifs de <strong>25 %</strong> tout en multipliant par <strong>4</strong> la productivité de son ingénierie grâce à l'IA.",
           "<a href=\"https://www.bloomberglinea.com.br/startups/unico-transforma-selfie-em-identidade-global-aumenta-produtividade-com-ia-e-reduz-time/\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg Línea, oct. 2026</a>"
         ],
         [
@@ -1059,8 +1059,8 @@ const BRAZIL_MIRROR = {
           "<strong>Gabriel</strong>",
           "Rio de Janeiro (RJ)",
           "Physical AI / Sécurité",
-          "Réseau de caméras intelligentes relié à la police : <strong>615 suspects inculpés à Rio</strong> (oct. 2026), expansion de <strong>5 à 40 villes</strong>.",
-          "<a href=\"https://oglobo.globo.com/blogs/capital/post/2026/08/cameras-da-gabriel-preparam-uma-ofensiva-geografica-de-5-para-40-cidades.ghtml\" target=\"_blank\" rel=\"noopener noreferrer\">O Globo</a>"
+          "Réseau de caméras intelligentes relié à la police : expansion annoncée de <strong>5 à 40 villes</strong> (août 2026) et <strong>615 suspects inculpés à Rio sur 6 ans</strong> (chiffre annoncé par l'entreprise en oct. 2026, sans confirmation publiée par la police).",
+          "<a href=\"https://oglobo.globo.com/blogs/capital/post/2026/08/cameras-da-gabriel-preparam-uma-ofensiva-geografica-de-5-para-40-cidades.ghtml\" target=\"_blank\" rel=\"noopener noreferrer\">O Globo (août 2026)</a> · <a href=\"https://diariodorio.com/seguranca/2026/10/01/cameras-da-gabriel-ajudam-no-indiciamento-de-615-suspeitos-no-rio-de-janeiro.html\" target=\"_blank\" rel=\"noopener noreferrer\">Diário do Rio (oct. 2026)</a>"
         ]
       ]
     },
@@ -1088,18 +1088,18 @@ const BRAZIL_MIRROR = {
           "<a href=\"https://startups.com.br/negocios/inteligencia-artificial/com-rodada-engatilhada-widelabs-mira-clientes-privados-para-escalar-em-2027/\" target=\"_blank\" rel=\"noopener noreferrer\">Startups.com.br</a>"
         ],
         [
-          "*<em>Tucano 3 (</em>Polygl0t<em>)</em>*",
+          "<strong>Tucano 3 (<em>Polygl0t</em>)</strong>",
           "Brésil / Univ. de Bonn (Nicholas Kluge Corrêa)",
           "LLM open-source",
-          "Famille <strong>Apache 2.0</strong> de <strong>12 LLMs natifs en portugais</strong> (0.5B à 35B-A3B, variantes <em>Base, Instruct, Think</em> lancées le 16 déc. 2026 sur <em>GigaVerbo-v3</em>) : jusqu'à <strong>−30 % de tokens</strong> en PT-BR.",
-          "<a href=\"https://nkluge-correa.github.io/publication/2026-12-16-tucano-trem3ndous-even-better-open-source-llms-for-portuguese\" target=\"_blank\" rel=\"noopener noreferrer\">Tucano 3</a>"
+          "Famille <strong>Apache 2.0</strong> de <strong>12 LLMs natifs en portugais</strong> (0.5B à 35B-A3B, variantes <em>Base, Instruct, Think</em> lancées le 16 déc. 2026 sur <em>GigaVerbo-v3</em>) : <strong>−17,5 % de tokens</strong> par rapport à Qwen 3 sur du texte portugais (et ~−4,5 % face à Qwen 3.5).",
+          "<a href=\"https://hf.co/blog/Polygl0t/tucano3\" target=\"_blank\" rel=\"noopener noreferrer\">Hugging Face Blog</a> · <a href=\"https://nkluge-correa.github.io/publication/2026-12-16-tucano-trem3ndous-even-better-open-source-llms-for-portuguese\" target=\"_blank\" rel=\"noopener noreferrer\">Tucano 3</a>"
         ],
         [
           "<strong>CEIA-UFG (Projet Gaia)</strong>",
           "Goiânia (GO)",
           "Labo IA & LLM",
           "Centre académique de pointe <strong>et incubateur / rampe de lancement de startups &amp; spin-offs IA</strong> dirigé par le <strong>Prof. Anderson Soares</strong> : modèles souverains <strong>Gaia</strong>, <strong>&gt; 100 projets IA</strong> avec l'industrie et 1re licence en IA du Brésil.",
-          "<a href=\"https://ceia.ufg.br/\" target=\"_blank\" rel=\"noopener noreferrer\">ceia.ufg.br</a>"
+          "<a href=\"https://jornal.ufg.br/n/119862-ufg-cria-a-primeira-graduacao-em-inteligencia-artificial-do-pais\" target=\"_blank\" rel=\"noopener noreferrer\">Jornal UFG</a>"
         ],
         [
           "<strong>Magie</strong>",
@@ -1112,7 +1112,7 @@ const BRAZIL_MIRROR = {
           "<strong>Tucano (<code>tucano.sh</code>)</strong>",
           "Brésil",
           "Agent personnel open-source",
-          "<strong>Équipe d'agents personnels IA open-source de type Grok Bot</strong> (Mac/Linux/Windows ou cloud au Brésil, connecté à WhatsApp, multi-modèles) : <strong>★ 560 GitHub</strong>, téléchargé dans <strong>40 pays</strong> (v0.8.5, 23 déc. 2026).",
+          "<strong>Équipe d'agents personnels IA open-source de type Grok Bot</strong> (Mac/Linux/Windows ou cloud au Brésil, connecté à WhatsApp, multi-modèles) : <strong>★ 608 GitHub</strong> (v0.9.1, 26 déc. 2026).",
           "<a href=\"https://tucano.sh/\" target=\"_blank\" rel=\"noopener noreferrer\">tucano.sh</a> · <a href=\"https://github.com/eduwxyz/tucano/releases\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>"
         ]
       ]
@@ -1134,8 +1134,8 @@ const BRAZIL_MIRROR = {
         [
           "<strong>Enter</strong>",
           "IA juridique (contentieux de masse).",
-          "<strong>1,2 Md$</strong> en 3 ans, <strong>CB Insights AI 100 2026</strong> : multiplie par <strong>10</strong> la capacité d'une équipe juridique, au point d'ouvrir un bras de fer frontal avec l'Ordre des avocats (<strong>OAB</strong>).",
-          "<a href=\"https://www.poder360.com.br/poder-tech/unicornio-brasileiro-usa-ia-para-lidar-com-avalanche-de-acoes-na-justica/\" target=\"_blank\" rel=\"noopener noreferrer\">Poder360</a>"
+          "<strong>1,2 Md$</strong> en 3 ans, <strong>CB Insights AI 100 2026</strong> : son CEO illustre un gain d'échelle de l'ordre de <strong>×10</strong> (de 10 à 100 dossiers), au point d'ouvrir un contentieux avec l'Ordre des avocats (<strong>OAB</strong>).",
+          "<a href=\"https://www.poder360.com.br/poder-justica/unicornio-brasileiro-usa-ia-para-lidar-com-avalanche-de-acoes-na-justica/\" target=\"_blank\" rel=\"noopener noreferrer\">Poder360</a>"
         ],
         [
           "<strong>CloudWalk / InfinitePay</strong>",
@@ -1158,7 +1158,7 @@ const BRAZIL_MIRROR = {
         [
           "<strong>Maritaca AI, WideLabs & Tucano 3</strong>",
           "LLMs brésiliens (Sabiá-4, Amazônia IA, Tucano 3).",
-          "Bâtissent la <strong>souveraineté linguistique et l'inférence 100 % Brésil</strong> (<code>br-sp</code>), jusqu'à <strong>−30 % de tokens</strong> en portugais en open-source Apache 2.0.",
+          "Bâtissent la <strong>souveraineté linguistique et l'inférence 100 % Brésil</strong> (<code>br-sp</code>), <strong>−17,5 % de tokens</strong> face à Qwen 3 en portugais en open-source Apache 2.0.",
           "<a href=\"https://www.maritaca.ai/en/blog/inferencia-no-brasil/\" target=\"_blank\" rel=\"noopener noreferrer\">Maritaca</a> · <a href=\"https://nkluge-correa.github.io/publication/2026-12-16-tucano-trem3ndous-even-better-open-source-llms-for-portuguese\" target=\"_blank\" rel=\"noopener noreferrer\">Tucano 3</a>"
         ],
         [
@@ -1170,13 +1170,13 @@ const BRAZIL_MIRROR = {
         [
           "<strong>Solinftec & Gabriel</strong>",
           "Physical AI (champs & villes).",
-          "Robots agricoles autonomes <strong>Solix</strong> (500 ha, >90 % d'herbicides en moins) et caméras IA de <strong>Gabriel</strong> (615 suspects inculpés à Rio, 5 → 40 villes).",
-          "<a href=\"https://clickpetroleoegas.com.br/solinftec-leva-robos-com-ia-capazes-de-operar-por-ate-50-horas-e-cobrir-500-hectares-ao-campo-e-mira-faturamento-acima-de-r-500-milhoes-asaf04/\" target=\"_blank\" rel=\"noopener noreferrer\">CPG</a> · <a href=\"https://oglobo.globo.com/blogs/capital/post/2026/08/cameras-da-gabriel-preparam-uma-ofensiva-geografica-de-5-para-40-cidades.ghtml\" target=\"_blank\" rel=\"noopener noreferrer\">O Globo</a>"
+          "Robots agricoles autonomes <strong>Solix</strong> (500 ha, >90 % d'herbicides en moins) et caméras IA de <strong>Gabriel</strong> (5 → 40 villes ; 615 suspects inculpés à Rio sur 6 ans selon l'entreprise).",
+          "<a href=\"https://clickpetroleoegas.com.br/solinftec-leva-robos-com-ia-capazes-de-operar-por-ate-50-horas-e-cobrir-500-hectares-ao-campo-e-mira-faturamento-acima-de-r-500-milhoes-asaf04/\" target=\"_blank\" rel=\"noopener noreferrer\">CPG</a> · <a href=\"https://oglobo.globo.com/blogs/capital/post/2026/08/cameras-da-gabriel-preparam-uma-ofensiva-geografica-de-5-para-40-cidades.ghtml\" target=\"_blank\" rel=\"noopener noreferrer\">O Globo</a> · <a href=\"https://diariodorio.com/seguranca/2026/10/01/cameras-da-gabriel-ajudam-no-indiciamento-de-615-suspeitos-no-rio-de-janeiro.html\" target=\"_blank\" rel=\"noopener noreferrer\">Diário do Rio</a>"
         ],
         [
           "<strong>Magie & Tucano (<code>tucano.sh</code>)</strong>",
           "Agents personnels IA sur WhatsApp.",
-          "<strong>Magie</strong> démocratise le Pix par IA (>1 M d'utilisateurs) ; <strong>Tucano</strong> prouve qu'un projet open-source brésilien d'agents autonomes perce dans <strong>40 pays</strong> (★ 560 GitHub).",
+          "<strong>Magie</strong> démocratise le Pix par IA (>1 M d'utilisateurs) ; <strong>Tucano</strong> prouve qu'un projet open-source brésilien d'agents autonomes fédère une communauté active (<strong>★ 608 GitHub</strong>, v0.9.1).",
           "<a href=\"https://www.letsmoney.com.br/noticias/magie-1-milhao-usuarios-projeta-10-milhoes/\" target=\"_blank\" rel=\"noopener noreferrer\">Let's Money</a> · <a href=\"https://tucano.sh/\" target=\"_blank\" rel=\"noopener noreferrer\">tucano.sh</a>"
         ]
       ]
@@ -1191,7 +1191,7 @@ const BRAZIL_MIRROR = {
       "rows": [
         [
           "<strong>Statut (fin déc. 2026)</strong>",
-          "Approuvé à l'unanimité au Sénat (déc. 2024) ; <strong>urgence votée à la Chambre par 298 voix contre 154</strong> en déc. 2026 (16 usages à haut risque identifiés), vote final reporté à <strong>février 2027</strong> (<a href=\"https://valor.globo.com/patrocinado/dino/noticia/2026/12/18/marco-legal-da-ia-ganha-urgencia-com-16-usos-de-alto-risco-1.ghtml\" target=\"_blank\" rel=\"noopener noreferrer\">Valor</a> ; <a href=\"https://cientistasdigitais.com/inteligencia-artificial/pl-2338-camara-marco-legal-ia/\" target=\"_blank\" rel=\"noopener noreferrer\">Cientistas Digitais</a>).",
+          "Approuvé au Sénat le 10 déc. 2024 en vote symbolique avec <strong>4 votes contraires enregistrés</strong> (<a href=\"https://www12.senado.leg.br/noticias/materias/2024/12/10/senado-aprova-regulamentacao-da-inteligencia-artificial-texto-vai-a-camara\" target=\"_blank\" rel=\"noopener noreferrer\">Agência Senado</a>) ; <strong>urgence votée à la Chambre par 298 voix contre 154</strong> en déc. 2026, vote final reporté à <strong>février 2027</strong> (<a href=\"https://www.camara.leg.br/proposicoesWeb/fichadetramitacao/?idProposicao=2665839\" target=\"_blank\" rel=\"noopener noreferrer\">Câmara dos Deputados</a> ; <a href=\"https://cientistasdigitais.com/inteligencia-artificial/pl-2338-camara-marco-legal-ia/\" target=\"_blank\" rel=\"noopener noreferrer\">Cientistas Digitais</a>).",
           "<strong>En vigueur</strong>, entrée en application progressive de 2024 à 2026–2027 (<a href=\"https://tomoriq.com/en/generative-ai-regulation-eu-us-japan/\" target=\"_blank\" rel=\"noopener noreferrer\">TOMORIQ, déc. 2026</a>).",
           "<strong>Aucune loi fédérale globale sur l'IA</strong>. Un décret exécutif de déc. 2025 charge le gouvernement fédéral de contester les lois d'États (Californie, Colorado) jugées trop restrictives (<a href=\"https://tomoriq.com/en/generative-ai-regulation-eu-us-japan/\" target=\"_blank\" rel=\"noopener noreferrer\">TOMORIQ</a>)."
         ],
@@ -1203,7 +1203,7 @@ const BRAZIL_MIRROR = {
         ],
         [
           "<strong>Action concrète aujourd'hui</strong>",
-          "Sans attendre le vote final, l'<strong>ANPD</strong> pilote déjà un <em>Sandbox IA</em> (rapport publié le 23 déc. 2026) et protège les mineurs ; le <strong>CADE</strong> empêche Meta de fermer WhatsApp aux agents IA rivaux.",
+          "Sans attendre le vote final, l'<strong>ANPD</strong> pilote déjà un <em>Sandbox IA</em> (rapport publié le 23 déc. 2026) et protège les mineurs ; le <strong>CADE</strong> a ordonné par mesure préventive (confirmée par le Tribunal) de rétablir l'accès des agents IA rivaux sur WhatsApp et ouvert un processus administratif le 11 déc. 2026 (procédure en cours, contestée par Meta).",
           "Mise en conformité des modèles généraux (GPAI) et déploiement de l'AI Office européen.",
           "Course à la dérégulation pour garder l'avance technologique face à la Chine, doublée de contrôles d'exportation de puces IA."
         ]
@@ -1261,7 +1261,7 @@ const BRAZIL_MIRROR = {
           "svHtml": "San Francisco concentre une densité sans équivalent mondial de capitaux, de chercheurs et de fondateurs.",
           "statusKey": "different",
           "statusLabel": "Différent",
-          "brHtml": "Le Brésil fonctionne en <strong>réseau multipolaire</strong> : São Paulo concentre le capital et les sièges (67 startups sur les 282 du <a href=\"https://mapaiabr.com.br/en/brazilian-ai-startups.html\" target=\"_blank\" rel=\"noopener noreferrer\">Mapa IA Brasil</a>), Rio de Janeiro suit avec 20 startups, Campinas porte la recherche LLM (<em>Maritaca AI</em>), Recife inaugure l'<strong>INIA</strong> (R$ 120,65 M) avec Porto Digital, et Goiânia forme des promotions entières de bacheliers en IA au CEIA-UFG. Sur le plan financier, l'écart reste abyssal : les <strong>R$ 3,27 milliards</strong> (~550–600 M$) levés en 2026 par les startups IA brésiliennes représentent un record national, mais moins d'1 % du VC IA américain. Pourtant, côté usages, le pays figure parmi les marchés les plus réactifs du monde (<a href=\"https://www.portalaquivale.com.br/chatgpt-termina-2026-no-topo-dos-aplicativos-mais-baixados-no-brasil\" target=\"_blank\" rel=\"noopener noreferrer\">ChatGPT n° 1 des téléchargements en 2026</a>)."
+          "brHtml": "Le Brésil fonctionne en <strong>réseau multipolaire</strong> : São Paulo concentre le capital et les sièges (68 startups sur les 189 localisées du <a href=\"https://mapaiabr.com.br/en/brazilian-ai-startups.html\" target=\"_blank\" rel=\"noopener noreferrer\">Mapa IA Brasil</a>, 282 au total), Rio de Janeiro suit avec 22 startups, Campinas porte la recherche LLM (<em>Maritaca AI</em>), Recife inaugure l'<strong>INIA</strong> (R$ 120,65 M) avec Porto Digital, et Goiânia forme des promotions entières de bacheliers en IA au CEIA-UFG. Sur le plan financier, l'écart reste abyssal : les <strong>R$ 3,27 milliards</strong> (~550–600 M$) levés en 2026 par les startups IA brésiliennes représentent un record national, mais moins d'1 % du VC IA américain. Pourtant, côté usages, le pays figure parmi les marchés les plus réactifs du monde (<a href=\"https://www.portalaquivale.com.br/chatgpt-termina-2026-no-topo-dos-aplicativos-mais-baixados-no-brasil\" target=\"_blank\" rel=\"noopener noreferrer\">ChatGPT n° 1 des téléchargements en 2026</a>)."
         },
         {
           "num": 2,
@@ -1315,7 +1315,7 @@ const BRAZIL_MIRROR = {
           "svHtml": "Des centaines de milliards investis en GPU et data centers, dont l'infrastructure survivra même en cas de correction.",
           "statusKey": "different",
           "statusLabel": "Autre moteur, atout énergétique majeur",
-          "brHtml": "Les 5 hyperscalers US investissent ~790 Md$ en 2026. Le Brésil joue une carte complémentaire : une matrice électrique très majoritairement renouvelable (hydraulique, éolien, solaire) qui attire des méga-projets de data centers — <strong>Ascenty</strong> (1,2 Md$), <strong>Scala</strong> (R$ 25 Md estimés par la FGV), et le complexe hyperscale de la <strong>ZPE du Pecém</strong> près de Fortaleza (câbles sous-marins vers l'Europe et les États-Unis + projet ByteDance/Voltalia validé en décembre 2026, <a href=\"https://movimentoeconomico.com.br/economia/portos/2026/12/23/data-center-de-r-1817-bi-e-amonia-verde-de-r-55-bi-ganham-aval-na-zpe-do-pecem/\" target=\"_blank\" rel=\"noopener noreferrer\">Movimento Econômico</a>)."
+          "brHtml": "Un consensus FactSet (Jefferies / Al Jazeera, déc. 2026) estime à ~790 Md$ le CapEx 2026 des 5 principaux hyperscalers US. Le Brésil joue une carte complémentaire : une matrice électrique très majoritairement renouvelable (hydraulique, éolien, solaire) qui attire des méga-projets de data centers — <strong>Ascenty</strong> (1,2 Md$), une étude <strong>FGV commandée par Scala</strong> (jusqu'à R$ 25 Md et 37 200 emplois mobilisables pour 100 MW), et le complexe hyperscale de la <strong>ZPE du Pecém</strong> près de Fortaleza (câbles sous-marins vers l'Europe et les États-Unis + projet ByteDance/Voltalia de <strong>R$ 181,7 Md</strong> avalisé en décembre 2026, <a href=\"https://movimentoeconomico.com.br/economia/portos/2026/12/23/data-center-de-r-1817-bi-e-amonia-verde-de-r-55-bi-ganham-aval-na-zpe-do-pecem/\" target=\"_blank\" rel=\"noopener noreferrer\">Movimento Econômico</a>)."
         },
         {
           "num": 2,
@@ -1347,7 +1347,7 @@ const BRAZIL_MIRROR = {
           "svHtml": "L'Amérique mise tout sur l'IA par peur de rater la révolution, tandis que l'Europe hésite.",
           "statusKey": "different",
           "statusLabel": "Entre les deux",
-          "brHtml": "Le secteur privé brésilien adopte l'IA à vitesse américaine (notamment les banques, l'agro et le retail), mais l'investissement public et la fiscalité avancent à vitesse lente : <strong>Reuters (18 déc. 2026)</strong> alerte que les retards autour du régime fiscal <strong>ReData</strong> mettent en péril jusqu'à <strong>15 milliards de dollars</strong> d'investissements data centers au Brésil."
+          "brHtml": "Le secteur privé brésilien adopte l'IA à vitesse américaine (notamment les banques, l'agro et le retail), mais l'investissement public et la fiscalité avancent à vitesse lente : <strong>Reuters (18 déc. 2026, citant la Brasscom)</strong> alerte que les retards autour du régime fiscal <strong>ReData</strong> mettent en péril jusqu'à <strong>15 milliards de dollars</strong> d'investissements data centers au Brésil (~5 Md$ déjà perdus et 10 Md$ encore à risque)."
         }
       ],
       "business": [
@@ -1393,7 +1393,7 @@ const BRAZIL_MIRROR = {
           "svHtml": "Les géants tech américains attaquent la FTC pour libérer les fusions et l'IA.",
           "statusKey": "different",
           "statusLabel": "L'antitrust brésilien protège activement l'écosystème IA",
-          "brHtml": "Exemple spectaculaire en décembre 2026 : quand <strong>Meta</strong> a interdit aux agents personnels IA rivaux (comme <strong>Instinct</strong> ou <strong>Twin</strong>) d'utiliser l'API WhatsApp Business dans le monde pour favoriser son propre agent <strong>Muse</strong>, le <strong>CADE</strong> a ouvert une procédure administrative qui a contraint Meta à <strong>maintenir une exception légale au Brésil</strong> (avec l'Europe et la Turquie) (<a href=\"https://www.gov.br/cade/pt-br/assuntos/noticias/cade-instaura-processo-administrativo-contra-a-meta-por-restricoes-a-oferta-de-servicos-de-inteligencia-artificial-no-whatsapp\" target=\"_blank\" rel=\"noopener noreferrer\">CADE</a> ; <a href=\"https://www.uol.com.br/tilt/noticias/redacao/2026/12/11/whatsapp-restringe-agentes-de-ia-de-terceiros-enquanto-meta-expande-o-muse.ghtm\" target=\"_blank\" rel=\"noopener noreferrer\">UOL Tilt, 11 déc. 2026</a>)."
+          "brHtml": "Exemple spectaculaire en décembre 2026 : quand <strong>Meta</strong> a interdit aux agents personnels IA rivaux (comme <strong>Instinct</strong> ou <strong>Twin</strong>) d'utiliser l'API WhatsApp Business dans le monde pour favoriser son propre agent <strong>Muse</strong>, le <strong>CADE</strong> a ordonné par mesure préventive (confirmée par le Tribunal) de rétablir l'accès et ouvert le 11 déc. 2026 un <strong>processus administratif</strong> contre Meta (procédure en cours, contestée par Meta) (<a href=\"https://www.gov.br/cade/pt-br/assuntos/noticias/cade-instaura-processo-administrativo-contra-a-meta-por-restricoes-a-oferta-de-servicos-de-inteligencia-artificial-no-whatsapp\" target=\"_blank\" rel=\"noopener noreferrer\">CADE</a> ; <a href=\"https://www.uol.com.br/tilt/noticias/redacao/2026/12/11/whatsapp-restringe-agentes-de-ia-de-terceiros-enquanto-meta-expande-o-muse.ghtm\" target=\"_blank\" rel=\"noopener noreferrer\">UOL Tilt, 11 déc. 2026</a>)."
         },
         {
           "num": 5,
@@ -1420,7 +1420,7 @@ const BRAZIL_MIRROR = {
           "svHtml": "YC standardise la création de startups IA à vitesse industrielle.",
           "statusKey": "different",
           "statusLabel": "Latitud en relais local + 47 startups à YC",
-          "brHtml": "L'équivalent régional le plus crédible est <strong>Latitud</strong> (São Paulo, 158 entreprises accompagnées, 1 Md$ levé), complété par <strong>Cubo Itaú</strong> (programme <em>AI Native Founders</em>, 21→30 startups fin 2026), <strong>ACE Startups</strong>, <strong>BNDES Garagem</strong> et <strong>Google for Startups Campus</strong>. En parallèle, <strong>47 startups brésiliennes</strong> ont intégré Y Combinator (<a href=\"https://www.roundfunded.com/en/yc-startups/country/brazil\" target=\"_blank\" rel=\"noopener noreferrer\">Round Funded</a>) : la passerelle existe, mais reste sélective."
+          "brHtml": "L'équivalent régional le plus crédible est <strong>Latitud</strong> (São Paulo, 158 startups en portefeuille ayant levé 1 Md$ au total tous investisseurs confondus), complété par <strong>Cubo Itaú</strong> (programme <em>AI Native Founders</em>, 21→30 startups fin 2026), <strong>ACE Startups</strong>, <strong>BNDES Garagem</strong> et <strong>Google for Startups Campus</strong>. En parallèle, <strong>47 startups brésiliennes</strong> ont intégré Y Combinator (<a href=\"https://www.roundfunded.com/en/yc-startups/country/brazil\" target=\"_blank\" rel=\"noopener noreferrer\">Round Funded</a>) : la passerelle existe, mais reste sélective."
         },
         {
           "num": 2,
@@ -1495,7 +1495,7 @@ const BRAZIL_MIRROR = {
           "svHtml": "Débat sur l'ouverture des audits face à l'autorégulation des laboratoires.",
           "statusKey": "different",
           "statusLabel": "Le PL 2338/2023 entre modèle européen et souplesse américaine",
-          "brHtml": "Approuvé au Sénat et placé en régime d'urgence à la Chambre en décembre 2026 (298 voix contre 154, avec <strong>16 catégories d'usages à haut risque</strong> et obligation d'évaluation d'impact algorithmique), le <strong>Marco Legal da IA</strong> doit être voté en <strong>février 2027</strong>. Comparé à l'<strong>EU AI Act</strong> (très prescriptif ex-ante) et aux <strong>États-Unis</strong> (absence de loi fédérale, décret anti-lois d'États), le Brésil tente une troisième voie : encadrer les risques graves sans asphyxier ses startups."
+          "brHtml": "Approuvé au Sénat en déc. 2024 (vote symbolique, 4 votes contraires) et placé en régime d'urgence à la Chambre en décembre 2026 (298 voix contre 154, <a href=\"https://www.camara.leg.br/proposicoesWeb/fichadetramitacao/?idProposicao=2665839\" target=\"_blank\" rel=\"noopener noreferrer\">Câmara dos Deputados</a>), le <strong>Marco Legal da IA</strong> doit être voté en <strong>février 2027</strong>. Comparé à l'<strong>EU AI Act</strong> (très prescriptif ex-ante) et aux <strong>États-Unis</strong> (absence de loi fédérale, décret anti-lois d'États), le Brésil tente une troisième voie : encadrer les risques graves sans asphyxier ses startups."
         },
         {
           "num": 5,
@@ -1536,7 +1536,7 @@ const BRAZIL_MIRROR = {
           "svHtml": "À Stanford, les étudiants utilisent massivement l'IA et redéfinissent l'enseignement.",
           "statusKey": "different",
           "statusLabel": "Un réseau universitaire pionnier mais sous pression",
-          "brHtml": "L'usage étudiant va plus vite que les règlements universitaires (<a href=\"https://ruf.folha.uol.com.br/2026/noticias/uso-de-ia-por-estudantes-avanca-mais-rapido-que-a-regulacao-da-tecnologia-pelas-universidades.shtml\" target=\"_blank\" rel=\"noopener noreferrer\">Folha / RUF 2026</a>), mais le Brésil a pris de l'avance sur la structuration des cursus : <strong>UFG / CEIA à Goiânia</strong> (le <strong>Prof. Anderson Soares</strong> et le 1er <em>Bacharelado em IA</em> du pays), <strong>CIn-UFPE à Recife</strong> (<em>Bacharelado em IA</em> depuis 2025), <strong>Unicamp</strong> (nouvelle licence IA + supercalculateur <em>Abaporu</em>), <strong>USP / C4AI</strong> (et ses 10 000 places gratuites en ligne annoncées en déc. 2026), <strong>ITA</strong>, <strong>Insper</strong>, <strong>FGV</strong> et <strong>IMPA Tech</strong>."
+          "brHtml": "L'usage étudiant va plus vite que les règlements universitaires (<a href=\"https://ruf.folha.uol.com.br/2026/noticias/uso-de-ia-por-estudantes-avanca-mais-rapido-que-a-regulacao-da-tecnologia-pelas-universidades.shtml\" target=\"_blank\" rel=\"noopener noreferrer\">Folha / RUF 2026</a>), mais le Brésil a pris de l'avance sur la structuration des cursus : <strong>UFG / CEIA à Goiânia</strong> (le <strong>Prof. Anderson Soares</strong> et le 1er <em>Bacharelado em IA</em> du pays), <strong>CIn-UFPE à Recife</strong> (<em>Bacharelado em IA</em> depuis 2025), <strong>Unicamp</strong> (nouvelle licence IA + supercalculateur <em>Abaporu</em>), <strong>USP / C4AI</strong> (et ses 2 cours d'extension en ligne gratuits de 5 h avec certificat — 10 000 places au S1 2027), <strong>ITA</strong>, <strong>Insper</strong>, <strong>FGV</strong> et <strong>IMPA Tech</strong>."
         },
         {
           "num": 4,
@@ -1568,7 +1568,7 @@ const BRAZIL_MIRROR = {
       "points": [
         "<strong>Double rôle unique au Brésil :</strong> à la fois <strong>centre universitaire de pointe</strong> et <strong>véritable incubateur / pépinière / rampe de lancement de startups et spin-offs IA</strong> issues directement des étudiants et chercheurs (et non un simple laboratoire de recherche académique).",
         "Dirigé par le <strong>Prof. Anderson Soares</strong> (docteur ITA à 26 ans), désigné <strong>Brésilien le plus influent en IA</strong> (<a href=\"https://g1.globo.com/go/goias/noticia/2026/08/27/professor-da-ufg-e-o-brasileiro-mais-influente-em-inteligencia-artificial-diz-estudo.ghtml\" target=\"_blank\" rel=\"noopener noreferrer\">G1, août 2026</a>), qui a lancé dès 2020 le <strong>premier <em>Bacharelado em Inteligência Artificial</em></strong> du pays.",
-        "Le <a href=\"https://ceia.ufg.br/\" target=\"_blank\" rel=\"noopener noreferrer\">CEIA-UFG</a> cumule <strong>&gt; 100 projets IA avec l'industrie</strong>, les modèles souverains <strong>Gaia</strong>, et un modèle salué par l'<a href=\"https://www.estadao.com.br/tecmundo/inteligencia-artificial/o-brasil-perde-talento-como-uma-rede-neural-perde-sinal-em-goiania-tres-professores-acharam-o-atal/\" target=\"_blank\" rel=\"noopener noreferrer\">Estadão (sept. 2026)</a> pour retenir les talents et transformer les étudiants en fondateurs de startups IA."
+        "Le <a href=\"https://jornal.ufg.br/n/119862-ufg-cria-a-primeira-graduacao-em-inteligencia-artificial-do-pais\" target=\"_blank\" rel=\"noopener noreferrer\">CEIA-UFG</a> (licence approuvée en 2019, 40 places au Sisu 2020) cumule <strong>&gt; 100 projets IA avec l'industrie</strong>, les modèles souverains <strong>Gaia</strong>, et un modèle salué par l'<a href=\"https://www.estadao.com.br/tecmundo/inteligencia-artificial/o-brasil-perde-talento-como-uma-rede-neural-perde-sinal-em-goiania-tres-professores-acharam-o-atal/\" target=\"_blank\" rel=\"noopener noreferrer\">Estadão (sept. 2026)</a> pour retenir les talents et transformer les étudiants en fondateurs de startups IA."
       ]
     },
     {
@@ -1576,7 +1576,7 @@ const BRAZIL_MIRROR = {
       "name": "USP (C4AI), Unicamp (Abaporu), ITA, Insper & FGV",
       "badge": "Recherche, supercalcul & formation massive",
       "points": [
-        "<strong>USP :</strong> héberge le <strong>C4AI</strong> (USP / IBM / FAPESP), l'IME, la Poli et l'ICMC (São Carlos). En décembre 2026, l'USP a ouvert <strong>10 000 places gratuites certifiantes en IA</strong> (<a href=\"https://www.horabrasil.com.br/2026/12/21/usp-oferece-10-mil-vagas-em-cursos-gratuitos-online-de-inteligencia-artificial-com-certificado/\" target=\"_blank\" rel=\"noopener noreferrer\">Hora Brasil, déc. 2026</a>).",
+        "<strong>USP :</strong> héberge le <strong>C4AI</strong> (USP / IBM / FAPESP), l'IME, la Poli et l'ICMC (São Carlos). En décembre 2026, l'USP a annoncé <strong>10 000 places gratuites</strong> (deux cours d'extension en ligne de 5 h chacun avec certificat, 5 000 + 5 000 places au S1 2027) (<a href=\"https://www.horabrasil.com.br/2026/12/21/usp-oferece-10-mil-vagas-em-cursos-gratuitos-online-de-inteligencia-artificial-com-certificado/\" target=\"_blank\" rel=\"noopener noreferrer\">Hora Brasil, déc. 2026</a>).",
         "<strong>Unicamp (Campinas) :</strong> nouvelle <a href=\"https://www.estadao.com.br/educacao/unicamp-aprova-graduacao-de-ia-com-enfase-em-tres-areas-saiba-quais/\" target=\"_blank\" rel=\"noopener noreferrer\">licence (Graduação) en IA</a>, labo <strong>Recod.ai</strong>, supercalculateur IA <strong>Abaporu</strong> (<a href=\"https://www.inova.unicamp.br/2025/12/unicamp-inaugura-supercomputador-para-pesquisa-em-inteligencia-artificial/\" target=\"_blank\" rel=\"noopener noreferrer\">Inova Unicamp</a>) et berceau naturel de <strong>Maritaca AI</strong>.",
         "<strong>ITA</strong> (São José dos Campos, ingénierie &amp; IA embarquée) et écoles privées de pointe : <strong>Insper</strong>, <strong>FGV</strong> (EMAp / EAESP) et <strong>FIAP</strong>."
       ]
@@ -1616,8 +1616,8 @@ const BRAZIL_MIRROR = {
       "category": "Équivalents de Y Combinator",
       "comparison": "Existe-t-il un YC brésilien ?",
       "items": [
-        "<strong>Latitud (São Paulo) :</strong> l'équivalent le plus proche de YC en Am. latine — <strong>158 startups</strong> en portefeuille, <strong>1 Md$ levé</strong> au total (<a href=\"https://www.vcbacked.co/directory/investors/latitud\" target=\"_blank\" rel=\"noopener noreferrer\">VCBacked, déc. 2026</a>). Aussi : <strong>ACE Startups</strong>, <strong>BNDES Garagem</strong>, <strong>Endeavor Scale-Up</strong>.",
-        "<strong>47 startups brésiliennes passées par Y Combinator</strong> à San Francisco (<a href=\"https://www.roundfunded.com/en/yc-startups/country/brazil\" target=\"_blank\" rel=\"noopener noreferrer\">Round Funded, déc. 2026</a>) : record latino-américain, encore loin des volumes US."
+        "<strong>Latitud (São Paulo) :</strong> l'équivalent le plus proche de YC en Am. latine — <strong>158 startups</strong> en portefeuille ayant levé <strong>1 Md$ au total</strong> auprès de leurs investisseurs (<a href=\"https://www.vcbacked.co/directory/investors/latitud\" target=\"_blank\" rel=\"noopener noreferrer\">VCBacked, déc. 2026</a>). Aussi : <strong>ACE Startups</strong>, <strong>BNDES Garagem</strong>, <strong>Endeavor Scale-Up</strong>.",
+        "<strong>47 startups brésiliennes passées par Y Combinator</strong> à San Francisco (<a href=\"https://www.roundfunded.com/en/yc-startups/country/brazil\" target=\"_blank\" rel=\"noopener noreferrer\">Round Funded, 25 déc. 2026</a>), encore loin des volumes US."
       ],
       "verdict": "Un maillage solide pour lancer et internationaliser, mais le passage par San Francisco reste l'accélérateur ultime pour les tours globaux."
     }
@@ -1632,23 +1632,23 @@ const FRANCE_MIRROR = {
     { value: "109 Md €", label: "Engagements IA annoncés", sub: "Sommet pour l'action sur l'IA de Paris (fév. 2025)" },
     { value: "18 %", label: "Entreprises utilisant l'IA", sub: "10 salariés et plus, 2025 (INSEE, juil. 2026) — contre 10 % en 2024" },
     { value: "> 21 Md €", label: "Valorisation Mistral AI", sub: "Série D de 3 Md € (sept. 2026) après ASML (2025)" },
-    { value: "9", label: "IA-Clusters France 2030", sub: "Paris, Saclay, Grenoble, Toulouse, Nice, Rennes, Lorraine (360 M€)" }
+    { value: "9", label: "IA-Clusters France 2030", sub: "2 à Paris, 2 à Saclay, Grenoble, Toulouse, Nice, Rennes, Lorraine (360 M€)" }
   ],
   summary: {
     headers: ["Dimension", "Forces structurelles de la France", "Défis face à la Silicon Valley"],
     rows: [
       ["<strong>Talents &amp; recherche</strong>", "École mathématique de rang mondial (médailles Fields, ENS, Polytechnique) ; Inria, CNRS et 9 IA-Clusters France 2030.", "Fuite et attraction des talents : une partie des meilleurs chercheurs français travaille dans la Silicon Valley ou pour des groupes américains."],
-      ["<strong>Énergie &amp; compute</strong>", "Électricité très largement bas carbone (plus de 95 % en 2025, dont 68,3 % de nucléaire selon RTE) : un atout pour les data centers IA.", "Capacités de calcul encore modestes face aux méga-clusters américains ; projets de data centers dépendants des délais de raccordement."],
+      ["<strong>Énergie &amp; compute</strong>", "Électricité très largement bas carbone (<strong>95,2 %</strong> en 2025, dont <strong>68,1 %</strong> de nucléaire — 373,0 TWh sur 547,5 TWh selon le <a href=\"https://analysesetdonnees.rte-france.com/bilan-electrique-2025/production\" target=\"_blank\" rel=\"noopener noreferrer\">bilan électrique RTE 2025</a>) : un atout pour les data centers IA.", "Capacités de calcul encore modestes face aux méga-clusters américains ; projets de data centers dépendants des délais de raccordement."],
       ["<strong>Modèles &amp; stratégie</strong>", "Stratégie assumée de modèles ouverts (open-weight) portée par Mistral AI et de laboratoires open-science comme Kyutai.", "Écart de moyens : les tours de table américains se comptent en dizaines de milliards de dollars."],
-      ["<strong>Capital</strong>", "Bpifrance a investi 240 M€ en capital développement dans l'IA en 2025 (contre 17 M€ en 2024) ; écosystème Station F.", "Capital late-stage plus rare qu'aux États-Unis ; dépendance aux fonds américains pour les très grosses levées."],
+      ["<strong>Capital</strong>", "<a href=\"https://presse.bpifrance.fr/bpifrance-dresse-le-bilan-sur-le-deploiement-de-ses-dispositifs-visant-a-developper-lecosysteme-ia-et-soutenir-lappropriation-de-lintelligence-artificielle-par-les-entreprises-francaises/?lang=fra\" target=\"_blank\" rel=\"noopener noreferrer\">Bpifrance</a> a investi 240 M€ en capital développement dans 9 sociétés IA en 2025 selon son bilan (contre 17 M€ en 2024 ; certaines notes Caisse des Dépôts / presse mentionnent 220 M€) ; écosystème Station F.", "Capital late-stage plus rare qu'aux États-Unis ; dépendance aux fonds américains pour les très grosses levées."],
       ["<strong>Marché</strong>", "Marché français solvable, grands groupes industriels et secteur public engagés dans l'IA.", "Fragmentation du marché européen (langues, réglementations nationales, marchés publics)."],
-      ["<strong>Diaspora &amp; ponts</strong>", "Diaspora française très présente dans la Silicon Valley (recherche, Y Combinator, Hugging Face, Silicon Carne).", "Risque de voir la valeur créée par les fondateurs français captée ailleurs (ex. rachat de Hugging Face par Nvidia annoncé en sept. 2026, 12,9 Md$)."]
+      ["<strong>Diaspora &amp; ponts</strong>", "Diaspora française très présente dans la Silicon Valley (recherche, Y Combinator, Hugging Face, Silicon Carne).", "Risque de voir la valeur créée par les fondateurs français captée ailleurs (ex. <a href=\"https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/\" target=\"_blank\" rel=\"noopener noreferrer\">rachat de Hugging Face par Nvidia</a> annoncé en sept. 2026 pour 12,93 Md$ / ~12,9 Md$, closing prévu au S1 2027)."]
     ]
   },
   usage: {
     headers: ["Indicateur", "Chiffre vérifié", "Source"],
     rows: [
-      ["Entreprises (10 salariés et plus) utilisant l'IA", "<strong>18 %</strong> en 2025, contre 10 % en 2024 et environ 6 % en 2023 (proportion quasi triplée en deux ans)", "<a href=\"https://www.insee.fr/en/statistiques/9031103\" target=\"_blank\" rel=\"noopener noreferrer\">INSEE, Insee Première n° 2120 (juil. 2026)</a>"],
+      ["Entreprises (10 salariés et plus) utilisant l'IA", "<strong>18 %</strong> en 2025, contre 10 % en 2024 et <strong>6 % en 2023</strong> (proportion multipliée par trois en deux ans)", "<a href=\"https://www.insee.fr/fr/statistiques/9025878\" target=\"_blank\" rel=\"noopener noreferrer\">INSEE, Insee Première n° 2120 (FR)</a> · <a href=\"https://www.insee.fr/en/statistiques/9031103\" target=\"_blank\" rel=\"noopener noreferrer\">EN</a>"],
       ["Comparaison européenne", "Proche de la moyenne de l'Union européenne (<strong>20 %</strong>)", "INSEE, juil. 2026"],
       ["Grandes entreprises (250 salariés et plus)", "<strong>58 %</strong> utilisent l'IA", "INSEE, juil. 2026"],
       ["Petites entreprises (10 à 49 salariés)", "<strong>15 %</strong> utilisent l'IA", "INSEE, juil. 2026"],
@@ -1660,24 +1660,24 @@ const FRANCE_MIRROR = {
   investments: {
     headers: ["Levier", "Repère vérifié (2025–2026)", "Lecture"],
     rows: [
-      ["Sommet pour l'action sur l'IA (Paris, fév. 2025)", "<strong>109 Md €</strong> d'investissements annoncés en France", "Signal politique majeur ; une partie correspond à des engagements pluriannuels d'acteurs étrangers (data centers, cloud)."],
+      ["Sommet pour l'action sur l'IA (Paris, fév. 2025)", "<strong>109 Md €</strong> d'engagements privés pluriannuels annoncés en France (<a href=\"https://www.vie-publique.fr/discours/297334-emmanuel-macron-10022025-intelligence-artificielle\" target=\"_blank\" rel=\"noopener noreferrer\">Vie-publique</a>)", "Engagements privés (français et étrangers, en grande partie des data centers) sur plusieurs années, non encore décaissés."],
       ["Supercalculateur Jean Zay (IDRIS-CNRS)", "4ᵉ extension : puissance de calcul <strong>multipliée par 4</strong> (mai 2025)", "Socle public du calcul IA pour la recherche française."],
       ["AI Factory France (EuroHPC)", "Projet lauréat du programme européen EuroHPC, lancé en 2025", "Ouvrir le calcul IA à la recherche, à l'industrie et aux services publics."],
-      ["Bpifrance", "<strong>240 M€</strong> investis en capital développement dans l'IA en 2025 (17 M€ en 2024) ; engagement annoncé de 10 Md€ dans l'IA sur cinq ans (fév. 2025)", "Bras financier public de la stratégie IA française."],
+      ["Bpifrance", "<strong>240 M€</strong> investis en capital développement dans 9 sociétés IA en 2025 (17 M€ en 2024 ; <a href=\"https://presse.bpifrance.fr/bpifrance-dresse-le-bilan-sur-le-deploiement-de-ses-dispositifs-visant-a-developper-lecosysteme-ia-et-soutenir-lappropriation-de-lintelligence-artificielle-par-les-entreprises-francaises/?lang=fra\" target=\"_blank\" rel=\"noopener noreferrer\">bilan Bpifrance fév. 2026</a> — certaines notes CDC/presse citent 220 M€) ; engagement annoncé de 10 Md€ dans l'IA sur cinq ans (fév. 2025)", "Bras financier public de la stratégie IA française."],
       ["Infrastructure privée souveraine", "Mistral AI : prêt bancaire de <strong>229 M€</strong> pour son centre de données aux Ulis (Essonne), déc. 2026", "Les champions français investissent désormais dans leur propre compute."],
-      ["IA-Clusters France 2030", "<strong>9</strong> clusters labellisés, <strong>360 M€</strong> au total", "Maillage territorial de la recherche et de la formation en IA."]
+      ["IA-Clusters France 2030", "<strong>9</strong> clusters labellisés, <strong>360 M€</strong> au total (<a href=\"https://anr.fr/fr/actus/details/news/intelligence-artificielle-9-nouveaux-ia-clusters-et-2-nouveaux-laureats-competences-et-metie/\" target=\"_blank\" rel=\"noopener noreferrer\">ANR / France 2030</a>)", "Maillage territorial de la recherche et de la formation en IA."]
     ]
   },
   startupsTable: {
     headers: ["Startup / Labo", "Domaine IA", "Fondateurs clés", "Repères vérifiés (2025–2026)"],
     rows: [
-      ["<strong>Mistral AI</strong> (Paris)", "Modèles frontière & open-weight", "Arthur Mensch, Guillaume Lample, Timothée Lacroix", "Série C de 1,7 Md € menée par ASML (sept. 2025), puis Série D de 3 Md € valorisant l'entreprise à plus de 21 Md € (sept. 2026)."],
-      ["<strong>Hugging Face</strong> (Paris / New York)", "Plateforme mondiale de l'IA open-source", "Clément Delangue, Julien Chaumond, Thomas Wolf", "Fondée par trois Français ; Nvidia a annoncé son rachat pour 12,9 Md$ (sept. 2026), opération soumise à l'examen de la Commission européenne."],
-      ["<strong>Photoroom</strong> (Paris)", "Studio visuel IA générative", "Matthieu Rouif, Eliot Andres", "Application mondiale d'édition photo IA pour e-commerce et créateurs ; 43 M$ levés à 500 M$ de valorisation."],
+      ["<strong>Mistral AI</strong> (Paris)", "Modèles frontière & open-weight", "Arthur Mensch, Guillaume Lample, Timothée Lacroix", "Série C de 1,7 Md € menée par ASML (sept. 2025), puis Série D de 3 Md € valorisant l'entreprise à plus de 21 Md € (sept. 2026 ; <a href=\"https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/\" target=\"_blank\" rel=\"noopener noreferrer\">Mistral AI</a>)."],
+      ["<strong>Hugging Face</strong> (Paris / New York)", "Plateforme mondiale de l'IA open-source", "Clément Delangue, Julien Chaumond, Thomas Wolf", "Fondée par trois Français ; <a href=\"https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/\" target=\"_blank\" rel=\"noopener noreferrer\">Nvidia a annoncé son rachat</a> pour 12,93 Md$ (~12,9 Md$, sept. 2026), opération non encore close (closing prévu au S1 2027, soumise à l'examen de la Commission européenne)."],
+      ["<strong>Photoroom</strong> (Paris)", "Studio visuel IA générative", "Matthieu Rouif, Eliot Andres", "Application mondiale d'édition photo IA pour e-commerce et créateurs ; Série B de 43 M$ à 500 M$ de valorisation en fév. 2024 (64 M$ levés au total, <a href=\"https://techcrunch.com/2024/02/27/confirmed-photoroom-the-ai-image-editor-raised-43m-at-a-500m-valuation/\" target=\"_blank\" rel=\"noopener noreferrer\">TechCrunch</a>) ; accélération vidéo et commerce agentique en nov. 2026 (<a href=\"https://www.maddyness.com/2026/11/30/ia-photoroom-accelere-dans-la-video-en-pleine-revolution-du-commerce-agentique/\" target=\"_blank\" rel=\"noopener noreferrer\">Maddyness</a>)."],
       ["<strong>Dust</strong> (Paris)", "Agents IA d'entreprise multi-modèles", "Stanislas Polu, Gabriel Hubert", "Plateforme collaborative d'agents IA connectés aux connaissances internes ; Série B de 40 M$ (Abstract & Sequoia)."],
       ["<strong>Kyutai</strong> (Paris)", "Laboratoire IA open-science", "Xavier Niel, Rodolphe Saadé, Eric Schmidt (dir. Patrick Pérez)", "Labo à but non lucratif doté d'environ 300 M€ ; créateur du modèle vocal temps réel Moshi et de la spin-off Gradium (70 M$ seed, déc. 2025)."],
-      ["<strong>Poolside</strong> (Paris / US)", "IA dédiée au génie logiciel", "Jason Warner, Eiso Kant", "Modèles de programmation par renforcement ; 500 M$ levés en Série B (eBay, Nvidia…) avec un hub R&D majeur à Paris."],
-      ["<strong>Owkin</strong> (Paris / New York)", "IA pour la recherche biomédicale", "Thomas Clozel, Gilles Wainrib", "Fondée à Paris en 2016 ; plus de 308 M$ levés ; modèles de raisonnement biologique (OwkinZero) et collaboration avec Nvidia."],
+      ["<strong>Poolside</strong> (États-Unis / Europe)", "IA dédiée au génie logiciel", "Jason Warner, Eiso Kant", "Société américaine (Delaware) ; Série B de 500 M$ (oct. 2024, Bain Capital Ventures, eBay, Nvidia ; <a href=\"https://techcrunch.com/2024/10/02/ai-coding-startup-poolside-raises-500m-from-ebay-nvidia-and-others/\" target=\"_blank\" rel=\"noopener noreferrer\">TechCrunch</a>). Présence française très réduite en 2026 (équipes européennes plus larges à Londres, Amsterdam et Zurich ; semaines d'équipe mensuelles à Paris)."],
+      ["<strong>Owkin</strong> (Paris / New York)", "IA pour la recherche biomédicale", "Thomas Clozel, Gilles Wainrib", "Fondée à Paris en 2016 ; <strong>304,1 M$ levés</strong> selon son <a href=\"https://www.owkin.com/faqs/how-much-investment-has-owkin-recieved\" target=\"_blank\" rel=\"noopener noreferrer\">kit presse officiel</a> ; modèles de raisonnement biologique (OwkinZero) et collaboration avec Nvidia."],
       ["<strong>Nabla</strong> (Paris)", "Assistant IA des médecins", "Alexandre Lebrun, Delphine Groll, Martin Raison", "Fondée en 2018 ; Série C de 70 M$ (juin 2025), 120 M$ levés au total ; direction générale confiée à Brian Manning en 2026."],
       ["<strong>Bioptimus</strong> (Paris)", "Modèles de fondation pour la biologie", "Jean-Philippe Vert (co-fondateur & CEO)", "Fondée en 2024 par des scientifiques issus de Google DeepMind et d'Owkin ; 76 M$ levés au total (janv. 2025) pour un « GPT de la biologie »."]
     ]
@@ -1722,9 +1722,9 @@ const FRANCE_MIRROR = {
     {
       region: "🇫🇷 Paris 13e · Campus startups",
       name: "Station F",
-      badge: "Plus grand campus mondial",
+      badge: "Plus de 1 000 startups",
       points: [
-        "Fondé par Xavier Niel et dirigé par Roxanne Varza, rassemblant plus de 1 000 startups au cœur de Paris.",
+        "Fondé par Xavier Niel et dirigé par Roxanne Varza, rassemblant plus de 1 000 startups au cœur de Paris (présenté à son inauguration en 2017 comme le plus grand campus de startups au monde).",
         "Accueille des programmes dédiés à l'IA (Meta, Microsoft, Mistral AI…) et fait le pont avec les VC internationaux."
       ]
     }
@@ -1745,10 +1745,10 @@ const FRANCE_MIRROR = {
     headers: ["Dimension", "Union européenne / France (EU AI Act)", "États-Unis", "Brésil (PL 2338)"],
     rows: [
       ["Approche", "Règlement horizontal fondé sur les risques (interdit, haut risque, transparence, risque minimal)", "Pas de loi fédérale générale : décret exécutif de déc. 2025 contre les lois des États, contentieux en cours", "Projet de loi inspiré de l'approche européenne par niveaux de risque"],
-      ["Calendrier", "Obligations des modèles à usage général depuis le 2 août 2025 ; obligations « haut risque » de l'annexe III reportées au <strong>2 déc. 2027</strong> par le Digital Omnibus (règlement (UE) 2026/1744)", "Dérégulation fédérale affichée ; initiatives des États (Californie, Colorado) contestées", "Urgence votée à la Chambre en déc. 2026 ; vote final reporté à février 2027"],
-      ["Autorités", "AI Office européen ; en France, la <strong>CNIL</strong> comme autorité de référence dans un schéma réparti entre plusieurs régulateurs", "Agences fédérales sectorielles", "Gouvernance en cours de définition par le texte"],
+      ["Calendrier", "Obligations des modèles à usage général depuis le 2 août 2025 ; obligations « haut risque » de l'annexe III reportées au <strong>2 déc. 2027</strong> par le Digital Omnibus (<a href=\"https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng\" target=\"_blank\" rel=\"noopener noreferrer\">règlement (UE) 2026/1744</a>)", "Dérégulation fédérale affichée ; initiatives des États (Californie, Colorado) contestées", "Urgence votée à la Chambre en déc. 2026 ; vote final reporté à février 2027"],
+      ["Autorités", "AI Office européen ; en France, aucun texte en vigueur ne désigne encore les autorités nationales au 26 déc. 2026 — la <strong>CNIL</strong> (compétente au titre du RGPD) est pressentie dans le texte adopté par le <a href=\"https://www.senat.fr/amendements/2025-2026/348/Amdt_442.html\" target=\"_blank\" rel=\"noopener noreferrer\">Sénat le 18 fév. 2026</a> (non encore promulgué)", "Agences fédérales sectorielles", "Gouvernance en cours de définition par le texte"],
       ["Point de vigilance", "Articulation avec le RGPD, dont la CNIL est aussi l'autorité de contrôle", "Compétition entre États et gouvernement fédéral", "Texte encore en discussion fin 2026"]
     ]
   },
-  bridgeNote: "<strong>Le pont Silicon Valley ↔ France ↔ Brésil :</strong> la France brille par ses modèles fondamentaux, ses talents mathématiques et son électricité bas carbone ; la Silicon Valley par son capital-risque démesuré et sa vitesse d'exécution ; le Brésil par l'échelle de son marché intérieur (212 M d'habitants), son adoption mobile massive (WhatsApp, Pix) et ses champions verticaux. Trois modèles complémentaires, aucun n'étant la simple copie d'un autre."
+  bridgeNote: "<strong>Le pont Silicon Valley ↔ France ↔ Brésil :</strong> la France brille par ses modèles fondamentaux, ses talents mathématiques et son électricité bas carbone ; la Silicon Valley par son capital-risque démesuré et sa vitesse d'exécution ; le Brésil par l'échelle de son marché intérieur (<strong>214,2 M d'habitants</strong>, estimation <a href=\"https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/47878-populacao-estimada-do-pais-chega-a-214-2-milhoes-de-pessoas-em-2026\" target=\"_blank\" rel=\"noopener noreferrer\">IBGE 2026</a>), son adoption mobile massive (WhatsApp, Pix) et ses champions verticaux. Trois modèles complémentaires, aucun n'étant la simple copie d'un autre."
 };

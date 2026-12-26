@@ -114,7 +114,7 @@ Différent
 
 Silicon Valley (INSIDERS #1) : San Francisco concentre une densité sans équivalent mondial de capitaux, de chercheurs et de fondateurs.
 
-Au Brésil (Pierre, Brasília) : Le Brésil fonctionne en réseau multipolaire : São Paulo concentre le capital et les sièges (67 startups sur les 282 du [Mapa IA Brasil](https://mapaiabr.com.br/en/brazilian-ai-startups.html)), Rio de Janeiro suit avec 20 startups, Campinas porte la recherche LLM (Maritaca AI), Recife inaugure l'INIA (R$ 120,65 M) avec Porto Digital, et Goiânia forme des promotions entières de bacheliers en IA au CEIA-UFG. Sur le plan financier, l'écart reste abyssal : les R$ 3,27 milliards (~550–600 M$) levés en 2026 par les startups IA brésiliennes représentent un record national, mais moins d'1 % du VC IA américain. Pourtant, côté usages, le pays figure parmi les marchés les plus réactifs du monde ([ChatGPT n° 1 des téléchargements en 2026](https://www.portalaquivale.com.br/chatgpt-termina-2026-no-topo-dos-aplicativos-mais-baixados-no-brasil)).
+Au Brésil (Pierre, Brasília) : Le Brésil fonctionne en réseau multipolaire : São Paulo concentre le capital et les sièges (68 startups sur les 189 localisées du [Mapa IA Brasil](https://mapaiabr.com.br/en/brazilian-ai-startups.html), 282 au total), Rio de Janeiro suit avec 22 startups, Campinas porte la recherche LLM (Maritaca AI), Recife inaugure l'INIA (R$ 120,65 M) avec Porto Digital, et Goiânia forme des promotions entières de bacheliers en IA au CEIA-UFG. Sur le plan financier, l'écart reste abyssal : les R$ 3,27 milliards (~550–600 M$) levés en 2026 par les startups IA brésiliennes représentent un record national, mais moins d'1 % du VC IA américain. Pourtant, côté usages, le pays figure parmi les marchés les plus réactifs du monde ([ChatGPT n° 1 des téléchargements en 2026](https://www.portalaquivale.com.br/chatgpt-termina-2026-no-topo-dos-aplicativos-mais-baixados-no-brasil)).
 
 -
 
@@ -175,7 +175,7 @@ Pôle européen multipolaire
 
 Silicon Valley (INSIDERS #1) : San Francisco concentre une densité unique de capitaux, de chercheurs et de fondateurs IA.
 
-En France (repères vérifiés) : Paris s'est imposé comme premier pôle IA d'Europe continentale (Station F, Mistral AI, Kyutai, Dust, Photoroom), adossé à 9 IA-Clusters France 2030 dotés de 360 M€ (Paris, Saclay, Grenoble, Toulouse, Nice, Rennes, Lorraine) et à une école mathématique de rang mondial (ENS, Polytechnique, Inria, CNRS).
+En France (repères vérifiés) : Paris s'est imposé comme premier pôle IA d'Europe continentale (Station F, Mistral AI, Kyutai, Dust, Photoroom), adossé à 9 IA-Clusters France 2030 dotés de 360 M€ (2 à Paris, 2 à Saclay, Grenoble, Toulouse, Nice, Rennes, Lorraine) et à une école mathématique de rang mondial (ENS, Polytechnique, Inria, CNRS).
 
 -
 
@@ -184,7 +184,7 @@ Fort levier public
 
 Silicon Valley (INSIDERS #1) : La Silicon Valley s'est construite sur les commandes publiques américaines (DARPA, NASA).
 
-En France (repères vérifiés) : En France, l'État structure la base de calcul et de financement : 4ᵉ extension du supercalculateur Jean Zay (puissance IA multipliée par 4 en mai 2025), projet AI Factory France (EuroHPC) et Bpifrance (240 M€ investis en capital développement IA en 2025, contre 17 M€ en 2024).
+En France (repères vérifiés) : En France, l'État structure la base de calcul et de financement : 4ᵉ extension du supercalculateur Jean Zay (puissance IA multipliée par 4 en mai 2025), projet AI Factory France (EuroHPC) et Bpifrance (240 M€ investis en capital développement dans 9 sociétés IA en 2025 selon son bilan, contre 17 M€ en 2024).
 
 -
 
@@ -202,9 +202,9 @@ Cadre européen échelonné
 
 Silicon Valley (INSIDERS #1) : Les États-Unis privilégient la dérégulation fédérale et contestent les lois d'États.
 
-En France (repères vérifiés) : La France applique l'EU AI Act avec la CNIL comme autorité de référence : obligations sur les modèles à usage général depuis août 2025, mais report au 2 décembre 2027 des obligations « haut risque » de l'annexe III (Digital Omnibus, règlement UE 2026/1744).
+En France (repères vérifiés) : La France applique l'EU AI Act (obligations modèles à usage général depuis août 2025 ; report au 2 décembre 2027 des obligations « haut risque » de l'annexe III par le Digital Omnibus, règlement UE 2026/1744) ; la CNIL, compétente au titre du RGPD, est pressentie comme autorité de référence (texte adopté par le Sénat en fév. 2026, non encore promulgué fin 2026).
 
-À retenir pour la France (INSIDERS #1) : La France combine recherche mathématique de pointe, électricité bas carbone (> 95 % en 2025 selon RTE) et champions open-weight, mais reste confrontée à la rareté du capital late-stage face à la Silicon Valley.
+À retenir pour la France (INSIDERS #1) : La France combine recherche mathématique de pointe, électricité bas carbone (95,2 % dont 68,1 % de nucléaire en 2025 selon RTE) et champions open-weight, mais reste confrontée à la rareté du capital late-stage face à la Silicon Valley.
 
 Parole directe · INSIDERS #1
 

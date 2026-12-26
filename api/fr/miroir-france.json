@@ -4,7 +4,7 @@
   "html": "https://piegu.github.io/insiders/miroir-france/",
   "markdown": "https://piegu.github.io/insiders/miroir-france/index.md",
   "title": "Miroir France IA : usages, investissements, AI Act & Hub",
-  "description": "Dossier complet sur l'IA en France : adoption, levées, startups (Mistral, Poolside), institutions, pôles régionaux, AI Act et 6 tableaux comparatifs.",
+  "description": "Dossier complet sur l'IA en France : adoption, levées, startups (Mistral AI, Kyutai, Dust), institutions, pôles régionaux, AI Act et 6 tableaux.",
   "kicker": "Bonus éditorial · 🇫🇷 Regard d'un Français installé à Brasília",
   "lead": "Parce que ce dossier est rédigé par un Français vivant à Brasília, impossible d'observer la Silicon Valley et le Brésil sans un regard analytique sur la France. Paris s'est imposé comme le premier pôle IA d'Europe continentale grâce à son école de mathématiques, à une diaspora française omniprésente dans la Silicon Valley (Yann LeCun, Nicolas Dessaigne, Julien Chaumond, Clément Delangue, Carlos Diaz) et à une stratégie assumée de modèles open-weight et d'infrastructures souveraines. Cette section suit la même ossature que le Miroir Brésil : synthèse, usages, investissements, startups, géographie académique et réglementation.",
   "kpis": [
@@ -26,7 +26,7 @@
     {
       "value": "9",
       "label": "IA-Clusters France 2030",
-      "sub": "Paris, Saclay, Grenoble, Toulouse, Nice, Rennes, Lorraine (360 M€)"
+      "sub": "2 à Paris, 2 à Saclay, Grenoble, Toulouse, Nice, Rennes, Lorraine (360 M€)"
     }
   ],
   "summary": {
@@ -43,7 +43,7 @@
       ],
       [
         "<strong>Énergie &amp; compute</strong>",
-        "Électricité très largement bas carbone (plus de 95 % en 2025, dont 68,3 % de nucléaire selon RTE) : un atout pour les data centers IA.",
+        "Électricité très largement bas carbone (<strong>95,2 %</strong> en 2025, dont <strong>68,1 %</strong> de nucléaire — 373,0 TWh sur 547,5 TWh selon le <a href=\"https://analysesetdonnees.rte-france.com/bilan-electrique-2025/production\" target=\"_blank\" rel=\"noopener noreferrer\">bilan électrique RTE 2025</a>) : un atout pour les data centers IA.",
         "Capacités de calcul encore modestes face aux méga-clusters américains ; projets de data centers dépendants des délais de raccordement."
       ],
       [
@@ -53,7 +53,7 @@
       ],
       [
         "<strong>Capital</strong>",
-        "Bpifrance a investi 240 M€ en capital développement dans l'IA en 2025 (contre 17 M€ en 2024) ; écosystème Station F.",
+        "<a href=\"https://presse.bpifrance.fr/bpifrance-dresse-le-bilan-sur-le-deploiement-de-ses-dispositifs-visant-a-developper-lecosysteme-ia-et-soutenir-lappropriation-de-lintelligence-artificielle-par-les-entreprises-francaises/?lang=fra\" target=\"_blank\" rel=\"noopener noreferrer\">Bpifrance</a> a investi 240 M€ en capital développement dans 9 sociétés IA en 2025 selon son bilan (contre 17 M€ en 2024 ; certaines notes Caisse des Dépôts / presse mentionnent 220 M€) ; écosystème Station F.",
         "Capital late-stage plus rare qu'aux États-Unis ; dépendance aux fonds américains pour les très grosses levées."
       ],
       [
@@ -64,7 +64,7 @@
       [
         "<strong>Diaspora &amp; ponts</strong>",
         "Diaspora française très présente dans la Silicon Valley (recherche, Y Combinator, Hugging Face, Silicon Carne).",
-        "Risque de voir la valeur créée par les fondateurs français captée ailleurs (ex. rachat de Hugging Face par Nvidia annoncé en sept. 2026, 12,9 Md$)."
+        "Risque de voir la valeur créée par les fondateurs français captée ailleurs (ex. <a href=\"https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/\" target=\"_blank\" rel=\"noopener noreferrer\">rachat de Hugging Face par Nvidia</a> annoncé en sept. 2026 pour 12,93 Md$ / ~12,9 Md$, closing prévu au S1 2027)."
       ]
     ]
   },
@@ -77,8 +77,8 @@
     "rows": [
       [
         "Entreprises (10 salariés et plus) utilisant l'IA",
-        "<strong>18 %</strong> en 2025, contre 10 % en 2024 et environ 6 % en 2023 (proportion quasi triplée en deux ans)",
-        "<a href=\"https://www.insee.fr/en/statistiques/9031103\" target=\"_blank\" rel=\"noopener noreferrer\">INSEE, Insee Première n° 2120 (juil. 2026)</a>"
+        "<strong>18 %</strong> en 2025, contre 10 % en 2024 et <strong>6 % en 2023</strong> (proportion multipliée par trois en deux ans)",
+        "<a href=\"https://www.insee.fr/fr/statistiques/9025878\" target=\"_blank\" rel=\"noopener noreferrer\">INSEE, Insee Première n° 2120 (FR)</a> · <a href=\"https://www.insee.fr/en/statistiques/9031103\" target=\"_blank\" rel=\"noopener noreferrer\">EN</a>"
       ],
       [
         "Comparaison européenne",
@@ -117,8 +117,8 @@
     "rows": [
       [
         "Sommet pour l'action sur l'IA (Paris, fév. 2025)",
-        "<strong>109 Md €</strong> d'investissements annoncés en France",
-        "Signal politique majeur ; une partie correspond à des engagements pluriannuels d'acteurs étrangers (data centers, cloud)."
+        "<strong>109 Md €</strong> d'engagements privés pluriannuels annoncés en France (<a href=\"https://www.vie-publique.fr/discours/297334-emmanuel-macron-10022025-intelligence-artificielle\" target=\"_blank\" rel=\"noopener noreferrer\">Vie-publique</a>)",
+        "Engagements privés (français et étrangers, en grande partie des data centers) sur plusieurs années, non encore décaissés."
       ],
       [
         "Supercalculateur Jean Zay (IDRIS-CNRS)",
@@ -132,7 +132,7 @@
       ],
       [
         "Bpifrance",
-        "<strong>240 M€</strong> investis en capital développement dans l'IA en 2025 (17 M€ en 2024) ; engagement annoncé de 10 Md€ dans l'IA sur cinq ans (fév. 2025)",
+        "<strong>240 M€</strong> investis en capital développement dans 9 sociétés IA en 2025 (17 M€ en 2024 ; <a href=\"https://presse.bpifrance.fr/bpifrance-dresse-le-bilan-sur-le-deploiement-de-ses-dispositifs-visant-a-developper-lecosysteme-ia-et-soutenir-lappropriation-de-lintelligence-artificielle-par-les-entreprises-francaises/?lang=fra\" target=\"_blank\" rel=\"noopener noreferrer\">bilan Bpifrance fév. 2026</a> — certaines notes CDC/presse citent 220 M€) ; engagement annoncé de 10 Md€ dans l'IA sur cinq ans (fév. 2025)",
         "Bras financier public de la stratégie IA française."
       ],
       [
@@ -142,7 +142,7 @@
       ],
       [
         "IA-Clusters France 2030",
-        "<strong>9</strong> clusters labellisés, <strong>360 M€</strong> au total",
+        "<strong>9</strong> clusters labellisés, <strong>360 M€</strong> au total (<a href=\"https://anr.fr/fr/actus/details/news/intelligence-artificielle-9-nouveaux-ia-clusters-et-2-nouveaux-laureats-competences-et-metie/\" target=\"_blank\" rel=\"noopener noreferrer\">ANR / France 2030</a>)",
         "Maillage territorial de la recherche et de la formation en IA."
       ]
     ]
@@ -159,19 +159,19 @@
         "<strong>Mistral AI</strong> (Paris)",
         "Modèles frontière & open-weight",
         "Arthur Mensch, Guillaume Lample, Timothée Lacroix",
-        "Série C de 1,7 Md € menée par ASML (sept. 2025), puis Série D de 3 Md € valorisant l'entreprise à plus de 21 Md € (sept. 2026)."
+        "Série C de 1,7 Md € menée par ASML (sept. 2025), puis Série D de 3 Md € valorisant l'entreprise à plus de 21 Md € (sept. 2026 ; <a href=\"https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/\" target=\"_blank\" rel=\"noopener noreferrer\">Mistral AI</a>)."
       ],
       [
         "<strong>Hugging Face</strong> (Paris / New York)",
         "Plateforme mondiale de l'IA open-source",
         "Clément Delangue, Julien Chaumond, Thomas Wolf",
-        "Fondée par trois Français ; Nvidia a annoncé son rachat pour 12,9 Md$ (sept. 2026), opération soumise à l'examen de la Commission européenne."
+        "Fondée par trois Français ; <a href=\"https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/\" target=\"_blank\" rel=\"noopener noreferrer\">Nvidia a annoncé son rachat</a> pour 12,93 Md$ (~12,9 Md$, sept. 2026), opération non encore close (closing prévu au S1 2027, soumise à l'examen de la Commission européenne)."
       ],
       [
         "<strong>Photoroom</strong> (Paris)",
         "Studio visuel IA générative",
         "Matthieu Rouif, Eliot Andres",
-        "Application mondiale d'édition photo IA pour e-commerce et créateurs ; 43 M$ levés à 500 M$ de valorisation."
+        "Application mondiale d'édition photo IA pour e-commerce et créateurs ; Série B de 43 M$ à 500 M$ de valorisation en fév. 2024 (64 M$ levés au total, <a href=\"https://techcrunch.com/2024/02/27/confirmed-photoroom-the-ai-image-editor-raised-43m-at-a-500m-valuation/\" target=\"_blank\" rel=\"noopener noreferrer\">TechCrunch</a>) ; accélération vidéo et commerce agentique en nov. 2026 (<a href=\"https://www.maddyness.com/2026/11/30/ia-photoroom-accelere-dans-la-video-en-pleine-revolution-du-commerce-agentique/\" target=\"_blank\" rel=\"noopener noreferrer\">Maddyness</a>)."
       ],
       [
         "<strong>Dust</strong> (Paris)",
@@ -186,16 +186,16 @@
         "Labo à but non lucratif doté d'environ 300 M€ ; créateur du modèle vocal temps réel Moshi et de la spin-off Gradium (70 M$ seed, déc. 2025)."
       ],
       [
-        "<strong>Poolside</strong> (Paris / US)",
+        "<strong>Poolside</strong> (États-Unis / Europe)",
         "IA dédiée au génie logiciel",
         "Jason Warner, Eiso Kant",
-        "Modèles de programmation par renforcement ; 500 M$ levés en Série B (eBay, Nvidia…) avec un hub R&D majeur à Paris."
+        "Société américaine (Delaware) ; Série B de 500 M$ (oct. 2024, Bain Capital Ventures, eBay, Nvidia ; <a href=\"https://techcrunch.com/2024/10/02/ai-coding-startup-poolside-raises-500m-from-ebay-nvidia-and-others/\" target=\"_blank\" rel=\"noopener noreferrer\">TechCrunch</a>). Présence française très réduite en 2026 (équipes européennes plus larges à Londres, Amsterdam et Zurich ; semaines d'équipe mensuelles à Paris)."
       ],
       [
         "<strong>Owkin</strong> (Paris / New York)",
         "IA pour la recherche biomédicale",
         "Thomas Clozel, Gilles Wainrib",
-        "Fondée à Paris en 2016 ; plus de 308 M$ levés ; modèles de raisonnement biologique (OwkinZero) et collaboration avec Nvidia."
+        "Fondée à Paris en 2016 ; <strong>304,1 M$ levés</strong> selon son <a href=\"https://www.owkin.com/faqs/how-much-investment-has-owkin-recieved\" target=\"_blank\" rel=\"noopener noreferrer\">kit presse officiel</a> ; modèles de raisonnement biologique (OwkinZero) et collaboration avec Nvidia."
       ],
       [
         "<strong>Nabla</strong> (Paris)",
@@ -251,9 +251,9 @@
     {
       "region": "🇫🇷 Paris 13e · Campus startups",
       "name": "Station F",
-      "badge": "Plus grand campus mondial",
+      "badge": "Plus de 1 000 startups",
       "points": [
-        "Fondé par Xavier Niel et dirigé par Roxanne Varza, rassemblant plus de 1 000 startups au cœur de Paris.",
+        "Fondé par Xavier Niel et dirigé par Roxanne Varza, rassemblant plus de 1 000 startups au cœur de Paris (présenté à son inauguration en 2017 comme le plus grand campus de startups au monde).",
         "Accueille des programmes dédiés à l'IA (Meta, Microsoft, Mistral AI…) et fait le pont avec les VC internationaux."
       ]
     }
@@ -314,13 +314,13 @@
       ],
       [
         "Calendrier",
-        "Obligations des modèles à usage général depuis le 2 août 2025 ; obligations « haut risque » de l'annexe III reportées au <strong>2 déc. 2027</strong> par le Digital Omnibus (règlement (UE) 2026/1744)",
+        "Obligations des modèles à usage général depuis le 2 août 2025 ; obligations « haut risque » de l'annexe III reportées au <strong>2 déc. 2027</strong> par le Digital Omnibus (<a href=\"https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng\" target=\"_blank\" rel=\"noopener noreferrer\">règlement (UE) 2026/1744</a>)",
         "Dérégulation fédérale affichée ; initiatives des États (Californie, Colorado) contestées",
         "Urgence votée à la Chambre en déc. 2026 ; vote final reporté à février 2027"
       ],
       [
         "Autorités",
-        "AI Office européen ; en France, la <strong>CNIL</strong> comme autorité de référence dans un schéma réparti entre plusieurs régulateurs",
+        "AI Office européen ; en France, aucun texte en vigueur ne désigne encore les autorités nationales au 26 déc. 2026 — la <strong>CNIL</strong> (compétente au titre du RGPD) est pressentie dans le texte adopté par le <a href=\"https://www.senat.fr/amendements/2025-2026/348/Amdt_442.html\" target=\"_blank\" rel=\"noopener noreferrer\">Sénat le 18 fév. 2026</a> (non encore promulgué)",
         "Agences fédérales sectorielles",
         "Gouvernance en cours de définition par le texte"
       ],
@@ -332,7 +332,7 @@
       ]
     ]
   },
-  "bridgeNote": "<strong>Le pont Silicon Valley ↔ France ↔ Brésil :</strong> la France brille par ses modèles fondamentaux, ses talents mathématiques et son électricité bas carbone ; la Silicon Valley par son capital-risque démesuré et sa vitesse d'exécution ; le Brésil par l'échelle de son marché intérieur (212 M d'habitants), son adoption mobile massive (WhatsApp, Pix) et ses champions verticaux. Trois modèles complémentaires, aucun n'étant la simple copie d'un autre.",
+  "bridgeNote": "<strong>Le pont Silicon Valley ↔ France ↔ Brésil :</strong> la France brille par ses modèles fondamentaux, ses talents mathématiques et son électricité bas carbone ; la Silicon Valley par son capital-risque démesuré et sa vitesse d'exécution ; le Brésil par l'échelle de son marché intérieur (<strong>214,2 M d'habitants</strong>, estimation <a href=\"https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/47878-populacao-estimada-do-pais-chega-a-214-2-milhoes-de-pessoas-em-2026\" target=\"_blank\" rel=\"noopener noreferrer\">IBGE 2026</a>), son adoption mobile massive (WhatsApp, Pix) et ses champions verticaux. Trois modèles complémentaires, aucun n'étant la simple copie d'un autre.",
   "episodeMirrors": {
     "1": {
       "id": 1,
@@ -344,7 +344,7 @@
           "statusKey": "different",
           "statusLabel": "Pôle européen multipolaire",
           "svHtml": "San Francisco concentre une densité unique de capitaux, de chercheurs et de fondateurs IA.",
-          "frHtml": "Paris s'est imposé comme premier pôle IA d'Europe continentale (Station F, Mistral AI, Kyutai, Dust, Photoroom), adossé à <strong>9 IA-Clusters France 2030</strong> dotés de <strong>360 M€</strong> (Paris, Saclay, Grenoble, Toulouse, Nice, Rennes, Lorraine) et à une école mathématique de rang mondial (ENS, Polytechnique, Inria, CNRS)."
+          "frHtml": "Paris s'est imposé comme premier pôle IA d'Europe continentale (Station F, Mistral AI, Kyutai, Dust, Photoroom), adossé à <strong>9 IA-Clusters France 2030</strong> dotés de <strong>360 M€</strong> (2 à Paris, 2 à Saclay, Grenoble, Toulouse, Nice, Rennes, Lorraine) et à une école mathématique de rang mondial (ENS, Polytechnique, Inria, CNRS)."
         },
         {
           "num": 2,
@@ -352,7 +352,7 @@
           "statusKey": "exists",
           "statusLabel": "Fort levier public",
           "svHtml": "La Silicon Valley s'est construite sur les commandes publiques américaines (DARPA, NASA).",
-          "frHtml": "En France, l'État structure la base de calcul et de financement : 4ᵉ extension du supercalculateur <strong>Jean Zay</strong> (puissance IA multipliée par 4 en mai 2025), projet <strong>AI Factory France</strong> (EuroHPC) et <strong>Bpifrance</strong> (240 M€ investis en capital développement IA en 2025, contre 17 M€ en 2024)."
+          "frHtml": "En France, l'État structure la base de calcul et de financement : 4ᵉ extension du supercalculateur <strong>Jean Zay</strong> (puissance IA multipliée par 4 en mai 2025), projet <strong>AI Factory France</strong> (EuroHPC) et <strong>Bpifrance</strong> (240 M€ investis en capital développement dans 9 sociétés IA en 2025 selon son bilan, contre 17 M€ en 2024)."
         },
         {
           "num": 3,
@@ -368,14 +368,14 @@
           "statusKey": "different",
           "statusLabel": "Cadre européen échelonné",
           "svHtml": "Les États-Unis privilégient la dérégulation fédérale et contestent les lois d'États.",
-          "frHtml": "La France applique l'<strong>EU AI Act</strong> avec la <strong>CNIL</strong> comme autorité de référence : obligations sur les modèles à usage général depuis août 2025, mais report au <strong>2 décembre 2027</strong> des obligations « haut risque » de l'annexe III (Digital Omnibus, règlement UE 2026/1744)."
+          "frHtml": "La France applique l'<strong>EU AI Act</strong> (obligations modèles à usage général depuis août 2025 ; report au <strong>2 décembre 2027</strong> des obligations « haut risque » de l'annexe III par le Digital Omnibus, règlement UE 2026/1744) ; la <strong>CNIL</strong>, compétente au titre du RGPD, est pressentie comme autorité de référence (texte adopté par le Sénat en fév. 2026, non encore promulgué fin 2026)."
         }
       ],
-      "takeaway": "La France combine recherche mathématique de pointe, électricité bas carbone (&gt; 95 % en 2025 selon RTE) et champions open-weight, mais reste confrontée à la rareté du capital late-stage face à la Silicon Valley."
+      "takeaway": "La France combine recherche mathématique de pointe, électricité bas carbone (95,2 % dont 68,1 % de nucléaire en 2025 selon RTE) et champions open-weight, mais reste confrontée à la rareté du capital late-stage face à la Silicon Valley."
     },
     "2": {
       "id": 2,
-      "summary": "109 Md€ annoncés au Sommet de Paris, Mistral AI valorisé > 21 Md€ et prêt de 229 M€ pour son data center aux Ulis.",
+      "summary": "109 Md€ d'engagements privés pluriannuels annoncés au Sommet de Paris, Mistral AI valorisé > 21 Md€ et prêt de 229 M€ pour son data center aux Ulis.",
       "points": [
         {
           "num": 1,
@@ -383,7 +383,7 @@
           "statusKey": "exists",
           "statusLabel": "Atout énergétique majeur",
           "svHtml": "Les hyperscalers américains déploient des centaines de milliards en CapEx et cherchent de l'électricité.",
-          "frHtml": "Le Sommet pour l'action sur l'IA de Paris (fév. 2025) a annoncé <strong>109 Md€</strong> d'engagements pluriannuels en France. L'électricité française à <strong>plus de 95 % bas carbone</strong> (dont 68,3 % de nucléaire en 2025 selon RTE) constitue un avantage décisif pour les data centers, même si les délais de raccordement restent un défi."
+          "frHtml": "Le Sommet pour l'action sur l'IA de Paris (fév. 2025) a annoncé <strong>109 Md€</strong> d'engagements privés pluriannuels en France (en grande partie des data centers, non encore décaissés). L'électricité française à <strong>95,2 % bas carbone</strong> (dont <strong>68,1 %</strong> de nucléaire en 2025 selon le bilan RTE) constitue un avantage décisif pour les data centers, même si les délais de raccordement restent un défi."
         },
         {
           "num": 2,
@@ -438,14 +438,14 @@
           "statusKey": "different",
           "statusLabel": "Enjeu de contrôle antitrust",
           "svHtml": "Révolte de la Silicon Valley contre l'antitrust (FTC) et concentration autour des géants américains.",
-          "frHtml": "La diaspora française irrigue la Silicon Valley (Yann LeCun, Nicolas Dessaigne, Clément Delangue, Julien Chaumond, Carlos Diaz), mais la valeur créée risque d'être captée hors d'Europe : l'annonce du rachat d'<strong>Hugging Face par Nvidia pour 12,9 Md$</strong> (sept. 2026) est soumise à l'examen de la Commission européenne."
+          "frHtml": "La diaspora française irrigue la Silicon Valley (Yann LeCun, Nicolas Dessaigne, Clément Delangue, Julien Chaumond, Carlos Diaz), mais la valeur créée risque d'être captée hors d'Europe : l'annonce du rachat d'<strong>Hugging Face par Nvidia pour 12,93 Md$</strong> (~12,9 Md$, sept. 2026, opération non encore close — closing prévu au S1 2027) est soumise à l'examen de la Commission européenne."
         }
       ],
       "takeaway": "Face au duo Washington–Silicon Valley, la France joue la carte de l'open-weight, du calcul public européen (EuroHPC) et du contrôle concurrentiel au niveau de l'Union européenne."
     },
     "4": {
       "id": 4,
-      "summary": "Station F, vivier Polytechnique/ENS/Inria, champions de la biologie IA (Owkin, Bioptimus) et du code (Poolside).",
+      "summary": "Station F, vivier Polytechnique/ENS/Inria, champions de la biologie IA (Owkin, Bioptimus), de la voix (Kyutai/Gradium) et de la création visuelle (Photoroom).",
       "points": [
         {
           "num": 1,
@@ -461,7 +461,7 @@
           "statusKey": "exists",
           "statusLabel": "Spécialités deep tech",
           "svHtml": "Des chercheurs alertent sur l'enfermement dans les LLM texte et misent sur les World Models.",
-          "frHtml": "L'écosystème parisien se distingue déjà hors du simple texte : <strong>Bioptimus</strong> (76 M$ levés, fondé par des anciens de DeepMind et d'Owkin pour un « GPT de la biologie »), <strong>Owkin</strong> (&gt; 308 M$, raisonnement biologique), <strong>Kyutai / Gradium</strong> (voix temps réel, 70 M$ seed), <strong>Photoroom</strong> (500 M$ de valo) et <strong>Poolside</strong> (500 M$ Série B, hub R&D à Paris)."
+          "frHtml": "L'écosystème parisien se distingue déjà hors du simple texte : <strong>Bioptimus</strong> (76 M$ levés, fondé par des anciens de DeepMind et d'Owkin pour un « GPT de la biologie »), <strong>Owkin</strong> (304,1 M$ levés selon son kit presse, raisonnement biologique), <strong>Kyutai / Gradium</strong> (voix temps réel, 70 M$ seed) et <strong>Photoroom</strong> (Série B de 43 M$ à 500 M$ de valo en fév. 2024, 64 M$ levés au total) ; côté code, la société américaine <strong>Poolside</strong> (500 M$ Série B, oct. 2024) garde des semaines d'équipe mensuelles à Paris mais une présence locale réduite en 2026."
         },
         {
           "num": 3,
@@ -484,7 +484,7 @@
           "statusKey": "different",
           "statusLabel": "Cadre contraignant par risques",
           "svHtml": "Les laboratoires californiens s'appuient surtout sur des engagements volontaires (RSP) avec moins de 2 % du compute alloué à la sécurité.",
-          "frHtml": "En France et dans l'Union européenne, la maîtrise des risques passe par un <strong>règlement horizontal fondé sur les risques</strong> (usages interdits, haut risque, transparence) supervisé par l'<strong>AI Office européen</strong> et, en France, par la <strong>CNIL</strong> dans un schéma multi-régulateurs."
+          "frHtml": "En France et dans l'Union européenne, la maîtrise des risques passe par un <strong>règlement horizontal fondé sur les risques</strong> (usages interdits, haut risque, transparence) supervisé par l'<strong>AI Office européen</strong> ; en France, aucun texte en vigueur ne désigne encore les autorités nationales fin 2026, la <strong>CNIL</strong> (compétente au titre du RGPD) étant pressentie dans le texte adopté par le Sénat en fév. 2026."
         },
         {
           "num": 2,
@@ -531,7 +531,7 @@
           "statusKey": "exists",
           "statusLabel": "Priorité nationale",
           "svHtml": "L'IA bouleverse les méthodes d'apprentissage à l'université et le solopreneuriat.",
-          "frHtml": "Alors que <strong>54 %</strong> des entreprises françaises non utilisatrices invoquent le manque d'expertise (INSEE 2026), les <strong>9 IA-Clusters France 2030</strong> (360 M€) et les grandes écoles (Polytechnique, ENS, universités de Paris-Saclay, Grenoble, Toulouse, Rennes, Lorraine) montent en puissance pour former les talents."
+          "frHtml": "Alors que <strong>54 %</strong> des entreprises françaises non utilisatrices invoquent le manque d'expertise (INSEE 2026), les <strong>9 IA-Clusters France 2030</strong> (360 M€) et les grandes écoles (Polytechnique, ENS, universités de Paris-Saclay, Grenoble, Toulouse, Nice, Rennes, Lorraine) montent en puissance pour former les talents."
         }
       ],
       "takeaway": "Entre la vitesse californienne et l'adoption mobile brésilienne, la France cherche une troisième voie centrée sur les usages professionnels vérifiés, la souveraineté et la protection des personnes."

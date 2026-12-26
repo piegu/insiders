@@ -26,7 +26,7 @@ Mis à jour le 26 décembre 2026
 
 - Miroir Brésil : Y Combinator comme matrice de l'IA mondiale (Latitud en relais local + 47 startups à YC) ; La culture d'immersion des Hacker Houses (Culture de hubs corporate plutôt que Hacker Houses) ; Robotique humanoïde vs Paradoxe de Moravec (La Physical AI est déjà rentable dans l'agro et l'industrie).
 
-- Miroir France : Station F, vivier Polytechnique/ENS/Inria, champions de la biologie IA (Owkin, Bioptimus) et du code (Poolside).
+- Miroir France : Station F, vivier Polytechnique/ENS/Inria, champions de la biologie IA (Owkin, Bioptimus), de la voix (Kyutai/Gradium) et de la création visuelle (Photoroom).
 
 Synthèse et vérification : Pierre Guillou, Français vivant à Brasília
 
@@ -114,7 +114,7 @@ Latitud en relais local + 47 startups à YC
 
 Silicon Valley (INSIDERS #4) : YC standardise la création de startups IA à vitesse industrielle.
 
-Au Brésil (Pierre, Brasília) : L'équivalent régional le plus crédible est Latitud (São Paulo, 158 entreprises accompagnées, 1 Md$ levé), complété par Cubo Itaú (programme AI Native Founders, 21→30 startups fin 2026), ACE Startups, BNDES Garagem et Google for Startups Campus. En parallèle, 47 startups brésiliennes ont intégré Y Combinator ([Round Funded](https://www.roundfunded.com/en/yc-startups/country/brazil)) : la passerelle existe, mais reste sélective.
+Au Brésil (Pierre, Brasília) : L'équivalent régional le plus crédible est Latitud (São Paulo, 158 startups en portefeuille ayant levé 1 Md$ au total tous investisseurs confondus), complété par Cubo Itaú (programme AI Native Founders, 21→30 startups fin 2026), ACE Startups, BNDES Garagem et Google for Startups Campus. En parallèle, 47 startups brésiliennes ont intégré Y Combinator ([Round Funded](https://www.roundfunded.com/en/yc-startups/country/brazil)) : la passerelle existe, mais reste sélective.
 
 -
 
@@ -178,7 +178,7 @@ Spécialités deep tech
 
 Silicon Valley (INSIDERS #4) : Des chercheurs alertent sur l'enfermement dans les LLM texte et misent sur les World Models.
 
-En France (repères vérifiés) : L'écosystème parisien se distingue déjà hors du simple texte : Bioptimus (76 M$ levés, fondé par des anciens de DeepMind et d'Owkin pour un « GPT de la biologie »), Owkin (> 308 M$, raisonnement biologique), Kyutai / Gradium (voix temps réel, 70 M$ seed), Photoroom (500 M$ de valo) et Poolside (500 M$ Série B, hub R&D à Paris).
+En France (repères vérifiés) : L'écosystème parisien se distingue déjà hors du simple texte : Bioptimus (76 M$ levés, fondé par des anciens de DeepMind et d'Owkin pour un « GPT de la biologie »), Owkin (304,1 M$ levés selon son kit presse, raisonnement biologique), Kyutai / Gradium (voix temps réel, 70 M$ seed) et Photoroom (Série B de 43 M$ à 500 M$ de valo en fév. 2024, 64 M$ levés au total) ; côté code, la société américaine Poolside (500 M$ Série B, oct. 2024) garde des semaines d'équipe mensuelles à Paris mais une présence locale réduite en 2026.
 
 -
 

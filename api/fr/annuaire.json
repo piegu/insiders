@@ -1681,8 +1681,8 @@
       "country": "BR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://ceia.ufg.br",
-      "platform": "Portail officiel",
+      "url": "https://jornal.ufg.br/n/119862-ufg-cria-a-primeira-graduacao-em-inteligencia-artificial-do-pais",
+      "platform": "UFG / Jornal UFG",
       "lang": "fr"
     },
     {
@@ -1863,9 +1863,9 @@
     },
     {
       "name": "Poolside",
-      "role": "Modèles IA dédiés au génie logiciel par renforcement, hub R&D majeur à Paris",
+      "role": "Société américaine de modèles IA dédiés au génie logiciel par renforcement (Série B 500 M$, oct. 2024)",
       "type": "company",
-      "country": "FR-US",
+      "country": "US",
       "episodes": [],
       "episodeLabels": [],
       "url": "https://poolside.ai",
@@ -1885,7 +1885,7 @@
     },
     {
       "name": "Station F",
-      "role": "Plus grand campus de startups au monde, programmes IA dédiés (Paris)",
+      "role": "Campus parisien emblématique rassemblant plus de 1 000 startups et des programmes IA dédiés (Paris)",
       "type": "org",
       "country": "FR",
       "episodes": [],
@@ -2557,7 +2557,7 @@
     },
     {
       "name": "Roxanne Varza",
-      "role": "Directrice de Station F (plus grand campus de startups au monde, Paris)",
+      "role": "Directrice de Station F (campus parisien de plus de 1 000 startups)",
       "type": "person",
       "country": "FR-US",
       "episodes": [],
@@ -2568,7 +2568,7 @@
     },
     {
       "name": "Jason Warner",
-      "role": "Co-fondateur et CEO de Poolside (IA génie logiciel, hub R&D à Paris)",
+      "role": "Co-fondateur et co-CEO de Poolside (modèles IA de génie logiciel, États-Unis)",
       "type": "person",
       "country": "US",
       "episodes": [],
@@ -2579,7 +2579,7 @@
     },
     {
       "name": "Eiso Kant",
-      "role": "Co-fondateur et CTO de Poolside (IA génie logiciel, hub R&D à Paris)",
+      "role": "Co-fondateur et co-CEO / CTO de Poolside (modèles IA de génie logiciel)",
       "type": "person",
       "country": "NL",
       "episodes": [],
@@ -2623,7 +2623,7 @@
     },
     {
       "name": "Bpifrance",
-      "role": "Banque publique d'investissement : 240 M€ investis en capital développement dans l'IA en 2025",
+      "role": "Banque publique d'investissement : 240 M€ investis en capital développement dans 9 sociétés IA en 2025 (bilan Bpifrance)",
       "type": "org",
       "country": "FR",
       "episodes": [],
@@ -2634,7 +2634,7 @@
     },
     {
       "name": "CNIL",
-      "role": "Commission nationale de l'informatique et des libertés, autorité de référence pour l'AI Act en France",
+      "role": "Commission nationale de l'informatique et des libertés (autorité RGPD, pressentie pour l'AI Act en France)",
       "type": "org",
       "country": "FR",
       "episodes": [],
