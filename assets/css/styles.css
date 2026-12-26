@@ -4367,6 +4367,9 @@ a.suggest-source-btn:focus-visible {
     align-items: flex-start;
     flex-direction: column;
   }
+  .suggest-source-lead {
+    flex: 0 1 auto;
+  }
   a.suggest-source-btn {
     width: 100%;
     justify-content: center;
