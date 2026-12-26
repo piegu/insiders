@@ -4182,11 +4182,24 @@ a.ep-hub-link .ep-slide-actions {
   justify-content: flex-start;
 }
 
-/* Pages d'épisodes : moteur de recherche centré horizontalement */
-body.page-episode .subpage-header > .spotlight-wrap {
+/* Toutes les sous-pages : moteur de recherche centré horizontalement (comme sur l'accueil et les épisodes) */
+.subpage-header > .spotlight-wrap {
   align-self: center;
   margin-left: auto;
   margin-right: auto;
+}
+
+/* Bandeaux éditoriaux des sous-pages : mêmes règles que l'accueil et les épisodes,
+   sans marge basse résiduelle des blocs internes (l'espacement vient du bandeau) */
+.editorial-band > .br-section,
+.editorial-band .br-section:last-child {
+  margin-bottom: 0;
+}
+.editorial-band .br-hero-card {
+  margin-bottom: 0;
+}
+.editorial-band #glossary-cat-tabs {
+  margin-bottom: 0 !important;
 }
 
 

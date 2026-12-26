@@ -134,10 +134,16 @@
 
     <main id="main-content" tabindex="-1">
 
-    <section id="sec-glossary" class="section-block">
+    <div class="editorial-band band-paper">
+      <section id="sec-glossary" class="section-block">
       <div id="glossary-cat-tabs" class="ep-tabs" role="group" aria-label="Filtrer par catégorie de glossaire" style="margin-bottom: var(--space-lg);">
         <button type="button" data-glossary-cat="all" aria-pressed="true" class="pill-tab is-petrol is-active" onclick="setGlossaryCat('all')">Tous (17)</button><button type="button" data-glossary-cat="Technique &amp; Modèles" aria-pressed="false" class="pill-tab is-petrol" onclick="setGlossaryCat('Technique &amp; Modèles')">Technique &amp; Modèles</button><button type="button" data-glossary-cat="Sécurité &amp; Éthique" aria-pressed="false" class="pill-tab is-petrol" onclick="setGlossaryCat('Sécurité &amp; Éthique')">Sécurité &amp; Éthique</button><button type="button" data-glossary-cat="Économie &amp; Stratégie" aria-pressed="false" class="pill-tab is-petrol" onclick="setGlossaryCat('Économie &amp; Stratégie')">Économie &amp; Stratégie</button>
       </div>
+      </section>
+    </div>
+
+    <div class="editorial-band band-white">
+      <section class="section-block" aria-label="Définitions du glossaire">
       <div id="glossary-grid" class="glossary-grid">
           <article class="glossary-card" data-glossary-card-cat="Sécurité &amp; Éthique">
             <div style="display: flex; align-items: center; justify-content: space-between; gap: var(--space-sm);">
@@ -343,7 +349,8 @@
             </button>
             <div id="gl-ex-16" class="glossary-example">INSIDERS #6 : mis en regard de la surveillance de la FTC aux États-Unis sur les services d'assistance automatisés.</div>
           </article></div>
-    </section>
+      </section>
+    </div>
     </main>
   </div>
 

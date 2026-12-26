@@ -134,7 +134,8 @@
 
     <main id="main-content" tabindex="-1">
 
-    <section id="sec-directory" class="section-block">
+    <div class="editorial-band band-paper">
+      <section id="sec-directory" class="section-block">
       <div class="filter-bar">
         <div id="dir-type-tabs" class="ep-tabs" role="group" aria-label="Filtrer par catégorie">
           <button type="button" data-dir-type="all" aria-pressed="true" class="pill-tab is-petrol is-active" onclick="setDirType('all')">Tout (194)</button>
@@ -155,11 +156,19 @@
           </select>
         </div>
       </div>
+      </section>
+    </div>
 
+    <div class="editorial-band band-white">
+      <section class="section-block" aria-label="Index alphabétique A–Z">
       <nav id="dir-az" class="dir-az" aria-label="Index alphabétique de l'annuaire">
         <button type="button" class="dir-az-btn" data-az-letter="#" onclick="jumpToDirLetter('#')">#</button><button type="button" class="dir-az-btn" data-az-letter="A" onclick="jumpToDirLetter('A')">A</button><button type="button" class="dir-az-btn" data-az-letter="B" onclick="jumpToDirLetter('B')">B</button><button type="button" class="dir-az-btn" data-az-letter="C" onclick="jumpToDirLetter('C')">C</button><button type="button" class="dir-az-btn" data-az-letter="D" onclick="jumpToDirLetter('D')">D</button><button type="button" class="dir-az-btn" data-az-letter="E" onclick="jumpToDirLetter('E')">E</button><button type="button" class="dir-az-btn" data-az-letter="F" onclick="jumpToDirLetter('F')">F</button><button type="button" class="dir-az-btn" data-az-letter="G" onclick="jumpToDirLetter('G')">G</button><button type="button" class="dir-az-btn" data-az-letter="H" onclick="jumpToDirLetter('H')">H</button><button type="button" class="dir-az-btn" data-az-letter="I" onclick="jumpToDirLetter('I')">I</button><button type="button" class="dir-az-btn is-disabled" data-az-letter="J" disabled>J</button><button type="button" class="dir-az-btn" data-az-letter="K" onclick="jumpToDirLetter('K')">K</button><button type="button" class="dir-az-btn" data-az-letter="L" onclick="jumpToDirLetter('L')">L</button><button type="button" class="dir-az-btn" data-az-letter="M" onclick="jumpToDirLetter('M')">M</button><button type="button" class="dir-az-btn" data-az-letter="N" onclick="jumpToDirLetter('N')">N</button><button type="button" class="dir-az-btn" data-az-letter="O" onclick="jumpToDirLetter('O')">O</button><button type="button" class="dir-az-btn" data-az-letter="P" onclick="jumpToDirLetter('P')">P</button><button type="button" class="dir-az-btn is-disabled" data-az-letter="Q" disabled>Q</button><button type="button" class="dir-az-btn" data-az-letter="R" onclick="jumpToDirLetter('R')">R</button><button type="button" class="dir-az-btn" data-az-letter="S" onclick="jumpToDirLetter('S')">S</button><button type="button" class="dir-az-btn" data-az-letter="T" onclick="jumpToDirLetter('T')">T</button><button type="button" class="dir-az-btn" data-az-letter="U" onclick="jumpToDirLetter('U')">U</button><button type="button" class="dir-az-btn" data-az-letter="V" onclick="jumpToDirLetter('V')">V</button><button type="button" class="dir-az-btn" data-az-letter="W" onclick="jumpToDirLetter('W')">W</button><button type="button" class="dir-az-btn is-disabled" data-az-letter="X" disabled>X</button><button type="button" class="dir-az-btn" data-az-letter="Y" onclick="jumpToDirLetter('Y')">Y</button><button type="button" class="dir-az-btn" data-az-letter="Z" onclick="jumpToDirLetter('Z')">Z</button>
       </nav>
+      </section>
+    </div>
 
+    <div class="editorial-band band-stone">
+      <section class="section-block" aria-label="Fiches de l'annuaire">
       <div id="directory-grid" class="directory-grid">
           <article class="entity-card is-letter-start" data-letter="#" data-sort-letter="#" data-entity-type="org" data-entity-countries="FR" data-entity-eps="" data-entity-search="3IA Côte d'Azur Institut interdisciplinaire d'IA et IA-Cluster France 2030 (Université Côte d'Azur, Nice / Sophia Antipolis) 3ia.univ-cotedazur.eu France Miroir France">
             <span class="entity-letter" aria-hidden="true">#</span>
@@ -3065,7 +3074,8 @@
             </div>
             
           </article></div>
-    </section>
+      </section>
+    </div>
     </main>
   </div>
 
