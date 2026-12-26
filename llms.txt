@@ -1,19 +1,19 @@
-# INSIDERS — Silicon Valley, Brésil & France
+# INSIDERS — IA dans la Silicon Valley, Brésil & France
 
-> Dossier d'exploration, de fact-checking et de mise en miroir (Brésil et France) des 6 épisodes de la série documentaire INSIDERS de Silicon Carne (Carlos Diaz et Chloé Roumengas), réalisé par Pierre Guillou, Français vivant à Brasília.
+> Exploration et fact-checking sourcé par Pierre Guillou (Français vivant à Brasília) sur la réalité de l'IA présentée dans les 6 épisodes d'INSIDERS (Silicon Carne, Nov./Déc. 2026), avec miroirs Brésil et France.
 
-Les 14 pages sont pré-rendues en HTML statique. La version intégrale du contenu éditorial est disponible dans llms-full.txt.
+Les 14 pages sont pré-rendues en HTML statique. La version intégrale du contenu éditorial (y compris les miroirs Brésil et France de chaque épisode) est disponible dans llms-full.txt.
 
 ## Pages
 
-- [INSIDERS Silicon Valley : fact-checking & Miroir Brésil](https://piegu.github.io/insiders/): Exploration, fact-checking sourcé et Miroir Brésil-France des 6 épisodes d'INSIDERS (Silicon Carne) par Pierre Guillou : IA, startups, pouvoir et enjeux.
-- [Les 6 épisodes d'INSIDERS Silicon Valley — Guide complet](https://piegu.github.io/insiders/episodes/): Accédez aux 6 épisodes de la série INSIDERS de Silicon Carne : vidéos intégrées, 30 thèses, opportunités business, verbatims et regard croisé au Brésil.
-- [Épisode 1 INSIDERS : Au cœur de la Silicon Valley (2026)](https://piegu.github.io/insiders/episodes/1-au-coeur-silicon-valley/): Analyse complète de l'épisode 1 d'INSIDERS : 5 thèses sur San Francisco et l'IA, opportunités, lois, verbatims, fact-checking et miroir Brésil (24 min).
-- [Épisode 2 INSIDERS : Bulle IA, CapEx et revenus réels](https://piegu.github.io/insiders/episodes/2-bulle-ia/): Décryptage de l'épisode 2 d'INSIDERS : revenus IA face aux 2 500 Md$ de CapEx, CoreWeave, graphique économique, fact-checking et miroir Brésil (25 min).
-- [Épisode 3 INSIDERS : Trump, Musk, Thiel et pouvoir Tech](https://piegu.github.io/insiders/episodes/3-tech-pouvoir-trump-musk-thiel/): Analyse de l'épisode 3 d'INSIDERS : influence politique de la Silicon Valley, Trump, Musk, Thiel, défense IA, fact-checking et miroir Brésil (20 min).
-- [Épisode 4 INSIDERS : La fabrique des géants de demain](https://piegu.github.io/insiders/episodes/4-fabrique-geants-demain/): Décryptage de l'épisode 4 d'INSIDERS : capital-risque, vitesse de valorisation des startups IA, talents, graphique comparatif et miroir Brésil (20 min).
-- [Épisode 5 INSIDERS : L'IA est-elle un danger humain ?](https://piegu.github.io/insiders/episodes/5-ia-danger-humanite/): Analyse de l'épisode 5 d'INSIDERS : alignement, sûreté IA, budget sécurité inférieur à 2 %, risques existentiels, fact-checking et miroir Brésil (26 min).
-- [Épisode 6 INSIDERS : Silicon Valley et l'intérêt commun](https://piegu.github.io/insiders/episodes/6-silicon-valley-bien/): Décryptage de l'épisode 6 d'INSIDERS : utopie tech, impact social et démocratique de l'IA, verbatims, fact-checking sourcé et miroir Brésil (23 min).
+- [INSIDERS — IA dans la Silicon Valley, Brésil & France](https://piegu.github.io/insiders/): Exploration et fact-checking sourcé par Pierre Guillou sur la réalité de l'IA présentée dans les 6 épisodes d'INSIDERS (Silicon Carne, Nov./Déc. 2026) et Miroir Brésil-France: startups, pouvoir et enjeux.
+- [Les 6 épisodes d'INSIDERS Silicon Valley — Guide complet](https://piegu.github.io/insiders/episodes/): Accédez aux 6 épisodes d'INSIDERS (Silicon Carne) : vidéos intégrées, 30 thèses, opportunités business, verbatims et miroirs Brésil et France.
+- [Épisode 1 INSIDERS : Au cœur de la Silicon Valley (2026)](https://piegu.github.io/insiders/episodes/1-au-coeur-silicon-valley/): Analyse de l'épisode 1 d'INSIDERS : 5 thèses sur l'IA à San Francisco, opportunités, lois, verbatims, fact-checking et miroirs Brésil & France.
+- [Épisode 2 INSIDERS : Bulle IA, CapEx et revenus réels](https://piegu.github.io/insiders/episodes/2-bulle-ia/): Décryptage de l'épisode 2 d'INSIDERS : revenus IA face aux 2 500 Md$ de CapEx, CoreWeave, graphique, fact-checking et miroirs Brésil & France.
+- [Épisode 3 INSIDERS : Trump, Musk, Thiel et pouvoir Tech](https://piegu.github.io/insiders/episodes/3-tech-pouvoir-trump-musk-thiel/): Analyse de l'épisode 3 d'INSIDERS : influence politique de la Silicon Valley, Trump, Musk, Thiel, défense IA et miroirs Brésil & France.
+- [Épisode 4 INSIDERS : La fabrique des géants de demain](https://piegu.github.io/insiders/episodes/4-fabrique-geants-demain/): Décryptage de l'épisode 4 d'INSIDERS : capital-risque, vitesse de valorisation des startups IA, graphique et miroirs Brésil & France (20 min).
+- [Épisode 5 INSIDERS : L'IA est-elle un danger humain ?](https://piegu.github.io/insiders/episodes/5-ia-danger-humanite/): Analyse de l'épisode 5 d'INSIDERS : alignement, sûreté IA, budget sécurité < 2 %, risques existentiels, fact-checking et miroirs Brésil & France.
+- [Épisode 6 INSIDERS : Silicon Valley et l'intérêt commun](https://piegu.github.io/insiders/episodes/6-silicon-valley-bien/): Décryptage de l'épisode 6 d'INSIDERS : utopie tech, impact social et travail (996), verbatims, fact-checking et miroirs Brésil & France.
 - [Miroir Brésil IA : 8 dossiers, usages, startups et lois](https://piegu.github.io/insiders/miroir-bresil/): Dossier complet sur l'IA au Brésil par Pierre Guillou (Brasília) : usages, PBIA, PL 2338, startups, data centers, universités, 9 tableaux et graphique.
 - [Miroir France IA : usages, investissements, AI Act & Hub](https://piegu.github.io/insiders/miroir-france/): Dossier complet sur l'IA en France : adoption, levées, startups (Mistral, Poolside), institutions, pôles régionaux, AI Act et 6 tableaux comparatifs.
 - [Fact-Checking INSIDERS : 13 fiches vérifiées sur l'IA](https://piegu.github.io/insiders/fact-checking/): Vérification scientifique des 13 affirmations clés de la série INSIDERS : MIT, Stanford HAI, NBER, PitchBook, CSIS, Gartner et Goldman Sachs par thème.

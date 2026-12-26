@@ -105,6 +105,7 @@ function scrollCarousel(direction) {
 function setEpisodeViewMode(mode) {
   const showSv = mode === 'both' || mode === 'sv';
   const showBr = mode === 'both' || mode === 'brazil';
+  const showFr = mode === 'both' || mode === 'france';
 
   document.querySelectorAll('[data-ep-view]').forEach(btn => {
     const active = btn.getAttribute('data-ep-view') === mode;
@@ -118,11 +119,9 @@ function setEpisodeViewMode(mode) {
   document.querySelectorAll('[data-ep-br]').forEach(el => {
     el.classList.toggle('is-ep-hidden', !showBr);
   });
-
-  const mainCol = document.getElementById('ep-main-col');
-  if (mainCol) {
-    mainCol.style.gridColumn = showSv ? '' : '1 / -1';
-  }
+  document.querySelectorAll('[data-ep-fr]').forEach(el => {
+    el.classList.toggle('is-ep-hidden', !showFr);
+  });
 }
 
 // =========================================================================
@@ -821,4 +820,65 @@ document.addEventListener('DOMContentLoaded', function () {
       }
     }
   }
+});
+
+
+// =========================================================================
+// BARRE DE PROGRESSION DE LECTURE (HAUT D'ÉCRAN) + SCROLL-SPY MENU INTERNE
+// =========================================================================
+function initReadingProgress() {
+  const wrap = document.getElementById('reading-progress');
+  const bar = document.getElementById('reading-progress-bar');
+  if (!wrap || !bar) return;
+
+  let ticking = false;
+  function update() {
+    ticking = false;
+    const doc = document.documentElement;
+    const maxScroll = Math.max(0, doc.scrollHeight - window.innerHeight);
+    const pct = maxScroll > 0 ? Math.min(100, Math.max(0, (window.scrollY / maxScroll) * 100)) : 0;
+    bar.style.width = pct.toFixed(2) + '%';
+    wrap.setAttribute('aria-valuenow', String(Math.round(pct)));
+  }
+
+  function onScroll() {
+    if (!ticking) {
+      ticking = true;
+      window.requestAnimationFrame(update);
+    }
+  }
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll, { passive: true });
+  update();
+}
+
+function initPageSubnavSpy() {
+  const nav = document.getElementById('page-subnav');
+  if (!nav || typeof IntersectionObserver === 'undefined') return;
+  const links = Array.from(nav.querySelectorAll('a[href^="#"]'));
+  const targets = links.map(a => document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);
+  if (!targets.length) return;
+
+  const obs = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (entry.isIntersecting) {
+        const id = entry.target.id;
+        links.forEach(a => {
+          const active = a.getAttribute('href') === '#' + id;
+          a.classList.toggle('is-active', active);
+          if (active) a.setAttribute('aria-current', 'true');
+          else a.removeAttribute('aria-current');
+        });
+        break;
+      }
+    }
+  }, { rootMargin: '-18% 0px -68% 0px' });
+
+  targets.forEach(t => obs.observe(t));
+}
+
+document.addEventListener('DOMContentLoaded', function () {
+  initReadingProgress();
+  initPageSubnavSpy();
 });

@@ -25,7 +25,7 @@
   <meta name="twitter:description" content="Exploration et fact-checking sourcé par Pierre Guillou sur la réalité de l'IA présentée dans les 6 épisodes d'INSIDERS (Silicon Carne, Nov./Déc. 2026) et Miroir Brésil-France: startups, pouvoir et enjeux.">
   <meta name="twitter:image" content="https://piegu.github.io/insiders/assets/images/insiders-hero-v2.jpg">
   <meta name="twitter:image:alt" content="INSIDERS — Dans les coulisses de la Silicon Valley: la réalité de l'IA vue depuis le Brésil avec miroir France en bonus (crédit image: Silicon Carne)">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"INSIDERS — IA dans la Silicon Valley, Brésil &amp; France","url":"https://piegu.github.io/insiders/","inLanguage":"fr-FR","description":"Exploration et fact-checking sourcé par Pierre Guillou sur la réalité de l'IA présentée dans les 6 épisodes d'INSIDERS (Silicon Carne, Nov./Déc. 2026) et Miroir Brésil-France: startups, pouvoir et enjeux.","author":{"@type":"Person","name":"Pierre Guillou","description":"Consultant et spécialiste IA français vivant à Brasília (Brésil), auteur du dossier INSIDERS: l'IA vue depuis la Silicon Valley avec miroir Brésil-France.","url":"https://www.linkedin.com/in/pierreguillou/","sameAs":["https://www.linkedin.com/in/pierreguillou/","https://x.com/pierre_guillou","https://medium.com/@pierre_guillou"]}},{"@type":"Person","name":"Pierre Guillou","description":"Consultant et spécialiste IA français vivant à Brasília (Brésil), auteur du dossier INSIDERS: l'IA vue depuis la Silicon Valley avec miroir Brésil-France.","url":"https://www.linkedin.com/in/pierreguillou/","sameAs":["https://www.linkedin.com/in/pierreguillou/","https://x.com/pierre_guillou","https://medium.com/@pierre_guillou"]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"INSIDERS — IA dans la Silicon Valley, Brésil & France","url":"https://piegu.github.io/insiders/","inLanguage":"fr-FR","description":"Exploration et fact-checking sourcé par Pierre Guillou sur la réalité de l'IA présentée dans les 6 épisodes d'INSIDERS (Silicon Carne, Nov./Déc. 2026) et Miroir Brésil-France: startups, pouvoir et enjeux.","author":{"@type":"Person","name":"Pierre Guillou","description":"Consultant et spécialiste IA français vivant à Brasília (Brésil), auteur du dossier INSIDERS: l'IA vue depuis la Silicon Valley avec miroir Brésil-France.","url":"https://www.linkedin.com/in/pierreguillou/","sameAs":["https://www.linkedin.com/in/pierreguillou/","https://x.com/pierre_guillou","https://medium.com/@pierre_guillou"]}},{"@type":"Person","name":"Pierre Guillou","description":"Consultant et spécialiste IA français vivant à Brasília (Brésil), auteur du dossier INSIDERS: l'IA vue depuis la Silicon Valley avec miroir Brésil-France.","url":"https://www.linkedin.com/in/pierreguillou/","sameAs":["https://www.linkedin.com/in/pierreguillou/","https://x.com/pierre_guillou","https://medium.com/@pierre_guillou"]}]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -33,6 +33,7 @@
   <link rel="stylesheet" href="./assets/css/styles.css">
 </head>
 <body>
+  <div id="reading-progress" class="reading-progress" role="progressbar" aria-label="Progression de lecture" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="reading-progress-bar" class="reading-progress-bar"></div></div>
   <a href="#main-content" class="skip-link">Aller au contenu principal</a>
 
   <nav class="site-topbar" aria-label="Barre de navigation principale">
@@ -96,7 +97,7 @@
 
       <h1 class="hero-title">
         <span class="hero-title-line1">INSIDERS</span>
-        <span class="hero-title-line2">Dans les coulisses de<br><span class="hero-nowrap">l'IA dans la Silicon Valley</span><br>... vue depuis le Brésil et la France</span>
+        <span class="hero-title-line2">Dans les coulisses de<br><span class="hero-nowrap">l'IA dans la Silicon Valley</span><br>... vue depuis le <span class="hero-nowrap">Brésil et la France</span></span>
       </h1>
 
       <p class="hero-subtitle">
@@ -107,8 +108,6 @@
       <p class="hero-lede">
         Découvrez la réalité de l'IA avec cette exploration chaleureuse, rigoureuse (à travers le décryptage fact-checké) et enrichie des 6 épisodes de la série documentaire de Silicon Carne. Tournée à San Francisco par Carlos Diaz et Chloé Roumengas, cette série — complétée par des éclairages exclusifs au Brésil (et en France en bonus !) — donne la parole aux startupeurs, investisseurs et chercheurs qui façonnent l'IA d'aujourd'hui et de demain.
       </p>
-
-
       </div>
 
       <figure class="hero-media-card">
@@ -166,281 +165,175 @@
       </div>
     </header>
 
-    <nav id="main-tabs-nav" class="main-tabs-nav" aria-label="Sections principales du dossier">
-      <div class="main-tablist">
-        
-        <a class="main-tab-btn" data-tab="overview" href="./" aria-current="page">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
-          <span>Vue d'ensemble</span>
-        </a>
-        <a class="main-tab-btn" data-tab="explorer" href="./episodes/">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
-          <span>Épisodes &amp; Vidéos</span>
-        </a>
-        <a class="main-tab-btn" data-tab="brazil" href="./miroir-bresil/">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-          <span>Miroir Brésil</span>
-        </a>
-        <a class="main-tab-btn" data-tab="france" href="./miroir-france/">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
-          <span>Miroir France</span>
-        </a>
-        <a class="main-tab-btn" data-tab="factcheck" href="./fact-checking/">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
-          <span>Fact-Checking</span>
-        </a>
-        <a class="main-tab-btn" data-tab="directory" href="./annuaire/">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-          <span>Annuaire (194)</span>
-        </a>
-        <a class="main-tab-btn" data-tab="glossary" href="./glossaire-ia/">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-          <span>Glossaire IA</span>
-        </a>
-        <a class="main-tab-btn" data-tab="demarche" href="./demarche-sources/">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
-          <span>Démarche &amp; Sources</span>
-        </a>
+    <nav id="page-subnav" class="page-subnav" aria-label="Sommaire interne : Accueil">
+      <div class="page-subnav-head">
+        <span class="page-subnav-label">Dans cette page · Accueil</span>
+        <span class="page-subnav-hint">4 repères · accès direct</span>
+      </div>
+      <div class="page-subnav-list">
+        <a class="page-subnav-pill is-active" href="#sec-kpis" aria-current="true"><span class="page-subnav-num" aria-hidden="true">01</span><span>Chiffres clés</span></a><a class="page-subnav-pill" href="#sec-episodes"><span class="page-subnav-num" aria-hidden="true">02</span><span>Parcours des 6 épisodes</span></a><a class="page-subnav-pill" href="#sec-dossiers"><span class="page-subnav-num" aria-hidden="true">03</span><span>Explorer les dossiers</span></a><a class="page-subnav-pill" href="#sec-demarche"><span class="page-subnav-num" aria-hidden="true">04</span><span>Démarche &amp; Remerciements</span></a>
       </div>
     </nav>
 
     <main id="main-content" tabindex="-1">
 
-      <section class="kpi-strip" aria-label="Indicateurs clés de la série">
-        <div class="kpi-grid">
-        <article class="kpi-card">
-          <span class="kpi-label">Série intégrale</span>
-          <span class="kpi-value">6 épisodes</span>
-          <span class="kpi-note">~2 h 22 d'enquête tournée à San Francisco par Silicon Carne.</span>
-        </article>
-        <article class="kpi-card">
-          <span class="kpi-label">Requis d'ici 5 ans (Ép. 2)</span>
-          <span class="kpi-value">2 500 Md$</span>
-          <span class="kpi-note">Chiffre d'affaires récurrent attendu pour rentabiliser le CapEx IA.</span>
-        </article>
-        <article class="kpi-card">
-          <span class="kpi-label">Annuaire &amp; Vérifications</span>
-          <span class="kpi-value">194 + 13</span>
-          <span class="kpi-note">194 entités sourcées (US, BR, FR) et 13 fiches de fact-checking.</span>
-        </article>
-        <article class="kpi-card">
-          <span class="kpi-label">Budget Sécurité (Ép. 5)</span>
-          <span class="kpi-value">&lt; 2 %</span>
-          <span class="kpi-note">Part du compute allouée historiquement à l'alignement selon Jan Leike.</span>
-        </article>
-        </div>
-      </section>
-
-      <section id="sec-carousel" class="section-block">
-        <div class="section-head">
-          <div>
-            <div class="section-kicker">Série documentaire · 6 volets (Intégrale)</div>
-            <h2 class="section-title">Parcours des 6 épisodes</h2>
-            <p class="section-sub">Chaque épisode dispose de sa propre page dédiée: vidéo YouTube intégrée, 5 thèses majeures, opportunités business, verbatims, fact-checking ciblé et regard croisé depuis le Brésil et la France.</p>
+      <div class="editorial-band band-paper">
+        <section id="sec-kpis" class="kpi-strip" aria-label="Indicateurs clés de la série">
+          <div class="kpi-grid">
+            <article class="kpi-card">
+              <span class="kpi-label">Série intégrale</span>
+              <span class="kpi-value">6 épisodes</span>
+              <span class="kpi-note">~2 h 22 d'enquête tournée à San Francisco par Silicon Carne.</span>
+            </article>
+            <article class="kpi-card">
+              <span class="kpi-label">Requis d'ici 5 ans (Ép. 2)</span>
+              <span class="kpi-value">2 500 Md$</span>
+              <span class="kpi-note">Chiffre d'affaires récurrent attendu pour rentabiliser le CapEx IA.</span>
+            </article>
+            <article class="kpi-card">
+              <span class="kpi-label">Annuaire &amp; Vérifications</span>
+              <span class="kpi-value">194 + 13</span>
+              <span class="kpi-note">194 entités sourcées (US, BR, FR) et 13 fiches de fact-checking.</span>
+            </article>
+            <article class="kpi-card">
+              <span class="kpi-label">Budget Sécurité (Ép. 5)</span>
+              <span class="kpi-value">&lt; 2 %</span>
+              <span class="kpi-note">Part du compute allouée historiquement à l'alignement selon Jan Leike.</span>
+            </article>
           </div>
-          <div class="carousel-controls">
-            <button type="button" class="icon-btn" onclick="scrollCarousel(-1)" aria-label="Épisode précédent">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
-            </button>
-            <button type="button" class="icon-btn" onclick="scrollCarousel(1)" aria-label="Épisode suivant">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
-            </button>
-          </div>
-        </div>
-        <div id="carousel-track" class="carousel-track" role="region" aria-label="Carrousel des épisodes">
-          <article class="ep-slide ep-slide-card" data-ep="1">
-            <div class="ep-visual">
-              <span class="ep-num-big">ÉP. 01</span>
-              <svg width="64" height="64" viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="26" stroke="var(--terracotta)" stroke-width="2.5" stroke-dasharray="4 4"/><circle cx="32" cy="32" r="10" fill="var(--terracotta-container)" stroke="var(--terracotta)" stroke-width="2.5"/><path d="M12 46L24 34L34 40L52 20" stroke="var(--petrol)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </div>
-            <div class="ep-meta-row">
-              <span class="badge badge-terracotta">24:48</span>
-              <span>197K vues</span>
-            </div>
-            <h3 class="ep-slide-title">Au cœur de la Silicon Valley</h3>
-            <p class="ep-slide-hook">San Francisco, ses origines militaires oubliées, les agents autonomes et le choc entre accélérationnistes et « Doomers ».</p>
-            <div class="ep-slide-actions">
-              <a class="ep-open-btn" href="./episodes/1-au-coeur-silicon-valley/">
-                <span>Explorer Ép. 1</span>
-                <span aria-hidden="true">→</span>
-              </a>
-              <a class="ep-yt-mini-link" href="https://www.youtube.com/watch?v=9Lj1GbOhiM4&list=PLWOBH7lXDKns&index=6" target="_blank" rel="noopener noreferrer" aria-label="Regarder l'épisode 1 sur YouTube (nouvel onglet)">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="4" fill="#d70100"/><path d="M10 9.2L15.6 12L10 14.8V9.2Z" fill="#FFFFFF"/></svg>
-                <span>YouTube</span>
-              </a>
-            </div>
-          </article>
-          <article class="ep-slide ep-slide-card" data-ep="2">
-            <div class="ep-visual">
-              <span class="ep-num-big">ÉP. 02</span>
-              <svg width="64" height="64" viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="24" cy="32" r="14" stroke="var(--terracotta)" stroke-width="2.5"/><circle cx="40" cy="32" r="14" stroke="var(--amber)" stroke-width="2.5"/><path d="M24 18C32 12 42 16 46 24" stroke="var(--sage)" stroke-width="2.5" stroke-linecap="round"/></svg>
-            </div>
-            <div class="ep-meta-row">
-              <span class="badge badge-terracotta">25:13</span>
-              <span>156K vues</span>
-            </div>
-            <h3 class="ep-slide-title">La bulle de l'IA va-t-elle exploser ?</h3>
-            <p class="ep-slide-hook">Financement circulaire, Neo-Clouds surendettés, comparaison avec l'Ozempic et crise du compute à l'université Stanford.</p>
-            <div class="ep-slide-actions">
-              <a class="ep-open-btn" href="./episodes/2-bulle-ia/">
-                <span>Explorer Ép. 2</span>
-                <span aria-hidden="true">→</span>
-              </a>
-              <a class="ep-yt-mini-link" href="https://www.youtube.com/watch?v=GrUeaIL_D4c&list=PLWOBH7lXDKns&index=5" target="_blank" rel="noopener noreferrer" aria-label="Regarder l'épisode 2 sur YouTube (nouvel onglet)">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="4" fill="#d70100"/><path d="M10 9.2L15.6 12L10 14.8V9.2Z" fill="#FFFFFF"/></svg>
-                <span>YouTube</span>
-              </a>
-            </div>
-          </article>
-          <article class="ep-slide ep-slide-card" data-ep="3">
-            <div class="ep-visual">
-              <span class="ep-num-big">ÉP. 03</span>
-              <svg width="64" height="64" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect x="14" y="28" width="36" height="22" rx="4" stroke="var(--slate)" stroke-width="2.5"/><path d="M20 28L32 14L44 28" stroke="var(--terracotta)" stroke-width="2.5" stroke-linejoin="round"/><line x1="24" y1="36" x2="24" y2="44" stroke="var(--slate)" stroke-width="2.5"/><line x1="32" y1="36" x2="32" y2="44" stroke="var(--slate)" stroke-width="2.5"/><line x1="40" y1="36" x2="40" y2="44" stroke="var(--slate)" stroke-width="2.5"/></svg>
-            </div>
-            <div class="ep-meta-row">
-              <span class="badge badge-terracotta">20:46</span>
-              <span>134K vues</span>
-            </div>
-            <h3 class="ep-slide-title">Trump, Musk, Thiel… la Tech prend le pouvoir ?</h3>
-            <p class="ep-slide-hook">Du bastion démocrate à la Maison-Blanche: PayPal Mafia, JD Vance, DOGE, Defense Tech et révolte contre la FTC.</p>
-            <div class="ep-slide-actions">
-              <a class="ep-open-btn" href="./episodes/3-tech-pouvoir-trump-musk-thiel/">
-                <span>Explorer Ép. 3</span>
-                <span aria-hidden="true">→</span>
-              </a>
-              <a class="ep-yt-mini-link" href="https://www.youtube.com/watch?v=qcy23O6D5_w&list=PLWOBH7lXDKns&index=4" target="_blank" rel="noopener noreferrer" aria-label="Regarder l'épisode 3 sur YouTube (nouvel onglet)">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="4" fill="#d70100"/><path d="M10 9.2L15.6 12L10 14.8V9.2Z" fill="#FFFFFF"/></svg>
-                <span>YouTube</span>
-              </a>
-            </div>
-          </article>
-          <article class="ep-slide ep-slide-card" data-ep="4">
-            <div class="ep-visual">
-              <span class="ep-num-big">ÉP. 04</span>
-              <svg width="64" height="64" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect x="16" y="16" width="32" height="32" rx="8" stroke="var(--amber)" stroke-width="2.5"/><circle cx="32" cy="32" r="8" fill="var(--amber-container)" stroke="var(--terracotta)" stroke-width="2.5"/><path d="M32 8V16M32 48V56M8 32H16M48 32H56" stroke="var(--petrol)" stroke-width="2.5" stroke-linecap="round"/></svg>
-            </div>
-            <div class="ep-meta-row">
-              <span class="badge badge-terracotta">20:47</span>
-              <span>129K vues</span>
-            </div>
-            <h3 class="ep-slide-title">La fabrique des géants de demain</h3>
-            <p class="ep-slide-hook">Immersion chez Y Combinator et la Hacker House The Bridge, essor de la robotique et remise en cause des LLM par Jennifer Prenky.</p>
-            <div class="ep-slide-actions">
-              <a class="ep-open-btn" href="./episodes/4-fabrique-geants-demain/">
-                <span>Explorer Ép. 4</span>
-                <span aria-hidden="true">→</span>
-              </a>
-              <a class="ep-yt-mini-link" href="https://www.youtube.com/watch?v=g-Q29MjfSzI&list=PLWOBH7lXDKns&index=3" target="_blank" rel="noopener noreferrer" aria-label="Regarder l'épisode 4 sur YouTube (nouvel onglet)">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="4" fill="#d70100"/><path d="M10 9.2L15.6 12L10 14.8V9.2Z" fill="#FFFFFF"/></svg>
-                <span>YouTube</span>
-              </a>
-            </div>
-          </article>
-          <article class="ep-slide ep-slide-card" data-ep="5">
-            <div class="ep-visual">
-              <span class="ep-num-big">ÉP. 05</span>
-              <svg width="64" height="64" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M32 10L50 18V32C50 44 42 52 32 56C22 52 14 44 14 32V18L32 10Z" fill="var(--sage-container)" stroke="var(--sage)" stroke-width="2.5"/><path d="M24 32L30 38L41 26" stroke="var(--sage)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </div>
-            <div class="ep-meta-row">
-              <span class="badge badge-terracotta">26:30</span>
-              <span>84K vues</span>
-            </div>
-            <h3 class="ep-slide-title">L'IA est-elle un danger pour l'humanité ?</h3>
-            <p class="ep-slide-hook">Alignement, sycophantie, départs d'OpenAI pour la sécurité (&lt; 2 % du compute) et bataille pour des audits publics indépendants.</p>
-            <div class="ep-slide-actions">
-              <a class="ep-open-btn" href="./episodes/5-ia-danger-humanite/">
-                <span>Explorer Ép. 5</span>
-                <span aria-hidden="true">→</span>
-              </a>
-              <a class="ep-yt-mini-link" href="https://www.youtube.com/watch?v=hX4KUNTl9gY&list=PLWOBH7lXDKns&index=2" target="_blank" rel="noopener noreferrer" aria-label="Regarder l'épisode 5 sur YouTube (nouvel onglet)">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="4" fill="#d70100"/><path d="M10 9.2L15.6 12L10 14.8V9.2Z" fill="#FFFFFF"/></svg>
-                <span>YouTube</span>
-              </a>
-            </div>
-          </article>
-          <article class="ep-slide ep-slide-card" data-ep="6">
-            <div class="ep-visual">
-              <span class="ep-num-big">ÉP. 06 · FINAL</span>
-              <svg width="64" height="64" viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="22" stroke="var(--petrol)" stroke-width="2.5"/><polygon points="32,16 38,32 32,48 26,32" fill="var(--terracotta-container)" stroke="var(--terracotta)" stroke-width="2.2" stroke-linejoin="round"/><circle cx="32" cy="32" r="3.5" fill="var(--terracotta)"/></svg>
-            </div>
-            <div class="ep-meta-row">
-              <span class="badge badge-terracotta">23:45</span>
-              <span>Épisode final</span>
-            </div>
-            <h3 class="ep-slide-title">La Silicon Valley nous veut-elle du bien ?</h3>
-            <p class="ep-slide-hook">Agents vocaux (GPT-4o), rythme 996, évolution des Office Hours à Stanford avec Emmanuel Candès, solopreneuriat augmenté et conclusion sur la neutralité technologique.</p>
-            <div class="ep-slide-actions">
-              <a class="ep-open-btn" href="./episodes/6-silicon-valley-bien/">
-                <span>Explorer Ép. 6</span>
-                <span aria-hidden="true">→</span>
-              </a>
-              <a class="ep-yt-mini-link" href="https://www.youtube.com/watch?v=jRnnzd_s3d0&list=PLWOBH7lXDKns&index=1" target="_blank" rel="noopener noreferrer" aria-label="Regarder l'épisode 6 sur YouTube (nouvel onglet)">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="4" fill="#d70100"/><path d="M10 9.2L15.6 12L10 14.8V9.2Z" fill="#FFFFFF"/></svg>
-                <span>YouTube</span>
-              </a>
-            </div>
-          </article></div>
-      </section>
+        </section>
+      </div>
 
-      <section class="section-block" aria-labelledby="dossiers-heading">
-        <div class="section-head">
-          <div>
-            <div class="section-kicker is-petrol">Dossiers transverses &amp; Ressources</div>
-            <h2 id="dossiers-heading" class="section-title">Explorer les dossiers du site</h2>
-            <p class="section-sub">Prolongez l'enquête californienne avec les deux miroirs nationaux (Brésil et France), le fact-checking scientifique, l'annuaire complet et le glossaire IA.</p>
+      <div class="editorial-band band-white">
+        <section id="sec-episodes" class="section-block">
+          <div class="section-head">
+            <div>
+              <div class="section-kicker">Série documentaire · 6 volets (Intégrale)</div>
+              <h2 class="section-title">Parcours des 6 épisodes</h2>
+              <p class="section-sub">Chaque épisode dispose de sa propre page dédiée: vidéo YouTube intégrée, 5 thèses majeures, opportunités business, verbatims, fact-checking ciblé et regard croisé depuis le Brésil et la France.</p>
+            </div>
           </div>
-        </div>
-        <div class="dossier-cards-grid">
-          <a class="dossier-card" href="./miroir-bresil/">
-            <span class="badge badge-sage" style="align-self:flex-start;">8 sections · 9 tableaux</span>
-            <h3>Miroir Brésil</h3>
-            <p>Usages IA grand public et WhatsApp, Plan PBIA, PL 2338, startups vérifiées, universités (CEIA-UFG), VC et data centers vus depuis Brasília.</p>
-            <span class="dossier-card-cta">Ouvrir le Miroir Brésil →</span>
+          <div id="episodes-grid" class="episodes-grid-6">
+          <a class="ep-grid-card" href="./episodes/1-au-coeur-silicon-valley/" data-ep="1">
+            <div class="ep-grid-top">
+              <span class="ep-grid-code">ÉP. 01</span>
+              <span class="ep-grid-meta"><span>24:48</span> · <span>197K vues</span></span>
+            </div>
+            <h3 class="ep-grid-title">Au cœur de la Silicon Valley</h3>
+            <p class="ep-grid-hook">San Francisco, ses origines militaires oubliées, les agents autonomes et le choc entre accélérationnistes et « Doomers ».</p>
+            <span class="ep-grid-cta"><span>Explorer Ép. 1</span><span aria-hidden="true">→</span></span>
           </a>
-          <a class="dossier-card" href="./miroir-france/">
-            <span class="badge badge-petrol" style="align-self:flex-start;">6 sections · 6 tableaux</span>
-            <h3>Miroir France</h3>
-            <p>Adoption INSEE 2026, investissements et supercalculateurs, Mistral AI et startups françaises, IA-Clusters, EU AI Act et CNIL.</p>
-            <span class="dossier-card-cta">Ouvrir le Miroir France →</span>
+          <a class="ep-grid-card" href="./episodes/2-bulle-ia/" data-ep="2">
+            <div class="ep-grid-top">
+              <span class="ep-grid-code">ÉP. 02</span>
+              <span class="ep-grid-meta"><span>25:13</span> · <span>156K vues</span></span>
+            </div>
+            <h3 class="ep-grid-title">La bulle de l'IA va-t-elle exploser ?</h3>
+            <p class="ep-grid-hook">Financement circulaire, Neo-Clouds surendettés, comparaison avec l'Ozempic et crise du compute à l'université Stanford.</p>
+            <span class="ep-grid-cta"><span>Explorer Ép. 2</span><span aria-hidden="true">→</span></span>
           </a>
-          <a class="dossier-card" href="./fact-checking/">
-            <span class="badge badge-sage" style="align-self:flex-start;">13 fiches sourcées</span>
-            <h3>Fact-Checking scientifique</h3>
-            <p>Confrontation des affirmations marquantes de la série aux rapports MIT, Stanford HAI, NBER, PitchBook, CSIS, Gartner et Goldman Sachs.</p>
-            <span class="dossier-card-cta">Consulter les 13 fiches →</span>
+          <a class="ep-grid-card" href="./episodes/3-tech-pouvoir-trump-musk-thiel/" data-ep="3">
+            <div class="ep-grid-top">
+              <span class="ep-grid-code">ÉP. 03</span>
+              <span class="ep-grid-meta"><span>20:46</span> · <span>134K vues</span></span>
+            </div>
+            <h3 class="ep-grid-title">Trump, Musk, Thiel… la Tech prend le pouvoir ?</h3>
+            <p class="ep-grid-hook">Du bastion démocrate à la Maison-Blanche : PayPal Mafia, JD Vance, DOGE, Defense Tech et révolte contre la FTC.</p>
+            <span class="ep-grid-cta"><span>Explorer Ép. 3</span><span aria-hidden="true">→</span></span>
           </a>
-          <a class="dossier-card" href="./annuaire/">
-            <span class="badge badge-amber" style="align-self:flex-start;">194 entrées · Index A–Z</span>
-            <h3>Annuaire des acteurs</h3>
-            <p>Personnalités, startups, fonds VC et laboratoires cités dans la série et les miroirs Brésil et France, filtrables par pays et par épisode.</p>
-            <span class="dossier-card-cta">Parcourir l'annuaire →</span>
+          <a class="ep-grid-card" href="./episodes/4-fabrique-geants-demain/" data-ep="4">
+            <div class="ep-grid-top">
+              <span class="ep-grid-code">ÉP. 04</span>
+              <span class="ep-grid-meta"><span>20:47</span> · <span>129K vues</span></span>
+            </div>
+            <h3 class="ep-grid-title">La fabrique des géants de demain</h3>
+            <p class="ep-grid-hook">Immersion chez Y Combinator et la Hacker House The Bridge, essor de la robotique et remise en cause des LLM par Jennifer Prenky.</p>
+            <span class="ep-grid-cta"><span>Explorer Ép. 4</span><span aria-hidden="true">→</span></span>
           </a>
-          <a class="dossier-card" href="./glossaire-ia/">
-            <span class="badge badge-petrol" style="align-self:flex-start;">17 concepts clés</span>
-            <h3>Glossaire IA</h3>
-            <p>AGI, p(doom), paradoxe de Moravec, agents IA, alignement, CapEx et souveraineté numérique expliqués simplement avec exemples du documentaire.</p>
-            <span class="dossier-card-cta">Lire le glossaire →</span>
+          <a class="ep-grid-card" href="./episodes/5-ia-danger-humanite/" data-ep="5">
+            <div class="ep-grid-top">
+              <span class="ep-grid-code">ÉP. 05</span>
+              <span class="ep-grid-meta"><span>26:30</span> · <span>84K vues</span></span>
+            </div>
+            <h3 class="ep-grid-title">L'IA est-elle un danger pour l'humanité ?</h3>
+            <p class="ep-grid-hook">Alignement, sycophantie, départs d'OpenAI pour la sécurité (&lt; 2 % du compute) et bataille pour des audits publics indépendants.</p>
+            <span class="ep-grid-cta"><span>Explorer Ép. 5</span><span aria-hidden="true">→</span></span>
           </a>
-          <a class="dossier-card" href="./episodes/">
-            <span class="badge badge-terracotta" style="align-self:flex-start;">6 pages dédiées</span>
-            <h3>Hub des 6 épisodes</h3>
-            <p>Vue d'ensemble des 6 volets de la série INSIDERS avec durées, résumés, liens vidéo YouTube et accès direct aux analyses.</p>
-            <span class="dossier-card-cta">Voir tous les épisodes →</span>
-          </a>
-        </div>
-      </section>
+          <a class="ep-grid-card" href="./episodes/6-silicon-valley-bien/" data-ep="6">
+            <div class="ep-grid-top">
+              <span class="ep-grid-code">ÉP. 06 · FINAL</span>
+              <span class="ep-grid-meta"><span>23:45</span> · <span>Épisode final</span></span>
+            </div>
+            <h3 class="ep-grid-title">La Silicon Valley nous veut-elle du bien ?</h3>
+            <p class="ep-grid-hook">Agents vocaux (GPT-4o), rythme 996, évolution des Office Hours à Stanford avec Emmanuel Candès, solopreneuriat augmenté et conclusion sur la neutralité technologique.</p>
+            <span class="ep-grid-cta"><span>Explorer Ép. 6</span><span aria-hidden="true">→</span></span>
+          </a></div>
+        </section>
+      </div>
 
-      <section id="sec-demarche" class="demarche-card" aria-labelledby="demarche-heading">
-        <div class="demarche-header">
-          <h2 id="demarche-heading" class="demarche-title">Démarche &amp; Remerciements</h2>
-          <span class="badge badge-petrol">Note éditoriale</span>
-        </div>
-        <div class="demarche-body">
-          <p><strong>Pierre Guillou</strong> (Français vivant à Brasília) a analysé l'ensemble des 6 épisodes d'<em>INSIDERS</em> pour structurer les thèses exposées, les confronter aux études économiques et scientifiques de référence, et les mettre en miroir avec l'écosystème IA au Brésil et en France.</p>
-          <p>Remerciements chaleureux à <strong>Carlos Diaz</strong> et <strong>Chloé Roumengas</strong> (Silicon Carne) pour cette série d'enquêtes de terrain à San Francisco.</p>
-          <p style="margin-top: var(--space-sm);"><a class="ep-fc-cta-btn" href="./demarche-sources/"><span>Lire la démarche complète, les sources &amp; contacter Pierre</span><span aria-hidden="true">→</span></a></p>
-        </div>
-      </section>
+      <div class="editorial-band band-stone">
+        <section id="sec-dossiers" class="section-block" aria-labelledby="dossiers-heading">
+          <div class="section-head">
+            <div>
+              <div class="section-kicker is-petrol">Dossiers transverses &amp; Ressources</div>
+              <h2 id="dossiers-heading" class="section-title">Explorer les dossiers du site</h2>
+              <p class="section-sub">Prolongez l'enquête californienne avec les deux miroirs nationaux (Brésil et France), le fact-checking scientifique, l'annuaire complet et le glossaire IA.</p>
+            </div>
+          </div>
+          <div class="dossier-cards-grid">
+            <a class="dossier-card" href="./miroir-bresil/">
+              <span class="badge badge-sage" style="align-self:flex-start;">8 sections · 9 tableaux</span>
+              <h3>Miroir Brésil</h3>
+              <p>Usages IA grand public et WhatsApp, Plan PBIA, PL 2338, startups vérifiées, universités (CEIA-UFG), VC et data centers vus depuis Brasília.</p>
+              <span class="dossier-card-cta">Ouvrir le Miroir Brésil →</span>
+            </a>
+            <a class="dossier-card" href="./miroir-france/">
+              <span class="badge badge-petrol" style="align-self:flex-start;">6 sections · 6 tableaux</span>
+              <h3>Miroir France</h3>
+              <p>Adoption INSEE 2026, investissements et supercalculateurs, Mistral AI et startups françaises, IA-Clusters, EU AI Act et CNIL.</p>
+              <span class="dossier-card-cta">Ouvrir le Miroir France →</span>
+            </a>
+            <a class="dossier-card" href="./fact-checking/">
+              <span class="badge badge-sage" style="align-self:flex-start;">13 fiches sourcées</span>
+              <h3>Fact-Checking scientifique</h3>
+              <p>Confrontation des affirmations marquantes de la série aux rapports MIT, Stanford HAI, NBER, PitchBook, CSIS, Gartner et Goldman Sachs.</p>
+              <span class="dossier-card-cta">Consulter les 13 fiches →</span>
+            </a>
+            <a class="dossier-card" href="./annuaire/">
+              <span class="badge badge-amber" style="align-self:flex-start;">194 entrées · Index A–Z</span>
+              <h3>Annuaire des acteurs</h3>
+              <p>Personnalités, startups, fonds VC et laboratoires cités dans la série et les miroirs Brésil et France, filtrables par pays et par épisode.</p>
+              <span class="dossier-card-cta">Parcourir l'annuaire →</span>
+            </a>
+            <a class="dossier-card" href="./glossaire-ia/">
+              <span class="badge badge-petrol" style="align-self:flex-start;">17 concepts clés</span>
+              <h3>Glossaire IA</h3>
+              <p>AGI, p(doom), paradoxe de Moravec, agents IA, alignement, CapEx et souveraineté numérique expliqués simplement avec exemples du documentaire.</p>
+              <span class="dossier-card-cta">Lire le glossaire →</span>
+            </a>
+            <a class="dossier-card" href="./episodes/">
+              <span class="badge badge-terracotta" style="align-self:flex-start;">6 pages dédiées</span>
+              <h3>Hub des 6 épisodes</h3>
+              <p>Vue d'ensemble des 6 volets de la série INSIDERS avec durées, résumés, liens vidéo YouTube et accès direct aux analyses.</p>
+              <span class="dossier-card-cta">Voir tous les épisodes →</span>
+            </a>
+          </div>
+        </section>
+      </div>
+
+      <div class="editorial-band band-white">
+        <section id="sec-demarche" class="demarche-card" aria-labelledby="demarche-heading">
+          <div class="demarche-header">
+            <h2 id="demarche-heading" class="demarche-title">Démarche &amp; Remerciements</h2>
+            <span class="badge badge-petrol">Note éditoriale</span>
+          </div>
+          <div class="demarche-body">
+            <p><strong>Pierre Guillou</strong> (Français vivant à Brasília) a analysé l'ensemble des 6 épisodes d'<em>INSIDERS</em> pour structurer les thèses exposées, les confronter aux études économiques et scientifiques de référence, et les mettre en miroir avec l'écosystème IA au Brésil et en France.</p>
+            <p>Remerciements chaleureux à <strong>Carlos Diaz</strong> et <strong>Chloé Roumengas</strong> (Silicon Carne) pour cette série d'enquêtes de terrain à San Francisco.</p>
+            <p style="margin-top: var(--space-sm);"><a class="ep-fc-cta-btn" href="./demarche-sources/"><span>Lire la démarche complète, les sources &amp; contacter Pierre</span><span aria-hidden="true">→</span></a></p>
+          </div>
+        </section>
+      </div>
     </main>
   </div>
 

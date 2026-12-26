@@ -1,8 +1,8 @@
 # INSIDERS — contenu éditorial intégral
 
-> Dossier d'exploration, de fact-checking et de mise en miroir (Brésil et France) des 6 épisodes de la série documentaire INSIDERS de Silicon Carne (Carlos Diaz et Chloé Roumengas), réalisé par Pierre Guillou, Français vivant à Brasília.
+> Exploration et fact-checking sourcé par Pierre Guillou (Français vivant à Brasília) sur la réalité de l'IA présentée dans les 6 épisodes d'INSIDERS (Silicon Carne, Nov./Déc. 2026), avec miroirs Brésil et France.
 
-Auteur : Pierre Guillou. Mise à jour : 2026-12-25.
+Auteur : Pierre Guillou. Mise à jour : 2026-12-26.
 
 Source courte : https://piegu.github.io/insiders/llms.txt
 
@@ -10,7 +10,7 @@ Source courte : https://piegu.github.io/insiders/llms.txt
 
 URL : https://piegu.github.io/insiders/
 
-Exploration, fact-checking sourcé et Miroir Brésil-France des 6 épisodes d'INSIDERS (Silicon Carne) par Pierre Guillou : IA, startups, pouvoir et enjeux.
+Exploration et fact-checking sourcé par Pierre Guillou sur la réalité de l'IA présentée dans les 6 épisodes d'INSIDERS (Silicon Carne, Nov./Déc. 2026) et Miroir Brésil-France: startups, pouvoir et enjeux.
 
 La série documentaire INSIDERS, tournée à San Francisco par Carlos Diaz et Chloé Roumengas (Silicon Carne), compte 6 épisodes. Ce dossier en propose une lecture fact-checkée, enrichie d'un miroir Brésil et d'un miroir France.
 
@@ -94,6 +94,25 @@ Bonus législation (regard d'un Français au Brésil — Ép. 1)
 
 - Alors que l'épisode 1 n'aborde pas le droit, le terrain brésilien rappelle déjà une différence majeure : la vitesse d'adoption des agents financiers sur Pix et WhatsApp force la Banque centrale, l'ANPD et le CADE à encadrer les usages en temps réel, là où l'Europe a d'abord verrouillé le cadre ex-ante (EU AI Act) et où les États-Unis laissent les acteurs déployer sans loi fédérale.
 
+#### Miroir France de l'épisode 1
+
+Paris premier pôle IA d'Europe continentale, 18 % des entreprises françaises équipées (INSEE 2026) et stratégie open-weight.
+
+- **1. Paris & 9 IA-Clusters face à San Francisco** (Pôle européen multipolaire)
+  - Silicon Valley : San Francisco concentre une densité unique de capitaux, de chercheurs et de fondateurs IA.
+  - France : Paris s'est imposé comme premier pôle IA d'Europe continentale (Station F, Mistral AI, Kyutai, Dust, Photoroom), adossé à 9 IA-Clusters France 2030 dotés de 360 M€ (Paris, Saclay, Grenoble, Toulouse, Nice, Rennes, Lorraine) et à une école mathématique de rang mondial (ENS, Polytechnique, Inria, CNRS).
+- **2. Rôle moteur de l'État & du calcul public** (Fort levier public)
+  - Silicon Valley : La Silicon Valley s'est construite sur les commandes publiques américaines (DARPA, NASA).
+  - France : En France, l'État structure la base de calcul et de financement : 4ᵉ extension du supercalculateur Jean Zay (puissance IA multipliée par 4 en mai 2025), projet AI Factory France (EuroHPC) et Bpifrance (240 M€ investis en capital développement IA en 2025, contre 17 M€ en 2024).
+- **3. Adoption IA en entreprise et agents collaboratifs** (Accélération rapide)
+  - Silicon Valley : Bascule rapide vers les agents autonomes dans les entreprises américaines.
+  - France : Selon l'INSEE (juil. 2026), 18 % des entreprises françaises de 10 salariés et plus utilisaient l'IA en 2025 (contre 10 % en 2024), dont 58 % des grandes entreprises et 59 % dans l'information-communication. Des startups parisiennes comme Dust (40 M$ en Série B) déploient des agents IA multi-modèles.
+- **4. EU AI Act & CNIL : réguler sans bloquer** (Cadre européen échelonné)
+  - Silicon Valley : Les États-Unis privilégient la dérégulation fédérale et contestent les lois d'États.
+  - France : La France applique l'EU AI Act avec la CNIL comme autorité de référence : obligations sur les modèles à usage général depuis août 2025, mais report au 2 décembre 2027 des obligations « haut risque » de l'annexe III (Digital Omnibus, règlement UE 2026/1744).
+
+À retenir : La France combine recherche mathématique de pointe, électricité bas carbone (> 95 % en 2025 selon RTE) et champions open-weight, mais reste confrontée à la rareté du capital late-stage face à la Silicon Valley.
+
 #### Fact-checks liés à l'épisode 1
 
 - **Startups « 1-Click » et automatisation du code** — Verdict : Nuancé par les données. https://piegu.github.io/insiders/fact-checking/#fc-1
@@ -170,6 +189,25 @@ Bonus législation (regard d'un Français au Brésil — Ép. 2)
 
 - Vu de Brasília, la bataille de l'infrastructure IA est avant tout fiscale et douanière : sans régime d'exonération pérenne sur l'importation de GPU (ReData), le Brésil perd son avantage électrique face au Chili, à l'Europe (InvestAI) et aux États-Unis.
 
+#### Miroir France de l'épisode 2
+
+109 Md€ annoncés au Sommet de Paris, Mistral AI valorisé > 21 Md€ et prêt de 229 M€ pour son data center aux Ulis.
+
+- **1. Engagements d'infrastructure & atout nucléaire** (Atout énergétique majeur)
+  - Silicon Valley : Les hyperscalers américains déploient des centaines de milliards en CapEx et cherchent de l'électricité.
+  - France : Le Sommet pour l'action sur l'IA de Paris (fév. 2025) a annoncé 109 Md€ d'engagements pluriannuels en France. L'électricité française à plus de 95 % bas carbone (dont 68,3 % de nucléaire en 2025 selon RTE) constitue un avantage décisif pour les data centers, même si les délais de raccordement restent un défi.
+- **2. Échelle des levées : Mistral AI et le capital late-stage** (Écart de moyens face aux US)
+  - Silicon Valley : Les tours de table californiens se chiffrent en dizaines de milliards et le financement circulaire s'intensifie.
+  - France : Mistral AI a levé 1,7 Md€ en Série C (menée par ASML, sept. 2025) puis 3 Md€ en Série D à plus de 21 Md€ de valorisation (sept. 2026), et sécurisé un prêt bancaire de 229 M€ pour son data center aux Ulis (déc. 2026). Au-delà des leaders, le capital late-stage reste plus rare qu'aux États-Unis.
+- **3. Compute universitaire : Jean Zay face à la pénurie** (Réponse publique structurée)
+  - Silicon Valley : À Stanford, les laboratoires universitaires peinent à rivaliser avec les budgets GPU du privé.
+  - France : La France s'appuie sur le supercalculateur public Jean Zay (IDRIS-CNRS), dont la puissance IA a été multipliée par 4 en mai 2025, complété par AI Factory France (EuroHPC) pour ouvrir le calcul aux chercheurs, industriels et services publics.
+- **4. Adoption PME : le fossé d'expertise** (Frein de compétences)
+  - Silicon Valley : La Silicon Valley parie sur un ROI massif d'ici 5 ans pour justifier le CapEx.
+  - France : En France, l'adoption reste très polarisée : 58 % dans les grandes entreprises contre 15 % dans les petites entreprises (10 à 49 salariés, INSEE 2026). Parmi les non-utilisatrices, 71 % n'y voient pas d'utilité et 54 % citent un manque d'expertise.
+
+À retenir : Moins exposée aux montages de financement circulaire californiens, la France avance avec un modèle hybride associant investissement public (Bpifrance, Jean Zay) et champions privés (Mistral AI).
+
 #### Fact-checks liés à l'épisode 2
 
 - **Viabilité des « Neo-Clouds » GPU et du financement circulaire** — Verdict : Risque financier élevé confirmé. https://piegu.github.io/insiders/fact-checking/#fc-4
@@ -239,6 +277,22 @@ Trump, Musk, Thiel… la Tech prend le pouvoir ?
 Enjeux loi, gouvernance & éthique (Ép. 3)
 
 - C'est ici que le regard d'un Français vivant à Brasília prend tout son sens : le Brésil partage avec l'Europe la volonté d'utiliser le droit de la concurrence (CADE ≈ Commission européenne) pour empêcher un monopole d'accès aux agents IA sur WhatsApp, mais sans disposer de la taille de marché de l'UE ni de l'industrie de semi-conducteurs américaine.
+
+#### Miroir France de l'épisode 3
+
+Souveraineté numérique, stratégie open-weight, diaspora franco-californienne et examen européen du rachat d'Hugging Face.
+
+- **1. Souveraineté technologique plutôt que techno-conservatisme** (Ligne souveraine européenne)
+  - Silicon Valley : Bascule politique de barons de la Silicon Valley vers le camp conservateur et dérégulation fédérale.
+  - France : En France, le débat politique autour de l'IA est dominé par la souveraineté numérique et industrielle : soutien public via France 2030 (360 M€ pour 9 IA-Clusters), engagement annoncé de 10 Md€ de Bpifrance sur 5 ans et défense d'une autonomie européenne en calcul et modèles.
+- **2. Open-weight et open-science comme levier géopolitique** (Positionnement assumé)
+  - Silicon Valley : Débat vif entre défenseurs de l'open source et partisans d'un contrôle propriétaire.
+  - France : La France a fait des modèles ouverts un axe stratégique : Mistral AI sur l'open-weight, le laboratoire à but non lucratif Kyutai (~300 M€, créateur du modèle vocal Moshi et de la spin-off Gradium) sur l'open-science, et Hugging Face comme plateforme mondiale.
+- **3. Diaspora française & captation de valeur (Hugging Face)** (Enjeu de contrôle antitrust)
+  - Silicon Valley : Révolte de la Silicon Valley contre l'antitrust (FTC) et concentration autour des géants américains.
+  - France : La diaspora française irrigue la Silicon Valley (Yann LeCun, Nicolas Dessaigne, Clément Delangue, Julien Chaumond, Carlos Diaz), mais la valeur créée risque d'être captée hors d'Europe : l'annonce du rachat d'Hugging Face par Nvidia pour 12,9 Md$ (sept. 2026) est soumise à l'examen de la Commission européenne.
+
+À retenir : Face au duo Washington–Silicon Valley, la France joue la carte de l'open-weight, du calcul public européen (EuroHPC) et du contrôle concurrentiel au niveau de l'Union européenne.
 
 #### Fact-checks liés à l'épisode 3
 
@@ -311,6 +365,22 @@ Bonus législation (regard d'un Français au Brésil — Ép. 4)
 
 - Le développement rapide de la robotique agricole, des drones (Speedbird) et de l'IA juridique (Enter face à l'OAB) crée au Brésil des frictions réglementaires très concrètes (ANAC pour les drones, ordres professionnels pour le droit et la médecine) qui se règlent souvent avant même l'adoption du Marco Legal général.
 
+#### Miroir France de l'épisode 4
+
+Station F, vivier Polytechnique/ENS/Inria, champions de la biologie IA (Owkin, Bioptimus) et du code (Poolside).
+
+- **1. Station F & écoles d'ingénieurs face à Y Combinator** (Vivier de rang mondial)
+  - Silicon Valley : Y Combinator et les Hacker Houses de San Francisco fabriquent des startups IA en quelques semaines.
+  - France : À Paris, Station F (plus de 1 000 startups, programmes IA avec Meta, Microsoft, Mistral AI) joue un rôle de catalyseur, alimenté par un vivier académique exceptionnel : ENS-PSL, Institut Polytechnique de Paris (X), Hi! PARIS, Inria et CNRS.
+- **2. Au-delà du texte : biologie IA, voix temps réel & code** (Spécialités deep tech)
+  - Silicon Valley : Des chercheurs alertent sur l'enfermement dans les LLM texte et misent sur les World Models.
+  - France : L'écosystème parisien se distingue déjà hors du simple texte : Bioptimus (76 M$ levés, fondé par des anciens de DeepMind et d'Owkin pour un « GPT de la biologie »), Owkin (> 308 M$, raisonnement biologique), Kyutai / Gradium (voix temps réel, 70 M$ seed), Photoroom (500 M$ de valo) et Poolside (500 M$ Série B, hub R&D à Paris).
+- **3. Ancrage territorial des 9 IA-Clusters** (Maillage national)
+  - Silicon Valley : Hyper-concentration géographique dans la baie de San Francisco.
+  - France : Si Paris et Saclay concentrent l'essentiel du capital, les pôles spécialisés structurent le territoire : Grenoble (MIAI, microélectronique et systèmes embarqués), Toulouse (ANITI, aéronautique et IA de confiance) et Nice / Sophia Antipolis (3IA Côte d'Azur).
+
+À retenir : La France produit des fondateurs deep tech reconnus mondialement ; son défi principal reste le passage à l'échelle commerciale sur un marché européen encore fragmenté.
+
 #### Fact-checks liés à l'épisode 4
 
 - **Les LLM peuvent-ils tout résoudre, y compris le monde physique ?** — Verdict : Limite scientifique confirmée. https://piegu.github.io/insiders/fact-checking/#fc-8
@@ -378,6 +448,22 @@ L'intelligence artificielle représente-t-elle un danger pour l'humanité ?
   - Silicon Valley : Opposition philosophique sur le devenir de l'humanité.
   - Brésil : Le débat porte sur l'inclusion éducative, la réduction des inégalités d'accès à l'IA et la souveraineté des données nationales.
 
+#### Miroir France de l'épisode 5
+
+Approche européenne par les risques (EU AI Act), IA de confiance (ANITI Toulouse) et régulation CNIL / AI Office.
+
+- **1. Gouvernance des risques : AI Office & EU AI Act** (Cadre contraignant par risques)
+  - Silicon Valley : Les laboratoires californiens s'appuient surtout sur des engagements volontaires (RSP) avec moins de 2 % du compute alloué à la sécurité.
+  - France : En France et dans l'Union européenne, la maîtrise des risques passe par un règlement horizontal fondé sur les risques (usages interdits, haut risque, transparence) supervisé par l'AI Office européen et, en France, par la CNIL dans un schéma multi-régulateurs.
+- **2. Recherche académique sur l'IA de confiance** (Expertise industrielle dédiée)
+  - Silicon Valley : Débat polarisé entre « Doomers » et accélérationnistes sur la sûreté de l'AGI.
+  - France : La recherche française aborde la sûreté par l'ingénierie des systèmes critiques : l'ANITI IA Cluster à Toulouse travaille spécifiquement sur l'IA de confiance pour l'aéronautique, l'espace et les transports, tandis que PR[AI]RIE-PSAI (75 M€) fédère la recherche fondamentale.
+- **3. Open-science et transparence des modèles** (Transparence vérifiable)
+  - Silicon Valley : Appel d'experts à des audits indépendants face à l'opacité des modèles propriétaires.
+  - France : Des acteurs français comme Kyutai (recherche ouverte à but non lucratif) et l'articulation stricte avec le RGPD portée par la CNIL renforcent les exigences de transparence, de traçabilité et de protection des données.
+
+À retenir : Plutôt que le débat américain sur l'extinction existentielle, la France privilégie la fiabilité opérationnelle, la conformité RGPD/AI Act et l'IA de confiance dans les secteurs critiques.
+
 #### Fact-checks liés à l'épisode 5
 
 - **Probabilité d'extinction (pDO) par les LLM actuels** — Verdict : Débat très polarisé. https://piegu.github.io/insiders/fact-checking/#fc-10
@@ -442,6 +528,22 @@ La Silicon Valley nous veut-elle vraiment du bien ?
 - **5. La neutralité de l'accélération technologique (et la mobilité autonome)** (Loin de Waymo sur la route, mais lucide sur les choix de société)
   - Silicon Valley : Les robotaxis Waymo circulent déjà tous les jours ; la technologie est un moteur neutre dont l'impact dépend des choix humains.
   - Brésil : L'application 99 évoque des voitures sans chauffeur au Brésil seulement à l'horizon 2032, avec de lourds obstacles d'infrastructure et de législation ([Gazeta do Povo, 19 déc. 2026](https://www.gazetadopovo.com.br/automoveis/99-carros-sem-motorista-robotaxi-brasil-plano-pode-esbarrar-legislacao/)). Vu de Brasília, l'IA au Brésil ne se résume pas à copier San Francisco : elle se joue sur la capacité du pays à transformer son adoption fulgurante en valeur locale, formation de talents et cadre juridique équilibré.
+
+#### Miroir France de l'épisode 6
+
+Assistants IA métiers (Nabla en santé, Dust en entreprise), cadre social français face au 996 et formation universitaire.
+
+- **1. Assistants IA concrets : santé et travail quotidien** (Usages métiers solvables)
+  - Silicon Valley : Essor des compagnons vocaux grand public et interrogation sur la dépendance relationnelle.
+  - France : En France, les déploiements les plus visibles ciblent l'assistance professionnelle : Nabla (120 M$ levés au total, Série C de 70 M$ en juin 2025) équipe les médecins d'un assistant clinique IA, tandis que Dust connecte des agents collaboratifs aux connaissances d'entreprise.
+- **2. Droit du travail & cadre social face au rythme « 996 »** (Modèle social protecteur)
+  - Silicon Valley : Certaines startups IA de San Francisco adoptent le rythme extrême 996 (9 h–21 h, 6 j/7).
+  - France : Le cadre juridique et culturel français (code du travail, protection des données sous contrôle de la CNIL) s'oppose frontalement au modèle 996. La compétitivité française repose sur la productivité des équipes, la formation d'ingénieurs et l'intégration raisonnée de l'IA.
+- **3. Formation & résorption du déficit d'expertise** (Priorité nationale)
+  - Silicon Valley : L'IA bouleverse les méthodes d'apprentissage à l'université et le solopreneuriat.
+  - France : Alors que 54 % des entreprises françaises non utilisatrices invoquent le manque d'expertise (INSEE 2026), les 9 IA-Clusters France 2030 (360 M€) et les grandes écoles (Polytechnique, ENS, universités de Paris-Saclay, Grenoble, Toulouse, Rennes, Lorraine) montent en puissance pour former les talents.
+
+À retenir : Entre la vitesse californienne et l'adoption mobile brésilienne, la France cherche une troisième voie centrée sur les usages professionnels vérifiés, la souveraineté et la protection des personnes.
 
 #### Fact-checks liés à l'épisode 6
 
