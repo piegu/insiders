@@ -3129,9 +3129,6 @@ a.pill-tab {
 }
 
 /* Mode d'affichage SV / Brésil sur page épisode */
-.is-ep-hidden {
-  display: none !important;
-}
 
 /* Liens internes dans le footer */
 .footer-nav-links {

@@ -99,30 +99,6 @@ function scrollCarousel(direction) {
   }
 }
 
-// =========================================================================
-// SÉLECTEUR DE VUE SUR PAGE ÉPISODE (SV + Brésil / SV / Brésil)
-// =========================================================================
-function setEpisodeViewMode(mode) {
-  const showSv = mode === 'both' || mode === 'sv';
-  const showBr = mode === 'both' || mode === 'brazil';
-  const showFr = mode === 'both' || mode === 'france';
-
-  document.querySelectorAll('[data-ep-view]').forEach(btn => {
-    const active = btn.getAttribute('data-ep-view') === mode;
-    btn.classList.toggle('is-active', active);
-    btn.setAttribute('aria-pressed', String(active));
-  });
-
-  document.querySelectorAll('[data-ep-sv]').forEach(el => {
-    el.classList.toggle('is-ep-hidden', !showSv);
-  });
-  document.querySelectorAll('[data-ep-br]').forEach(el => {
-    el.classList.toggle('is-ep-hidden', !showBr);
-  });
-  document.querySelectorAll('[data-ep-fr]').forEach(el => {
-    el.classList.toggle('is-ep-hidden', !showFr);
-  });
-}
 
 // =========================================================================
 // GRAPHIQUE INTERACTIF CHART.JS (INSIDERS #2 & #4)
