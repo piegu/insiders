@@ -6,9 +6,13 @@ canonical: https://piegu.github.io/insiders/fact-checking/
 markdown: https://piegu.github.io/insiders/fact-checking/index.md
 json: https://piegu.github.io/insiders/api/fr/factcheck.json
 alternates: {}
+datePublished: 2026-12-24
+dateModified: 2026-12-26
 ---
 
 # Fact-Checking INSIDERS : 13 fiches vérifiées sur l'IA
+
+Site créé le 24 décembre 2026 · Dernière mise à jour le 26 décembre 2026.
 
 Vérification scientifique & esprit critique · 13 fiches
 

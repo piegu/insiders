@@ -6,9 +6,13 @@ canonical: https://piegu.github.io/insiders/annuaire/
 markdown: https://piegu.github.io/insiders/annuaire/index.md
 json: https://piegu.github.io/insiders/api/fr/annuaire.json
 alternates: {}
+datePublished: 2026-12-24
+dateModified: 2026-12-26
 ---
 
 # Annuaire INSIDERS : 194 intervenants, startups et labos
+
+Site créé le 24 décembre 2026 · Dernière mise à jour le 26 décembre 2026.
 
 Index complet A–Z · 194 entités vérifiées
 

@@ -6,9 +6,13 @@ canonical: https://piegu.github.io/insiders/miroir-france/
 markdown: https://piegu.github.io/insiders/miroir-france/index.md
 json: https://piegu.github.io/insiders/api/fr/miroir-france.json
 alternates: {}
+datePublished: 2026-12-24
+dateModified: 2026-12-26
 ---
 
 # Miroir France IA : usages, investissements, AI Act & Hub
+
+Site créé le 24 décembre 2026 · Dernière mise à jour le 26 décembre 2026.
 
 Bonus éditorial · 🇫🇷 Regard d'un Français installé à Brasília
 
@@ -18,7 +22,7 @@ Parce que ce dossier est rédigé par un Français vivant à Brasília, impossib
 
 ## En bref
 
-Mis à jour le 26 décembre 2026
+Site créé le 24 décembre 2026 · Mis à jour le 26 décembre 2026
 
 - 109 Md € — Engagements IA annoncés : Sommet pour l'action sur l'IA de Paris (fév. 2025).
 

@@ -2,7 +2,7 @@
 
 > Exploration et fact-checking sourcé par Pierre Guillou (Français vivant à Brasília) sur la réalité de l'IA présentée dans les 6 épisodes d'INSIDERS (Silicon Carne, Nov./Déc. 2026), avec miroirs Brésil et France.
 
-Auteur : Pierre Guillou. Mise à jour : 2026-12-26.
+Auteur : Pierre Guillou. Site créé le : 2026-12-24. Dernière mise à jour : 2026-12-26.
 
 Source courte : https://piegu.github.io/insiders/llms.txt
 

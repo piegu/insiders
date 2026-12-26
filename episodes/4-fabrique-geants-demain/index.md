@@ -6,9 +6,13 @@ canonical: https://piegu.github.io/insiders/episodes/4-fabrique-geants-demain/
 markdown: https://piegu.github.io/insiders/episodes/4-fabrique-geants-demain/index.md
 json: https://piegu.github.io/insiders/api/fr/episodes.json
 alternates: {}
+datePublished: 2026-12-24
+dateModified: 2026-12-26
 ---
 
 # INSIDERS #4 : La fabrique des géants de demain
+
+Site créé le 24 décembre 2026 · Dernière mise à jour le 26 décembre 2026.
 
 INSIDERS #4 · Durée 20:47 · 129K vues
 
@@ -18,7 +22,7 @@ Ce quatrième épisode pénètre dans les incubateurs et laboratoires de la Sili
 
 ## En bref
 
-Mis à jour le 26 décembre 2026
+Site créé le 24 décembre 2026 · Mis à jour le 26 décembre 2026
 
 - INSIDERS #4 : La Silicon Valley, la fabrique des géants de demain ! — 20:47, 129K vues.
 

@@ -6,9 +6,13 @@ canonical: https://piegu.github.io/insiders/glossaire-ia/
 markdown: https://piegu.github.io/insiders/glossaire-ia/index.md
 json: https://piegu.github.io/insiders/api/fr/glossaire.json
 alternates: {}
+datePublished: 2026-12-24
+dateModified: 2026-12-26
 ---
 
 # Glossaire IA INSIDERS : 17 définitions clés expliquées
+
+Site créé le 24 décembre 2026 · Dernière mise à jour le 26 décembre 2026.
 
 Pédagogie & vocabulaire IA · 17 définitions
 

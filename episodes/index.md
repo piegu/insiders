@@ -6,9 +6,13 @@ canonical: https://piegu.github.io/insiders/episodes/
 markdown: https://piegu.github.io/insiders/episodes/index.md
 json: https://piegu.github.io/insiders/api/fr/episodes.json
 alternates: {}
+datePublished: 2026-12-24
+dateModified: 2026-12-26
 ---
 
 # Les 6 épisodes d'INSIDERS Silicon Valley — Guide complet
+
+Site créé le 24 décembre 2026 · Dernière mise à jour le 26 décembre 2026.
 
 Série documentaire · 6 volets intégraux
 

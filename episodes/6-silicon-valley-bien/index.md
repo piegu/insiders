@@ -6,9 +6,13 @@ canonical: https://piegu.github.io/insiders/episodes/6-silicon-valley-bien/
 markdown: https://piegu.github.io/insiders/episodes/6-silicon-valley-bien/index.md
 json: https://piegu.github.io/insiders/api/fr/episodes.json
 alternates: {}
+datePublished: 2026-12-24
+dateModified: 2026-12-26
 ---
 
 # INSIDERS #6 : Silicon Valley et l'intérêt commun
+
+Site créé le 24 décembre 2026 · Dernière mise à jour le 26 décembre 2026.
 
 INSIDERS #6 · FINAL · Durée 23:45 · Épisode final
 
@@ -18,7 +22,7 @@ Ce sixième et dernier épisode de la série d'investigation INSIDERS conclut l'
 
 ## En bref
 
-Mis à jour le 26 décembre 2026
+Site créé le 24 décembre 2026 · Mis à jour le 26 décembre 2026
 
 - INSIDERS #6 : La Silicon Valley nous veut-elle vraiment du bien ? — 23:45, Épisode final.
 

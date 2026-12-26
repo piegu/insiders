@@ -4,6 +4,8 @@
 
 Les 14 pages sont pré-rendues en HTML statique. La version intégrale du contenu éditorial (y compris les miroirs Brésil et France de chaque épisode) est disponible dans llms-full.txt.
 
+Site créé le : 2026-12-24 (24 décembre 2026). Dernière mise à jour : 2026-12-26 (26 décembre 2026).
+
 ## Pages
 
 - [INSIDERS — IA dans la Silicon Valley, Brésil & France](https://piegu.github.io/insiders/): Exploration et fact-checking sourcé par Pierre Guillou sur la réalité de l'IA présentée dans les 6 épisodes d'INSIDERS (Silicon Carne, Nov./Déc. 2026) et Miroir Brésil-France: startups, pouvoir et enjeux.
