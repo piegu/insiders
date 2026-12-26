@@ -19,7 +19,7 @@ Site créé le : 2026-12-24 (24 décembre 2026). Dernière mise à jour : 2026-1
 - [Miroir Brésil IA : 8 dossiers, usages, startups et lois](https://piegu.github.io/insiders/miroir-bresil/): Dossier complet sur l'IA au Brésil par Pierre Guillou (Brasília) : usages, PBIA, PL 2338, startups, data centers, universités, 9 tableaux et graphique.
 - [Miroir France IA : usages, investissements, AI Act & Hub](https://piegu.github.io/insiders/miroir-france/): Dossier complet sur l'IA en France : adoption, levées, startups (Mistral AI, Kyutai, Dust), institutions, pôles régionaux, AI Act et 6 tableaux.
 - [Fact-Checking INSIDERS : 13 fiches sourcées sur l'IA](https://piegu.github.io/insiders/fact-checking/): Vérification scientifique des 13 affirmations clés de la série INSIDERS : MIT, Stanford HAI, NBER, PitchBook, CSIS, Gartner et Goldman Sachs par thème.
-- [Annuaire INSIDERS : 194 intervenants, startups et labos](https://piegu.github.io/insiders/annuaire/): Index complet A–Z des 194 personnalités, entreprises, fonds et institutions cités dans INSIDERS (Silicon Valley, Brésil, France), filtrable par pays.
+- [Annuaire INSIDERS : 483 intervenants, startups et labos](https://piegu.github.io/insiders/annuaire/): Index complet A–Z des 483 personnalités, entreprises, fonds et institutions cités dans INSIDERS (Silicon Valley, Brésil, France), filtrable par pays.
 - [Glossaire IA INSIDERS : 17 définitions clés expliquées](https://piegu.github.io/insiders/glossaire-ia/): 17 définitions claires et illustrées des concepts clés d'INSIDERS : AGI, p(doom), paradoxe de Moravec, agents IA, CapEx, alignement et souveraineté.
 - [Démarche, sources et crédits — INSIDERS par Pierre Guillou](https://piegu.github.io/insiders/demarche-sources/): Méthodologie de vérification, profil de Pierre Guillou (Français vivant à Brasília), sources institutionnelles, crédits Silicon Carne et formulaire.
 
@@ -57,7 +57,7 @@ Langue publiée : français (fr). Structure prête pour le portugais du Brésil 
 - [Miroir Brésil IA : 8 dossiers, usages, startups et lois](https://piegu.github.io/insiders/miroir-bresil/index.md): version Markdown de https://piegu.github.io/insiders/miroir-bresil/
 - [Miroir France IA : usages, investissements, AI Act & Hub](https://piegu.github.io/insiders/miroir-france/index.md): version Markdown de https://piegu.github.io/insiders/miroir-france/
 - [Fact-Checking INSIDERS : 13 fiches sourcées sur l'IA](https://piegu.github.io/insiders/fact-checking/index.md): version Markdown de https://piegu.github.io/insiders/fact-checking/
-- [Annuaire INSIDERS : 194 intervenants, startups et labos](https://piegu.github.io/insiders/annuaire/index.md): version Markdown de https://piegu.github.io/insiders/annuaire/
+- [Annuaire INSIDERS : 483 intervenants, startups et labos](https://piegu.github.io/insiders/annuaire/index.md): version Markdown de https://piegu.github.io/insiders/annuaire/
 - [Glossaire IA INSIDERS : 17 définitions clés expliquées](https://piegu.github.io/insiders/glossaire-ia/index.md): version Markdown de https://piegu.github.io/insiders/glossaire-ia/
 - [Démarche, sources et crédits — INSIDERS par Pierre Guillou](https://piegu.github.io/insiders/demarche-sources/index.md): version Markdown de https://piegu.github.io/insiders/demarche-sources/
 

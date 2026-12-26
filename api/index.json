@@ -106,8 +106,8 @@
         },
         {
           "id": "directory",
-          "title": "Annuaire INSIDERS : 194 intervenants, startups et labos",
-          "description": "Index complet A–Z des 194 personnalités, entreprises, fonds et institutions cités dans INSIDERS (Silicon Valley, Brésil, France), filtrable par pays.",
+          "title": "Annuaire INSIDERS : 483 intervenants, startups et labos",
+          "description": "Index complet A–Z des 483 personnalités, entreprises, fonds et institutions cités dans INSIDERS (Silicon Valley, Brésil, France), filtrable par pays.",
           "html": "https://piegu.github.io/insiders/annuaire/",
           "markdown": "https://piegu.github.io/insiders/annuaire/index.md"
         },

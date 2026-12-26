@@ -121,7 +121,7 @@ Recoupé sur 4 classements officiels 2026
 
 ## Les startups, licornes & projets IA brésiliens qui comptent
 
-Périmètre vérifié (4 classements officiels 2026 : CB Insights AI 100, Ranking 100 Open Startups catégorie IA, Mapa IA Brasil / MSW Capital, IA no Brasil). Zapia (>8 M d'utilisateurs, 19,3 M$ levés, saisine du CADE contre Meta) est un acteur régional uruguayen très actif au Brésil — cité dans les usages WhatsApp (INSIDERS #1 & #3) mais séparé des startups 100 % brésiliennes.
+Périmètre vérifié (4 classements officiels 2026 : CB Insights AI 100, Ranking 100 Open Startups catégorie IA, Mapa IA Brasil / MSW Capital, IA no Brasil). Zapia (>8 M d'utilisateurs, 19,3 M$ levés, saisine du CADE contre Meta — acteur régional uruguayen) et Luzia (95 M de téléchargements dont ~50 % des utilisateurs au Brésil, siège à Madrid, soutenu par Monashees — El Mundo, déc. 2026) sont deux acteurs internationaux majeurs sur WhatsApp au Brésil, cités dans les usages (INSIDERS #1 & #6) mais séparés des startups 100 % brésiliennes.
 
 ### A. Licornes IA & grandes scale-ups brésiliennes
 

@@ -42,8 +42,8 @@ Requis d'ici 5 ans (INSIDERS #2)
 Chiffre d'affaires récurrent attendu pour rentabiliser le CapEx IA.
 
 Annuaire & Vérifications
-194 + 13
-194 entités sourcées (US, BR, FR) et 13 fiches de fact-checking.
+483 + 13
+483 entités sourcées (US, BR, FR & international) et 13 fiches de fact-checking.
 
 Budget Sécurité (INSIDERS #5)
 < 2 %
