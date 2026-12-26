@@ -6,7 +6,7 @@ const EPISODES = [
         id: 1,
         code: `INSIDERS #1`,
         shortTitle: `Au cœur de la Silicon Valley`,
-        title: `INSIDERS : On a enquêté au cœur de la Silicon Valley !`,
+        title: `INSIDERS #1 : On a enquêté au cœur de la Silicon Valley !`,
         duration: `24:48`,
         views: `197K vues`,
         ytRef: `youtube.com/watch?v=9Lj1GbOhiM4`,
