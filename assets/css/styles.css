@@ -3926,7 +3926,7 @@ body {
 #glossary-cat-tabs,
 #glossary-grid,
 #contact {
-  scroll-margin-top: 5.5rem;
+  scroll-margin-top: calc(var(--topbar-h, 58px) + 76px);
 }
 
 /* ---------- 4. Accueil — Grille 2x3 des 6 épisodes (1 seul lien, liseré rouge #d70100) ---------- */
@@ -4187,4 +4187,92 @@ body.page-episode .subpage-header > .spotlight-wrap {
   align-self: center;
   margin-left: auto;
   margin-right: auto;
+}
+
+
+/* ---------- 3b. Menu interne sticky + bouton discret Retour en haut ---------- */
+.page-subnav {
+  position: sticky;
+  top: calc(var(--topbar-h, 58px) + 4px);
+  z-index: 820;
+  transition: box-shadow 0.2s ease, background-color 0.2s ease, padding 0.2s ease, border-radius 0.2s ease;
+}
+.page-subnav.is-stuck {
+  background: rgba(255, 255, 255, 0.96);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  padding: 0.48rem 0.85rem;
+  border-radius: 0 0 6px 6px;
+  box-shadow: 0 6px 18px rgba(17, 17, 17, 0.08);
+}
+.page-subnav.is-stuck .page-subnav-head {
+  display: none;
+}
+.page-subnav.is-stuck .page-subnav-list {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  padding-bottom: 1px;
+}
+.page-subnav.is-stuck .page-subnav-list::-webkit-scrollbar {
+  display: none;
+}
+.page-subnav.is-stuck .page-subnav-pill {
+  flex: 0 0 auto;
+  white-space: nowrap;
+  padding: 0.32rem 0.66rem;
+  font-size: 0.81rem;
+}
+.page-subnav-sentinel {
+  height: 1px;
+  margin-top: -1px;
+  pointer-events: none;
+}
+
+.back-to-top {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.5rem;
+  z-index: 850;
+  width: 42px;
+  height: 42px;
+  border-radius: 999px;
+  border: 1px solid var(--inv-rule);
+  background: rgba(255, 255, 255, 0.95);
+  color: var(--inv-ink);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(17, 17, 17, 0.12);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(10px);
+  transition: opacity 0.2s ease, transform 0.2s ease, background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+.back-to-top.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+.back-to-top:hover,
+.back-to-top:focus-visible {
+  background: #d70100;
+  border-color: #d70100;
+  color: #ffffff;
+}
+@media (max-width: 640px) {
+  .back-to-top {
+    right: 0.85rem;
+    bottom: 1rem;
+    width: 38px;
+    height: 38px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .page-subnav,
+  .back-to-top {
+    transition: none;
+  }
 }

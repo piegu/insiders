@@ -854,7 +854,56 @@ function initPageSubnavSpy() {
   targets.forEach(t => obs.observe(t));
 }
 
+function initStickySubnavAndBackToTop() {
+  const topbar = document.querySelector('.site-topbar');
+  function syncTopbarHeight() {
+    if (!topbar) return;
+    const h = Math.round(topbar.getBoundingClientRect().height || 58);
+    document.documentElement.style.setProperty('--topbar-h', h + 'px');
+  }
+  syncTopbarHeight();
+  window.addEventListener('resize', syncTopbarHeight, { passive: true });
+
+  const subnav = document.getElementById('page-subnav');
+  if (subnav && subnav.parentNode && typeof IntersectionObserver !== 'undefined') {
+    const sentinel = document.createElement('div');
+    sentinel.className = 'page-subnav-sentinel';
+    sentinel.setAttribute('aria-hidden', 'true');
+    subnav.parentNode.insertBefore(sentinel, subnav);
+
+    const topOffset = (topbar ? Math.round(topbar.getBoundingClientRect().height || 58) : 58) + 5;
+    const stickyObs = new IntersectionObserver(entries => {
+      const entry = entries[0];
+      if (!entry) return;
+      const stuck = !entry.isIntersecting && entry.boundingClientRect.top < topOffset;
+      subnav.classList.toggle('is-stuck', stuck);
+    }, { rootMargin: `-${topOffset}px 0px 0px 0px`, threshold: 0 });
+    stickyObs.observe(sentinel);
+  }
+
+  const backBtn = document.getElementById('back-to-top');
+  if (backBtn) {
+    let ticking = false;
+    function updateBackBtn() {
+      ticking = false;
+      backBtn.classList.toggle('is-visible', window.scrollY > 420);
+    }
+    window.addEventListener('scroll', () => {
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(updateBackBtn);
+      }
+    }, { passive: true });
+    backBtn.addEventListener('click', () => {
+      const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' });
+    });
+    updateBackBtn();
+  }
+}
+
 document.addEventListener('DOMContentLoaded', function () {
   initReadingProgress();
   initPageSubnavSpy();
+  initStickySubnavAndBackToTop();
 });
