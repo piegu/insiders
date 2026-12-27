@@ -1775,7 +1775,7 @@ INSIDERS #2
 
 Centre national de calcul du CNRS hébergeant le supercalculateur Jean Zay (Paris-Saclay)
 
-[idris.fr](https://idris.fr)
+[http://www.idris.fr/](http://www.idris.fr/)
 
 Site officiel
 INSIDERS #3
@@ -2037,14 +2037,14 @@ Présidente de la Federal Trade Commission (FTC)
 
 - X[https://x.com/linamkhan](https://x.com/linamkhan)
 
-Voltalia
+LinkedIn
 INSIDERS #2
 
 ## France Robert Klein
 
 Fondateur de Voltalia (énergies renouvelables, France / Brésil)
 
-- Voltalia[https://voltalia.com](https://voltalia.com)
+- LinkedIn[https://www.linkedin.com/company/voltalia](https://www.linkedin.com/company/voltalia)
 
 Helsing
 INSIDERS #3
@@ -3700,12 +3700,14 @@ INSIDERS #1
 
 Journaliste, créateur et vidéo-reporter
 
-Wayve
+X · Wayve
 INSIDERS #6
 
 ## Royaume-Uni Amar Shah
 
 Co-fondateur de Wayve
+
+- X[https://x.com/wayve_ai](https://x.com/wayve_ai)
 
 - Wayve[https://wayve.ai](https://wayve.ai)
 
@@ -4414,14 +4416,14 @@ Co-fondateur de Tractian (licorne brésilienne d'IA industrielle)
 
 - Tractian[https://tractian.com](https://tractian.com)
 
-Site officiel
+LinkedIn
 INSIDERS #2
 
 ## France Brésil Voltalia
 
 Producteur d'énergies renouvelables partenaire du projet de data center IA ByteDance à Pecém (Ceará) — fondé par Robert Klein (2005)
 
-[voltalia.com](https://voltalia.com)
+[https://www.linkedin.com/company/voltalia](https://www.linkedin.com/company/voltalia)
 
 W
 
@@ -4485,14 +4487,14 @@ Co-fondateur d'Apple
 
 - Site personnel[https://www.ronaldgwayne.com/](https://www.ronaldgwayne.com/)
 
-Site officiel
+X
 INSIDERS #6
 
 ## Royaume-Uni Wayve
 
 Pionnier britannique de l'IA embarquée (Embodied AI) pour la conduite autonome — co-fondé par Alex Kendall et Amar Shah
 
-[wayve.ai](https://wayve.ai)
+[https://x.com/wayve_ai](https://x.com/wayve_ai)
 
 Site officiel
 INSIDERS #6

@@ -3271,7 +3271,7 @@
       "episodeLabels": [
         "INSIDERS #2"
       ],
-      "url": "https://idris.fr",
+      "url": "http://www.idris.fr/",
       "platform": "Portail officiel",
       "lang": "fr"
     },
@@ -3738,12 +3738,12 @@
       "episodeLabels": [
         "INSIDERS #2"
       ],
-      "url": "https://voltalia.com",
-      "platform": "Voltalia",
+      "url": "https://www.linkedin.com/company/voltalia",
+      "platform": "LinkedIn",
       "links": [
         {
-          "label": "Voltalia",
-          "url": "https://voltalia.com"
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/company/voltalia"
         }
       ],
       "lang": "fr"
@@ -6992,9 +6992,13 @@
       "episodeLabels": [
         "INSIDERS #6"
       ],
-      "url": "https://wayve.ai",
-      "platform": "Wayve",
+      "url": "https://x.com/wayve_ai",
+      "platform": "X · Wayve",
       "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/wayve_ai"
+        },
         {
           "label": "Wayve",
           "url": "https://wayve.ai"
@@ -8354,8 +8358,8 @@
       "episodeLabels": [
         "INSIDERS #2"
       ],
-      "url": "https://voltalia.com",
-      "platform": "Site officiel",
+      "url": "https://www.linkedin.com/company/voltalia",
+      "platform": "LinkedIn",
       "lang": "fr"
     },
     {
@@ -8483,8 +8487,8 @@
       "episodeLabels": [
         "INSIDERS #6"
       ],
-      "url": "https://wayve.ai",
-      "platform": "Site officiel",
+      "url": "https://x.com/wayve_ai",
+      "platform": "X",
       "lang": "fr"
     },
     {
