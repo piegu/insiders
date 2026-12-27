@@ -322,7 +322,7 @@ function updateDirectoryUI() {
     const searchBlob = (card.getAttribute('data-entity-search') || '').toLowerCase();
     const letter = card.getAttribute('data-sort-letter') || '';
 
-    const matchType = state.dirType === 'all' || type === state.dirType;
+    const matchType = state.dirType === 'all' || type === state.dirType || (state.dirType === 'institution' && type === 'org');
     const matchCountry = countryFilter === 'all' || countries.includes(countryFilter);
     const matchEp = epFilter === 'all' || eps.includes(epFilter);
     const matchText = !query || searchBlob.includes(query);
