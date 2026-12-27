@@ -7,12 +7,12 @@ markdown: https://piegu.github.io/insiders/episodes/2-bulle-ia/index.md
 json: https://piegu.github.io/insiders/api/fr/episodes.json
 alternates: {}
 datePublished: 2026-12-24
-dateModified: 2026-12-26
+dateModified: 2026-12-27
 ---
 
 # INSIDERS #2 : Bulle IA, CapEx et revenus réels
 
-Site créé le 24 décembre 2026 · Dernière mise à jour le 26 décembre 2026.
+Site créé le 24 décembre 2026 · Dernière mise à jour le 27 décembre 2026.
 
 INSIDERS #2 · Durée 25:13 · 156K vues
 
@@ -22,7 +22,7 @@ Ce deuxième épisode s'attaque à l'interrogation financière majeure de la Sil
 
 ## En bref
 
-Site créé le 24 décembre 2026 · Mis à jour le 26 décembre 2026
+Site créé le 24 décembre 2026 · Mis à jour le 27 décembre 2026
 
 - INSIDERS #2 : La bulle de l'IA va-t-elle exploser ? — 25:13, 156K vues.
 

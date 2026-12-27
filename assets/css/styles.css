@@ -4468,3 +4468,45 @@ a.suggest-source-btn:focus-visible {
     --anchor-offset: 440px;
   }
 }
+
+    /* Fiches personnes : plusieurs liens (X, LinkedIn, Wikipédia, blog…) */
+    .entity-links {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .entity-link-row {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      border-radius: var(--rounded-md, 12px);
+    }
+
+    .entity-link-label {
+      flex: 0 0 auto;
+      min-width: 5.6rem;
+      font-family: var(--font-label);
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: var(--on-surface-variant);
+      white-space: nowrap;
+    }
+
+    .entity-link-row .entity-url-text {
+      flex: 1 1 auto;
+      min-width: 0;
+    }
+
+    .entity-card .badge {
+      white-space: normal;
+    }
+
+    @media (max-width: 420px) {
+      .entity-link-label {
+        min-width: 4.6rem;
+      }
+    }

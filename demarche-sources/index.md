@@ -7,12 +7,12 @@ markdown: https://piegu.github.io/insiders/demarche-sources/index.md
 json: https://piegu.github.io/insiders/api/index.json
 alternates: {}
 datePublished: 2026-12-24
-dateModified: 2026-12-26
+dateModified: 2026-12-27
 ---
 
 # Démarche, sources et crédits — INSIDERS par Pierre Guillou
 
-Site créé le 24 décembre 2026 · Dernière mise à jour le 26 décembre 2026.
+Site créé le 24 décembre 2026 · Dernière mise à jour le 27 décembre 2026.
 
 Méthodologie, auteur & transparence éditoriale
 

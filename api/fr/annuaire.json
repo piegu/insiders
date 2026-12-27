@@ -2,9 +2,9 @@
   "lang": "fr",
   "alternates": {},
   "datePublished": "2026-12-24",
-  "dateModified": "2026-12-26",
+  "dateModified": "2026-12-27",
   "createdAt": "2026-12-24",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "count": 483,
   "entities": [
     {
@@ -68,6 +68,12 @@
       "episodeLabels": [],
       "url": "https://automni.com.br/sobre/",
       "platform": "Automni",
+      "links": [
+        {
+          "label": "Automni",
+          "url": "https://automni.com.br/sobre/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -96,8 +102,18 @@
         "INSIDERS #2",
         "INSIDERS #5"
       ],
-      "url": "https://linkedin.com/in/daron-acemoglu-49b06222",
-      "platform": "LinkedIn",
+      "url": "https://x.com/DAcemogluMIT",
+      "platform": "X · Site personnel",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/DAcemogluMIT"
+        },
+        {
+          "label": "Site personnel",
+          "url": "https://www.daronacemoglu.com/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -109,6 +125,12 @@
       "episodeLabels": [],
       "url": "https://monashees.com",
       "platform": "Monashees",
+      "links": [
+        {
+          "label": "Monashees",
+          "url": "https://monashees.com"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -135,6 +157,12 @@
       "episodeLabels": [],
       "url": "https://norte.ventures",
       "platform": "Norte Ventures",
+      "links": [
+        {
+          "label": "Norte Ventures",
+          "url": "https://norte.ventures"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -185,8 +213,18 @@
       "episodeLabels": [
         "INSIDERS #2"
       ],
-      "url": "https://microsoft.com",
-      "platform": "Microsoft",
+      "url": "https://x.com/PaulGAllen",
+      "platform": "X · Site personnel",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/PaulGAllen"
+        },
+        {
+          "label": "Site personnel",
+          "url": "https://www.paulallen.com/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -198,6 +236,12 @@
       "episodeLabels": [],
       "url": "https://neospace.ai",
       "platform": "NeoSpace",
+      "links": [
+        {
+          "label": "NeoSpace",
+          "url": "https://neospace.ai"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -238,8 +282,18 @@
         "INSIDERS #5",
         "INSIDERS #6"
       ],
-      "url": "https://linkedin.com/in/samaltman",
-      "platform": "LinkedIn",
+      "url": "https://x.com/sama",
+      "platform": "X · Blog",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/sama"
+        },
+        {
+          "label": "Blog",
+          "url": "https://blog.samaltman.com/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -274,8 +328,18 @@
         "INSIDERS #4",
         "INSIDERS #5"
       ],
-      "url": "https://linkedin.com/in/daniela-amodei-790bb22a",
-      "platform": "LinkedIn",
+      "url": "https://x.com/DanielaAmodei",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/DanielaAmodei"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/daniela-amodei-790bb22a"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -289,8 +353,18 @@
       "episodeLabels": [
         "INSIDERS #5"
       ],
-      "url": "https://linkedin.com/in/dario-amodei",
-      "platform": "LinkedIn",
+      "url": "https://x.com/DarioAmodei",
+      "platform": "X · Site personnel",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/DarioAmodei"
+        },
+        {
+          "label": "Site personnel",
+          "url": "https://darioamodei.com/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -304,8 +378,18 @@
       "episodeLabels": [
         "INSIDERS #3"
       ],
-      "url": "https://linkedin.com/in/marcandreessen",
-      "platform": "LinkedIn",
+      "url": "https://x.com/pmarca",
+      "platform": "X · Blog",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/pmarca"
+        },
+        {
+          "label": "Blog",
+          "url": "https://pmarca.substack.com/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -332,8 +416,22 @@
       "country": "FR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://fr.linkedin.com/in/eliotandres",
-      "platform": "LinkedIn",
+      "url": "https://x.com/EliotAndres",
+      "platform": "X · LinkedIn · Blog",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/EliotAndres"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://fr.linkedin.com/in/eliotandres"
+        },
+        {
+          "label": "Blog",
+          "url": "https://eliot.blog/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -351,6 +449,12 @@
       ],
       "url": "https://luzia.com",
       "platform": "Luzia",
+      "links": [
+        {
+          "label": "Luzia",
+          "url": "https://luzia.com"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -379,8 +483,8 @@
       "episodeLabels": [
         "INSIDERS #1"
       ],
-      "url": "https://linkedin.com/in/joff-angelino",
-      "platform": "LinkedIn",
+      "url": null,
+      "platform": "",
       "lang": "fr"
     },
     {
@@ -452,8 +556,14 @@
       "country": "BR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://alexia.vc",
-      "platform": "Alexia Ventures",
+      "url": "https://x.com/parippol",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/parippol"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -510,8 +620,14 @@
         "INSIDERS #1",
         "INSIDERS #2"
       ],
-      "url": "https://cursor.com",
-      "platform": "Cursor",
+      "url": "https://x.com/sualehasif996",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/sualehasif996"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -542,6 +658,12 @@
       ],
       "url": "https://foundersfund.com",
       "platform": "Founders Fund",
+      "links": [
+        {
+          "label": "Founders Fund",
+          "url": "https://foundersfund.com"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -605,6 +727,12 @@
       ],
       "url": "https://pareto.io/en/sobre-nos",
       "platform": "Pareto / Tess AI",
+      "links": [
+        {
+          "label": "Pareto / Tess AI",
+          "url": "https://pareto.io/en/sobre-nos"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -618,8 +746,18 @@
       "episodeLabels": [
         "INSIDERS #6"
       ],
-      "url": "https://faculty.washington.edu/ebender/",
-      "platform": "Univ. Washington",
+      "url": "https://x.com/emilymbender",
+      "platform": "X · Page personnelle",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/emilymbender"
+        },
+        {
+          "label": "Page personnelle",
+          "url": "https://faculty.washington.edu/ebender/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -633,8 +771,22 @@
       "episodeLabels": [
         "INSIDERS #5"
       ],
-      "url": "https://linkedin.com/in/yoshuabengio",
-      "platform": "LinkedIn",
+      "url": "https://x.com/Yoshua_Bengio",
+      "platform": "X · LinkedIn · Blog",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/Yoshua_Bengio"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/yoshuabengio"
+        },
+        {
+          "label": "Blog",
+          "url": "https://yoshuabengio.org/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -648,8 +800,18 @@
       "episodeLabels": [
         "INSIDERS #4"
       ],
-      "url": "https://joinef.com",
-      "platform": "Entrepreneurs First",
+      "url": "https://x.com/Alicebentinck",
+      "platform": "X · Site personnel",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/Alicebentinck"
+        },
+        {
+          "label": "Site personnel",
+          "url": "https://alicebentinck.com/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -663,8 +825,14 @@
       "episodeLabels": [
         "INSIDERS #2"
       ],
-      "url": "https://aboutamazon.com",
-      "platform": "Amazon",
+      "url": "https://x.com/JeffBezos",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/JeffBezos"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -693,8 +861,18 @@
         "INSIDERS #2",
         "INSIDERS #4"
       ],
-      "url": "https://ycombinator.com/people",
-      "platform": "Y Combinator",
+      "url": "https://x.com/tlbtlbtlb",
+      "platform": "X · Site personnel",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/tlbtlbtlb"
+        },
+        {
+          "label": "Site personnel",
+          "url": "https://tlb.org/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -751,8 +929,14 @@
       "country": "BR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://linkedin.com/company/foundlab",
+      "url": "https://br.linkedin.com/in/alexbolson",
       "platform": "LinkedIn",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://br.linkedin.com/in/alexbolson"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -770,8 +954,22 @@
         "INSIDERS #2",
         "INSIDERS #4"
       ],
-      "url": "https://linkedin.com/in/anthonybourbon",
-      "platform": "LinkedIn",
+      "url": "https://x.com/anthonybourbon2",
+      "platform": "X · LinkedIn · Site personnel",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/anthonybourbon2"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/anthony-bourbon"
+        },
+        {
+          "label": "Site personnel",
+          "url": "https://www.anthonybourbon.com/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -826,8 +1024,14 @@
         "INSIDERS #2",
         "INSIDERS #6"
       ],
-      "url": "https://abc.xyz",
-      "platform": "Alphabet",
+      "url": "https://en.wikipedia.org/wiki/Sergey_Brin",
+      "platform": "Wikipedia",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sergey_Brin"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -847,8 +1051,22 @@
         "INSIDERS #4",
         "INSIDERS #5"
       ],
-      "url": "https://linkedin.com/in/thegdb",
-      "platform": "LinkedIn",
+      "url": "https://x.com/gdb",
+      "platform": "X · LinkedIn · Site personnel",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/gdb"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/thegdb"
+        },
+        {
+          "label": "Site personnel",
+          "url": "https://gregbrockman.com/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -877,8 +1095,14 @@
       "episodeLabels": [
         "INSIDERS #2"
       ],
-      "url": "https://cnbc.com/2025/11/14/ai-gpu-depreciation-coreweave-nvidia-michael-burry.html",
-      "platform": "CNBC",
+      "url": "https://x.com/michaeljburry",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/michaeljburry"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -922,8 +1146,22 @@
         "INSIDERS #1",
         "INSIDERS #2"
       ],
-      "url": "https://linkedin.com/in/davidcahn",
-      "platform": "LinkedIn",
+      "url": "https://x.com/DavidCahn6",
+      "platform": "X · LinkedIn · Blog",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/DavidCahn6"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/david-cahn-60150793"
+        },
+        {
+          "label": "Blog",
+          "url": "https://dcahn.substack.com/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -946,6 +1184,12 @@
       "episodeLabels": [],
       "url": "https://winnin.com",
       "platform": "Winnin",
+      "links": [
+        {
+          "label": "Winnin",
+          "url": "https://winnin.com"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -972,8 +1216,18 @@
         "INSIDERS #2",
         "INSIDERS #6"
       ],
-      "url": "https://profiles.stanford.edu/emmanuel-candes",
-      "platform": "Stanford",
+      "url": "https://en.wikipedia.org/wiki/Emmanuel_Cand%C3%A8s",
+      "platform": "Wikipedia · Page personnelle",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Emmanuel_Cand%C3%A8s"
+        },
+        {
+          "label": "Page personnelle",
+          "url": "https://profiles.stanford.edu/emmanuel-candes"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -1019,6 +1273,12 @@
       ],
       "url": "https://wellhub.com",
       "platform": "Wellhub",
+      "links": [
+        {
+          "label": "Wellhub",
+          "url": "https://wellhub.com"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -1084,8 +1344,18 @@
       "episodeLabels": [
         "INSIDERS #1"
       ],
-      "url": "https://linkedin.com/in/benbroca",
-      "platform": "LinkedIn",
+      "url": "https://x.com/Bencera",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/Bencera"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/benbroca"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -1112,8 +1382,14 @@
         "INSIDERS #1",
         "INSIDERS #3"
       ],
-      "url": "https://tsmc.com",
-      "platform": "TSMC",
+      "url": "https://en.wikipedia.org/wiki/Morris_Chang",
+      "platform": "Wikipedia",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Morris_Chang"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -1127,8 +1403,14 @@
       "episodeLabels": [
         "INSIDERS #3"
       ],
-      "url": "https://smics.com",
-      "platform": "SMIC",
+      "url": "https://en.wikipedia.org/wiki/Zhang_Rujing",
+      "platform": "Wikipedia",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Zhang_Rujing"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -1142,8 +1424,18 @@
       "episodeLabels": [
         "INSIDERS #2"
       ],
-      "url": "https://linkedin.com/in/julienchaumond",
-      "platform": "LinkedIn",
+      "url": "https://x.com/julien_c",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/julien_c"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/julienchaumond"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -1159,6 +1451,12 @@
       ],
       "url": "https://anduril.com",
       "platform": "Anduril",
+      "links": [
+        {
+          "label": "Anduril",
+          "url": "https://anduril.com"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -1183,8 +1481,18 @@
       "episodeLabels": [
         "INSIDERS #4"
       ],
-      "url": "https://joinef.com",
-      "platform": "Entrepreneurs First",
+      "url": "https://x.com/matthewclifford",
+      "platform": "X · Site personnel",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/matthewclifford"
+        },
+        {
+          "label": "Site personnel",
+          "url": "https://www.matthewclifford.com/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -1205,8 +1513,18 @@
       "country": "FR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://linkedin.com/in/thomas-clozel-408a9321",
-      "platform": "LinkedIn",
+      "url": "https://x.com/TClozel",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/TClozel"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/thomas-clozel-408a9321"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -1240,6 +1558,12 @@
       "episodeLabels": [],
       "url": "https://speedbird.aero",
       "platform": "Speedbird Aero",
+      "links": [
+        {
+          "label": "Speedbird Aero",
+          "url": "https://speedbird.aero"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -1251,6 +1575,12 @@
       "episodeLabels": [],
       "url": "https://tidewise.io/en/quem-somos",
       "platform": "TideWise",
+      "links": [
+        {
+          "label": "TideWise",
+          "url": "https://tidewise.io/en/quem-somos"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -1264,8 +1594,14 @@
       "episodeLabels": [
         "INSIDERS #3"
       ],
-      "url": "https://palantir.com",
-      "platform": "Palantir",
+      "url": "https://en.wikipedia.org/wiki/Stephen_Cohen_(entrepreneur)",
+      "platform": "Wikipedia",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Stephen_Cohen_(entrepreneur)"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -1277,6 +1613,12 @@
       "episodeLabels": [],
       "url": "https://kunumi.com",
       "platform": "Kunumi",
+      "links": [
+        {
+          "label": "Kunumi",
+          "url": "https://kunumi.com"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -1303,6 +1645,12 @@
       "episodeLabels": [],
       "url": "https://de.linkedin.com/in/nicholaskluge",
       "platform": "LinkedIn",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://de.linkedin.com/in/nicholaskluge"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -1314,6 +1662,12 @@
       "episodeLabels": [],
       "url": "https://br.linkedin.com/in/erickcoser",
       "platform": "LinkedIn",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://br.linkedin.com/in/erickcoser"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -1323,8 +1677,18 @@
       "country": "BR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://linkedin.com/in/mateus-costa-ribeiro-456475195",
-      "platform": "LinkedIn",
+      "url": "https://x.com/mateus_cr123",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/mateus_cr123"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/mateus-costa-ribeiro-456475195"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -1429,8 +1793,14 @@
       "country": "PL",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://elevenlabs.io",
-      "platform": "ElevenLabs",
+      "url": "https://x.com/dabkowski_piotr",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/dabkowski_piotr"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -1440,8 +1810,14 @@
       "country": "BR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://latitud.com",
-      "platform": "Latitud",
+      "url": "https://x.com/YuriDanilchenko",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/YuriDanilchenko"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -1492,8 +1868,14 @@
       "country": "BR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://neospace.ai",
-      "platform": "NeoSpace",
+      "url": "https://x.com/gustavoDebs",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/gustavoDebs"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -1520,8 +1902,18 @@
         "INSIDERS #3",
         "INSIDERS #4"
       ],
-      "url": "https://gradium.ai/blog/gradium",
-      "platform": "Gradium",
+      "url": "https://x.com/honualx",
+      "platform": "X · Site personnel",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/honualx"
+        },
+        {
+          "label": "Site personnel",
+          "url": "http://ai.honu.io/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -1535,8 +1927,18 @@
       "episodeLabels": [
         "INSIDERS #2"
       ],
-      "url": "https://linkedin.com/in/clementdelangue",
-      "platform": "LinkedIn",
+      "url": "https://x.com/ClementDelangue",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/ClementDelangue"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/clementdelangue"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -1551,7 +1953,13 @@
         "INSIDERS #4"
       ],
       "url": "https://x.com/dessaigne",
-      "platform": "X Officiel",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/dessaigne"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -1586,8 +1994,22 @@
         "INSIDERS #5",
         "INSIDERS #6"
       ],
-      "url": "https://linkedin.com/in/carlosdiazprofile",
-      "platform": "LinkedIn",
+      "url": "https://x.com/CarlosDiaz",
+      "platform": "X · LinkedIn · Blog",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/CarlosDiaz"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/carlosdiazprofile"
+        },
+        {
+          "label": "Blog",
+          "url": "https://siliconcarne.substack.com/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -1601,8 +2023,18 @@
       "episodeLabels": [
         "INSIDERS #6"
       ],
-      "url": "https://linkedin.com/in/dmitri-dolgov",
-      "platform": "LinkedIn",
+      "url": "https://x.com/dmitri_dolgov",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/dmitri_dolgov"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/dmitri-dolgov"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -1618,8 +2050,14 @@
         "INSIDERS #2",
         "INSIDERS #4"
       ],
-      "url": "https://x.com/mariodraghi",
-      "platform": "X Officiel",
+      "url": "https://en.wikipedia.org/wiki/Mario_Draghi",
+      "platform": "Wikipedia",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mario_Draghi"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -1631,6 +2069,12 @@
       "episodeLabels": [],
       "url": "https://nekt.ai",
       "platform": "Nekt",
+      "links": [
+        {
+          "label": "Nekt",
+          "url": "https://nekt.ai"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -1672,8 +2116,14 @@
         "INSIDERS #2",
         "INSIDERS #3"
       ],
-      "url": "https://tesla.com",
-      "platform": "Tesla",
+      "url": "https://en.wikipedia.org/wiki/Martin_Eberhard",
+      "platform": "Wikipedia",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Martin_Eberhard"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -1728,8 +2178,14 @@
       "episodeLabels": [
         "INSIDERS #2"
       ],
-      "url": "https://oracle.com",
-      "platform": "Oracle",
+      "url": "https://en.wikipedia.org/wiki/Larry_Ellison",
+      "platform": "Wikipedia",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Larry_Ellison"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -1859,6 +2315,12 @@
       ],
       "url": "https://pareto.io/en/sobre-nos",
       "platform": "Pareto / Tess AI",
+      "links": [
+        {
+          "label": "Pareto / Tess AI",
+          "url": "https://pareto.io/en/sobre-nos"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -1952,6 +2414,12 @@
       ],
       "url": "https://99app.com",
       "platform": "99",
+      "links": [
+        {
+          "label": "99",
+          "url": "https://99app.com"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -1963,6 +2431,12 @@
       "episodeLabels": [],
       "url": "https://nekt.ai",
       "platform": "Nekt",
+      "links": [
+        {
+          "label": "Nekt",
+          "url": "https://nekt.ai"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2000,8 +2474,18 @@
       "country": "BR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://br.linkedin.com/in/fgadotti",
-      "platform": "LinkedIn",
+      "url": "https://x.com/fgadotti",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/fgadotti"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://br.linkedin.com/in/fgadotti"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2011,8 +2495,14 @@
       "country": "AR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://investor.mercadolibre.com",
-      "platform": "Mercado Libre",
+      "url": "https://x.com/marcos_galperin",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/marcos_galperin"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2043,8 +2533,22 @@
       "episodeLabels": [
         "INSIDERS #2"
       ],
-      "url": "https://gatesnotes.com",
-      "platform": "Gates Notes",
+      "url": "https://x.com/BillGates",
+      "platform": "X · LinkedIn · Blog",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/BillGates"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/williamhgates"
+        },
+        {
+          "label": "Blog",
+          "url": "https://www.gatesnotes.com/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2058,8 +2562,18 @@
       "episodeLabels": [
         "INSIDERS #6"
       ],
-      "url": "https://dair-institute.org",
-      "platform": "DAIR Institute",
+      "url": "https://x.com/timnitGebru",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/timnitGebru"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/timnit-gebru-7b3b407"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2073,8 +2587,14 @@
       "episodeLabels": [
         "INSIDERS #3"
       ],
-      "url": "https://palantir.com",
-      "platform": "Palantir",
+      "url": "https://en.wikipedia.org/wiki/Nathan_Gettings",
+      "platform": "Wikipedia",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nathan_Gettings"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2088,8 +2608,18 @@
       "episodeLabels": [
         "INSIDERS #2"
       ],
-      "url": "https://databricks.com",
-      "platform": "Databricks",
+      "url": "https://x.com/alighodsi",
+      "platform": "X · Page personnelle",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/alighodsi"
+        },
+        {
+          "label": "Page personnelle",
+          "url": "https://people.eecs.berkeley.edu/~alig/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2129,8 +2659,18 @@
       "country": "BR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://br.linkedin.com/in/renato-couto-gomes-6681581",
-      "platform": "LinkedIn",
+      "url": "https://x.com/rcoutogomes",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/rcoutogomes"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://br.linkedin.com/in/renato-couto-gomes-6681581"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2176,8 +2716,14 @@
       "country": "BR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://latitud.com",
-      "platform": "Latitud",
+      "url": "https://x.com/ginag",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/ginag"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2208,8 +2754,22 @@
       "episodeLabels": [
         "INSIDERS #4"
       ],
-      "url": "https://linkedin.com/in/paulgraham",
-      "platform": "LinkedIn",
+      "url": "https://x.com/paulg",
+      "platform": "X · LinkedIn · Blog",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/paulg"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/paul-graham-899452316"
+        },
+        {
+          "label": "Blog",
+          "url": "https://paulgraham.com/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2234,8 +2794,14 @@
       "episodeLabels": [
         "INSIDERS #3"
       ],
-      "url": "https://anduril.com",
-      "platform": "Anduril",
+      "url": "https://x.com/mttgrmm",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/mttgrmm"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2245,8 +2811,14 @@
       "country": "FR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://nabla.com",
-      "platform": "Nabla",
+      "url": "https://x.com/delphinegroll",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/delphinegroll"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2262,8 +2834,18 @@
         "INSIDERS #4",
         "INSIDERS #5"
       ],
-      "url": "https://ssi.inc",
-      "platform": "SSI",
+      "url": "https://x.com/danielgross",
+      "platform": "X · Site personnel",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/danielgross"
+        },
+        {
+          "label": "Site personnel",
+          "url": "https://danielgross.com/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2275,6 +2857,12 @@
       "episodeLabels": [],
       "url": "https://br.linkedin.com/in/daniel-guinezi",
       "platform": "LinkedIn",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://br.linkedin.com/in/daniel-guinezi"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2288,8 +2876,18 @@
       "episodeLabels": [
         "INSIDERS #2"
       ],
-      "url": "https://scale.com",
-      "platform": "Scale AI",
+      "url": "https://x.com/lucy_guo",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/lucy_guo"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/lucy-guo-a7804955"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2305,6 +2903,12 @@
       ],
       "url": "https://canary.com.br",
       "platform": "Canary / Loft",
+      "links": [
+        {
+          "label": "Canary / Loft",
+          "url": "https://canary.com.br"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2320,8 +2924,18 @@
         "INSIDERS #1",
         "INSIDERS #5"
       ],
-      "url": "https://linkedin.com/in/demishassabis",
-      "platform": "LinkedIn",
+      "url": "https://x.com/demishassabis",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/demishassabis"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/demishassabis"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2350,8 +2964,22 @@
       "episodeLabels": [
         "INSIDERS #5"
       ],
-      "url": "https://linkedin.com/in/dan-hendrycks",
-      "platform": "LinkedIn",
+      "url": "https://x.com/hendrycks",
+      "platform": "X · LinkedIn · Blog",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/hendrycks"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/dan-hendrycks-04062395"
+        },
+        {
+          "label": "Blog",
+          "url": "https://newsletter.safe.ai/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2363,6 +2991,12 @@
       "episodeLabels": [],
       "url": "https://br.linkedin.com/in/britaldo-hernandez-00577815a",
       "platform": "LinkedIn",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://br.linkedin.com/in/britaldo-hernandez-00577815a"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2380,6 +3014,12 @@
       ],
       "url": "https://luzia.com",
       "platform": "Luzia",
+      "links": [
+        {
+          "label": "Luzia",
+          "url": "https://luzia.com"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2393,8 +3033,18 @@
       "episodeLabels": [
         "INSIDERS #5"
       ],
-      "url": "https://linkedin.com/in/geoffreyhinton",
-      "platform": "LinkedIn",
+      "url": "https://x.com/geoffreyhinton",
+      "platform": "X · Page personnelle",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/geoffreyhinton"
+        },
+        {
+          "label": "Page personnelle",
+          "url": "https://www.cs.toronto.edu/~hinton/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2410,6 +3060,12 @@
       ],
       "url": "https://manus.im",
       "platform": "Manus",
+      "links": [
+        {
+          "label": "Manus",
+          "url": "https://manus.im"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2423,8 +3079,14 @@
       "episodeLabels": [
         "INSIDERS #3"
       ],
-      "url": "https://linkedin.com/in/benhorowitz",
-      "platform": "LinkedIn",
+      "url": "https://x.com/bhorowitz",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/bhorowitz"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2440,8 +3102,18 @@
         "INSIDERS #2",
         "INSIDERS #3"
       ],
-      "url": "https://foundersfund.com",
-      "platform": "Founders Fund",
+      "url": "https://x.com/KenHowery",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/KenHowery"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/kenhowery"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2459,8 +3131,18 @@
         "INSIDERS #2",
         "INSIDERS #3"
       ],
-      "url": "https://linkedin.com/in/jenhsunhuang",
-      "platform": "LinkedIn",
+      "url": "https://x.com/JensenHuang",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/JensenHuang"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/jenhsunhuang"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2485,8 +3167,18 @@
       "country": "FR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://fr.linkedin.com/in/gabhubert",
-      "platform": "LinkedIn",
+      "url": "https://x.com/gabhubert",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/gabhubert"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://fr.linkedin.com/in/gabhubert"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2517,8 +3209,18 @@
         "INSIDERS #1",
         "INSIDERS #2"
       ],
-      "url": "https://about.meta.com",
-      "platform": "Meta",
+      "url": "https://x.com/chrishughes",
+      "platform": "X · Blog",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/chrishughes"
+        },
+        {
+          "label": "Blog",
+          "url": "https://chrishughes.substack.com/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2597,6 +3299,12 @@
       "episodeLabels": [],
       "url": "https://monashees.com",
       "platform": "Monashees",
+      "links": [
+        {
+          "label": "Monashees",
+          "url": "https://monashees.com"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2753,6 +3461,12 @@
       ],
       "url": "https://linkedin.com/in/michael-intrator-2383aa57",
       "platform": "LinkedIn",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/michael-intrator-2383aa57"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2788,8 +3502,14 @@
       "country": "BR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://4intelligence.ai",
-      "platform": "4intelligence",
+      "url": "https://x.com/Juan_Jensen",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/Juan_Jensen"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2803,8 +3523,14 @@
       "episodeLabels": [
         "INSIDERS #4"
       ],
-      "url": "https://apple.com",
-      "platform": "Apple",
+      "url": "https://en.wikipedia.org/wiki/Steve_Jobs",
+      "platform": "Wikipedia",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Steve_Jobs"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2816,6 +3542,12 @@
       "episodeLabels": [],
       "url": "https://tidewise.io/en/quem-somos",
       "platform": "TideWise",
+      "links": [
+        {
+          "label": "TideWise",
+          "url": "https://tidewise.io/en/quem-somos"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2831,8 +3563,18 @@
         "INSIDERS #1",
         "INSIDERS #3"
       ],
-      "url": "https://international.nubank.com.br",
-      "platform": "Nubank",
+      "url": "https://x.com/junqueira_cris",
+      "platform": "X · Site personnel",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/junqueira_cris"
+        },
+        {
+          "label": "Site personnel",
+          "url": "https://crisjunqueira.com.br/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2844,6 +3586,12 @@
       "episodeLabels": [],
       "url": "https://nekt.ai",
       "platform": "Nekt",
+      "links": [
+        {
+          "label": "Nekt",
+          "url": "https://nekt.ai"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2855,6 +3603,12 @@
       "episodeLabels": [],
       "url": "https://openlayer.com/about",
       "platform": "Openlayer",
+      "links": [
+        {
+          "label": "Openlayer",
+          "url": "https://openlayer.com/about"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2865,7 +3619,13 @@
       "episodes": [],
       "episodeLabels": [],
       "url": "https://x.com/eisokant",
-      "platform": "X Officiel",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/eisokant"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2879,8 +3639,14 @@
       "episodeLabels": [
         "INSIDERS #3"
       ],
-      "url": "https://www.palantir.com/newsroom/letters/",
-      "platform": "Palantir",
+      "url": "https://en.wikipedia.org/wiki/Alex_Karp",
+      "platform": "Wikipedia",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alex_Karp"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2903,6 +3669,12 @@
       "episodeLabels": [],
       "url": "https://uy.linkedin.com/in/hernan-kazah-95810",
       "platform": "LinkedIn",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://uy.linkedin.com/in/hernan-kazah-95810"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2916,8 +3688,18 @@
       "episodeLabels": [
         "INSIDERS #6"
       ],
-      "url": "https://wayve.ai",
-      "platform": "Wayve",
+      "url": "https://x.com/alexgkendall",
+      "platform": "X · Site personnel",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/alexgkendall"
+        },
+        {
+          "label": "Site personnel",
+          "url": "https://alexgkendall.com/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2935,8 +3717,14 @@
         "INSIDERS #2",
         "INSIDERS #3"
       ],
-      "url": "https://linkedin.com/in/lina-khan-b2034057",
-      "platform": "LinkedIn",
+      "url": "https://x.com/linamkhan",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/linamkhan"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2952,6 +3740,12 @@
       ],
       "url": "https://voltalia.com",
       "platform": "Voltalia",
+      "links": [
+        {
+          "label": "Voltalia",
+          "url": "https://voltalia.com"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2967,6 +3761,12 @@
       ],
       "url": "https://helsing.ai",
       "platform": "Helsing",
+      "links": [
+        {
+          "label": "Helsing",
+          "url": "https://helsing.ai"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -2998,8 +3798,18 @@
       "country": "FR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://fr.linkedin.com/in/timothee-lacroix-59517977",
-      "platform": "LinkedIn",
+      "url": "https://x.com/tlacroix6",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/tlacroix6"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://fr.linkedin.com/in/timothee-lacroix-59517977"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3015,6 +3825,12 @@
       ],
       "url": "https://99app.com",
       "platform": "99",
+      "links": [
+        {
+          "label": "99",
+          "url": "https://99app.com"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3026,6 +3842,12 @@
       "episodeLabels": [],
       "url": "https://linkedin.com/in/glameirinhas",
       "platform": "LinkedIn",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/glameirinhas"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3035,8 +3857,18 @@
       "country": "FR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://fr.linkedin.com/in/guillaume-lample-7821095b",
-      "platform": "LinkedIn",
+      "url": "https://x.com/GuillaumeLample",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/GuillaumeLample"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://fr.linkedin.com/in/guillaume-lample-7821095b"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3072,8 +3904,14 @@
       "episodeLabels": [
         "INSIDERS #2"
       ],
-      "url": "https://ovni.capital",
-      "platform": "OVNI Capital",
+      "url": "https://x.com/ao_laurent",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/ao_laurent"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3085,6 +3923,12 @@
       "episodeLabels": [],
       "url": "https://fr.linkedin.com/in/alexandrelebrun",
       "platform": "LinkedIn",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://fr.linkedin.com/in/alexandrelebrun"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3104,8 +3948,22 @@
         "INSIDERS #5",
         "INSIDERS #6"
       ],
-      "url": "https://linkedin.com/in/yann-lecun",
-      "platform": "LinkedIn",
+      "url": "https://x.com/ylecun",
+      "platform": "X · LinkedIn · Site personnel",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/ylecun"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/yann-lecun"
+        },
+        {
+          "label": "Site personnel",
+          "url": "http://yann.lecun.com/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3123,8 +3981,14 @@
         "INSIDERS #4",
         "INSIDERS #5"
       ],
-      "url": "https://deepmind.google",
-      "platform": "Google DeepMind",
+      "url": "https://x.com/ShaneLegg",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/ShaneLegg"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3138,8 +4002,18 @@
       "episodeLabels": [
         "INSIDERS #5"
       ],
-      "url": "https://linkedin.com/in/jan-leike",
-      "platform": "LinkedIn",
+      "url": "https://x.com/janleike",
+      "platform": "X · Site personnel",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/janleike"
+        },
+        {
+          "label": "Site personnel",
+          "url": "https://jan.leike.name/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3151,6 +4025,12 @@
       "episodeLabels": [],
       "url": "https://maya.capital",
       "platform": "Maya Capital",
+      "links": [
+        {
+          "label": "Maya Capital",
+          "url": "https://maya.capital"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3164,8 +4044,14 @@
       "episodeLabels": [
         "INSIDERS #4"
       ],
-      "url": "https://algolia.com",
-      "platform": "Algolia",
+      "url": "https://x.com/jlemoine_algo",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/jlemoine_algo"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3177,6 +4063,12 @@
       "episodeLabels": [],
       "url": "https://br.linkedin.com/in/nelsonleoni",
       "platform": "LinkedIn",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://br.linkedin.com/in/nelsonleoni"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3205,8 +4097,22 @@
       "episodeLabels": [
         "INSIDERS #3"
       ],
-      "url": "https://affirm.com",
-      "platform": "Affirm",
+      "url": "https://x.com/mlevchin",
+      "platform": "X · LinkedIn · Site personnel",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/mlevchin"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/maxlevchin"
+        },
+        {
+          "label": "Site personnel",
+          "url": "https://levchin.com/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3222,8 +4128,18 @@
         "INSIDERS #4",
         "INSIDERS #5"
       ],
-      "url": "https://ssi.inc",
-      "platform": "SSI",
+      "url": "https://x.com/daniellevy__",
+      "platform": "X · Page personnelle",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/daniellevy__"
+        },
+        {
+          "label": "Page personnelle",
+          "url": "https://cs.stanford.edu/~danilevy/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3237,8 +4153,14 @@
       "episodeLabels": [
         "INSIDERS #6"
       ],
-      "url": "https://sea.com",
-      "platform": "Sea Limited",
+      "url": "https://en.wikipedia.org/wiki/Forrest_Li",
+      "platform": "Wikipedia",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Forrest_Li"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3253,7 +4175,7 @@
         "INSIDERS #1"
       ],
       "url": null,
-      "platform": "Intervenant INSIDERS #1",
+      "platform": "",
       "lang": "fr"
     },
     {
@@ -3265,6 +4187,12 @@
       "episodeLabels": [],
       "url": "https://br.linkedin.com/in/marcelo-lima-78106b17",
       "platform": "LinkedIn",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://br.linkedin.com/in/marcelo-lima-78106b17"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3282,8 +4210,18 @@
         "INSIDERS #2",
         "INSIDERS #4"
       ],
-      "url": "https://ycombinator.com/people",
-      "platform": "Y Combinator",
+      "url": "https://x.com/jesslivingston",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/jesslivingston"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/jessicalivingston1"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3331,8 +4269,14 @@
         "INSIDERS #3",
         "INSIDERS #6"
       ],
-      "url": "https://zapia.com/about?lang=pt",
-      "platform": "Zapia",
+      "url": "https://x.com/loeff",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/loeff"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3378,6 +4322,12 @@
       ],
       "url": "https://eleadatacenters.com/en/about-us/",
       "platform": "Elea Data Centers",
+      "links": [
+        {
+          "label": "Elea Data Centers",
+          "url": "https://eleadatacenters.com/en/about-us/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3391,8 +4341,22 @@
       "episodeLabels": [
         "INSIDERS #3"
       ],
-      "url": "https://linkedin.com/in/joelonsdale",
-      "platform": "LinkedIn",
+      "url": "https://x.com/JTLonsdale",
+      "platform": "X · LinkedIn · Blog",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/JTLonsdale"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/jtlonsdale"
+        },
+        {
+          "label": "Blog",
+          "url": "https://blog.joelonsdale.com/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3404,6 +4368,12 @@
       "episodeLabels": [],
       "url": "https://datamint.io",
       "platform": "Datamint",
+      "links": [
+        {
+          "label": "Datamint",
+          "url": "https://datamint.io"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3413,8 +4383,18 @@
       "country": "BR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://br.linkedin.com/in/robertoalotufo",
-      "platform": "LinkedIn",
+      "url": "https://x.com/robertoalotufo",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/robertoalotufo"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://br.linkedin.com/in/robertoalotufo"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3428,8 +4408,18 @@
       "episodeLabels": [
         "INSIDERS #3"
       ],
-      "url": "https://linkedin.com/in/palmer-luckey-21a16959",
-      "platform": "LinkedIn",
+      "url": "https://x.com/PalmerLuckey",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/PalmerLuckey"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/palmer-luckey-21a16959"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3445,8 +4435,18 @@
         "INSIDERS #1",
         "INSIDERS #2"
       ],
-      "url": "https://cursor.com",
-      "platform": "Cursor",
+      "url": "https://en.wikipedia.org/wiki/Arvid_Lunnemark",
+      "platform": "Wikipedia · Site personnel",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Arvid_Lunnemark"
+        },
+        {
+          "label": "Site personnel",
+          "url": "https://arvid.xyz/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3484,8 +4484,14 @@
       "country": "CN",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://alibabagroup.com",
-      "platform": "Alibaba",
+      "url": "https://x.com/JackMa",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/JackMa"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3497,6 +4503,12 @@
       "episodeLabels": [],
       "url": "https://tucano.sh",
       "platform": "tucano.sh",
+      "links": [
+        {
+          "label": "tucano.sh",
+          "url": "https://tucano.sh"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3506,8 +4518,8 @@
       "country": "BR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://linkedin.com/in/rafael-s-maciel",
-      "platform": "LinkedIn",
+      "url": null,
+      "platform": "",
       "lang": "fr"
     },
     {
@@ -3549,6 +4561,12 @@
       ],
       "url": "https://pareto.io/en/sobre-nos",
       "platform": "Pareto / Tess AI",
+      "links": [
+        {
+          "label": "Pareto / Tess AI",
+          "url": "https://pareto.io/en/sobre-nos"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3566,8 +4584,14 @@
         "INSIDERS #2",
         "INSIDERS #3"
       ],
-      "url": "https://nvidianews.nvidia.com/bios/chris-malachowsky",
-      "platform": "NVIDIA",
+      "url": "https://x.com/ChrisMlachowsky",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/ChrisMlachowsky"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3579,6 +4603,12 @@
       "episodeLabels": [],
       "url": "https://dharma-ai.com.br",
       "platform": "Dharma AI",
+      "links": [
+        {
+          "label": "Dharma AI",
+          "url": "https://dharma-ai.com.br"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3590,6 +4620,12 @@
       "episodeLabels": [],
       "url": "https://olhododono.agr.br",
       "platform": "Olho do Dono",
+      "links": [
+        {
+          "label": "Olho do Dono",
+          "url": "https://olhododono.agr.br"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3599,8 +4635,18 @@
       "country": "US",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://poolside.ai",
-      "platform": "Poolside",
+      "url": "https://x.com/brianmanning",
+      "platform": "X · Site personnel",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/brianmanning"
+        },
+        {
+          "label": "Site personnel",
+          "url": "http://thebrianmanning.com/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3625,8 +4671,18 @@
       "country": "BR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://linkedin.com/in/igmarinelli",
-      "platform": "LinkedIn",
+      "url": "https://x.com/igmarinelli",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/igmarinelli"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/igmarinelli"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3649,6 +4705,12 @@
       "episodeLabels": [],
       "url": "https://winnin.com",
       "platform": "Winnin",
+      "links": [
+        {
+          "label": "Winnin",
+          "url": "https://winnin.com"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3660,6 +4722,12 @@
       "episodeLabels": [],
       "url": "https://unico.io",
       "platform": "Site officiel",
+      "links": [
+        {
+          "label": "Site officiel",
+          "url": "https://unico.io"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3675,8 +4743,22 @@
         "INSIDERS #1",
         "INSIDERS #4"
       ],
-      "url": "https://replit.com",
-      "platform": "Replit",
+      "url": "https://x.com/amasad",
+      "platform": "X · LinkedIn · Site personnel",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/amasad"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/amjadmasad"
+        },
+        {
+          "label": "Site personnel",
+          "url": "https://amasad.me/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3703,8 +4785,14 @@
         "INSIDERS #3",
         "INSIDERS #4"
       ],
-      "url": "https://gradium.ai/blog/gradium",
-      "platform": "Gradium",
+      "url": "https://x.com/lmazare",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/lmazare"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3718,8 +4806,14 @@
       "episodeLabels": [
         "INSIDERS #2"
       ],
-      "url": "https://coreweave.com",
-      "platform": "CoreWeave",
+      "url": "https://x.com/branninmcbee",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/branninmcbee"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3735,8 +4829,14 @@
         "INSIDERS #1",
         "INSIDERS #2"
       ],
-      "url": "https://about.meta.com",
-      "platform": "Meta",
+      "url": "https://x.com/wirehog",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/wirehog"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3757,8 +4857,18 @@
       "country": "FR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://fr.linkedin.com/in/arthur-mensch",
-      "platform": "LinkedIn",
+      "url": "https://x.com/arthurmensch",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/arthurmensch"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://fr.linkedin.com/in/arthur-mensch"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3834,8 +4944,22 @@
         "INSIDERS #1",
         "INSIDERS #2"
       ],
-      "url": "https://linkedin.com/in/chris-miller-7a710a30",
-      "platform": "LinkedIn",
+      "url": "https://x.com/crmiller1",
+      "platform": "X · LinkedIn · Blog",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/crmiller1"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/chris-miller-93004923"
+        },
+        {
+          "label": "Blog",
+          "url": "https://chrismillersnewsletter.substack.com/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3849,8 +4973,14 @@
       "episodeLabels": [
         "INSIDERS #2"
       ],
-      "url": "https://oracle.com",
-      "platform": "Oracle",
+      "url": "https://en.wikipedia.org/wiki/Bob_Miner",
+      "platform": "Wikipedia",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bob_Miner"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3862,6 +4992,12 @@
       "episodeLabels": [],
       "url": "https://br.linkedin.com/in/allan-miranda-luria",
       "platform": "LinkedIn",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://br.linkedin.com/in/allan-miranda-luria"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3922,6 +5058,12 @@
       ],
       "url": "https://innerai.com",
       "platform": "Inner AI",
+      "links": [
+        {
+          "label": "Inner AI",
+          "url": "https://innerai.com"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3946,8 +5088,14 @@
       "episodeLabels": [
         "INSIDERS #1"
       ],
-      "url": "https://intel.com",
-      "platform": "Intel",
+      "url": "https://en.wikipedia.org/wiki/Gordon_Moore",
+      "platform": "Wikipedia",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gordon_Moore"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3961,8 +5109,18 @@
       "episodeLabels": [
         "INSIDERS #4"
       ],
-      "url": "https://frc.ri.cmu.edu/~hpm/hpm.cv.html",
-      "platform": "Carnegie Mellon",
+      "url": "https://en.wikipedia.org/wiki/Hans_Moravec",
+      "platform": "Wikipedia · Page personnelle",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hans_Moravec"
+        },
+        {
+          "label": "Page personnelle",
+          "url": "https://frc.ri.cmu.edu/~hpm/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3980,8 +5138,18 @@
         "INSIDERS #2",
         "INSIDERS #4"
       ],
-      "url": "https://pdos.csail.mit.edu/~rtm/",
-      "platform": "MIT CSAIL",
+      "url": "https://en.wikipedia.org/wiki/Robert_Tappan_Morris",
+      "platform": "Wikipedia · Page personnelle",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Robert_Tappan_Morris"
+        },
+        {
+          "label": "Page personnelle",
+          "url": "https://pdos.csail.mit.edu/~rtm/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -3997,8 +5165,18 @@
         "INSIDERS #1",
         "INSIDERS #2"
       ],
-      "url": "https://asana.com",
-      "platform": "Asana",
+      "url": "https://x.com/moskov",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/moskov"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/dmoskov"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4012,8 +5190,14 @@
       "episodeLabels": [
         "INSIDERS #4"
       ],
-      "url": "https://linkedin.com/in/miramurati",
-      "platform": "LinkedIn",
+      "url": "https://x.com/miramurati",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/miramurati"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4042,8 +5226,18 @@
         "INSIDERS #2",
         "INSIDERS #3"
       ],
-      "url": "https://linkedin.com/in/elonmusk",
-      "platform": "LinkedIn",
+      "url": "https://x.com/elonmusk",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/elonmusk"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/emusk"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4055,6 +5249,12 @@
       "episodeLabels": [],
       "url": "https://dharma-ai.com.br",
       "platform": "Dharma AI",
+      "links": [
+        {
+          "label": "Dharma AI",
+          "url": "https://dharma-ai.com.br"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4146,6 +5346,12 @@
       "episodeLabels": [],
       "url": "https://automni.com.br/sobre/",
       "platform": "Automni",
+      "links": [
+        {
+          "label": "Automni",
+          "url": "https://automni.com.br/sobre/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4170,8 +5376,18 @@
       "country": "FR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://fr.linkedin.com/in/xavier-niel-7661aa43",
-      "platform": "LinkedIn",
+      "url": "https://x.com/Xavier75",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/Xavier75"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://fr.linkedin.com/in/xavier-niel-7661aa43"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4181,8 +5397,18 @@
       "country": "BR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://br.linkedin.com/in/rodrigo-nogueira-730ba431",
-      "platform": "LinkedIn",
+      "url": "https://x.com/rodrigfnogueira",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/rodrigfnogueira"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://br.linkedin.com/in/rodrigo-nogueira-730ba431"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4209,8 +5435,14 @@
         "INSIDERS #2",
         "INSIDERS #3"
       ],
-      "url": "https://foundersfund.com",
-      "platform": "Founders Fund",
+      "url": "https://en.wikipedia.org/wiki/Luke_Nosek",
+      "platform": "Wikipedia",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Luke_Nosek"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4239,8 +5471,14 @@
       "episodeLabels": [
         "INSIDERS #1"
       ],
-      "url": "https://intel.com",
-      "platform": "Intel",
+      "url": "https://en.wikipedia.org/wiki/Robert_Noyce",
+      "platform": "Wikipedia",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Robert_Noyce"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4305,8 +5543,14 @@
       "episodeLabels": [
         "INSIDERS #2"
       ],
-      "url": "https://oracle.com",
-      "platform": "Oracle",
+      "url": "https://en.wikipedia.org/wiki/Ed_Oates",
+      "platform": "Wikipedia",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ed_Oates"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4322,8 +5566,14 @@
         "INSIDERS #1",
         "INSIDERS #4"
       ],
-      "url": "https://replit.com",
-      "platform": "Replit",
+      "url": "https://x.com/HayaOdeh",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/HayaOdeh"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4346,6 +5596,12 @@
       "episodeLabels": [],
       "url": "https://winnin.com",
       "platform": "Winnin",
+      "links": [
+        {
+          "label": "Winnin",
+          "url": "https://winnin.com"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4357,6 +5613,12 @@
       "episodeLabels": [],
       "url": "https://br.linkedin.com/in/robertoblip",
       "platform": "LinkedIn",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://br.linkedin.com/in/robertoblip"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4368,6 +5630,12 @@
       "episodeLabels": [],
       "url": "https://br.linkedin.com/in/vitor-olivier",
       "platform": "LinkedIn",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://br.linkedin.com/in/vitor-olivier"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4385,8 +5653,18 @@
         "INSIDERS #3",
         "INSIDERS #6"
       ],
-      "url": "https://zapia.com/about?lang=pt",
-      "platform": "Zapia",
+      "url": "https://x.com/jolloniego",
+      "platform": "X · Site personnel",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/jolloniego"
+        },
+        {
+          "label": "Site personnel",
+          "url": "https://jolloniego.github.io/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4468,6 +5746,12 @@
       ],
       "url": "https://ovni.capital",
       "platform": "OVNI Capital",
+      "links": [
+        {
+          "label": "OVNI Capital",
+          "url": "https://ovni.capital"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4511,8 +5795,14 @@
         "INSIDERS #2",
         "INSIDERS #6"
       ],
-      "url": "https://abc.xyz",
-      "platform": "Alphabet",
+      "url": "https://en.wikipedia.org/wiki/Larry_Page",
+      "platform": "Wikipedia",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Larry_Page"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4522,8 +5812,18 @@
       "country": "BR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://br.linkedin.com/in/allan-paladino",
-      "platform": "LinkedIn",
+      "url": "https://x.com/allanpaladino_",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/allanpaladino_"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://br.linkedin.com/in/allan-paladino"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4580,6 +5880,12 @@
       ],
       "url": "https://scaladatacenters.com/en/about-us/leadership/",
       "platform": "Scala Data Centers",
+      "links": [
+        {
+          "label": "Scala Data Centers",
+          "url": "https://scaladatacenters.com/en/about-us/leadership/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4591,6 +5897,12 @@
       "episodeLabels": [],
       "url": "https://pax.ai/en/about-us",
       "platform": "Site officiel",
+      "links": [
+        {
+          "label": "Site officiel",
+          "url": "https://pax.ai/en/about-us"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4604,8 +5916,14 @@
       "episodeLabels": [
         "INSIDERS #3"
       ],
-      "url": "https://loft.com.br",
-      "platform": "Loft",
+      "url": "https://x.com/mpencz",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/mpencz"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4625,6 +5943,12 @@
       ],
       "url": "https://zapia.com/about?lang=pt",
       "platform": "Zapia",
+      "links": [
+        {
+          "label": "Zapia",
+          "url": "https://zapia.com/about?lang=pt"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4642,6 +5966,12 @@
       ],
       "url": "https://luzia.com",
       "platform": "Luzia",
+      "links": [
+        {
+          "label": "Luzia",
+          "url": "https://luzia.com"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4653,6 +5983,12 @@
       "episodeLabels": [],
       "url": "https://kyutai.org/team/",
       "platform": "Site officiel",
+      "links": [
+        {
+          "label": "Site officiel",
+          "url": "https://kyutai.org/team/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4668,6 +6004,12 @@
       ],
       "url": "https://adapta.org",
       "platform": "Adapta",
+      "links": [
+        {
+          "label": "Adapta",
+          "url": "https://adapta.org"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4683,6 +6025,12 @@
       ],
       "url": "https://adapta.org",
       "platform": "Adapta",
+      "links": [
+        {
+          "label": "Adapta",
+          "url": "https://adapta.org"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4698,8 +6046,18 @@
         "INSIDERS #1",
         "INSIDERS #3"
       ],
-      "url": "https://linkedin.com/in/charles-petersen-5988365",
-      "platform": "LinkedIn",
+      "url": "https://x.com/p_e_t_e_r_s_e_n",
+      "platform": "X · Page personnelle",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/p_e_t_e_r_s_e_n"
+        },
+        {
+          "label": "Page personnelle",
+          "url": "https://charlespetersen.people.stanford.edu/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4737,6 +6095,12 @@
       "episodeLabels": [],
       "url": "https://neospace.ai",
       "platform": "NeoSpace",
+      "links": [
+        {
+          "label": "NeoSpace",
+          "url": "https://neospace.ai"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4787,8 +6151,22 @@
       "country": "FR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://fr.linkedin.com/in/spolu",
-      "platform": "LinkedIn",
+      "url": "https://x.com/spolu",
+      "platform": "X · LinkedIn · Site personnel",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/spolu"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://fr.linkedin.com/in/spolu"
+        },
+        {
+          "label": "Site personnel",
+          "url": "https://spolu.sh/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4824,8 +6202,18 @@
       "episodeLabels": [
         "INSIDERS #4"
       ],
-      "url": "https://linkedin.com/in/jennifer-prendki",
-      "platform": "LinkedIn",
+      "url": "https://x.com/jlprendki",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/jlprendki"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/jennifer-prendki"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4843,8 +6231,14 @@
         "INSIDERS #2",
         "INSIDERS #3"
       ],
-      "url": "https://nvidia.com",
-      "platform": "NVIDIA",
+      "url": "https://en.wikipedia.org/wiki/Curtis_Priem",
+      "platform": "Wikipedia",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Curtis_Priem"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4865,8 +6259,14 @@
       "country": "FR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://nabla.com",
-      "platform": "Nabla",
+      "url": "https://x.com/braizh",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/braizh"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4876,8 +6276,18 @@
       "country": "BR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://br.linkedin.com/in/luiz-ramalho-8b7a337a",
-      "platform": "LinkedIn",
+      "url": "https://x.com/luizgram",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/luizgram"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://br.linkedin.com/in/luiz-ramalho-8b7a337a"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4887,8 +6297,18 @@
       "country": "BR-US",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://linkedin.com/in/geraldoramos",
-      "platform": "LinkedIn",
+      "url": "https://x.com/geraldoramos",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/geraldoramos"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/geraldoramos"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4928,8 +6348,14 @@
       "episodeLabels": [
         "INSIDERS #3"
       ],
-      "url": "https://helsing.ai",
-      "platform": "Helsing",
+      "url": "https://x.com/torstenreil",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/torstenreil"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4941,6 +6367,12 @@
       "episodeLabels": [],
       "url": "https://dharma-ai.com.br",
       "platform": "Dharma AI",
+      "links": [
+        {
+          "label": "Dharma AI",
+          "url": "https://dharma-ai.com.br"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4967,8 +6399,14 @@
       "country": "BR-US",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://linkedin.com/in/brianrequarth",
-      "platform": "LinkedIn",
+      "url": "https://x.com/brianrequarth",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/brianrequarth"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4978,8 +6416,14 @@
       "country": "BR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://astellainvest.com",
-      "platform": "Astella",
+      "url": "https://x.com/erigonatti",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/erigonatti"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -4991,6 +6435,12 @@
       "episodeLabels": [],
       "url": "https://br.linkedin.com/in/davidrobert",
       "platform": "LinkedIn",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://br.linkedin.com/in/davidrobert"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5008,8 +6458,14 @@
         "INSIDERS #3",
         "INSIDERS #6"
       ],
-      "url": "https://zapia.com/about?lang=pt",
-      "platform": "Zapia",
+      "url": "https://x.com/prodriguezbocca",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/prodriguezbocca"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5023,8 +6479,18 @@
       "episodeLabels": [
         "INSIDERS #2"
       ],
-      "url": "https://linkedin.com/in/rombaut",
-      "platform": "LinkedIn",
+      "url": "https://x.com/FredericRombaut",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/FredericRombaut"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/rombaut"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5034,8 +6500,18 @@
       "country": "FR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://fr.linkedin.com/in/matthieurouif",
-      "platform": "LinkedIn",
+      "url": "https://x.com/matthieurouif",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/matthieurouif"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://fr.linkedin.com/in/matthieurouif"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5059,8 +6535,18 @@
         "INSIDERS #5",
         "INSIDERS #6"
       ],
-      "url": "https://linkedin.com/in/chlo%C3%A9-roumengas-2227491a9",
-      "platform": "LinkedIn",
+      "url": "https://x.com/chloe_roumengas",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/chloe_roumengas"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/chlo%C3%A9-roumengas-2227491a9"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5089,8 +6575,14 @@
         "INSIDERS #3",
         "INSIDERS #6"
       ],
-      "url": "https://zapia.com/about?lang=pt",
-      "platform": "Zapia",
+      "url": "https://x.com/draix",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/draix"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5104,8 +6596,18 @@
       "episodeLabels": [
         "INSIDERS #5"
       ],
-      "url": "https://linkedin.com/in/stuart-russell",
-      "platform": "LinkedIn",
+      "url": "https://linkedin.com/in/stuartjonathanrussell",
+      "platform": "LinkedIn · Page personnelle",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/stuartjonathanrussell"
+        },
+        {
+          "label": "Page personnelle",
+          "url": "https://people.eecs.berkeley.edu/~russell/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5115,8 +6617,14 @@
       "country": "FR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://kyutai.org",
-      "platform": "Kyutai",
+      "url": "https://x.com/RodolpheSaade",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/RodolpheSaade"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5130,8 +6638,22 @@
       "episodeLabels": [
         "INSIDERS #3"
       ],
-      "url": "https://linkedin.com/in/david-sacks-75924",
-      "platform": "LinkedIn",
+      "url": "https://x.com/DavidSacks",
+      "platform": "X · LinkedIn · Blog",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/DavidSacks"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/davidoliversacks"
+        },
+        {
+          "label": "Blog",
+          "url": "https://sacks.substack.com/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5160,6 +6682,12 @@
       "episodeLabels": [],
       "url": "https://maya.capital",
       "platform": "Maya Capital",
+      "links": [
+        {
+          "label": "Maya Capital",
+          "url": "https://maya.capital"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5175,6 +6703,12 @@
       ],
       "url": "https://innerai.com",
       "platform": "Inner AI",
+      "links": [
+        {
+          "label": "Inner AI",
+          "url": "https://innerai.com"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5186,6 +6720,12 @@
       "episodeLabels": [],
       "url": "https://speedbird.aero",
       "platform": "Speedbird Aero",
+      "links": [
+        {
+          "label": "Speedbird Aero",
+          "url": "https://speedbird.aero"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5201,8 +6741,18 @@
         "INSIDERS #1",
         "INSIDERS #2"
       ],
-      "url": "https://cursor.com",
-      "platform": "Cursor",
+      "url": "https://x.com/amanrsanger",
+      "platform": "X · Site personnel",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/amanrsanger"
+        },
+        {
+          "label": "Site personnel",
+          "url": "https://amansanger.com/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5212,8 +6762,14 @@
       "country": "BR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://rdstation.com",
-      "platform": "RD Station",
+      "url": "https://x.com/ericnsantos",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/ericnsantos"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5242,8 +6798,14 @@
         "INSIDERS #2",
         "INSIDERS #3"
       ],
-      "url": "https://bcapgroup.com",
-      "platform": "B Capital",
+      "url": "https://x.com/esaverin",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/esaverin"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5257,8 +6819,18 @@
       "episodeLabels": [
         "INSIDERS #2"
       ],
-      "url": "https://linkedin.com/in/gussayer",
-      "platform": "LinkedIn",
+      "url": "https://x.com/AugustinSayer",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/AugustinSayer"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/gussayer"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5302,8 +6874,14 @@
       "episodeLabels": [
         "INSIDERS #3"
       ],
-      "url": "https://helsing.ai",
-      "platform": "Helsing",
+      "url": "https://linkedin.com/in/gscherf",
+      "platform": "LinkedIn",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/gscherf"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5317,8 +6895,18 @@
       "episodeLabels": [
         "INSIDERS #3"
       ],
-      "url": "https://anduril.com",
-      "platform": "Anduril",
+      "url": "https://x.com/SchimpfBrian",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/SchimpfBrian"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/bschimpf"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5328,8 +6916,22 @@
       "country": "US",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://kyutai.org",
-      "platform": "Kyutai",
+      "url": "https://x.com/ericschmidt",
+      "platform": "X · LinkedIn · Site personnel",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/ericschmidt"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/eric-schmidt-02158951"
+        },
+        {
+          "label": "Site personnel",
+          "url": "https://ericschmidt.com/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5375,8 +6977,8 @@
       "episodeLabels": [
         "INSIDERS #1"
       ],
-      "url": "https://linkedin.com/in/benserra",
-      "platform": "LinkedIn",
+      "url": null,
+      "platform": "",
       "lang": "fr"
     },
     {
@@ -5392,6 +6994,12 @@
       ],
       "url": "https://wayve.ai",
       "platform": "Wayve",
+      "links": [
+        {
+          "label": "Wayve",
+          "url": "https://wayve.ai"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5405,8 +7013,18 @@
       "episodeLabels": [
         "INSIDERS #6"
       ],
-      "url": "https://businessinsider.com/noah-shinn-instinct-ai-competes-meta-muse-2026-9",
-      "platform": "Business Insider",
+      "url": "https://x.com/noahrshinn",
+      "platform": "X · Site personnel",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/noahrshinn"
+        },
+        {
+          "label": "Site personnel",
+          "url": "https://noahshinn.com/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5437,6 +7055,12 @@
       ],
       "url": "https://institucional.ifood.com.br",
       "platform": "iFood",
+      "links": [
+        {
+          "label": "iFood",
+          "url": "https://institucional.ifood.com.br"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5450,8 +7074,22 @@
       "episodeLabels": [
         "INSIDERS #1"
       ],
-      "url": "https://about.gitlab.com",
-      "platform": "GitLab",
+      "url": "https://x.com/sytses",
+      "platform": "X · LinkedIn · Site personnel",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/sytses"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/sijbrandij"
+        },
+        {
+          "label": "Site personnel",
+          "url": "https://sytse.com/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5488,6 +7126,12 @@
       "episodeLabels": [],
       "url": "https://br.linkedin.com/in/luisbebop",
       "platform": "LinkedIn",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://br.linkedin.com/in/luisbebop"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5501,8 +7145,14 @@
       "episodeLabels": [
         "INSIDERS #3"
       ],
-      "url": "https://embraer.com",
-      "platform": "Embraer",
+      "url": "https://en.wikipedia.org/wiki/Ozires_Silva",
+      "platform": "Wikipedia",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ozires_Silva"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5527,8 +7177,22 @@
       "country": "BR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://br.linkedin.com/in/andersonsoares-ia",
-      "platform": "LinkedIn",
+      "url": "https://x.com/anderson_IA_Br",
+      "platform": "X · LinkedIn · Site personnel",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/anderson_IA_Br"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://br.linkedin.com/in/andersonsoares-ia"
+        },
+        {
+          "label": "Site personnel",
+          "url": "https://andersonsoares.ia.br/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5538,8 +7202,14 @@
       "country": "US-BR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://valorcapitalgroup.com",
-      "platform": "Valor Capital",
+      "url": "https://pt.wikipedia.org/wiki/Clifford_Sobel",
+      "platform": "Wikipedia",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://pt.wikipedia.org/wiki/Clifford_Sobel"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5549,8 +7219,14 @@
       "country": "US-BR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://valorcapitalgroup.com",
-      "platform": "Valor Capital",
+      "url": "https://linkedin.com/in/scott-sobel-77a5362b",
+      "platform": "LinkedIn",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/scott-sobel-77a5362b"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5590,8 +7266,14 @@
       "episodeLabels": [
         "INSIDERS #2"
       ],
-      "url": "https://group.softbank",
-      "platform": "SoftBank",
+      "url": "https://x.com/masason",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/masason"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5603,6 +7285,12 @@
       "episodeLabels": [],
       "url": "https://vegarobotics.com.br",
       "platform": "Vega Robotics",
+      "links": [
+        {
+          "label": "Vega Robotics",
+          "url": "https://vegarobotics.com.br"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5640,8 +7328,14 @@
       "country": "PL",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://elevenlabs.io",
-      "platform": "ElevenLabs",
+      "url": "https://x.com/mati",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/mati"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5666,8 +7360,18 @@
       "episodeLabels": [
         "INSIDERS #3"
       ],
-      "url": "https://anduril.com",
-      "platform": "Anduril",
+      "url": "https://x.com/traestephens",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/traestephens"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/trae-stephens-485a811"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5685,8 +7389,18 @@
         "INSIDERS #4",
         "INSIDERS #5"
       ],
-      "url": "https://deepmind.google",
-      "platform": "Google DeepMind",
+      "url": "https://x.com/mustafasuleyman",
+      "platform": "X · Site personnel",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/mustafasuleyman"
+        },
+        {
+          "label": "Site personnel",
+          "url": "https://mustafa-suleyman.ai/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5702,8 +7416,18 @@
         "INSIDERS #4",
         "INSIDERS #5"
       ],
-      "url": "https://linkedin.com/in/ilya-sutskever",
-      "platform": "LinkedIn",
+      "url": "https://x.com/ilyasut",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/ilyasut"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/ilya-sutskever"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5726,6 +7450,12 @@
       "episodeLabels": [],
       "url": "https://kaszek.com",
       "platform": "Kaszek",
+      "links": [
+        {
+          "label": "Kaszek",
+          "url": "https://kaszek.com"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5754,8 +7484,22 @@
         "INSIDERS #3",
         "INSIDERS #4"
       ],
-      "url": "https://linkedin.com/in/garrytan",
-      "platform": "LinkedIn",
+      "url": "https://x.com/garrytan",
+      "platform": "X · LinkedIn · Blog",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/garrytan"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/garrytan"
+        },
+        {
+          "label": "Blog",
+          "url": "https://blog.garrytan.com/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5771,6 +7515,12 @@
       ],
       "url": "https://manus.im",
       "platform": "Manus",
+      "links": [
+        {
+          "label": "Manus",
+          "url": "https://manus.im"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5786,8 +7536,14 @@
         "INSIDERS #2",
         "INSIDERS #3"
       ],
-      "url": "https://tesla.com",
-      "platform": "Tesla",
+      "url": "https://x.com/mtarpenning",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/mtarpenning"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5803,6 +7559,12 @@
       ],
       "url": "https://neuralmind.ai/en",
       "platform": "NeuralMind",
+      "links": [
+        {
+          "label": "NeuralMind",
+          "url": "https://neuralmind.ai/en"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5820,6 +7582,12 @@
       ],
       "url": "https://gradium.ai/blog/gradium",
       "platform": "Gradium",
+      "links": [
+        {
+          "label": "Gradium",
+          "url": "https://gradium.ai/blog/gradium"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5848,8 +7616,14 @@
       "episodeLabels": [
         "INSIDERS #5"
       ],
-      "url": "https://space.mit.edu/people/max-tegmark/",
-      "platform": "MIT",
+      "url": "https://x.com/tegmark",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/tegmark"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5939,8 +7713,18 @@
         "INSIDERS #2",
         "INSIDERS #3"
       ],
-      "url": "https://linkedin.com/in/pthiel",
-      "platform": "LinkedIn",
+      "url": "https://x.com/peterthiel",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/peterthiel"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/peterthiel"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5969,8 +7753,18 @@
       "episodeLabels": [
         "INSIDERS #6"
       ],
-      "url": "https://linkedin.com/in/sebastian-thrun-59a0b273",
-      "platform": "LinkedIn",
+      "url": "https://x.com/SebastianThrun",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/SebastianThrun"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/sebastian-thrun-59a0b273"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -5993,6 +7787,12 @@
       "episodeLabels": [],
       "url": "https://br.linkedin.com/in/marcost1",
       "platform": "LinkedIn",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://br.linkedin.com/in/marcost1"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -6008,6 +7808,12 @@
       ],
       "url": "https://ascenty.com",
       "platform": "Ascenty",
+      "links": [
+        {
+          "label": "Ascenty",
+          "url": "https://ascenty.com"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -6032,8 +7838,14 @@
       "episodeLabels": [
         "INSIDERS #6"
       ],
-      "url": "https://ri.magazineluiza.com.br",
-      "platform": "Magalu",
+      "url": "https://x.com/luizatrajano",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/luizatrajano"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -6050,7 +7862,21 @@
         "INSIDERS #2"
       ],
       "url": "https://x.com/mntruell",
-      "platform": "X Officiel",
+      "platform": "X · LinkedIn · Site personnel",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/mntruell"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/michael-t-5b1bbb122"
+        },
+        {
+          "label": "Site personnel",
+          "url": "https://mntruell.com/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -6067,7 +7893,13 @@
         "INSIDERS #3"
       ],
       "url": "https://x.com/realDonaldTrump",
-      "platform": "X Officiel",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/realDonaldTrump"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -6276,8 +8108,14 @@
         "INSIDERS #1",
         "INSIDERS #2"
       ],
-      "url": "https://sequoiacap.com",
-      "platform": "Sequoia Capital",
+      "url": "https://en.wikipedia.org/wiki/Don_Valentine",
+      "platform": "Wikipedia",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Don_Valentine"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -6303,7 +8141,13 @@
         "INSIDERS #3"
       ],
       "url": "https://x.com/JDVance",
-      "platform": "X Officiel",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/JDVance"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -6313,8 +8157,22 @@
       "country": "FR-US",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://fr.linkedin.com/in/roxannevarza",
-      "platform": "LinkedIn",
+      "url": "https://x.com/roxannevarza",
+      "platform": "X · LinkedIn · Blog",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/roxannevarza"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://fr.linkedin.com/in/roxannevarza"
+        },
+        {
+          "label": "Blog",
+          "url": "https://techbaguette.com/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -6341,8 +8199,18 @@
         "INSIDERS #1",
         "INSIDERS #3"
       ],
-      "url": "https://international.nubank.com.br",
-      "platform": "Nubank",
+      "url": "https://x.com/velez_david",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/velez_david"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/david-v%C3%A9lez-1004875"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -6371,8 +8239,18 @@
       "episodeLabels": [
         "INSIDERS #2"
       ],
-      "url": "https://linkedin.com/in/brian-venturo-6719b812",
-      "platform": "LinkedIn",
+      "url": "https://x.com/BrianVenturo",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/BrianVenturo"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/brian-venturo-6719b812"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -6388,6 +8266,12 @@
       ],
       "url": "https://99app.com",
       "platform": "99",
+      "links": [
+        {
+          "label": "99",
+          "url": "https://99app.com"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -6403,8 +8287,18 @@
         "INSIDERS #1",
         "INSIDERS #3"
       ],
-      "url": "https://linkedin.com/in/gverdon",
-      "platform": "LinkedIn",
+      "url": "https://x.com/GillVerd",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/GillVerd"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/gverdon"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -6414,8 +8308,22 @@
       "country": "FR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://fr.linkedin.com/in/djipay",
-      "platform": "LinkedIn",
+      "url": "https://x.com/jeanphi_vert",
+      "platform": "X · LinkedIn · Site personnel",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/jeanphi_vert"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://fr.linkedin.com/in/djipay"
+        },
+        {
+          "label": "Site personnel",
+          "url": "https://jpvert.github.io/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -6427,6 +8335,12 @@
       "episodeLabels": [],
       "url": "https://tractian.com",
       "platform": "Tractian",
+      "links": [
+        {
+          "label": "Tractian",
+          "url": "https://tractian.com"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -6451,8 +8365,14 @@
       "country": "FR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://owkin.com",
-      "platform": "Owkin",
+      "url": "https://x.com/gilles_wainrib",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/gilles_wainrib"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -6466,8 +8386,18 @@
       "episodeLabels": [
         "INSIDERS #2"
       ],
-      "url": "https://scale.com",
-      "platform": "Scale AI",
+      "url": "https://x.com/alexandr_wang",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/alexandr_wang"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/alexandrwang"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -6488,8 +8418,18 @@
       "country": "US",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://linkedin.com/in/jcw148",
-      "platform": "LinkedIn",
+      "url": "https://x.com/jasoncwarner",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/jasoncwarner"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/jcw148"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -6518,8 +8458,18 @@
       "episodeLabels": [
         "INSIDERS #4"
       ],
-      "url": "https://apple.com",
-      "platform": "Apple",
+      "url": "https://x.com/ronaldgwayne",
+      "platform": "X · Site personnel",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/ronaldgwayne"
+        },
+        {
+          "label": "Site personnel",
+          "url": "https://www.ronaldgwayne.com/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -6567,6 +8517,12 @@
       ],
       "url": "https://international.nubank.com.br",
       "platform": "Nubank",
+      "links": [
+        {
+          "label": "Nubank",
+          "url": "https://international.nubank.com.br"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -6602,8 +8558,22 @@
       "episodeLabels": [
         "INSIDERS #2"
       ],
-      "url": "https://uk.linkedin.com/in/thom-wolf",
-      "platform": "LinkedIn",
+      "url": "https://x.com/Thom_Wolf",
+      "platform": "X · LinkedIn · Site personnel",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/Thom_Wolf"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://uk.linkedin.com/in/thom-wolf"
+        },
+        {
+          "label": "Site personnel",
+          "url": "https://thomwolf.io/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -6617,8 +8587,18 @@
       "episodeLabels": [
         "INSIDERS #4"
       ],
-      "url": "https://woz.org",
-      "platform": "Site officiel",
+      "url": "https://x.com/stevewoz",
+      "platform": "X · Site personnel",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/stevewoz"
+        },
+        {
+          "label": "Site personnel",
+          "url": "https://woz.org/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -6672,8 +8652,14 @@
       "episodeLabels": [
         "INSIDERS #6"
       ],
-      "url": "https://manus.im",
-      "platform": "Manus",
+      "url": "https://x.com/peakji",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/peakji"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -6683,8 +8669,14 @@
       "country": "CN",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://bytedance.com",
-      "platform": "ByteDance",
+      "url": "https://en.wikipedia.org/wiki/Zhang_Yiming",
+      "platform": "Wikipedia",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Zhang_Yiming"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -6698,8 +8690,22 @@
       "episodeLabels": [
         "INSIDERS #2"
       ],
-      "url": "https://databricks.com",
-      "platform": "Databricks",
+      "url": "https://x.com/matei_zaharia",
+      "platform": "X · LinkedIn · Page personnelle",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/matei_zaharia"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/mateizaharia"
+        },
+        {
+          "label": "Page personnelle",
+          "url": "https://people.csail.mit.edu/matei/"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -6734,8 +8740,14 @@
         "INSIDERS #3",
         "INSIDERS #4"
       ],
-      "url": "https://gradium.ai/blog/gradium",
-      "platform": "Gradium",
+      "url": "https://x.com/neilzegh",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/neilzegh"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -6749,8 +8761,14 @@
       "episodeLabels": [
         "INSIDERS #3"
       ],
-      "url": "https://huawei.com",
-      "platform": "Huawei",
+      "url": "https://en.wikipedia.org/wiki/Ren_Zhengfei",
+      "platform": "Wikipedia",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ren_Zhengfei"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -6760,8 +8778,14 @@
       "country": "BR",
       "episodes": [],
       "episodeLabels": [],
-      "url": "https://dcc.ufmg.br",
-      "platform": "DCC / UFMG",
+      "url": "https://en.wikipedia.org/wiki/Nivio_Ziviani",
+      "platform": "Wikipedia",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nivio_Ziviani"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -6783,8 +8807,14 @@
         "INSIDERS #4",
         "INSIDERS #5"
       ],
-      "url": "https://www.facebook.com/zuck",
-      "platform": "Profil officiel",
+      "url": "https://x.com/finkd",
+      "platform": "X",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/finkd"
+        }
+      ],
       "lang": "fr"
     },
     {
@@ -6799,7 +8829,7 @@
         "INSIDERS #2"
       ],
       "url": null,
-      "platform": "Intervenant INSIDERS #2",
+      "platform": "",
       "lang": "fr"
     }
   ]
