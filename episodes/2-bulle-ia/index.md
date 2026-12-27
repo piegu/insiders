@@ -164,7 +164,7 @@ Bonus législation (regard d'un Français au Brésil — INSIDERS #2)
 
 Vu de Brasília, la bataille de l'infrastructure IA est avant tout fiscale et douanière : sans régime d'exonération pérenne sur l'importation de GPU (ReData), le Brésil perd son avantage électrique face au Chili, à l'Europe (InvestAI) et aux États-Unis.
 
-Miroir France · Bonus éditorial 🇫🇷
+Miroir France · Bonus éditorial France
 
 ## En miroir de INSIDERS #2 : ce qui se passe en France
 

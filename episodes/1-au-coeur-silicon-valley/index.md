@@ -166,7 +166,7 @@ Bonus législation (regard d'un Français au Brésil — INSIDERS #1)
 
 Alors que INSIDERS #1 n'aborde pas le droit, le terrain brésilien rappelle déjà une différence majeure : la vitesse d'adoption des agents financiers sur Pix et WhatsApp force la Banque centrale, l'ANPD et le CADE à encadrer les usages en temps réel, là où l'Europe a d'abord verrouillé le cadre ex-ante (EU AI Act) et où les États-Unis laissent les acteurs déployer sans loi fédérale.
 
-Miroir France · Bonus éditorial 🇫🇷
+Miroir France · Bonus éditorial France
 
 ## En miroir de INSIDERS #1 : ce qui se passe en France
 

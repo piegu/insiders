@@ -14,7 +14,7 @@ dateModified: 2026-12-27
 
 Site créé le 24 décembre 2026 · Dernière mise à jour le 27 décembre 2026.
 
-Bonus éditorial · 🇫🇷 Regard d'un Français installé à Brasília
+Bonus éditorial · France  Regard d'un Français installé à Brasília
 
 # Bonus : Miroir France — le pôle IA européen entre Silicon Valley et Brésil
 
@@ -121,7 +121,7 @@ Recherche, formation & campus startups
 
 ## Géographie académique & clusters IA France 2030
 
-🇫🇷 National · Recherche numérique
+France  National · Recherche numérique
 
 ### Inria
 
@@ -131,7 +131,7 @@ Pilote recherche IA
 
 - Joue un rôle moteur dans le transfert technologique et l'essaimage de startups deep tech IA en France.
 
-🇫🇷 National · Recherche fondamentale
+France  National · Recherche fondamentale
 
 ### CNRS
 
@@ -141,7 +141,7 @@ PEPR IA · France 2030
 
 - Opère via l'IDRIS le supercalculateur Jean Zay, dont la puissance IA a été multipliée par 4 en 2025.
 
-🇫🇷 Paris · IA-Cluster France 2030
+France  Paris · IA-Cluster France 2030
 
 ### Institut PR[AI]RIE-PSAI
 
@@ -151,7 +151,7 @@ PEPR IA · France 2030
 
 - Devenu PR[AI]RIE-PSAI (dotation 75 M€) pour former et retenir les chercheurs IA de rang mondial à Paris.
 
-🇫🇷 Saclay · Grandes Écoles
+France  Saclay · Grandes Écoles
 
 ### Institut Polytechnique de Paris (X) & Hi! PARIS
 
@@ -161,7 +161,7 @@ Vivier de fondateurs
 
 - Fournit une part majeure des chercheurs et co-fondateurs des licornes IA françaises et franco-américaines.
 
-🇫🇷 Paris 13e · Campus startups
+France  Paris 13e · Campus startups
 
 ### Station F
 

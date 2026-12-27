@@ -21,7 +21,7 @@ Index complet A–Z · 483 entités vérifiées
 Retrouvez les profils LinkedIn/X et sites officiels des personnalités, entreprises, fonds VC et laboratoires cités dans la série INSIDERS et dans les dossiers Miroir Brésil et Miroir France.
 
 Tous les pays (483)
-🇧🇷 Brésil (180)🇺🇸 États-Unis (143)🇫🇷 France (49)🇫🇷🇺🇸 France / États-Unis (24)🇬🇧 Royaume-Uni (10)🇨🇳 Chine (8)🇧🇷🇺🇸 Brésil / États-Unis (7)🇺🇾 Uruguay (6)🇨🇦🇺🇸 Canada / États-Unis (5)🇪🇸 Espagne (4)🇩🇪 Allemagne (4)🇨🇳🇸🇬 Chine / Singapour (4)🇫🇷🇧🇷 France / Brésil (3)🇸🇪🇺🇸 Suède / États-Unis (3)🇺🇸🇧🇷 États-Unis / Brésil (3)🇳🇱 Pays-Bas (2)🇹🇼 Taïwan (2)🇧🇷🇩🇪 Brésil / Allemagne (2)🇵🇱 Pologne (2)🇮🇱🇺🇸 Israël / États-Unis (2)🇦🇷 Argentine (2)🇬🇧🇺🇸 Royaume-Uni / États-Unis (2)🇩🇪🇺🇸 Allemagne / États-Unis (2)🇸🇬 Singapour (2)🇯🇵 Japon (2)🇨🇦 Canada (1)🇮🇹 Italie (1)🇬🇧🇵🇱 Royaume-Uni / Pologne (1)🇬🇧🇨🇦 Royaume-Uni / Canada (1)🌐 International (1)🇮🇹🇧🇷 Italie / Brésil (1)🇦🇷🇧🇷 Argentine / Brésil (1)🇩🇰 Danemark (1)🇳🇱🇺🇸 Pays-Bas / États-Unis (1)🇨🇴🇧🇷 Colombie / Brésil (1)
+Brésil (180)États-Unis (143)France (49)France / États-Unis (24)Royaume-Uni (10)Chine (8)Brésil / États-Unis (7)Uruguay (6)Canada / États-Unis (5)Espagne (4)Allemagne (4)Chine / Singapour (4)France / Brésil (3)Suède / États-Unis (3)États-Unis / Brésil (3)Pays-Bas (2)Taïwan (2)Brésil / Allemagne (2)Pologne (2)Israël / États-Unis (2)Argentine (2)Royaume-Uni / États-Unis (2)Allemagne / États-Unis (2)Singapour (2)Japon (2)Canada (1)Italie (1)Royaume-Uni / Pologne (1)Royaume-Uni / Canada (1)International (1)Italie / Brésil (1)Argentine / Brésil (1)Danemark (1)Pays-Bas / États-Unis (1)Colombie / Brésil (1)
 
 Tous les épisodes
 INSIDERS #1INSIDERS #2INSIDERS #3INSIDERS #4INSIDERS #5INSIDERS #6
@@ -31,7 +31,7 @@ INSIDERS #1INSIDERS #2INSIDERS #3INSIDERS #4INSIDERS #5INSIDERS #6
 Portail officiel
 Miroir France
 
-## 🇫🇷3IA Côte d'Azur
+## France 3IA Côte d'Azur
 
 Institut interdisciplinaire d'IA et IA-Cluster France 2030 (Université Côte d'Azur, Nice / Sophia Antipolis)
 
@@ -40,7 +40,7 @@ Institut interdisciplinaire d'IA et IA-Cluster France 2030 (Université Côte d'
 Site officiel
 Miroir Brésil
 
-## 🇧🇷4intelligence
+## Brésil 4intelligence
 
 Startup brésilienne d'intelligence décisionnelle et d'analytics prédictifs par IA — co-fondée par Juan Jensen, Bruno Rezende, Rafael Mendonça, Thiago Curado et Bruno Lavieri
 
@@ -49,7 +49,7 @@ Startup brésilienne d'intelligence décisionnelle et d'analytics prédictifs pa
 Site officiel
 INSIDERS #3
 
-## 🇺🇸8VC
+## États-Unis 8VC
 
 Fonds de capital-risque technologique (Defense Tech, IA) — co-fondé par Joe Lonsdale
 
@@ -58,7 +58,7 @@ Fonds de capital-risque technologique (Defense Tech, IA) — co-fondé par Joe L
 Site officiel
 INSIDERS #6
 
-## 🇧🇷99
+## Brésil 99
 
 Application brésilienne de mobilité (filiale de DiDi) citée sur la feuille de route robotaxis 2032 — co-fondée par Paulo Veras, Renato Freitas et Ariel Lambrecht
 
@@ -69,7 +69,7 @@ A
 Automni
 Miroir Brésil
 
-## 🇧🇷André Abrami
+## Brésil André Abrami
 
 Co-fondateur et CEO d'Automni (robots mobiles autonomes, Brésil)
 
@@ -78,7 +78,7 @@ Co-fondateur et CEO d'Automni (robots mobiles autonomes, Brésil)
 Portail officiel
 Miroir Brésil
 
-## 🇧🇷ACATE
+## Brésil ACATE
 
 Association catarinese de technologie, moteur de l'écosystème SaaS et IA de Florianópolis
 
@@ -87,7 +87,7 @@ Association catarinese de technologie, moteur de l'écosystème SaaS et IA de Fl
 X · Site personnel
 INSIDERS #1, #2, #5
 
-## 🇺🇸Daron Acemoglu
+## États-Unis Daron Acemoglu
 
 Économiste au MIT, Prix Nobel d'Économie 2024
 
@@ -98,7 +98,7 @@ INSIDERS #1, #2, #5
 Monashees
 Miroir Brésil
 
-## 🇧🇷Eric Acher
+## Brésil Eric Acher
 
 Co-fondateur et Managing Partner de Monashees (fonds VC brésilien)
 
@@ -107,7 +107,7 @@ Co-fondateur et Managing Partner de Monashees (fonds VC brésilien)
 Site officiel
 INSIDERS #6
 
-## 🇧🇷Adapta One
+## Brésil Adapta One
 
 Plateforme brésilienne d'agrégation de modèles IA pour PME (>200 000 abonnés payants, São Paulo) — co-fondée par Max Peters et Patrick Peters
 
@@ -116,7 +116,7 @@ Plateforme brésilienne d'agrégation de modèles IA pour PME (>200 000 abonnés
 Norte Ventures
 Miroir Brésil
 
-## 🇧🇷Gustavo Ahrends
+## Brésil Gustavo Ahrends
 
 Co-fondateur et Partner de Norte Ventures (fonds VC brésilien)
 
@@ -125,7 +125,7 @@ Co-fondateur et Partner de Norte Ventures (fonds VC brésilien)
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Alexia Ventures
+## Brésil Alexia Ventures
 
 Fonds VC brésilien dédié aux logiciels, données et IA (São Paulo) — co-fondé par Patrick Arippol et Ferdy Flesch
 
@@ -134,7 +134,7 @@ Fonds VC brésilien dédié aux logiciels, données et IA (São Paulo) — co-fo
 Site officiel
 INSIDERS #4
 
-## 🇫🇷🇺🇸Algolia
+## France États-Unis Algolia
 
 Plateforme de recherche et de découverte IA — co-fondée par Nicolas Dessaigne et Julien Lemoine
 
@@ -143,7 +143,7 @@ Plateforme de recherche et de découverte IA — co-fondée par Nicolas Dessaign
 Qwen / Alibaba
 Miroir Brésil
 
-## 🇨🇳Alibaba (Qwen)
+## Chine Alibaba (Qwen)
 
 Groupe technologique chinois créateur de la famille de modèles open-weight Qwen — co-fondé par Jack Ma et 17 associés (1999)
 
@@ -152,7 +152,7 @@ Groupe technologique chinois créateur de la famille de modèles open-weight Qwe
 X · Site personnel
 INSIDERS #2
 
-## 🇺🇸Paul Allen
+## États-Unis Paul Allen
 
 Co-fondateur de Microsoft (1953–2018)
 
@@ -163,7 +163,7 @@ Co-fondateur de Microsoft (1953–2018)
 NeoSpace
 Miroir Brésil
 
-## 🇧🇷Felipe Almeida
+## Brésil Felipe Almeida
 
 Co-fondateur de NeoSpace et de Zup Innovation
 
@@ -172,7 +172,7 @@ Co-fondateur de NeoSpace et de Zup Innovation
 Site officiel
 INSIDERS #1, #2, #4, #6
 
-## 🇺🇸Alphabet / Google
+## États-Unis Alphabet / Google
 
 Maison-mère de Google, Google Cloud, DeepMind et Waymo (modèles Gemini) — co-fondée par Larry Page et Sergey Brin
 
@@ -181,7 +181,7 @@ Maison-mère de Google, Google Cloud, DeepMind et Waymo (modèles Gemini) — co
 X · Blog
 INSIDERS #2, #4, #5, #6
 
-## 🇺🇸Sam Altman
+## États-Unis Sam Altman
 
 Co-fondateur et PDG d'OpenAI
 
@@ -192,7 +192,7 @@ Co-fondateur et PDG d'OpenAI
 Site officiel
 INSIDERS #2
 
-## 🇺🇸Amazon / AWS
+## États-Unis Amazon / AWS
 
 Géant du cloud et de l'e-commerce, investisseur majeur en data centers IA (R$ 10,1 Md au Brésil jusqu'en 2034) — fondé par Jeff Bezos
 
@@ -201,7 +201,7 @@ Géant du cloud et de l'e-commerce, investisseur majeur en data centers IA (R$ 1
 X · LinkedIn
 INSIDERS #1, #2, #4, #5
 
-## 🇺🇸Daniela Amodei
+## États-Unis Daniela Amodei
 
 Co-fondatrice et présidente d'Anthropic (Claude)
 
@@ -212,7 +212,7 @@ Co-fondatrice et présidente d'Anthropic (Claude)
 X · Site personnel
 INSIDERS #5
 
-## 🇺🇸Dario Amodei
+## États-Unis Dario Amodei
 
 Co-fondateur et PDG d'Anthropic
 
@@ -223,7 +223,7 @@ Co-fondateur et PDG d'Anthropic
 X · Blog
 INSIDERS #3
 
-## 🇺🇸Marc Andreessen
+## États-Unis Marc Andreessen
 
 Co-fondateur d'Andreessen Horowitz (a16z)
 
@@ -234,7 +234,7 @@ Co-fondateur d'Andreessen Horowitz (a16z)
 Site officiel
 INSIDERS #1, #3
 
-## 🇺🇸Andreessen Horowitz (a16z)
+## États-Unis Andreessen Horowitz (a16z)
 
 Société de capital-risque de référence de la Silicon Valley — co-fondée par Marc Andreessen et Ben Horowitz
 
@@ -243,7 +243,7 @@ Société de capital-risque de référence de la Silicon Valley — co-fondée p
 X · LinkedIn · Blog
 Miroir France
 
-## 🇫🇷Eliot Andres
+## France Eliot Andres
 
 Co-fondateur et CTO de Photoroom (Paris)
 
@@ -256,7 +256,7 @@ Co-fondateur et CTO de Photoroom (Paris)
 Luzia
 INSIDERS #1, #6
 
-## 🇪🇸Javier Andrés
+## Espagne Javier Andrés
 
 Co-fondateur de Luzia (assistant IA grand public né sur WhatsApp)
 
@@ -265,7 +265,7 @@ Co-fondateur de Luzia (assistant IA grand public né sur WhatsApp)
 Site officiel
 INSIDERS #3
 
-## 🇺🇸Anduril Industries
+## États-Unis Anduril Industries
 
 Startup phare de la Defense Tech (systèmes de défense autonomes) — co-fondée par Palmer Luckey, Trae Stephens, Brian Schimpf, Matt Grimm et Joseph Chen
 
@@ -273,14 +273,14 @@ Startup phare de la Defense Tech (systèmes de défense autonomes) — co-fondé
 
 INSIDERS #1
 
-## 🇫🇷🇺🇸Joff Angelino
+## France États-Unis Joff Angelino
 
 Chercheur et expert en intelligence artificielle en Californie
 
 Portail officiel
 Miroir France
 
-## 🇫🇷ANITI — IA Cluster Toulouse
+## France ANITI — IA Cluster Toulouse
 
 Institut interdisciplinaire d'IA et IA-Cluster France 2030 (Université de Toulouse)
 
@@ -289,7 +289,7 @@ Institut interdisciplinaire d'IA et IA-Cluster France 2030 (Université de Toulo
 Portail officiel
 INSIDERS #5
 
-## 🇧🇷ANPD
+## Brésil ANPD
 
 Autorité nationale brésilienne de protection des données (sandbox IA et gouvernance LGPD)
 
@@ -298,7 +298,7 @@ Autorité nationale brésilienne de protection des données (sandbox IA et gouve
 Site officiel
 INSIDERS #1, #2, #4, #5
 
-## 🇺🇸Anthropic
+## États-Unis Anthropic
 
 Entreprise de recherche et sécurité en IA (modèles Claude & RSP) — co-fondée par Dario Amodei et Daniela Amodei
 
@@ -307,7 +307,7 @@ Entreprise de recherche et sécurité en IA (modèles Claude & RSP) — co-fond�
 Site officiel
 INSIDERS #4
 
-## 🇺🇸Apple
+## États-Unis Apple
 
 Géant californien du matériel et des logiciels (iPhone, Apple Silicon) — co-fondé par Steve Jobs, Steve Wozniak et Ronald Wayne
 
@@ -316,7 +316,7 @@ Géant californien du matériel et des logiciels (iPhone, Apple Silicon) — co-
 X
 Miroir Brésil
 
-## 🇧🇷Patrick Arippol
+## Brésil Patrick Arippol
 
 Co-fondateur et Managing Partner d'Alexia Ventures (São Paulo)
 
@@ -325,7 +325,7 @@ Co-fondateur et Managing Partner d'Alexia Ventures (São Paulo)
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Arvo
+## Brésil Arvo
 
 Startup brésilienne d'audit médical et détection de fraudes santé par IA (São Paulo) — co-fondée par David Robert
 
@@ -334,7 +334,7 @@ Startup brésilienne d'audit médical et détection de fraudes santé par IA (S�
 Site officiel
 INSIDERS #2
 
-## 🇧🇷ASALYS
+## Brésil ASALYS
 
 Technologie brésilienne d'optimisation et de réduction des coûts d'appels aux modèles IA (couche FinOps locale)
 
@@ -343,7 +343,7 @@ Technologie brésilienne d'optimisation et de réduction des coûts d'appels aux
 Site officiel
 INSIDERS #2
 
-## 🇧🇷Ascenty
+## Brésil Ascenty
 
 Leader latino-américain de data centers colocation et hyperscale (Campinas) — fondé par Chris Torto (2010)
 
@@ -352,7 +352,7 @@ Leader latino-américain de data centers colocation et hyperscale (Campinas) —
 X
 INSIDERS #1, #2
 
-## 🇺🇸Sualeh Asif
+## États-Unis Sualeh Asif
 
 Co-fondateur d'Anysphere / Cursor
 
@@ -361,7 +361,7 @@ Co-fondateur d'Anysphere / Cursor
 Site officiel
 INSIDERS #3
 
-## 🇳🇱ASML
+## Pays-Bas ASML
 
 Équipementier néerlandais unique pour la lithographie extrême UV — créé en 1984 par Philips et ASM International (Arthur del Prado)
 
@@ -370,7 +370,7 @@ INSIDERS #3
 Founders Fund
 INSIDERS #2
 
-## 🇺🇸Ben Asparov
+## États-Unis Ben Asparov
 
 Investisseur chez Founders Fund
 
@@ -379,7 +379,7 @@ Investisseur chez Founders Fund
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Astella
+## Brésil Astella
 
 Fonds de capital-risque brésilien early-stage (São Paulo) — co-fondé par Edson Rigonatti, Laura Constantini et Marcelo Sato
 
@@ -388,7 +388,7 @@ Fonds de capital-risque brésilien early-stage (São Paulo) — co-fondé par Ed
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Automni
+## Brésil Automni
 
 Startup brésilienne de robots mobiles autonomes (AMR) et d'IA logistique — co-fondée par André Abrami et Henrique Nery
 
@@ -399,7 +399,7 @@ B
 Site officiel
 Miroir Brésil
 
-## 🇺🇸Bain & Company
+## États-Unis Bain & Company
 
 Cabinet mondial de conseil en stratégie cité sur l'adoption de l'IA au Brésil — fondé par Bill Bain (1973)
 
@@ -408,7 +408,7 @@ Cabinet mondial de conseil en stratégie cité sur l'adoption de l'IA au Brésil
 Portail officiel
 INSIDERS #1
 
-## 🇧🇷Banco Central do Brasil
+## Brésil Banco Central do Brasil
 
 Banque centrale du Brésil, créatrice de Pix et de l'Open Finance
 
@@ -417,7 +417,7 @@ Banque centrale du Brésil, créatrice de Pix et de l'Open Finance
 Pareto / Tess AI
 INSIDERS #6
 
-## 🇧🇷Ricardo Barros
+## Brésil Ricardo Barros
 
 Co-fondateur de Pareto et de Tess AI (Rio de Janeiro)
 
@@ -426,7 +426,7 @@ Co-fondateur de Pareto et de Tess AI (Rio de Janeiro)
 X · Page personnelle
 INSIDERS #6
 
-## 🇺🇸Emily M. Bender
+## États-Unis Emily M. Bender
 
 Professeure de linguistique à l'Université de Washington, co-auteure de l'article « Stochastic Parrots » (2021)
 
@@ -437,7 +437,7 @@ Professeure de linguistique à l'Université de Washington, co-auteure de l'arti
 X · LinkedIn · Blog
 INSIDERS #5
 
-## 🇨🇦Yoshua Bengio
+## Canada Yoshua Bengio
 
 Directeur scientifique de MILA, Prix Turing
 
@@ -450,7 +450,7 @@ Directeur scientifique de MILA, Prix Turing
 X · Site personnel
 INSIDERS #4
 
-## 🇬🇧Alice Bentinck
+## Royaume-Uni Alice Bentinck
 
 Co-fondatrice d'Entrepreneurs First
 
@@ -461,7 +461,7 @@ Co-fondatrice d'Entrepreneurs First
 X
 INSIDERS #2
 
-## 🇺🇸Jeff Bezos
+## États-Unis Jeff Bezos
 
 Fondateur d'Amazon et de Blue Origin
 
@@ -470,7 +470,7 @@ Fondateur d'Amazon et de Blue Origin
 Site officiel
 Miroir France
 
-## 🇫🇷Bioptimus
+## France Bioptimus
 
 Startup parisienne de modèles de fondation IA pour la biologie, 76 M$ levés (janv. 2025) — co-fondée par Jean-Philippe Vert
 
@@ -479,7 +479,7 @@ Startup parisienne de modèles de fondation IA pour la biologie, 76 M$ levés (j
 X · Site personnel
 INSIDERS #1, #2, #4
 
-## 🇨🇦🇺🇸Trevor Blackwell
+## Canada États-Unis Trevor Blackwell
 
 Co-fondateur de Y Combinator et roboticien
 
@@ -490,7 +490,7 @@ Co-fondateur de Y Combinator et roboticien
 Site officiel
 INSIDERS #1, #2, #4
 
-## 🇫🇷Blast
+## France Blast
 
 Club d'investissement ouvrant le capital-risque aux particuliers — fondé par Anthony Bourbon
 
@@ -499,7 +499,7 @@ Club d'investissement ouvrant le capital-risque aux particuliers — fondé par 
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Blip
+## Brésil Blip
 
 Scale-up brésilienne leader de l'IA conversationnelle sur WhatsApp (Belo Horizonte) — co-fondée par Roberto Oliveira
 
@@ -508,7 +508,7 @@ Scale-up brésilienne leader de l'IA conversationnelle sur WhatsApp (Belo Horizo
 Portail officiel
 INSIDERS #1, #2
 
-## 🇧🇷BNDES
+## Brésil BNDES
 
 Banque nationale brésilienne de développement économique et social, co-financeuse du PBIA et de BNDES Garagem
 
@@ -517,7 +517,7 @@ Banque nationale brésilienne de développement économique et social, co-financ
 LinkedIn
 Miroir Brésil
 
-## 🇧🇷Alex Bolson
+## Brésil Alex Bolson
 
 Fondateur de FoundLab (gouvernance IA, Brésil)
 
@@ -526,7 +526,7 @@ Fondateur de FoundLab (gouvernance IA, Brésil)
 X · LinkedIn · Site personnel
 INSIDERS #1, #2, #4
 
-## 🇫🇷Anthony Bourbon
+## France Anthony Bourbon
 
 Fondateur de Feed. et du club d'investissement Blast
 
@@ -539,7 +539,7 @@ Fondateur de Feed. et du club d'investissement Blast
 Portail officiel
 Miroir France
 
-## 🇫🇷Bpifrance
+## France Bpifrance
 
 Banque publique d'investissement : 240 M€ investis en capital développement dans 9 sociétés IA en 2025 (bilan Bpifrance)
 
@@ -548,7 +548,7 @@ Banque publique d'investissement : 240 M€ investis en capital développement d
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Bradesco
+## Brésil Bradesco
 
 Banque brésilienne majeure (acquéreuse de Kunumi, cliente d'Enter et opératrice d'Inovabra Habitat) — fondée par Amador Aguiar (1943)
 
@@ -557,7 +557,7 @@ Banque brésilienne majeure (acquéreuse de Kunumi, cliente d'Enter et opératri
 Portail officiel
 INSIDERS #2
 
-## 🇧🇷Brasscom
+## Brésil Brasscom
 
 Association brésilienne des entreprises de TIC, citée sur l'impact du régime ReData
 
@@ -566,7 +566,7 @@ Association brésilienne des entreprises de TIC, citée sur l'impact du régime 
 Wikipedia
 INSIDERS #1, #2, #6
 
-## 🇺🇸Sergey Brin
+## États-Unis Sergey Brin
 
 Co-fondateur de Google / Alphabet
 
@@ -575,7 +575,7 @@ Co-fondateur de Google / Alphabet
 X · LinkedIn · Site personnel
 INSIDERS #1, #2, #4, #5
 
-## 🇺🇸Greg Brockman
+## États-Unis Greg Brockman
 
 Co-fondateur et président d'OpenAI
 
@@ -588,7 +588,7 @@ Co-fondateur et président d'OpenAI
 Portail officiel
 INSIDERS #6
 
-## 🇺🇸Brookings Institution
+## États-Unis Brookings Institution
 
 Think tank étudiant les facteurs de compétitivité industrielle entre écosystèmes technologiques internationaux
 
@@ -597,7 +597,7 @@ Think tank étudiant les facteurs de compétitivité industrielle entre écosyst
 X
 INSIDERS #2
 
-## 🇺🇸Michael Burry
+## États-Unis Michael Burry
 
 Investisseur (Scion Asset Management) ayant alerté sur l'amortissement des GPU IA et les Neo-Clouds
 
@@ -606,7 +606,7 @@ Investisseur (Scion Asset Management) ayant alerté sur l'amortissement des GPU 
 Site officiel
 Miroir Brésil
 
-## 🇨🇳ByteDance (TikTok)
+## Chine ByteDance (TikTok)
 
 Groupe technologique chinois (TikTok), porteur du méga-projet data center IA à Pecém (Ceará, avec Voltalia) — fondé par Zhang Yiming
 
@@ -617,7 +617,7 @@ C
 Portail officiel
 INSIDERS #3, #6
 
-## 🇧🇷CADE
+## Brésil CADE
 
 Conseil administratif de défense économique du Brésil (autorité antitrust, dossier WhatsApp / Meta vs Zapia & Instinct)
 
@@ -626,7 +626,7 @@ Conseil administratif de défense économique du Brésil (autorité antitrust, d
 X · LinkedIn · Blog
 INSIDERS #1, #2
 
-## 🇺🇸David Cahn
+## États-Unis David Cahn
 
 Partner chez Sequoia Capital, auteur de l'analyse sur les 600 Md$
 
@@ -639,7 +639,7 @@ Partner chez Sequoia Capital, auteur de l'analyse sur les 600 Md$
 Portail officiel
 Miroir France
 
-## 🇫🇷Caisse des Dépôts
+## France Caisse des Dépôts
 
 Institution financière publique française investisseuse dans les infrastructures et l'écosystème IA
 
@@ -648,7 +648,7 @@ Institution financière publique française investisseuse dans les infrastructur
 Winnin
 Miroir Brésil
 
-## 🇧🇷Carlos Camolese
+## Brésil Carlos Camolese
 
 Co-fondateur et COO de Winnin (Rio de Janeiro)
 
@@ -657,7 +657,7 @@ Co-fondateur et COO de Winnin (Rio de Janeiro)
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Canary
+## Brésil Canary
 
 Fonds VC early-stage parmi les plus actifs en IA au Brésil (São Paulo) — co-fondé par Marcos Toledo et Florian Hagenbuch
 
@@ -666,7 +666,7 @@ Fonds VC early-stage parmi les plus actifs en IA au Brésil (São Paulo) — co-
 Stanford · Wikipedia
 INSIDERS #2, #6
 
-## 🇫🇷🇺🇸Emmanuel Candès
+## France États-Unis Emmanuel Candès
 
 Professeur de statistique et mathématiques appliquées à Stanford
 
@@ -677,7 +677,7 @@ Professeur de statistique et mathématiques appliquées à Stanford
 Portail officiel
 INSIDERS #4
 
-## 🇺🇸Carnegie Mellon University (CMU)
+## États-Unis Carnegie Mellon University (CMU)
 
 Université de référence en robotique et IA (Robotics Institute, berceau du paradoxe de Moravec)
 
@@ -686,7 +686,7 @@ Université de référence en robotique et IA (Robotics Institute, berceau du pa
 Site officiel
 INSIDERS #6
 
-## 🇫🇷🇧🇷Carrefour
+## France Brésil Carrefour
 
 Groupe de grande distribution (connecteur local Meta Muse au Brésil) — co-fondé par Marcel Fournier, Denis Defforey et Jacques Defforey
 
@@ -695,7 +695,7 @@ Groupe de grande distribution (connecteur local Meta Muse au Brésil) — co-fon
 Wellhub
 INSIDERS #6
 
-## 🇧🇷Cesar Carvalho
+## Brésil Cesar Carvalho
 
 Co-fondateur et CEO de Wellhub (ex-Gympass)
 
@@ -704,7 +704,7 @@ Co-fondateur et CEO de Wellhub (ex-Gympass)
 Site officiel
 Miroir Brésil
 
-## 🇺🇸CB Insights
+## États-Unis CB Insights
 
 Plateforme d'analyse de startups et auteure du classement annuel AI 100 — co-fondée par Anand Sanwal et Jonathan Sherry
 
@@ -713,7 +713,7 @@ Plateforme d'analyse de startups et auteure du classement annuel AI 100 — co-f
 Portail officiel
 Miroir Brésil
 
-## 🇧🇷CEIA-UFG (Université fédérale de Goiás)
+## Brésil CEIA-UFG (Université fédérale de Goiás)
 
 Centre d'excellence en IA & incubateur / pépinière de startups IA, dirigé par le Prof. Anderson Soares (Goiânia)
 
@@ -722,7 +722,7 @@ Centre d'excellence en IA & incubateur / pépinière de startups IA, dirigé par
 Portail officiel
 INSIDERS #5
 
-## 🇺🇸Center for AI Safety (CAIS)
+## États-Unis Center for AI Safety (CAIS)
 
 Organisation dédiée à la réduction des risques majeurs de l'IA
 
@@ -731,7 +731,7 @@ Organisation dédiée à la réduction des risques majeurs de l'IA
 Portail officiel
 INSIDERS #1
 
-## 🇬🇧Centre for European Reform (CER)
+## Royaume-Uni Centre for European Reform (CER)
 
 Think tank européen cité sur la compétitivité et la régulation IA en Europe
 
@@ -740,7 +740,7 @@ Think tank européen cité sur la compétitivité et la régulation IA en Europe
 X · LinkedIn
 INSIDERS #1
 
-## 🇫🇷🇺🇸Ben Cera
+## France États-Unis Ben Cera
 
 Fondateur et CEO de Polsia (également connu sous le nom de Ben Broca)
 
@@ -751,7 +751,7 @@ Fondateur et CEO de Polsia (également connu sous le nom de Ben Broca)
 Portail officiel
 Miroir Brésil
 
-## 🇧🇷CESAR
+## Brésil CESAR
 
 Centre d'études et de systèmes avancés de Recife (ingénierie logicielle et IA, Porto Digital)
 
@@ -760,7 +760,7 @@ Centre d'études et de systèmes avancés de Recife (ingénierie logicielle et I
 Wikipedia
 INSIDERS #1, #3
 
-## 🇹🇼Morris Chang
+## Taïwan Morris Chang
 
 Fondateur historique de TSMC (1987)
 
@@ -769,7 +769,7 @@ Fondateur historique de TSMC (1987)
 Wikipedia
 INSIDERS #3
 
-## 🇨🇳Richard Chang
+## Chine Richard Chang
 
 Fondateur de SMIC (Semiconductor Manufacturing International Corporation)
 
@@ -778,7 +778,7 @@ Fondateur de SMIC (Semiconductor Manufacturing International Corporation)
 X · LinkedIn
 INSIDERS #2
 
-## 🇫🇷🇺🇸Julien Chaumond
+## France États-Unis Julien Chaumond
 
 Co-fondateur et CTO de Hugging Face
 
@@ -789,7 +789,7 @@ Co-fondateur et CTO de Hugging Face
 Anduril
 INSIDERS #3
 
-## 🇺🇸Joseph Chen
+## États-Unis Joseph Chen
 
 Co-fondateur d'Anduril Industries
 
@@ -798,7 +798,7 @@ Co-fondateur d'Anduril Industries
 Portail officiel
 Miroir Brésil
 
-## 🇧🇷CIn-UFPE — Centro de Informática (UFPE)
+## Brésil CIn-UFPE — Centro de Informática (UFPE)
 
 Centre d'informatique de l'UFPE : Bacharelado en IA, adossé à Porto Digital et l'INIA (Recife)
 
@@ -807,7 +807,7 @@ Centre d'informatique de l'UFPE : Bacharelado en IA, adossé à Porto Digital et
 X · Site personnel
 INSIDERS #4
 
-## 🇬🇧Matt Clifford
+## Royaume-Uni Matt Clifford
 
 Co-fondateur et CEO d'Entrepreneurs First
 
@@ -818,7 +818,7 @@ Co-fondateur et CEO d'Entrepreneurs First
 Site officiel
 Miroir Brésil
 
-## 🇧🇷CloudWalk / InfinitePay
+## Brésil CloudWalk / InfinitePay
 
 Licorne brésilienne de paiements IA et créateur de l'assistant IA JIM (São Paulo) — fondée par Luis Silva
 
@@ -827,7 +827,7 @@ Licorne brésilienne de paiements IA et créateur de l'assistant IA JIM (São Pa
 X · LinkedIn
 Miroir France
 
-## 🇫🇷Thomas Clozel
+## France Thomas Clozel
 
 Co-fondateur et CEO d'Owkin (IA pour la recherche biomédicale)
 
@@ -838,7 +838,7 @@ Co-fondateur et CEO d'Owkin (IA pour la recherche biomédicale)
 Portail officiel
 Miroir France
 
-## 🇫🇷CNIL
+## France CNIL
 
 Commission nationale de l'informatique et des libertés (autorité RGPD, pressentie pour l'AI Act en France)
 
@@ -847,7 +847,7 @@ Commission nationale de l'informatique et des libertés (autorité RGPD, pressen
 Portail officiel
 Miroir France
 
-## 🇫🇷CNRS
+## France CNRS
 
 Centre national de la recherche scientifique, co-pilote du PEPR IA France 2030
 
@@ -856,7 +856,7 @@ Centre national de la recherche scientifique, co-pilote du PEPR IA France 2030
 Speedbird Aero
 Miroir Brésil
 
-## 🇧🇷Manoel Coelho
+## Brésil Manoel Coelho
 
 Co-fondateur et CEO de Speedbird Aero (drones de livraison, Brésil)
 
@@ -865,7 +865,7 @@ Co-fondateur et CEO de Speedbird Aero (drones de livraison, Brésil)
 TideWise
 Miroir Brésil
 
-## 🇧🇷Rafael Coelho
+## Brésil Rafael Coelho
 
 Co-fondateur et CEO de TideWise (navires autonomes, Rio de Janeiro)
 
@@ -874,7 +874,7 @@ Co-fondateur et CEO de TideWise (navires autonomes, Rio de Janeiro)
 Wikipedia
 INSIDERS #3
 
-## 🇺🇸Stephen Cohen
+## États-Unis Stephen Cohen
 
 Co-fondateur et président de Palantir Technologies
 
@@ -883,7 +883,7 @@ Co-fondateur et président de Palantir Technologies
 Kunumi
 Miroir Brésil
 
-## 🇧🇷Alberto Colares
+## Brésil Alberto Colares
 
 Co-fondateur et CEO de Kunumi (Belo Horizonte)
 
@@ -892,7 +892,7 @@ Co-fondateur et CEO de Kunumi (Belo Horizonte)
 Site officiel
 INSIDERS #2
 
-## 🇺🇸CoreWeave
+## États-Unis CoreWeave
 
 Hyperscaler Neo-Cloud spécialisé dans la location d'infrastructures GPU — co-fondé par Michael Intrator, Brian Venturo et Brannin McBee
 
@@ -901,7 +901,7 @@ Hyperscaler Neo-Cloud spécialisé dans la location d'infrastructures GPU — co
 LinkedIn
 Miroir Brésil
 
-## 🇧🇷🇩🇪Nicholas Kluge Corrêa
+## Brésil Allemagne Nicholas Kluge Corrêa
 
 Chercheur IA (Univ. de Bonn) et créateur des modèles open-source Tucano 3 (Polygl0t)
 
@@ -910,7 +910,7 @@ Chercheur IA (Univ. de Bonn) et créateur des modèles open-source Tucano 3 (Pol
 LinkedIn
 Miroir Brésil
 
-## 🇧🇷Erick Coser
+## Brésil Erick Coser
 
 Co-fondateur et CEO de Gabriel (Physical AI & sécurité urbaine)
 
@@ -919,7 +919,7 @@ Co-fondateur et CEO de Gabriel (Physical AI & sécurité urbaine)
 X · LinkedIn
 Miroir Brésil
 
-## 🇧🇷Mateus Costa-Ribeiro
+## Brésil Mateus Costa-Ribeiro
 
 Co-fondateur et CEO d'Enter (licorne brésilienne d'IA juridique)
 
@@ -930,7 +930,7 @@ Co-fondateur et CEO d'Enter (licorne brésilienne d'IA juridique)
 Portail officiel
 Miroir Brésil
 
-## 🇧🇷CPQD
+## Brésil CPQD
 
 Centre de recherche et développement en télécommunications et IA basé à Campinas
 
@@ -939,7 +939,7 @@ Centre de recherche et développement en télécommunications et IA basé à Cam
 Site officiel
 INSIDERS #3
 
-## 🇺🇸Craft Ventures
+## États-Unis Craft Ventures
 
 Fonds de capital-risque de la Silicon Valley — co-fondé par David Sacks et Bill Lee
 
@@ -948,7 +948,7 @@ Fonds de capital-risque de la Silicon Valley — co-fondé par David Sacks et Bi
 Site officiel
 Miroir Brésil
 
-## 🇺🇸Crunchbase
+## États-Unis Crunchbase
 
 Base de données de référence sur les levées de fonds et startups — fondée par Michael Arrington (2007)
 
@@ -957,7 +957,7 @@ Base de données de référence sur les levées de fonds et startups — fondée
 Portail officiel
 INSIDERS #3
 
-## 🇺🇸CSET (Georgetown)
+## États-Unis CSET (Georgetown)
 
 Center for Security and Emerging Technology (Université de Georgetown), cité sur les contrôles d'exportation de puces IA
 
@@ -966,7 +966,7 @@ Center for Security and Emerging Technology (Université de Georgetown), cité s
 Portail officiel
 INSIDERS #3
 
-## 🇺🇸CSIS
+## États-Unis CSIS
 
 Center for Strategic and International Studies, think tank cité sur l'acquisition de défense et la Defense Tech
 
@@ -975,7 +975,7 @@ Center for Strategic and International Studies, think tank cité sur l'acquisiti
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Cubo Itaú
+## Brésil Cubo Itaú
 
 Hub d'entrepreneuriat phare d'Amérique latine et programme AI Native Founders (São Paulo) — créé par Itaú Unibanco et Redpoint eventures
 
@@ -984,7 +984,7 @@ Hub d'entrepreneuriat phare d'Amérique latine et programme AI Native Founders (
 Site officiel
 INSIDERS #1, #2
 
-## 🇺🇸Cursor
+## États-Unis Cursor
 
 Éditeur de code assisté par IA (Anysphere) — co-fondé par Michael Truell, Sualeh Asif, Arvid Lunnemark et Aman Sanger
 
@@ -995,7 +995,7 @@ D
 X
 Miroir France
 
-## 🇵🇱Piotr Dąbkowski
+## Pologne Piotr Dąbkowski
 
 Co-fondateur et CTO d'ElevenLabs (IA vocale)
 
@@ -1004,7 +1004,7 @@ Co-fondateur et CTO d'ElevenLabs (IA vocale)
 X
 Miroir Brésil
 
-## 🇧🇷Yuri Danilchenko
+## Brésil Yuri Danilchenko
 
 Co-fondateur et CTO de Latitud
 
@@ -1013,7 +1013,7 @@ Co-fondateur et CTO de Latitud
 Portail officiel
 INSIDERS #1
 
-## 🇺🇸DARPA
+## États-Unis DARPA
 
 Agence américaine de recherche de défense à l'origine d'Internet
 
@@ -1022,7 +1022,7 @@ Agence américaine de recherche de défense à l'origine d'Internet
 Site officiel
 INSIDERS #2
 
-## 🇺🇸Databricks
+## États-Unis Databricks
 
 Plateforme mondiale de données et d'IA d'entreprise (Lakehouse) — co-fondée par Ali Ghodsi, Matei Zaharia, Ion Stoica, Reynold Xin, Patrick Wendell, Andy Konwinski et Arsalan Tavakoli-Shiraji
 
@@ -1031,7 +1031,7 @@ Plateforme mondiale de données et d'IA d'entreprise (Lakehouse) — co-fondée 
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Datamint
+## Brésil Datamint
 
 Startup brésilienne d'IA et d'analytics visuels (Rio de Janeiro) — fondée par Hélio Côrtes Vieira Lopes
 
@@ -1040,7 +1040,7 @@ Startup brésilienne d'IA et d'analytics visuels (Rio de Janeiro) — fondée pa
 X
 Miroir Brésil
 
-## 🇧🇷Gustavo Debs
+## Brésil Gustavo Debs
 
 Co-fondateur de NeoSpace et de Zup Innovation
 
@@ -1049,7 +1049,7 @@ Co-fondateur de NeoSpace et de Zup Innovation
 LinkedIn
 Miroir Brésil
 
-## 🇧🇷Decade
+## Brésil Decade
 
 Startup IA brésilienne de gestion de patrimoine personnel (seed record 85 M$) — co-fondée par Vitor Olivier
 
@@ -1058,7 +1058,7 @@ Startup IA brésilienne de gestion de patrimoine personnel (seed record 85 M$) �
 X · Site personnel
 INSIDERS #3, #4
 
-## 🇫🇷Alexandre Défossez
+## France Alexandre Défossez
 
 Co-fondateur et Chief Science Officer de Gradium (co-créateur de Moshi chez Kyutai)
 
@@ -1069,7 +1069,7 @@ Co-fondateur et Chief Science Officer de Gradium (co-créateur de Moshi chez Kyu
 X · LinkedIn
 INSIDERS #2
 
-## 🇫🇷🇺🇸Clément Delangue
+## France États-Unis Clément Delangue
 
 Co-fondateur et CEO de Hugging Face (plateforme mondiale de l'IA open-source)
 
@@ -1080,7 +1080,7 @@ Co-fondateur et CEO de Hugging Face (plateforme mondiale de l'IA open-source)
 X
 INSIDERS #4
 
-## 🇫🇷🇺🇸Nicolas Dessaigne
+## France États-Unis Nicolas Dessaigne
 
 Partner chez Y Combinator, co-fondateur d'Algolia
 
@@ -1089,7 +1089,7 @@ Partner chez Y Combinator, co-fondateur d'Algolia
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Dharma AI
+## Brésil Dharma AI
 
 Startup brésilienne de petits modèles de langage spécialisés (SLM, Rio de Janeiro, spin-off d'EloGroup) — co-fondée par Gabriel Renault, Elisa Mussumeci et Umberto Mancebo
 
@@ -1098,7 +1098,7 @@ Startup brésilienne de petits modèles de langage spécialisés (SLM, Rio de Ja
 X · LinkedIn · Blog
 INSIDERS #1, #2, #3, #4, #5, #6
 
-## 🇫🇷🇺🇸Carlos Diaz
+## France États-Unis Carlos Diaz
 
 Co-animateur d'INSIDERS, entrepreneur & hôte de Silicon Carne à San Francisco
 
@@ -1111,7 +1111,7 @@ Co-animateur d'INSIDERS, entrepreneur & hôte de Silicon Carne à San Francisco
 X · LinkedIn
 INSIDERS #6
 
-## 🇺🇸Dmitri Dolgov
+## États-Unis Dmitri Dolgov
 
 Co-CEO de Waymo (pionnier des robotaxis autonomes)
 
@@ -1122,7 +1122,7 @@ Co-CEO de Waymo (pionnier des robotaxis autonomes)
 Wikipedia
 INSIDERS #2, #4
 
-## 🇮🇹Mario Draghi
+## Italie Mario Draghi
 
 Auteur du rapport européen sur la compétitivité
 
@@ -1131,7 +1131,7 @@ Auteur du rapport européen sur la compétitivité
 Nekt
 Miroir Brésil
 
-## 🇧🇷Antonio Duarte
+## Brésil Antonio Duarte
 
 Co-fondateur de Nekt (Florianópolis)
 
@@ -1140,7 +1140,7 @@ Co-fondateur de Nekt (Florianópolis)
 Site officiel
 Miroir France
 
-## 🇫🇷Dust
+## France Dust
 
 Plateforme collaborative d'agents IA d'entreprise multi-modèles (Paris) — co-fondée par Stanislas Polu et Gabriel Hubert
 
@@ -1149,7 +1149,7 @@ Plateforme collaborative d'agents IA d'entreprise multi-modèles (Paris) — co-
 Site officiel
 INSIDERS #4
 
-## 🇫🇷🇺🇸Dyssonance AI
+## France États-Unis Dyssonance AI
 
 Laboratoire d'IA fondé par Jennifer Prendki (ex-Google DeepMind)
 
@@ -1160,7 +1160,7 @@ E
 Wikipedia
 INSIDERS #2, #3
 
-## 🇺🇸Martin Eberhard
+## États-Unis Martin Eberhard
 
 Co-fondateur historique et premier CEO de Tesla Motors (2003)
 
@@ -1169,7 +1169,7 @@ Co-fondateur historique et premier CEO de Tesla Motors (2003)
 Site officiel
 INSIDERS #2
 
-## 🇧🇷Elea Data Centers
+## Brésil Elea Data Centers
 
 Opérateur brésilien de data centers durables pour l'IA et le cloud — fondé par Alessandro Lombardi
 
@@ -1178,7 +1178,7 @@ Opérateur brésilien de data centers durables pour l'IA et le cloud — fondé 
 Site officiel
 Miroir France
 
-## 🇬🇧🇵🇱ElevenLabs
+## Royaume-Uni Pologne ElevenLabs
 
 Leader mondial de la synthèse vocale et de l'IA audio générative — co-fondé par Mati Staniszewski et Piotr Dąbkowski
 
@@ -1187,7 +1187,7 @@ Leader mondial de la synthèse vocale et de l'IA audio générative — co-fond�
 Site officiel
 INSIDERS #2
 
-## 🇺🇸Eli Lilly
+## États-Unis Eli Lilly
 
 Groupe pharmaceutique américain (Mounjaro, Zepbound), cité sur la rentabilité comparée à l'IA — fondé par Eli Lilly (1876)
 
@@ -1196,7 +1196,7 @@ Groupe pharmaceutique américain (Mounjaro, Zepbound), cité sur la rentabilité
 Wikipedia
 INSIDERS #2
 
-## 🇺🇸Larry Ellison
+## États-Unis Larry Ellison
 
 Co-fondateur et CTO d'Oracle
 
@@ -1205,7 +1205,7 @@ Co-fondateur et CTO d'Oracle
 Site officiel
 INSIDERS #3
 
-## 🇧🇷Embraer
+## Brésil Embraer
 
 Constructeur aéronautique brésilien (détection de drones par IA, Prix Finep, São José dos Campos) — fondé en 1969 sous l'impulsion d'Ozires Silva
 
@@ -1214,7 +1214,7 @@ Constructeur aéronautique brésilien (détection de drones par IA, Prix Finep, 
 Portail officiel
 INSIDERS #4
 
-## 🇧🇷Endeavor Brasil
+## Brésil Endeavor Brasil
 
 Réseau d'accompagnement d'entrepreneurs à forte croissance (programme Scale-Up au Brésil)
 
@@ -1223,7 +1223,7 @@ Réseau d'accompagnement d'entrepreneurs à forte croissance (programme Scale-Up
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Enter
+## Brésil Enter
 
 Licorne brésilienne d'IA juridique (ex-Talisman), gestion de contentieux de masse (São Paulo) — co-fondée par Mateus Costa-Ribeiro
 
@@ -1232,7 +1232,7 @@ Licorne brésilienne d'IA juridique (ex-Talisman), gestion de contentieux de mas
 Site officiel
 INSIDERS #4
 
-## 🇬🇧Entrepreneurs First
+## Royaume-Uni Entrepreneurs First
 
 Investisseur de talents et opérateur du programme The Bridge à San Francisco — co-fondé par Matt Clifford et Alice Bentinck
 
@@ -1243,7 +1243,7 @@ F
 Site officiel (archive)
 INSIDERS #1
 
-## 🇺🇸Fairchild Semiconductor
+## États-Unis Fairchild Semiconductor
 
 Pionnier historique du silicium dans la Silicon Valley (financé par la défense US) — fondé en 1957 par les « Traitorous Eight » (dont Robert Noyce et Gordon Moore)
 
@@ -1252,7 +1252,7 @@ Pionnier historique du silicium dans la Silicon Valley (financé par la défense
 Portail officiel
 Miroir Brésil
 
-## 🇧🇷FAPESP
+## Brésil FAPESP
 
 Fondation de soutien à la recherche de l'État de São Paulo, co-pilote du C4AI avec l'USP et IBM
 
@@ -1261,7 +1261,7 @@ Fondation de soutien à la recherche de l'État de São Paulo, co-pilote du C4AI
 Portail officiel
 INSIDERS #1, #2, #3, #6
 
-## 🇺🇸Federal Trade Commission (FTC)
+## États-Unis Federal Trade Commission (FTC)
 
 Agence fédérale américaine de concurrence et d'antitrust
 
@@ -1270,7 +1270,7 @@ Agence fédérale américaine de concurrence et d'antitrust
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Feixe Labs
+## Brésil Feixe Labs
 
 Startup brésilienne d'IA issue de l'écosystème CEIA-UFG (Goiânia)
 
@@ -1279,7 +1279,7 @@ Startup brésilienne d'IA issue de l'écosystème CEIA-UFG (Goiânia)
 Pareto / Tess AI
 INSIDERS #6
 
-## 🇧🇷Renato Ferreira
+## Brésil Renato Ferreira
 
 Co-fondateur de Tess AI (Rio de Janeiro)
 
@@ -1288,7 +1288,7 @@ Co-fondateur de Tess AI (Rio de Janeiro)
 Portail officiel
 Miroir Brésil
 
-## 🇧🇷FGV — Fundação Getulio Vargas
+## Brésil FGV — Fundação Getulio Vargas
 
 Institution de référence en mathématiques appliquées (EMAp), droit numérique et IA (Rio / SP)
 
@@ -1297,7 +1297,7 @@ Institution de référence en mathématiques appliquées (EMAp), droit numériqu
 Portail officiel
 Miroir Brésil
 
-## 🇧🇷FIAP
+## Brésil FIAP
 
 École supérieure brésilienne de technologie, data science et IA (São Paulo)
 
@@ -1306,7 +1306,7 @@ Miroir Brésil
 Portail officiel
 INSIDERS #1, #3
 
-## 🇧🇷Finep
+## Brésil Finep
 
 Agence fédérale brésilienne de financement de l'innovation (~R$ 6 Md réservés aux projets IA dans le PBIA)
 
@@ -1315,7 +1315,7 @@ Agence fédérale brésilienne de financement de l'innovation (~R$ 6 Md réserv�
 Site officiel
 Miroir Brésil
 
-## 🇮🇱🇺🇸Forter
+## Israël États-Unis Forter
 
 Plateforme antifraude et analytique e-commerce citée sur le commerce agentique — co-fondée par Michael Reitblat, Liron Damri et Alon Shemesh
 
@@ -1324,7 +1324,7 @@ Plateforme antifraude et analytique e-commerce citée sur le commerce agentique 
 Site officiel
 INSIDERS #2, #3
 
-## 🇺🇸Founders Fund
+## États-Unis Founders Fund
 
 Fonds de capital-risque majeur de la Silicon Valley — co-fondé par Peter Thiel, Ken Howery et Luke Nosek
 
@@ -1333,7 +1333,7 @@ Fonds de capital-risque majeur de la Silicon Valley — co-fondé par Peter Thie
 LinkedIn
 Miroir Brésil
 
-## 🇧🇷FoundLab
+## Brésil FoundLab
 
 Startup brésilienne de gouvernance, conformité et sécurité IA — fondée par Alex Bolson
 
@@ -1342,7 +1342,7 @@ Startup brésilienne de gouvernance, conformité et sécurité IA — fondée pa
 99
 INSIDERS #6
 
-## 🇧🇷Renato Freitas
+## Brésil Renato Freitas
 
 Co-fondateur de 99 (mobilité urbaine, Brésil)
 
@@ -1351,7 +1351,7 @@ Co-fondateur de 99 (mobilité urbaine, Brésil)
 Nekt
 Miroir Brésil
 
-## 🇧🇷Andrio Frizon
+## Brésil Andrio Frizon
 
 Co-fondateur de Nekt (Florianópolis)
 
@@ -1360,7 +1360,7 @@ Co-fondateur de Nekt (Florianópolis)
 Portail officiel
 INSIDERS #1, #5
 
-## 🇺🇸Future of Life Institute
+## États-Unis Future of Life Institute
 
 Institut consacré à la gouvernance des technologies de rupture
 
@@ -1371,7 +1371,7 @@ G
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Gabriel
+## Brésil Gabriel
 
 Startup brésilienne de Physical AI et caméras intelligentes de sécurité urbaine (Rio de Janeiro) — co-fondée par Erick Coser
 
@@ -1380,7 +1380,7 @@ Startup brésilienne de Physical AI et caméras intelligentes de sécurité urba
 X · LinkedIn
 Miroir Brésil
 
-## 🇧🇷Fernando Gadotti
+## Brésil Fernando Gadotti
 
 Co-fondateur et CEO de Tako (agents IA RH, CB Insights AI 100)
 
@@ -1391,7 +1391,7 @@ Co-fondateur et CEO de Tako (agents IA RH, CB Insights AI 100)
 X
 Miroir Brésil
 
-## 🇦🇷Marcos Galperin
+## Argentine Marcos Galperin
 
 Fondateur de Mercado Livre (Mercado Libre)
 
@@ -1400,7 +1400,7 @@ Fondateur de Mercado Livre (Mercado Libre)
 Site officiel
 INSIDERS #2, #4
 
-## 🇺🇸Gartner
+## États-Unis Gartner
 
 Cabinet mondial de recherche et d'analyse technologique (Hype Cycle GenAI) — fondé par Gideon Gartner (1979)
 
@@ -1409,7 +1409,7 @@ Cabinet mondial de recherche et d'analyse technologique (Hype Cycle GenAI) — f
 X · LinkedIn · Blog
 INSIDERS #2
 
-## 🇺🇸Bill Gates
+## États-Unis Bill Gates
 
 Co-fondateur de Microsoft
 
@@ -1422,7 +1422,7 @@ Co-fondateur de Microsoft
 X · LinkedIn
 INSIDERS #6
 
-## 🇺🇸Timnit Gebru
+## États-Unis Timnit Gebru
 
 Chercheuse en éthique de l'IA, fondatrice de DAIR et co-auteure de « Stochastic Parrots » (2021)
 
@@ -1433,7 +1433,7 @@ Chercheuse en éthique de l'IA, fondatrice de DAIR et co-auteure de « Stochasti
 Wikipedia
 INSIDERS #3
 
-## 🇺🇸Nathan Gettings
+## États-Unis Nathan Gettings
 
 Co-fondateur de Palantir Technologies
 
@@ -1442,7 +1442,7 @@ Co-fondateur de Palantir Technologies
 X · Page personnelle
 INSIDERS #2
 
-## 🇸🇪🇺🇸Ali Ghodsi
+## Suède États-Unis Ali Ghodsi
 
 Co-fondateur et CEO de Databricks
 
@@ -1453,7 +1453,7 @@ Co-fondateur et CEO de Databricks
 Site officiel
 INSIDERS #1
 
-## 🇺🇸GitLab
+## États-Unis GitLab
 
 Plateforme DevSecOps citée sur le paradoxe de productivité du code IA — co-fondée par Dmitriy Zaporozhets et Sid Sijbrandij
 
@@ -1462,7 +1462,7 @@ Plateforme DevSecOps citée sur le paradoxe de productivité du code IA — co-f
 Site officiel
 INSIDERS #6
 
-## 🇺🇸Goldman Sachs
+## États-Unis Goldman Sachs
 
 Banque d'investissement évaluant l'impact des agents IA sur la productivité sectorielle — fondée par Marcus Goldman et Samuel Sachs (1869)
 
@@ -1471,7 +1471,7 @@ Banque d'investissement évaluant l'impact des agents IA sur la productivité se
 X · LinkedIn
 Miroir Brésil
 
-## 🇧🇷Renato Couto Gomes
+## Brésil Renato Couto Gomes
 
 Co-fondateur de Pix Force (vision par ordinateur & IA industrielle)
 
@@ -1482,7 +1482,7 @@ Co-fondateur de Pix Force (vision par ordinateur & IA industrielle)
 Site officiel
 INSIDERS #1, #2, #4, #5
 
-## 🇬🇧🇺🇸Google DeepMind
+## Royaume-Uni États-Unis Google DeepMind
 
 Division de recherche fondamentale en IA d'Alphabet (AlphaFold, Gemini) — co-fondée par Demis Hassabis, Shane Legg et Mustafa Suleyman
 
@@ -1491,7 +1491,7 @@ Division de recherche fondamentale en IA d'Alphabet (AlphaFold, Gemini) — co-f
 Portail officiel
 INSIDERS #4
 
-## 🇧🇷Google for Startups Campus
+## Brésil Google for Startups Campus
 
 Campus d'accompagnement et d'accélération de startups de Google à São Paulo
 
@@ -1500,7 +1500,7 @@ Campus d'accompagnement et d'accélération de startups de Google à São Paulo
 X
 Miroir Brésil
 
-## 🇧🇷Gina Gotthilf
+## Brésil Gina Gotthilf
 
 Co-fondatrice de Latitud (accélérateur et VC latino-américain)
 
@@ -1509,7 +1509,7 @@ Co-fondatrice de Latitud (accélérateur et VC latino-américain)
 Site officiel
 INSIDERS #3, #4
 
-## 🇫🇷Gradium
+## France Gradium
 
 Startup parisienne d'IA vocale temps réel, 1re spin-off de Kyutai (70 M$ seed, déc. 2025) — co-fondée par Neil Zeghidour, Laurent Mazaré, Alexandre Défossez et Olivier Teboul
 
@@ -1518,7 +1518,7 @@ Startup parisienne d'IA vocale temps réel, 1re spin-off de Kyutai (70 M$ seed, 
 X · LinkedIn · Blog
 INSIDERS #4
 
-## 🇺🇸Paul Graham
+## États-Unis Paul Graham
 
 Co-fondateur de Y Combinator et essayiste
 
@@ -1531,7 +1531,7 @@ Co-fondateur de Y Combinator et essayiste
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Graviq AI Workforce
+## Brésil Graviq AI Workforce
 
 Plateforme brésilienne d'agents IA opérationnels pour PME (Curitiba)
 
@@ -1540,7 +1540,7 @@ Plateforme brésilienne d'agents IA opérationnels pour PME (Curitiba)
 X
 INSIDERS #3
 
-## 🇺🇸Matt Grimm
+## États-Unis Matt Grimm
 
 Co-fondateur et COO d'Anduril Industries
 
@@ -1549,7 +1549,7 @@ Co-fondateur et COO d'Anduril Industries
 X
 Miroir France
 
-## 🇫🇷Delphine Groll
+## France Delphine Groll
 
 Co-fondatrice de Nabla (assistant IA des médecins)
 
@@ -1558,7 +1558,7 @@ Co-fondatrice de Nabla (assistant IA des médecins)
 X · Site personnel
 INSIDERS #4, #5
 
-## 🇮🇱🇺🇸Daniel Gross
+## Israël États-Unis Daniel Gross
 
 Co-fondateur de Safe Superintelligence (SSI)
 
@@ -1569,7 +1569,7 @@ Co-fondateur de Safe Superintelligence (SSI)
 LinkedIn
 Miroir Brésil
 
-## 🇧🇷Daniel Guinezi
+## Brésil Daniel Guinezi
 
 Co-fondateur et CEO d'Uncover (IA de mesure et d'optimisation marketing)
 
@@ -1578,7 +1578,7 @@ Co-fondateur et CEO d'Uncover (IA de mesure et d'optimisation marketing)
 X · LinkedIn
 INSIDERS #2
 
-## 🇺🇸Lucy Guo
+## États-Unis Lucy Guo
 
 Co-fondatrice de Scale AI
 
@@ -1591,7 +1591,7 @@ H
 Canary / Loft
 INSIDERS #3
 
-## 🇧🇷Florian Hagenbuch
+## Brésil Florian Hagenbuch
 
 Co-fondateur de Loft et de Canary
 
@@ -1600,7 +1600,7 @@ Co-fondateur de Loft et de Canary
 X · LinkedIn
 INSIDERS #1, #5
 
-## 🇬🇧Demis Hassabis
+## Royaume-Uni Demis Hassabis
 
 Fondateur & PDG de Google DeepMind, Prix Nobel de Chimie 2024
 
@@ -1611,7 +1611,7 @@ Fondateur & PDG de Google DeepMind, Prix Nobel de Chimie 2024
 Site officiel
 INSIDERS #3
 
-## 🇩🇪Helsing
+## Allemagne Helsing
 
 Champion européen de la Defense Tech et de l'IA de défense (Munich / Londres / Paris) — co-fondé par Torsten Reil, Gundbert Scherf et Niklas Köhler
 
@@ -1620,7 +1620,7 @@ Champion européen de la Defense Tech et de l'IA de défense (Munich / Londres /
 X · LinkedIn · Blog
 INSIDERS #5
 
-## 🇺🇸Dan Hendrycks
+## États-Unis Dan Hendrycks
 
 Directeur du Center for AI Safety (CAIS)
 
@@ -1633,7 +1633,7 @@ Directeur du Center for AI Safety (CAIS)
 LinkedIn
 Miroir Brésil
 
-## 🇧🇷Britaldo Hernandez
+## Brésil Britaldo Hernandez
 
 Fondateur et CEO de Solinftec (Physical AI & robotique agricole)
 
@@ -1642,7 +1642,7 @@ Fondateur et CEO de Solinftec (Physical AI & robotique agricole)
 Luzia
 INSIDERS #1, #6
 
-## 🇪🇸Álvaro Martínez Higes
+## Espagne Álvaro Martínez Higes
 
 Co-fondateur et CEO de Luzia (assistant IA grand public sur WhatsApp, premier marché au Brésil)
 
@@ -1651,7 +1651,7 @@ Co-fondateur et CEO de Luzia (assistant IA grand public sur WhatsApp, premier ma
 X · Page personnelle
 INSIDERS #5
 
-## 🇬🇧🇨🇦Geoffrey Hinton
+## Royaume-Uni Canada Geoffrey Hinton
 
 Prix Turing et Prix Nobel de Physique 2024
 
@@ -1662,7 +1662,7 @@ Prix Turing et Prix Nobel de Physique 2024
 Manus
 INSIDERS #6
 
-## 🇨🇳🇸🇬Xiao Hong
+## Chine Singapour Xiao Hong
 
 Co-fondateur et CEO de Manus (Butterfly Effect)
 
@@ -1671,7 +1671,7 @@ Co-fondateur et CEO de Manus (Butterfly Effect)
 X
 INSIDERS #3
 
-## 🇺🇸Ben Horowitz
+## États-Unis Ben Horowitz
 
 Co-fondateur d'Andreessen Horowitz (a16z)
 
@@ -1680,7 +1680,7 @@ Co-fondateur d'Andreessen Horowitz (a16z)
 X · LinkedIn
 INSIDERS #2, #3
 
-## 🇺🇸Ken Howery
+## États-Unis Ken Howery
 
 Co-fondateur de PayPal et de Founders Fund
 
@@ -1691,7 +1691,7 @@ Co-fondateur de PayPal et de Founders Fund
 X · LinkedIn
 INSIDERS #1, #2, #3
 
-## 🇺🇸Jensen Huang
+## États-Unis Jensen Huang
 
 Co-fondateur et CEO de NVIDIA (architecte de l'infrastructure GPU de l'IA)
 
@@ -1702,7 +1702,7 @@ Co-fondateur et CEO de NVIDIA (architecte de l'infrastructure GPU de l'IA)
 Site officiel
 INSIDERS #3
 
-## 🇨🇳Huawei
+## Chine Huawei
 
 Géant chinois des télécoms et des puces IA (série Ascend) face aux contrôles d'exportation US — fondé par Ren Zhengfei
 
@@ -1711,7 +1711,7 @@ Géant chinois des télécoms et des puces IA (série Ascend) face aux contrôle
 X · LinkedIn
 Miroir France
 
-## 🇫🇷Gabriel Hubert
+## France Gabriel Hubert
 
 Co-fondateur de Dust (plateforme d'agents IA d'entreprise, Paris)
 
@@ -1722,7 +1722,7 @@ Co-fondateur de Dust (plateforme d'agents IA d'entreprise, Paris)
 Site officiel
 INSIDERS #2
 
-## 🇫🇷🇺🇸Hugging Face
+## France États-Unis Hugging Face
 
 Plateforme collaborative mondiale de modèles IA open-source — co-fondée par Clément Delangue, Julien Chaumond et Thomas Wolf
 
@@ -1731,7 +1731,7 @@ Plateforme collaborative mondiale de modèles IA open-source — co-fondée par 
 X · Blog
 INSIDERS #1, #2
 
-## 🇺🇸Chris Hughes
+## États-Unis Chris Hughes
 
 Co-fondateur de Facebook / Meta
 
@@ -1742,7 +1742,7 @@ Co-fondateur de Facebook / Meta
 Portail officiel
 INSIDERS #3
 
-## 🌐Human Rights Watch
+## International Human Rights Watch
 
 Organisation internationale des droits humains citée sur le vide juridique des armes autonomes
 
@@ -1753,7 +1753,7 @@ I
 Portail officiel
 Miroir Brésil
 
-## 🇧🇷IBGE
+## Brésil IBGE
 
 Institut brésilien de géographie et de statistique (population 214,2 M au 1er juillet 2026)
 
@@ -1762,7 +1762,7 @@ Institut brésilien de géographie et de statistique (population 214,2 M au 1er 
 Site officiel
 Miroir Brésil
 
-## 🇺🇸IBM
+## États-Unis IBM
 
 Groupe informatique historique et co-fondateur du C4AI (USP / IBM / FAPESP à São Paulo) — issu de CTR (Charles Ranlett Flint, 1911 ; Thomas J. Watson Sr.)
 
@@ -1771,7 +1771,7 @@ Groupe informatique historique et co-fondateur du C4AI (USP / IBM / FAPESP à S�
 Portail officiel
 INSIDERS #2
 
-## 🇫🇷IDRIS-CNRS (Jean Zay)
+## France IDRIS-CNRS (Jean Zay)
 
 Centre national de calcul du CNRS hébergeant le supercalculateur Jean Zay (Paris-Saclay)
 
@@ -1780,7 +1780,7 @@ Centre national de calcul du CNRS hébergeant le supercalculateur Jean Zay (Pari
 Site officiel
 INSIDERS #3
 
-## 🇧🇷iFood
+## Brésil iFood
 
 Plateforme brésilienne leader de livraison et d'IA logistique — co-fondée par Patrick Sigrist, Eduardo Baer, Guilherme Bonifácio et Felipe Fioravante (2011)
 
@@ -1789,7 +1789,7 @@ Plateforme brésilienne leader de livraison et d'IA logistique — co-fondée pa
 Monashees
 Miroir Brésil
 
-## 🇧🇷Fabio Igel
+## Brésil Fabio Igel
 
 Co-fondateur de Monashees (fonds VC brésilien)
 
@@ -1798,7 +1798,7 @@ Co-fondateur de Monashees (fonds VC brésilien)
 Portail officiel
 Miroir Brésil
 
-## 🇧🇷IMPA / IMPA Tech
+## Brésil IMPA / IMPA Tech
 
 Institut de mathématiques pures et appliquées et licence mathématiques & IA (Rio de Janeiro)
 
@@ -1807,7 +1807,7 @@ Institut de mathématiques pures et appliquées et licence mathématiques & IA (
 Portail officiel
 INSIDERS #1
 
-## 🇧🇷INIA — Instituto Nacional de Inteligência Artificial
+## Brésil INIA — Instituto Nacional de Inteligência Artificial
 
 Institut national brésilien d'IA adossé au CIn-UFPE et à Porto Digital (Recife)
 
@@ -1816,7 +1816,7 @@ Institut national brésilien d'IA adossé au CIn-UFPE et à Porto Digital (Recif
 Site officiel
 INSIDERS #6
 
-## 🇧🇷Inner AI
+## Brésil Inner AI
 
 Plateforme brésilienne d'IA générative pour entreprises (São Paulo) — co-fondée par Pedro Salles et Eduardo Mitelman
 
@@ -1825,7 +1825,7 @@ Plateforme brésilienne d'IA générative pour entreprises (São Paulo) — co-f
 Portail officiel
 INSIDERS #4
 
-## 🇧🇷Inovabra Habitat
+## Brésil Inovabra Habitat
 
 Hub d'innovation et de co-innovation corporate opéré par Bradesco à São Paulo
 
@@ -1834,7 +1834,7 @@ Hub d'innovation et de co-innovation corporate opéré par Bradesco à São Paul
 Portail officiel
 Miroir France
 
-## 🇫🇷Inria
+## France Inria
 
 Institut national de recherche en sciences et technologies du numérique, pilote recherche IA
 
@@ -1843,7 +1843,7 @@ Institut national de recherche en sciences et technologies du numérique, pilote
 Portail officiel
 Miroir France
 
-## 🇫🇷INSEE
+## France INSEE
 
 Institut national de la statistique et des études économiques (enquêtes adoption IA en France)
 
@@ -1852,7 +1852,7 @@ Institut national de la statistique et des études économiques (enquêtes adopt
 Portail officiel
 Miroir Brésil
 
-## 🇧🇷Insper
+## Brésil Insper
 
 École supérieure d'ingénierie, data science et IA (São Paulo)
 
@@ -1861,7 +1861,7 @@ Miroir Brésil
 Site officiel
 INSIDERS #6
 
-## 🇺🇸Instinct
+## États-Unis Instinct
 
 Assistant personnel IA viral sur WhatsApp (sauvé sur WhatsApp au Brésil par le CADE) et appli mobile — fondé par Noah Shinn
 
@@ -1870,7 +1870,7 @@ Assistant personnel IA viral sur WhatsApp (sauvé sur WhatsApp au Brésil par le
 Portail officiel
 Miroir France
 
-## 🇫🇷Institut Polytechnique de Paris & Hi! PARIS
+## France Institut Polytechnique de Paris & Hi! PARIS
 
 Pôle Grandes Écoles (X, ENSAE, Télécom Paris) et centre IA Hi! PARIS avec HEC Paris (Saclay)
 
@@ -1879,7 +1879,7 @@ Pôle Grandes Écoles (X, ENSAE, Télécom Paris) et centre IA Hi! PARIS avec HE
 Portail officiel
 Miroir France
 
-## 🇫🇷Institut PR[AI]RIE-PSAI
+## France Institut PR[AI]RIE-PSAI
 
 Institut interdisciplinaire d'IA à Paris (ENS-PSL, CNRS, Inria, Univ. Paris Cité — IA-Cluster)
 
@@ -1888,7 +1888,7 @@ Institut interdisciplinaire d'IA à Paris (ENS-PSL, CNRS, Inria, Univ. Paris Cit
 Site officiel
 INSIDERS #1
 
-## 🇺🇸Intel
+## États-Unis Intel
 
 Pionnier américain des microprocesseurs issu de Fairchild Semiconductor — co-fondé par Gordon Moore et Robert Noyce (1968)
 
@@ -1897,7 +1897,7 @@ Pionnier américain des microprocesseurs issu de Fairchild Semiconductor — co-
 LinkedIn
 INSIDERS #2
 
-## 🇺🇸Michael Intrator
+## États-Unis Michael Intrator
 
 Co-fondateur et CEO de CoreWeave (cloud GPU spécialisé IA)
 
@@ -1906,7 +1906,7 @@ Co-fondateur et CEO de CoreWeave (cloud GPU spécialisé IA)
 Portail officiel
 Miroir Brésil
 
-## 🇧🇷ITA — Instituto Tecnológico de Aeronáutica
+## Brésil ITA — Instituto Tecnológico de Aeronáutica
 
 Grande école fédérale d'ingénierie de pointe et IA embarquée (São José dos Campos)
 
@@ -1917,7 +1917,7 @@ J
 Site officiel
 INSIDERS #2
 
-## 🇺🇸Jefferies
+## États-Unis Jefferies
 
 Banque d'investissement citée sur le consensus CapEx des hyperscalers US — fondée par Boyd Jefferies (1962)
 
@@ -1926,7 +1926,7 @@ Banque d'investissement citée sur le consensus CapEx des hyperscalers US — fo
 X
 Miroir Brésil
 
-## 🇧🇷Juan Jensen
+## Brésil Juan Jensen
 
 Co-fondateur de 4intelligence (intelligence décisionnelle IA, Brésil)
 
@@ -1935,7 +1935,7 @@ Co-fondateur de 4intelligence (intelligence décisionnelle IA, Brésil)
 Wikipedia
 INSIDERS #4
 
-## 🇺🇸Steve Jobs
+## États-Unis Steve Jobs
 
 Co-fondateur d'Apple (1955–2011)
 
@@ -1944,7 +1944,7 @@ Co-fondateur d'Apple (1955–2011)
 TideWise
 Miroir Brésil
 
-## 🇫🇷🇧🇷Sylvain Joyeux
+## France Brésil Sylvain Joyeux
 
 Co-fondateur et CTO de TideWise (robotique maritime autonome)
 
@@ -1953,7 +1953,7 @@ Co-fondateur et CTO de TideWise (robotique maritime autonome)
 X · Site personnel
 INSIDERS #1, #3
 
-## 🇧🇷Cristina Junqueira
+## Brésil Cristina Junqueira
 
 Co-fondatrice de Nubank
 
@@ -1964,7 +1964,7 @@ Co-fondatrice de Nubank
 Nekt
 Miroir Brésil
 
-## 🇧🇷Vinícius Justo
+## Brésil Vinícius Justo
 
 Co-fondateur de Nekt (Florianópolis)
 
@@ -1975,7 +1975,7 @@ K
 Openlayer
 Miroir Brésil
 
-## 🇧🇷🇺🇸Gabriel Bayomi Tinoco Kalejaiye
+## Brésil États-Unis Gabriel Bayomi Tinoco Kalejaiye
 
 Co-fondateur et CEO d'Openlayer (gouvernance IA, ex-Apple)
 
@@ -1984,7 +1984,7 @@ Co-fondateur et CEO d'Openlayer (gouvernance IA, ex-Apple)
 X
 Miroir France
 
-## 🇳🇱Eiso Kant
+## Pays-Bas Eiso Kant
 
 Co-fondateur et co-CEO / CTO de Poolside (modèles IA de génie logiciel)
 
@@ -1993,7 +1993,7 @@ Co-fondateur et co-CEO / CTO de Poolside (modèles IA de génie logiciel)
 Wikipedia
 INSIDERS #3
 
-## 🇺🇸Alex Karp
+## États-Unis Alex Karp
 
 Co-fondateur et CEO de Palantir Technologies (IA défense & data)
 
@@ -2002,7 +2002,7 @@ Co-fondateur et CEO de Palantir Technologies (IA défense & data)
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Kaszek
+## Brésil Kaszek
 
 Principal fonds de capital-risque d'Amérique latine (fonds early-stage record de 650 M$) — co-fondé par Hernán Kazah et Nicolás Szekasy
 
@@ -2011,7 +2011,7 @@ Principal fonds de capital-risque d'Amérique latine (fonds early-stage record d
 LinkedIn
 Miroir Brésil
 
-## 🇧🇷Hernán Kazah
+## Brésil Hernán Kazah
 
 Co-fondateur de Kaszek (principal fonds VC d'Amérique latine)
 
@@ -2020,7 +2020,7 @@ Co-fondateur de Kaszek (principal fonds VC d'Amérique latine)
 X · Site personnel
 INSIDERS #6
 
-## 🇬🇧Alex Kendall
+## Royaume-Uni Alex Kendall
 
 Co-fondateur et CEO de Wayve (conduite autonome par IA embarquée)
 
@@ -2031,7 +2031,7 @@ Co-fondateur et CEO de Wayve (conduite autonome par IA embarquée)
 X
 INSIDERS #1, #2, #3
 
-## 🇺🇸Lina Khan
+## États-Unis Lina Khan
 
 Présidente de la Federal Trade Commission (FTC)
 
@@ -2040,7 +2040,7 @@ Présidente de la Federal Trade Commission (FTC)
 Voltalia
 INSIDERS #2
 
-## 🇫🇷Robert Klein
+## France Robert Klein
 
 Fondateur de Voltalia (énergies renouvelables, France / Brésil)
 
@@ -2049,7 +2049,7 @@ Fondateur de Voltalia (énergies renouvelables, France / Brésil)
 Helsing
 INSIDERS #3
 
-## 🇩🇪Niklas Köhler
+## Allemagne Niklas Köhler
 
 Co-fondateur et président d'Helsing (IA de défense européenne)
 
@@ -2058,7 +2058,7 @@ Co-fondateur et président d'Helsing (IA de défense européenne)
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Kunumi
+## Brésil Kunumi
 
 Spin-off d'IA de l'UFMG (Belo Horizonte), acquise par Bradesco en 2024 — co-fondée par Nívio Ziviani et Alberto Colares
 
@@ -2067,7 +2067,7 @@ Spin-off d'IA de l'UFMG (Belo Horizonte), acquise par Bradesco en 2024 — co-fo
 Portail officiel
 Miroir France
 
-## 🇫🇷Kyutai
+## France Kyutai
 
 Laboratoire IA open-science à but non lucratif, créateur de Moshi et de la spin-off Gradium (Paris)
 
@@ -2078,7 +2078,7 @@ L
 X · LinkedIn
 Miroir France
 
-## 🇫🇷Timothée Lacroix
+## France Timothée Lacroix
 
 Co-fondateur et CTO de Mistral AI (Paris)
 
@@ -2089,7 +2089,7 @@ Co-fondateur et CTO de Mistral AI (Paris)
 99
 INSIDERS #6
 
-## 🇧🇷Ariel Lambrecht
+## Brésil Ariel Lambrecht
 
 Co-fondateur de 99 (mobilité urbaine, Brésil)
 
@@ -2098,7 +2098,7 @@ Co-fondateur de 99 (mobilité urbaine, Brésil)
 LinkedIn
 Miroir Brésil
 
-## 🇧🇷Gabriel Lameirinhas
+## Brésil Gabriel Lameirinhas
 
 Co-fondateur de Tractian (licorne brésilienne d'IA industrielle)
 
@@ -2107,7 +2107,7 @@ Co-fondateur de Tractian (licorne brésilienne d'IA industrielle)
 X · LinkedIn
 Miroir France
 
-## 🇫🇷Guillaume Lample
+## France Guillaume Lample
 
 Co-fondateur et Chief Scientist de Mistral AI (Paris)
 
@@ -2118,7 +2118,7 @@ Co-fondateur et Chief Scientist de Mistral AI (Paris)
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Lastro
+## Brésil Lastro
 
 Startup brésilienne d'IA dédiée au marché immobilier (assistant Lais, São Paulo) — co-fondée par Allan Paladino
 
@@ -2127,7 +2127,7 @@ Startup brésilienne d'IA dédiée au marché immobilier (assistant Lais, São P
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Latitud
+## Brésil Latitud
 
 Accélérateur et fonds early-stage, équivalent latino-américain de Y Combinator (São Paulo) — co-fondé par Brian Requarth, Gina Gotthilf et Yuri Danilchenko
 
@@ -2136,7 +2136,7 @@ Accélérateur et fonds early-stage, équivalent latino-américain de Y Combinat
 X
 INSIDERS #2
 
-## 🇫🇷Arnaud Laurent
+## France Arnaud Laurent
 
 Co-fondateur d'OVNI Capital
 
@@ -2145,7 +2145,7 @@ Co-fondateur d'OVNI Capital
 LinkedIn
 Miroir France
 
-## 🇫🇷Alexandre Lebrun
+## France Alexandre Lebrun
 
 Co-fondateur de Nabla (assistant IA des médecins)
 
@@ -2154,7 +2154,7 @@ Co-fondateur de Nabla (assistant IA des médecins)
 X · LinkedIn · Site personnel
 INSIDERS #1, #4, #5, #6
 
-## 🇫🇷🇺🇸Yann LeCun
+## France États-Unis Yann LeCun
 
 Ex-Chief AI Scientist chez Meta, Prix Turing, promoteur des World Models (JEPA)
 
@@ -2167,7 +2167,7 @@ Ex-Chief AI Scientist chez Meta, Prix Turing, promoteur des World Models (JEPA)
 X
 INSIDERS #1, #4, #5
 
-## 🇬🇧Shane Legg
+## Royaume-Uni Shane Legg
 
 Co-fondateur et Chief AGI Scientist de Google DeepMind
 
@@ -2176,7 +2176,7 @@ Co-fondateur et Chief AGI Scientist de Google DeepMind
 X · Site personnel
 INSIDERS #5
 
-## 🇩🇪🇺🇸Jan Leike
+## Allemagne États-Unis Jan Leike
 
 VP AI Safety chez Anthropic, ex-Superalignment Co-Lead OpenAI
 
@@ -2187,7 +2187,7 @@ VP AI Safety chez Anthropic, ex-Superalignment Co-Lead OpenAI
 Maya Capital
 Miroir Brésil
 
-## 🇧🇷Lara Lemann
+## Brésil Lara Lemann
 
 Co-fondatrice et Managing Partner de Maya Capital (São Paulo)
 
@@ -2196,7 +2196,7 @@ Co-fondatrice et Managing Partner de Maya Capital (São Paulo)
 X
 INSIDERS #4
 
-## 🇫🇷Julien Lemoine
+## France Julien Lemoine
 
 Co-fondateur d'Algolia
 
@@ -2205,7 +2205,7 @@ Co-fondateur d'Algolia
 LinkedIn
 Miroir Brésil
 
-## 🇧🇷Nelson Leoni
+## Brésil Nelson Leoni
 
 Co-fondateur et CEO de WideLabs (fonderie d'IA souveraine Amazônia IA)
 
@@ -2214,7 +2214,7 @@ Co-fondateur et CEO de WideLabs (fonderie d'IA souveraine Amazônia IA)
 LinkedIn
 INSIDERS #6
 
-## 🇧🇷Lero
+## Brésil Lero
 
 Startup brésilienne d'agents vocaux IA en portugais brésilien (Rio de Janeiro)
 
@@ -2223,7 +2223,7 @@ Startup brésilienne d'agents vocaux IA en portugais brésilien (Rio de Janeiro)
 X · LinkedIn · Site personnel
 INSIDERS #3
 
-## 🇺🇸Max Levchin
+## États-Unis Max Levchin
 
 Co-fondateur de PayPal et fondateur d'Affirm
 
@@ -2236,7 +2236,7 @@ Co-fondateur de PayPal et fondateur d'Affirm
 X · Page personnelle
 INSIDERS #4, #5
 
-## 🇫🇷🇺🇸Daniel Levy
+## France États-Unis Daniel Levy
 
 Co-fondateur et Chief Scientist de Safe Superintelligence (SSI)
 
@@ -2247,7 +2247,7 @@ Co-fondateur et Chief Scientist de Safe Superintelligence (SSI)
 Wikipedia
 INSIDERS #6
 
-## 🇸🇬Forrest Li
+## Singapour Forrest Li
 
 Fondateur et CEO de Sea Limited (maison-mère de Shopee)
 
@@ -2255,14 +2255,14 @@ Fondateur et CEO de Sea Limited (maison-mère de Shopee)
 
 INSIDERS #1
 
-## 🇫🇷🇺🇸Mat Liber
+## France États-Unis Mat Liber
 
 Entrepreneur, podcasteur et producteur Tech (Intervenant INSIDERS #1)
 
 LinkedIn
 Miroir Brésil
 
-## 🇧🇷Marcelo Lima
+## Brésil Marcelo Lima
 
 Partner chez Monashees (fonds VC brésilien historique)
 
@@ -2271,7 +2271,7 @@ Partner chez Monashees (fonds VC brésilien historique)
 X · LinkedIn
 INSIDERS #1, #2, #4
 
-## 🇺🇸Jessica Livingston
+## États-Unis Jessica Livingston
 
 Co-fondatrice de Y Combinator
 
@@ -2282,7 +2282,7 @@ Co-fondatrice de Y Combinator
 Site officiel
 INSIDERS #6
 
-## 🇧🇷Localiza
+## Brésil Localiza
 
 Leader brésilien de la location de véhicules connecté à Meta Muse — co-fondé par Salim Mattar, Eugênio Mattar, Antônio Cláudio Brandão Resende et Flávio Brandão Resende
 
@@ -2291,7 +2291,7 @@ Leader brésilien de la location de véhicules connecté à Meta Muse — co-fon
 Site officiel
 INSIDERS #3
 
-## 🇺🇸Lockheed Martin
+## États-Unis Lockheed Martin
 
 Premier groupe mondial d'aérospatiale et de défense, acteur historique des contrats FAR du Pentagone — issu de Lockheed (Allan & Malcolm Loughead) et Martin (Glenn L. Martin)
 
@@ -2300,7 +2300,7 @@ Premier groupe mondial d'aérospatiale et de défense, acteur historique des con
 X
 INSIDERS #1, #3, #6
 
-## 🇺🇾Nicolás Loeff
+## Uruguay Nicolás Loeff
 
 Co-fondateur et CTO de Zapia (PhD, assistant IA sur WhatsApp)
 
@@ -2309,7 +2309,7 @@ Co-fondateur et CTO de Zapia (PhD, assistant IA sur WhatsApp)
 Site officiel
 INSIDERS #3
 
-## 🇧🇷Loft
+## Brésil Loft
 
 Proptech brésilienne de services immobiliers et financiers — co-fondée par Mate Pencz et Florian Hagenbuch
 
@@ -2318,7 +2318,7 @@ Proptech brésilienne de services immobiliers et financiers — co-fondée par M
 Site officiel
 INSIDERS #6
 
-## 🇧🇷Lojas Renner
+## Brésil Lojas Renner
 
 Distributeur brésilien de mode connecté à Meta Muse — fondé par Antônio Jacob Renner (1922)
 
@@ -2327,7 +2327,7 @@ Distributeur brésilien de mode connecté à Meta Muse — fondé par Antônio J
 Elea Data Centers
 INSIDERS #2
 
-## 🇮🇹🇧🇷Alessandro Lombardi
+## Italie Brésil Alessandro Lombardi
 
 Fondateur et président d'Elea Data Centers (Brésil)
 
@@ -2336,7 +2336,7 @@ Fondateur et président d'Elea Data Centers (Brésil)
 X · LinkedIn · Blog
 INSIDERS #3
 
-## 🇺🇸Joe Lonsdale
+## États-Unis Joe Lonsdale
 
 Co-fondateur de Palantir et Managing Partner chez 8VC
 
@@ -2349,7 +2349,7 @@ Co-fondateur de Palantir et Managing Partner chez 8VC
 Datamint
 Miroir Brésil
 
-## 🇧🇷Hélio Côrtes Vieira Lopes
+## Brésil Hélio Côrtes Vieira Lopes
 
 Fondateur de Datamint et professeur à PUC-Rio
 
@@ -2358,7 +2358,7 @@ Fondateur de Datamint et professeur à PUC-Rio
 X · LinkedIn
 Miroir Brésil
 
-## 🇧🇷Roberto Lotufo
+## Brésil Roberto Lotufo
 
 Co-fondateur de Maritaca AI et professeur à l'Unicamp
 
@@ -2369,7 +2369,7 @@ Co-fondateur de Maritaca AI et professeur à l'Unicamp
 X · LinkedIn
 INSIDERS #3
 
-## 🇺🇸Palmer Luckey
+## États-Unis Palmer Luckey
 
 Fondateur d'Anduril Industries et créateur d'Oculus
 
@@ -2380,7 +2380,7 @@ Fondateur d'Anduril Industries et créateur d'Oculus
 Wikipedia · Site personnel
 INSIDERS #1, #2
 
-## 🇸🇪🇺🇸Arvid Lunnemark
+## Suède États-Unis Arvid Lunnemark
 
 Co-fondateur d'Anysphere / Cursor
 
@@ -2391,7 +2391,7 @@ Co-fondateur d'Anysphere / Cursor
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Luria
+## Brésil Luria
 
 Plateforme brésilienne d'agents IA d'entreprise, lauréate classements IA 2026 (Rio de Janeiro) — co-fondée par Allan Miranda
 
@@ -2400,7 +2400,7 @@ Plateforme brésilienne d'agents IA d'entreprise, lauréate classements IA 2026 
 Site officiel
 INSIDERS #1, #6
 
-## 🇪🇸Luzia
+## Espagne Luzia
 
 Assistant IA grand public né sur WhatsApp (95 M de téléchargements, dont ~50 % des utilisateurs au Brésil, siège à Madrid, soutenu par Monashees) — co-fondé par Álvaro Martínez Higes, Javier Andrés et Carlos Pérez
 
@@ -2411,7 +2411,7 @@ M
 X
 Miroir Brésil
 
-## 🇨🇳Jack Ma
+## Chine Jack Ma
 
 Co-fondateur d'Alibaba Group
 
@@ -2420,7 +2420,7 @@ Co-fondateur d'Alibaba Group
 tucano.sh
 Miroir Brésil
 
-## 🇧🇷Eduardo Machado
+## Brésil Eduardo Machado
 
 Fondateur et créateur de Tucano (tucano.sh, agent IA open-source sur WhatsApp)
 
@@ -2428,14 +2428,14 @@ Fondateur et créateur de Tucano (tucano.sh, agent IA open-source sur WhatsApp)
 
 Miroir Brésil
 
-## 🇧🇷Rafael da Silva Maciel
+## Brésil Rafael da Silva Maciel
 
 Co-fondateur de Vega Robotics (Campinas, spin-off Unicamp)
 
 Site officiel
 INSIDERS #6
 
-## 🇧🇷Magalu (Magazine Luiza)
+## Brésil Magalu (Magazine Luiza)
 
 Distributeur omnicanal brésilien connecté à Meta Muse — fondé par Pelegrino José Donato et Luiza Trajano Donato (transformé par Luiza Helena Trajano)
 
@@ -2444,7 +2444,7 @@ Distributeur omnicanal brésilien connecté à Meta Muse — fondé par Pelegrin
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Magie
+## Brésil Magie
 
 Agent IA financier sur WhatsApp et Pix surnommé « la banque sur WhatsApp » (São Paulo) — fondé par Luiz Ramalho
 
@@ -2453,7 +2453,7 @@ Agent IA financier sur WhatsApp et Pix surnommé « la banque sur WhatsApp » (S
 Pareto / Tess AI
 INSIDERS #6
 
-## 🇧🇷Milena Maia
+## Brésil Milena Maia
 
 Co-fondatrice de Tess AI (Rio de Janeiro)
 
@@ -2462,7 +2462,7 @@ Co-fondatrice de Tess AI (Rio de Janeiro)
 X
 INSIDERS #1, #2, #3
 
-## 🇺🇸Chris Malachowsky
+## États-Unis Chris Malachowsky
 
 Co-fondateur de NVIDIA
 
@@ -2471,7 +2471,7 @@ Co-fondateur de NVIDIA
 Dharma AI
 Miroir Brésil
 
-## 🇧🇷Umberto Mancebo
+## Brésil Umberto Mancebo
 
 Co-fondateur et CCO de Dharma AI (Rio de Janeiro)
 
@@ -2480,7 +2480,7 @@ Co-fondateur et CCO de Dharma AI (Rio de Janeiro)
 Olho do Dono
 Miroir Brésil
 
-## 🇧🇷Pedro Henrique Mannato
+## Brésil Pedro Henrique Mannato
 
 Fondateur et CEO d'Olho do Dono (agritech & vision IA, Brésil)
 
@@ -2489,7 +2489,7 @@ Fondateur et CEO d'Olho do Dono (agritech & vision IA, Brésil)
 X · Site personnel
 Miroir France
 
-## 🇺🇸Brian Manning
+## États-Unis Brian Manning
 
 Directeur général (CEO) de Poolside depuis 2026
 
@@ -2500,7 +2500,7 @@ Directeur général (CEO) de Poolside depuis 2026
 Site officiel
 INSIDERS #6
 
-## 🇨🇳🇸🇬Manus
+## Chine Singapour Manus
 
 Agent IA autonome généraliste (Butterfly Effect, acquis par Meta fin 2025) — co-fondé par Xiao Hong, Ji Yichao et Zhang Tao
 
@@ -2509,7 +2509,7 @@ Agent IA autonome généraliste (Butterfly Effect, acquis par Meta fin 2025) —
 X · LinkedIn
 Miroir Brésil
 
-## 🇧🇷Igor Marinelli
+## Brésil Igor Marinelli
 
 Co-fondateur et CEO de Tractian (IA industrielle & maintenance prédictive)
 
@@ -2520,7 +2520,7 @@ Co-fondateur et CEO de Tractian (IA industrielle & maintenance prédictive)
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Maritaca AI
+## Brésil Maritaca AI
 
 Startup brésilienne de modèles de langage souverains PT-BR (famille Sabiá, Campinas) — co-fondée par Rodrigo Nogueira et Roberto Lotufo
 
@@ -2529,7 +2529,7 @@ Startup brésilienne de modèles de langage souverains PT-BR (famille Sabiá, Ca
 Winnin
 Miroir Brésil
 
-## 🇧🇷Gian Martinez
+## Brésil Gian Martinez
 
 Co-fondateur et CEO de Winnin (Rio de Janeiro)
 
@@ -2538,7 +2538,7 @@ Co-fondateur et CEO de Winnin (Rio de Janeiro)
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Diego Martins
+## Brésil Diego Martins
 
 Co-fondateur et CEO d'Unico (identité numérique & biométrie IA)
 
@@ -2547,7 +2547,7 @@ Co-fondateur et CEO d'Unico (identité numérique & biométrie IA)
 X · LinkedIn · Site personnel
 INSIDERS #1, #4
 
-## 🇺🇸Amjad Masad
+## États-Unis Amjad Masad
 
 Co-fondateur et CEO de Replit
 
@@ -2560,7 +2560,7 @@ Co-fondateur et CEO de Replit
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Maya Capital
+## Brésil Maya Capital
 
 Fonds VC early-stage actif dans la tech et l'IA en Amérique latine (São Paulo) — co-fondé par Lara Lemann et Mônica Saggioro
 
@@ -2569,7 +2569,7 @@ Fonds VC early-stage actif dans la tech et l'IA en Amérique latine (São Paulo)
 X
 INSIDERS #3, #4
 
-## 🇫🇷Laurent Mazaré
+## France Laurent Mazaré
 
 Co-fondateur et Chief Coding Officer de Gradium (ex-CTO de Kyutai)
 
@@ -2578,7 +2578,7 @@ Co-fondateur et Chief Coding Officer de Gradium (ex-CTO de Kyutai)
 X
 INSIDERS #2
 
-## 🇺🇸Brannin McBee
+## États-Unis Brannin McBee
 
 Co-fondateur et Chief Development Officer de CoreWeave
 
@@ -2587,7 +2587,7 @@ Co-fondateur et Chief Development Officer de CoreWeave
 X
 INSIDERS #1, #2
 
-## 🇺🇸Andrew McCollum
+## États-Unis Andrew McCollum
 
 Co-fondateur de Facebook / Meta
 
@@ -2596,7 +2596,7 @@ Co-fondateur de Facebook / Meta
 Portail officiel
 Miroir Brésil
 
-## 🇧🇷MCTI — Ministère des Sciences & Innovation (PBIA)
+## Brésil MCTI — Ministère des Sciences & Innovation (PBIA)
 
 Ministère fédéral pilote du Plan Brésilien d'Intelligence Artificielle (Brasília)
 
@@ -2605,7 +2605,7 @@ Ministère fédéral pilote du Plan Brésilien d'Intelligence Artificielle (Bras
 X · LinkedIn
 Miroir France
 
-## 🇫🇷Arthur Mensch
+## France Arthur Mensch
 
 Co-fondateur et CEO de Mistral AI (Paris)
 
@@ -2616,7 +2616,7 @@ Co-fondateur et CEO de Mistral AI (Paris)
 Site officiel
 Miroir Brésil
 
-## 🇦🇷🇧🇷Mercado Livre
+## Argentine Brésil Mercado Livre
 
 Leader latino-américain du commerce électronique et de la fintech (Mercado Pago) — fondé par Marcos Galperin (1999)
 
@@ -2625,7 +2625,7 @@ Leader latino-américain du commerce électronique et de la fintech (Mercado Pag
 Site officiel
 INSIDERS #1, #2, #3, #4, #5
 
-## 🇺🇸Meta
+## États-Unis Meta
 
 Conglomérat technologique et créateur des modèles open-weight Llama — co-fondé par Mark Zuckerberg, Eduardo Saverin, Dustin Moskovitz, Chris Hughes et Andrew McCollum
 
@@ -2634,7 +2634,7 @@ Conglomérat technologique et créateur des modèles open-weight Llama — co-fo
 Portail officiel
 Miroir France
 
-## 🇫🇷MIAI Cluster (Grenoble)
+## France MIAI Cluster (Grenoble)
 
 Institut multidisciplinaire en IA et IA-Cluster France 2030 (Université Grenoble Alpes)
 
@@ -2643,7 +2643,7 @@ Institut multidisciplinaire en IA et IA-Cluster France 2030 (Université Grenobl
 Site officiel
 INSIDERS #2
 
-## 🇺🇸Microsoft
+## États-Unis Microsoft
 
 Hyperscaler cloud & IA (Azure, Copilot, R$ 14,7 Md annoncés au Brésil) — co-fondé par Bill Gates et Paul Allen
 
@@ -2652,7 +2652,7 @@ Hyperscaler cloud & IA (Azure, Copilot, R$ 14,7 Md annoncés au Brésil) — co-
 X · LinkedIn · Blog
 INSIDERS #1, #2
 
-## 🇺🇸Chris Miller
+## États-Unis Chris Miller
 
 Historien et auteur de Chip War
 
@@ -2665,7 +2665,7 @@ Historien et auteur de Chip War
 Wikipedia
 INSIDERS #2
 
-## 🇺🇸Bob Miner
+## États-Unis Bob Miner
 
 Co-fondateur d'Oracle (1941–1994)
 
@@ -2674,7 +2674,7 @@ Co-fondateur d'Oracle (1941–1994)
 LinkedIn
 Miroir Brésil
 
-## 🇧🇷Allan Miranda
+## Brésil Allan Miranda
 
 Co-fondateur de Luria (plateforme brésilienne d'agents IA d'entreprise)
 
@@ -2683,7 +2683,7 @@ Co-fondateur de Luria (plateforme brésilienne d'agents IA d'entreprise)
 Site officiel
 Miroir France
 
-## 🇫🇷Mistral AI
+## France Mistral AI
 
 Champion européen des modèles IA frontière et open-weight, valorisé > 21 Md € (Paris) — co-fondé par Arthur Mensch, Guillaume Lample et Timothée Lacroix
 
@@ -2692,7 +2692,7 @@ Champion européen des modèles IA frontière et open-weight, valorisé > 21 Md 
 Portail officiel
 INSIDERS #1, #5, #6
 
-## 🇺🇸MIT
+## États-Unis MIT
 
 Massachusetts Institute of Technology — recherche économique et IA
 
@@ -2701,7 +2701,7 @@ Massachusetts Institute of Technology — recherche économique et IA
 Portail officiel
 INSIDERS #6
 
-## 🇺🇸MIT Media Lab
+## États-Unis MIT Media Lab
 
 Laboratoire de recherche du MIT ayant mené avec OpenAI une étude sur les assistants virtuels
 
@@ -2710,7 +2710,7 @@ Laboratoire de recherche du MIT ayant mené avec OpenAI une étude sur les assis
 Inner AI
 INSIDERS #6
 
-## 🇧🇷Eduardo Mitelman
+## Brésil Eduardo Mitelman
 
 Co-fondateur et CRO d'Inner AI (São Paulo)
 
@@ -2719,7 +2719,7 @@ Co-fondateur et CRO d'Inner AI (São Paulo)
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Monashees
+## Brésil Monashees
 
 Fonds de capital-risque brésilien historique actif dans la tech et l'IA (São Paulo) — co-fondé par Eric Acher et Fabio Igel
 
@@ -2728,7 +2728,7 @@ Fonds de capital-risque brésilien historique actif dans la tech et l'IA (São P
 Wikipedia
 INSIDERS #1
 
-## 🇺🇸Gordon Moore
+## États-Unis Gordon Moore
 
 Co-fondateur de Fairchild Semiconductor et d'Intel, auteur de la loi de Moore (1929–2023)
 
@@ -2737,7 +2737,7 @@ Co-fondateur de Fairchild Semiconductor et d'Intel, auteur de la loi de Moore (1
 Wikipedia · Page personnelle
 INSIDERS #4
 
-## 🇨🇦🇺🇸Hans Moravec
+## Canada États-Unis Hans Moravec
 
 Roboticien, ancien professeur au Robotics Institute de Carnegie Mellon, théoricien du paradoxe éponyme
 
@@ -2748,7 +2748,7 @@ Roboticien, ancien professeur au Robotics Institute de Carnegie Mellon, théoric
 Wikipedia · Page personnelle
 INSIDERS #1, #2, #4
 
-## 🇺🇸Robert Tappan Morris
+## États-Unis Robert Tappan Morris
 
 Co-fondateur de Y Combinator et professeur d'informatique au MIT
 
@@ -2759,7 +2759,7 @@ Co-fondateur de Y Combinator et professeur d'informatique au MIT
 X · LinkedIn
 INSIDERS #1, #2
 
-## 🇺🇸Dustin Moskovitz
+## États-Unis Dustin Moskovitz
 
 Co-fondateur de Facebook / Meta et d'Asana
 
@@ -2770,7 +2770,7 @@ Co-fondateur de Facebook / Meta et d'Asana
 X
 INSIDERS #4
 
-## 🇺🇸Mira Murati
+## États-Unis Mira Murati
 
 Fondatrice de Thinking Machines, ex-CTO d'OpenAI
 
@@ -2779,7 +2779,7 @@ Fondatrice de Thinking Machines, ex-CTO d'OpenAI
 Site officiel
 Miroir Brésil
 
-## 🇧🇷🇺🇸Music.AI (Moises)
+## Brésil États-Unis Music.AI (Moises)
 
 IA audio et séparation de pistes musicales née à João Pessoa, rayonnement mondial — co-fondée par Geraldo Ramos
 
@@ -2788,7 +2788,7 @@ IA audio et séparation de pistes musicales née à João Pessoa, rayonnement mo
 X · LinkedIn
 INSIDERS #1, #2, #3
 
-## 🇺🇸Elon Musk
+## États-Unis Elon Musk
 
 PDG de Tesla, SpaceX, xAI et propriétaire de X
 
@@ -2799,7 +2799,7 @@ PDG de Tesla, SpaceX, xAI et propriétaire de X
 Dharma AI
 Miroir Brésil
 
-## 🇧🇷Elisa Mussumeci
+## Brésil Elisa Mussumeci
 
 Co-fondatrice et CTO de Dharma AI (Rio de Janeiro)
 
@@ -2810,7 +2810,7 @@ N
 Site officiel
 Miroir France
 
-## 🇫🇷Nabla
+## France Nabla
 
 Assistant IA des médecins (documentation clinique ambiante), fondée à Paris en 2018 — co-fondée par Alexandre Lebrun, Delphine Groll et Martin Raison
 
@@ -2819,7 +2819,7 @@ Assistant IA des médecins (documentation clinique ambiante), fondée à Paris e
 Portail officiel
 INSIDERS #1
 
-## 🇺🇸NASA
+## États-Unis NASA
 
 Agence spatiale américaine, co-bâtisseuse historique de la Silicon Valley aux côtés de la DARPA
 
@@ -2828,7 +2828,7 @@ Agence spatiale américaine, co-bâtisseuse historique de la Silicon Valley aux 
 Site officiel
 INSIDERS #6
 
-## 🇧🇷Natura
+## Brésil Natura
 
 Groupe brésilien de cosmétiques connecté à Meta Muse — co-fondé par Antônio Luiz Seabra, Guilherme Leal et Pedro Passos
 
@@ -2837,7 +2837,7 @@ Groupe brésilien de cosmétiques connecté à Meta Muse — co-fondé par Antô
 Portail officiel
 INSIDERS #1, #2
 
-## 🇺🇸NBER
+## États-Unis NBER
 
 National Bureau of Economic Research, éditeur de l'étude w32487 de Daron Acemoglu sur l'impact macroéconomique de l'IA
 
@@ -2846,7 +2846,7 @@ National Bureau of Economic Research, éditeur de l'étude w32487 de Daron Acemo
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Nekt
+## Brésil Nekt
 
 Plateforme brésilienne de données et d'ingénierie de contexte pour agents IA (Florianópolis) — co-fondée par Antonio Duarte, Vinícius Justo, Pedro Ceriotti et Andrio Frizon
 
@@ -2855,7 +2855,7 @@ Plateforme brésilienne de données et d'ingénierie de contexte pour agents IA 
 Site officiel
 Miroir Brésil
 
-## 🇧🇷NeoSpace
+## Brésil NeoSpace
 
 Startup brésilienne de modèles IA propriétaires pour entreprises financières (acquise par Itaú) — co-fondée par Bruno Pierobon, Felipe Almeida et Gustavo Debs
 
@@ -2864,7 +2864,7 @@ Startup brésilienne de modèles IA propriétaires pour entreprises financières
 Automni
 Miroir Brésil
 
-## 🇧🇷Henrique Nery
+## Brésil Henrique Nery
 
 Co-fondateur d'Automni (robots mobiles autonomes, Brésil)
 
@@ -2873,7 +2873,7 @@ Co-fondateur d'Automni (robots mobiles autonomes, Brésil)
 Site officiel
 INSIDERS #1
 
-## 🇧🇷NeuralMind
+## Brésil NeuralMind
 
 Startup brésilienne d'IA juridique, réglementaire et financière (spin-off Unicamp, Campinas) — co-fondée par Patricia Tavares et Roberto Lotufo
 
@@ -2882,7 +2882,7 @@ Startup brésilienne d'IA juridique, réglementaire et financière (spin-off Uni
 X · LinkedIn
 Miroir France
 
-## 🇫🇷Xavier Niel
+## France Xavier Niel
 
 Fondateur d'Iliad / Station F et co-fondateur de Kyutai
 
@@ -2893,7 +2893,7 @@ Fondateur d'Iliad / Station F et co-fondateur de Kyutai
 X · LinkedIn
 Miroir Brésil
 
-## 🇧🇷Rodrigo Nogueira
+## Brésil Rodrigo Nogueira
 
 Co-fondateur de Maritaca AI (modèles de langage souverains PT-BR Sabiá)
 
@@ -2904,7 +2904,7 @@ Co-fondateur de Maritaca AI (modèles de langage souverains PT-BR Sabiá)
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Norte Ventures
+## Brésil Norte Ventures
 
 Fonds VC brésilien early-stage très actif dans les startups IA (São Paulo) — co-fondé par Gustavo Ahrends
 
@@ -2913,7 +2913,7 @@ Fonds VC brésilien early-stage très actif dans les startups IA (São Paulo) �
 Wikipedia
 INSIDERS #2, #3
 
-## 🇺🇸Luke Nosek
+## États-Unis Luke Nosek
 
 Co-fondateur de PayPal et de Founders Fund
 
@@ -2922,7 +2922,7 @@ Co-fondateur de PayPal et de Founders Fund
 Site officiel
 INSIDERS #2
 
-## 🇩🇰Novo Nordisk
+## Danemark Novo Nordisk
 
 Laboratoire pharmaceutique danois (Ozempic, Wegovy), cité sur les marges comparées à la Tech — issu de Nordisk Insulinlaboratorium (August & Marie Krogh, Hans Christian Hagedorn, 1923)
 
@@ -2931,7 +2931,7 @@ Laboratoire pharmaceutique danois (Ozempic, Wegovy), cité sur les marges compar
 Wikipedia
 INSIDERS #1
 
-## 🇺🇸Robert Noyce
+## États-Unis Robert Noyce
 
 Co-fondateur de Fairchild Semiconductor et d'Intel, co-inventeur du circuit intégré (1927–1990)
 
@@ -2940,7 +2940,7 @@ Co-fondateur de Fairchild Semiconductor et d'Intel, co-inventeur du circuit int�
 Site officiel
 INSIDERS #1, #3
 
-## 🇧🇷Nubank
+## Brésil Nubank
 
 Plus grande néobanque numérique d'Amérique latine, pionnière de l'ouverture des comptes aux agents IA (Pix) — co-fondée par David Vélez, Cristina Junqueira et Edward Wible
 
@@ -2949,7 +2949,7 @@ Plus grande néobanque numérique d'Amérique latine, pionnière de l'ouverture 
 Site officiel
 INSIDERS #1, #2, #3
 
-## 🇺🇸NVIDIA
+## États-Unis NVIDIA
 
 Leader mondial des puces graphiques (GPU) et calculateurs IA — co-fondé par Jensen Huang, Chris Malachowsky et Curtis Priem
 
@@ -2960,7 +2960,7 @@ O
 Portail officiel
 INSIDERS #1
 
-## 🇧🇷OAB (Ordem dos Advogados do Brasil)
+## Brésil OAB (Ordem dos Advogados do Brasil)
 
 Ordre des avocats du Brésil, cité dans le débat juridique autour de l'IA et d'Enter
 
@@ -2969,7 +2969,7 @@ Ordre des avocats du Brésil, cité dans le débat juridique autour de l'IA et d
 Wikipedia
 INSIDERS #2
 
-## 🇺🇸Ed Oates
+## États-Unis Ed Oates
 
 Co-fondateur d'Oracle
 
@@ -2978,7 +2978,7 @@ Co-fondateur d'Oracle
 X
 INSIDERS #1, #4
 
-## 🇺🇸Haya Odeh
+## États-Unis Haya Odeh
 
 Co-fondatrice de Replit
 
@@ -2987,7 +2987,7 @@ Co-fondatrice de Replit
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Olho do Dono
+## Brésil Olho do Dono
 
 Startup brésilienne d'agritech utilisant caméras 3D et vision IA pour peser et identifier le bétail — fondée par Pedro Henrique Mannato
 
@@ -2996,7 +2996,7 @@ Startup brésilienne d'agritech utilisant caméras 3D et vision IA pour peser et
 Winnin
 Miroir Brésil
 
-## 🇧🇷Erich Oliveira
+## Brésil Erich Oliveira
 
 Co-fondateur et CTO de Winnin (Rio de Janeiro)
 
@@ -3005,7 +3005,7 @@ Co-fondateur et CTO de Winnin (Rio de Janeiro)
 LinkedIn
 Miroir Brésil
 
-## 🇧🇷Roberto Oliveira
+## Brésil Roberto Oliveira
 
 Co-fondateur et CEO de Blip (IA conversationnelle sur WhatsApp)
 
@@ -3014,7 +3014,7 @@ Co-fondateur et CEO de Blip (IA conversationnelle sur WhatsApp)
 LinkedIn
 Miroir Brésil
 
-## 🇧🇷Vitor Olivier
+## Brésil Vitor Olivier
 
 Co-fondateur et CEO de Decade (ex-CTO de Nubank, gestion de patrimoine IA)
 
@@ -3023,7 +3023,7 @@ Co-fondateur et CEO de Decade (ex-CTO de Nubank, gestion de patrimoine IA)
 X · Site personnel
 INSIDERS #1, #3, #6
 
-## 🇺🇾Juan Olloniego
+## Uruguay Juan Olloniego
 
 Co-fondateur et directeur de l'ingénierie de Zapia
 
@@ -3034,7 +3034,7 @@ Co-fondateur et directeur de l'ingénierie de Zapia
 Site officiel
 INSIDERS #2
 
-## 🇧🇷Omnia
+## Brésil Omnia
 
 Plateforme latino-américaine de data centers IA soutenue par Patria Investimentos
 
@@ -3043,7 +3043,7 @@ Plateforme latino-américaine de data centers IA soutenue par Patria Investiment
 Site officiel
 INSIDERS #1, #2, #3, #4, #5, #6
 
-## 🇺🇸OpenAI
+## États-Unis OpenAI
 
 Laboratoire d'IA créateur de ChatGPT, GPT-4 et Sora — co-fondé par Sam Altman, Greg Brockman, Ilya Sutskever et Elon Musk
 
@@ -3052,7 +3052,7 @@ Laboratoire d'IA créateur de ChatGPT, GPT-4 et Sora — co-fondé par Sam Altma
 Site officiel
 Miroir Brésil
 
-## 🇧🇷🇺🇸Openlayer
+## Brésil États-Unis Openlayer
 
 Plateforme de test, monitoring et gouvernance de modèles IA (YC, Série A 14,5 M$) — co-fondée par Gabriel Bayomi Tinoco Kalejaiye
 
@@ -3061,7 +3061,7 @@ Plateforme de test, monitoring et gouvernance de modèles IA (YC, Série A 14,5 
 Site officiel
 INSIDERS #2
 
-## 🇺🇸Oracle
+## États-Unis Oracle
 
 Éditeur cloud et bases de données, acteur majeur des infrastructures IA et data centers — co-fondé par Larry Ellison, Bob Miner et Ed Oates
 
@@ -3070,7 +3070,7 @@ INSIDERS #2
 OVNI Capital
 INSIDERS #2
 
-## 🇫🇷Marie Outtier
+## France Marie Outtier
 
 Co-fondatrice d'OVNI Capital
 
@@ -3079,7 +3079,7 @@ Co-fondatrice d'OVNI Capital
 Site officiel
 INSIDERS #2
 
-## 🇫🇷OVNI Capital
+## France OVNI Capital
 
 Fonds de capital-risque transatlantique deeptech — co-fondé par Augustin Sayer, Arnaud Laurent et Marie Outtier
 
@@ -3088,7 +3088,7 @@ Fonds de capital-risque transatlantique deeptech — co-fondé par Augustin Saye
 Site officiel
 Miroir France
 
-## 🇫🇷🇺🇸Owkin
+## France États-Unis Owkin
 
 IA pour la recherche biomédicale, fondée à Paris en 2016 (Paris / New York) — co-fondée par Thomas Clozel et Gilles Wainrib
 
@@ -3099,7 +3099,7 @@ P
 Wikipedia
 INSIDERS #1, #2, #6
 
-## 🇺🇸Larry Page
+## États-Unis Larry Page
 
 Co-fondateur de Google / Alphabet
 
@@ -3108,7 +3108,7 @@ Co-fondateur de Google / Alphabet
 X · LinkedIn
 Miroir Brésil
 
-## 🇧🇷Allan Paladino
+## Brésil Allan Paladino
 
 Co-fondateur et CEO de Lastro (IA dédiée au marché immobilier)
 
@@ -3119,7 +3119,7 @@ Co-fondateur et CEO de Lastro (IA dédiée au marché immobilier)
 Site officiel
 INSIDERS #3
 
-## 🇺🇸Palantir Technologies
+## États-Unis Palantir Technologies
 
 Logiciels d'analyse de données massives et d'IA militaire — co-fondé par Peter Thiel, Alex Karp, Joe Lonsdale, Stephen Cohen et Nathan Gettings
 
@@ -3128,7 +3128,7 @@ Logiciels d'analyse de données massives et d'IA militaire — co-fondé par Pet
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Pax
+## Brésil Pax
 
 Startup brésilienne d'IA pour la sécurité publique et les forces de l'ordre (São Paulo) — co-fondée par David Peixoto
 
@@ -3137,7 +3137,7 @@ Startup brésilienne d'IA pour la sécurité publique et les forces de l'ordre (
 Site officiel
 INSIDERS #3
 
-## 🇺🇸PayPal
+## États-Unis PayPal
 
 Pionnier des paiements en ligne à l'origine de la « PayPal Mafia » — co-fondé par Peter Thiel, Max Levchin, Luke Nosek, Ken Howery et Elon Musk (fusion X.com)
 
@@ -3146,7 +3146,7 @@ Pionnier des paiements en ligne à l'origine de la « PayPal Mafia » — co-fon
 Scala Data Centers
 INSIDERS #2
 
-## 🇧🇷Marcos Peigo
+## Brésil Marcos Peigo
 
 Co-fondateur et CEO de Scala Data Centers (Brésil)
 
@@ -3155,7 +3155,7 @@ Co-fondateur et CEO de Scala Data Centers (Brésil)
 Site officiel
 Miroir Brésil
 
-## 🇧🇷David Peixoto
+## Brésil David Peixoto
 
 Co-fondateur de Pax (plateforme d'IA pour la sécurité publique)
 
@@ -3164,7 +3164,7 @@ Co-fondateur de Pax (plateforme d'IA pour la sécurité publique)
 X
 INSIDERS #3
 
-## 🇧🇷Mate Pencz
+## Brésil Mate Pencz
 
 Co-fondateur et CEO de Loft
 
@@ -3173,7 +3173,7 @@ Co-fondateur et CEO de Loft
 Zapia
 INSIDERS #1, #3, #6
 
-## 🇺🇾Juan Pablo Pereira
+## Uruguay Juan Pablo Pereira
 
 Co-fondateur et CEO de Zapia (assistant IA sur WhatsApp, ex-co-fondateur de Tiendamia)
 
@@ -3182,7 +3182,7 @@ Co-fondateur et CEO de Zapia (assistant IA sur WhatsApp, ex-co-fondateur de Tien
 Luzia
 INSIDERS #1, #6
 
-## 🇪🇸Carlos Pérez
+## Espagne Carlos Pérez
 
 Co-fondateur de Luzia (assistant IA grand public né sur WhatsApp)
 
@@ -3191,7 +3191,7 @@ Co-fondateur de Luzia (assistant IA grand public né sur WhatsApp)
 Site officiel
 Miroir France
 
-## 🇫🇷Patrick Pérez
+## France Patrick Pérez
 
 CEO de Kyutai (laboratoire IA open-science, Paris)
 
@@ -3200,7 +3200,7 @@ CEO de Kyutai (laboratoire IA open-science, Paris)
 Adapta
 INSIDERS #6
 
-## 🇧🇷Max Peters
+## Brésil Max Peters
 
 Co-fondateur et CEO d'Adapta One (plateforme IA brésilienne pour PME)
 
@@ -3209,7 +3209,7 @@ Co-fondateur et CEO d'Adapta One (plateforme IA brésilienne pour PME)
 Adapta
 INSIDERS #6
 
-## 🇧🇷Patrick Peters
+## Brésil Patrick Peters
 
 Co-fondateur d'Adapta One (plateforme IA brésilienne pour PME)
 
@@ -3218,7 +3218,7 @@ Co-fondateur d'Adapta One (plateforme IA brésilienne pour PME)
 X · Page personnelle
 INSIDERS #1, #3
 
-## 🇺🇸Charles Petersen
+## États-Unis Charles Petersen
 
 Historien de la Silicon Valley et chercheur à l'Université Cornell
 
@@ -3229,7 +3229,7 @@ Historien de la Silicon Valley et chercheur à l'Université Cornell
 Portail officiel
 INSIDERS #3
 
-## 🇺🇸Peterson Institute (PIIE)
+## États-Unis Peterson Institute (PIIE)
 
 Peterson Institute for International Economics, cité sur les limites des contrôles d'exportation vers la Chine
 
@@ -3238,7 +3238,7 @@ Peterson Institute for International Economics, cité sur les limites des contr�
 Site officiel
 Miroir France
 
-## 🇫🇷Photoroom
+## France Photoroom
 
 Studio visuel IA générative pour l'e-commerce et les créateurs (Paris) — co-fondé par Matthieu Rouif et Eliot Andres
 
@@ -3247,7 +3247,7 @@ Studio visuel IA générative pour l'e-commerce et les créateurs (Paris) — co
 NeoSpace
 Miroir Brésil
 
-## 🇧🇷Bruno Pierobon
+## Brésil Bruno Pierobon
 
 Co-fondateur de NeoSpace et de Zup Innovation
 
@@ -3256,7 +3256,7 @@ Co-fondateur de NeoSpace et de Zup Innovation
 Site officiel
 INSIDERS #2
 
-## 🇺🇸PitchBook
+## États-Unis PitchBook
 
 Plateforme de données sur le capital-risque et les marchés privés — fondée par John Gabbert (2007)
 
@@ -3265,7 +3265,7 @@ Plateforme de données sur le capital-risque et les marchés privés — fondée
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Pix Force
+## Brésil Pix Force
 
 Startup brésilienne de vision par ordinateur et IA industrielle, 100 Open Startups (Porto Alegre) — co-fondée par Renato Couto Gomes
 
@@ -3274,7 +3274,7 @@ Startup brésilienne de vision par ordinateur et IA industrielle, 100 Open Start
 Site officiel
 INSIDERS #1
 
-## 🇫🇷🇺🇸Polsia
+## France États-Unis Polsia
 
 Plateforme d'agents IA créant et opérant des entreprises en un clic (INSIDERS #1 / Fact-Checking) — fondée par Ben Cera (Ben Broca)
 
@@ -3283,7 +3283,7 @@ Plateforme d'agents IA créant et opérant des entreprises en un clic (INSIDERS 
 X · LinkedIn · Site personnel
 Miroir France
 
-## 🇫🇷Stanislas Polu
+## France Stanislas Polu
 
 Co-fondateur de Dust (plateforme d'agents IA d'entreprise, Paris)
 
@@ -3296,7 +3296,7 @@ Co-fondateur de Dust (plateforme d'agents IA d'entreprise, Paris)
 Site officiel
 Miroir France
 
-## 🇺🇸Poolside
+## États-Unis Poolside
 
 Société américaine de modèles IA dédiés au génie logiciel par renforcement (Série B 500 M$, oct. 2024) — co-fondée par Jason Warner et Eiso Kant
 
@@ -3305,7 +3305,7 @@ Société américaine de modèles IA dédiés au génie logiciel par renforcemen
 Portail officiel
 Miroir Brésil
 
-## 🇧🇷Porto Digital
+## Brésil Porto Digital
 
 Parc technologique et hub d'innovation numérique du Nordeste (Recife)
 
@@ -3314,7 +3314,7 @@ Parc technologique et hub d'innovation numérique du Nordeste (Recife)
 X · LinkedIn
 INSIDERS #4
 
-## 🇫🇷🇺🇸Jennifer Prendki
+## France États-Unis Jennifer Prendki
 
 Chercheuse en IA, fondatrice de Dyssonance AI, ex-Google DeepMind
 
@@ -3325,7 +3325,7 @@ Chercheuse en IA, fondatrice de Dyssonance AI, ex-Google DeepMind
 Wikipedia
 INSIDERS #1, #2, #3
 
-## 🇺🇸Curtis Priem
+## États-Unis Curtis Priem
 
 Co-fondateur de NVIDIA
 
@@ -3334,7 +3334,7 @@ Co-fondateur de NVIDIA
 Portail officiel
 Miroir Brésil
 
-## 🇧🇷PUC-Rio
+## Brésil PUC-Rio
 
 Université pontificale catholique de Rio de Janeiro, pôle informatique et IA
 
@@ -3345,7 +3345,7 @@ R
 X
 Miroir France
 
-## 🇫🇷Martin Raison
+## France Martin Raison
 
 Co-fondateur de Nabla (assistant IA des médecins)
 
@@ -3354,7 +3354,7 @@ Co-fondateur de Nabla (assistant IA des médecins)
 X · LinkedIn
 Miroir Brésil
 
-## 🇧🇷Luiz Ramalho
+## Brésil Luiz Ramalho
 
 Fondateur et CEO de Magie (agent IA financier sur WhatsApp & Pix)
 
@@ -3365,7 +3365,7 @@ Fondateur et CEO de Magie (agent IA financier sur WhatsApp & Pix)
 X · LinkedIn
 Miroir Brésil
 
-## 🇧🇷🇺🇸Geraldo Ramos
+## Brésil États-Unis Geraldo Ramos
 
 Co-fondateur et CEO de Music.AI / Moises (IA audio née à João Pessoa)
 
@@ -3376,7 +3376,7 @@ Co-fondateur et CEO de Music.AI / Moises (IA audio née à João Pessoa)
 Site officiel
 INSIDERS #3
 
-## 🇺🇸Raytheon (RTX)
+## États-Unis Raytheon (RTX)
 
 Géant américain de l'aérospatiale et de la défense — fondé en 1922 par Vannevar Bush, Laurence K. Marshall et Charles G. Smith
 
@@ -3385,7 +3385,7 @@ Géant américain de l'aérospatiale et de la défense — fondé en 1922 par Va
 Site officiel
 Miroir Brésil
 
-## 🇧🇷RD Station
+## Brésil RD Station
 
 Pionnier brésilien du SaaS marketing à Florianópolis — co-fondé par Eric Santos, Bruno Ghisi, Guilherme Lopes, André Siqueira et Pedro Bachiega
 
@@ -3394,7 +3394,7 @@ Pionnier brésilien du SaaS marketing à Florianópolis — co-fondé par Eric S
 X
 INSIDERS #3
 
-## 🇩🇪Torsten Reil
+## Allemagne Torsten Reil
 
 Co-fondateur et co-CEO d'Helsing (IA de défense européenne)
 
@@ -3403,7 +3403,7 @@ Co-fondateur et co-CEO d'Helsing (IA de défense européenne)
 Dharma AI
 Miroir Brésil
 
-## 🇧🇷Gabriel Renault
+## Brésil Gabriel Renault
 
 Co-fondateur et CEO de Dharma AI (Rio de Janeiro)
 
@@ -3412,7 +3412,7 @@ Co-fondateur et CEO de Dharma AI (Rio de Janeiro)
 Site officiel
 INSIDERS #1, #4
 
-## 🇺🇸Replit
+## États-Unis Replit
 
 Plateforme cloud de développement logiciel et de « vibe coding » par agents IA — co-fondée par Amjad Masad, Faris Masad et Haya Odeh
 
@@ -3421,7 +3421,7 @@ Plateforme cloud de développement logiciel et de « vibe coding » par agents I
 X
 Miroir Brésil
 
-## 🇧🇷🇺🇸Brian Requarth
+## Brésil États-Unis Brian Requarth
 
 Co-fondateur de Latitud (accélérateur et VC, équivalent YC en Amérique latine)
 
@@ -3430,7 +3430,7 @@ Co-fondateur de Latitud (accélérateur et VC, équivalent YC en Amérique latin
 X
 Miroir Brésil
 
-## 🇧🇷Edson Rigonatti
+## Brésil Edson Rigonatti
 
 Co-fondateur et Partner d'Astella (São Paulo)
 
@@ -3439,7 +3439,7 @@ Co-fondateur et Partner d'Astella (São Paulo)
 LinkedIn
 Miroir Brésil
 
-## 🇧🇷David Robert
+## Brésil David Robert
 
 Dirigeant et co-fondateur chez Arvo (audit médical & détection de fraudes IA)
 
@@ -3448,7 +3448,7 @@ Dirigeant et co-fondateur chez Arvo (audit médical & détection de fraudes IA)
 X
 INSIDERS #1, #3, #6
 
-## 🇺🇾Pablo Rodríguez-Bocca
+## Uruguay Pablo Rodríguez-Bocca
 
 Co-fondateur et ingénieur principal IA de Zapia (PhD)
 
@@ -3457,7 +3457,7 @@ Co-fondateur et ingénieur principal IA de Zapia (PhD)
 X · LinkedIn
 INSIDERS #2
 
-## 🇫🇷🇺🇸Frédéric Rombaut
+## France États-Unis Frédéric Rombaut
 
 Managing Partner & investisseur Tech, ex-Rothschild & Co
 
@@ -3468,7 +3468,7 @@ Managing Partner & investisseur Tech, ex-Rothschild & Co
 X · LinkedIn
 Miroir France
 
-## 🇫🇷Matthieu Rouif
+## France Matthieu Rouif
 
 Co-fondateur et CEO de Photoroom (studio visuel IA, Paris)
 
@@ -3479,7 +3479,7 @@ Co-fondateur et CEO de Photoroom (studio visuel IA, Paris)
 X · LinkedIn
 INSIDERS #1, #2, #3, #4, #5, #6
 
-## 🇫🇷🇺🇸Chloé Roumengas
+## France États-Unis Chloé Roumengas
 
 Co-animatrice d'INSIDERS, journaliste & co-fondatrice de The Roum
 
@@ -3490,7 +3490,7 @@ Co-animatrice d'INSIDERS, journaliste & co-fondatrice de The Roum
 Portail officiel
 Miroir France
 
-## 🇫🇷RTE
+## France RTE
 
 Réseau de Transport d'Électricité en France (bilan électrique 2025 : 68,1 % nucléaire, 95,2 % bas carbone)
 
@@ -3499,7 +3499,7 @@ Réseau de Transport d'Électricité en France (bilan électrique 2025 : 68,1 % 
 X
 INSIDERS #1, #3, #6
 
-## 🇺🇾Martín Alcalá Rubí
+## Uruguay Martín Alcalá Rubí
 
 Co-fondateur, ancien CEO et administrateur de Zapia (BrainLogic AI)
 
@@ -3508,7 +3508,7 @@ Co-fondateur, ancien CEO et administrateur de Zapia (BrainLogic AI)
 LinkedIn · Page personnelle
 INSIDERS #5
 
-## 🇬🇧🇺🇸Stuart Russell
+## Royaume-Uni États-Unis Stuart Russell
 
 Professeur d'informatique à UC Berkeley, auteur de Human Compatible
 
@@ -3521,7 +3521,7 @@ S
 X
 Miroir France
 
-## 🇫🇷Rodolphe Saadé
+## France Rodolphe Saadé
 
 PDG du groupe CMA CGM et co-fondateur du laboratoire IA open-science Kyutai
 
@@ -3530,7 +3530,7 @@ PDG du groupe CMA CGM et co-fondateur du laboratoire IA open-science Kyutai
 X · LinkedIn · Blog
 INSIDERS #3
 
-## 🇺🇸David Sacks
+## États-Unis David Sacks
 
 Partner chez Craft Ventures, co-hôte du podcast All-In
 
@@ -3543,7 +3543,7 @@ Partner chez Craft Ventures, co-hôte du podcast All-In
 Site officiel
 INSIDERS #4, #5
 
-## 🇺🇸Safe Superintelligence (SSI)
+## États-Unis Safe Superintelligence (SSI)
 
 Laboratoire dédié à la superintelligence sûre — co-fondé par Ilya Sutskever, Daniel Gross et Daniel Levy
 
@@ -3552,7 +3552,7 @@ Laboratoire dédié à la superintelligence sûre — co-fondé par Ilya Sutskev
 Maya Capital
 Miroir Brésil
 
-## 🇧🇷Mônica Saggioro
+## Brésil Mônica Saggioro
 
 Co-fondatrice et Managing Partner de Maya Capital (São Paulo)
 
@@ -3561,7 +3561,7 @@ Co-fondatrice et Managing Partner de Maya Capital (São Paulo)
 Inner AI
 INSIDERS #6
 
-## 🇧🇷Pedro Salles
+## Brésil Pedro Salles
 
 Co-fondateur et CEO d'Inner AI (São Paulo)
 
@@ -3570,7 +3570,7 @@ Co-fondateur et CEO d'Inner AI (São Paulo)
 Speedbird Aero
 Miroir Brésil
 
-## 🇧🇷Samuel Salomão
+## Brésil Samuel Salomão
 
 Co-fondateur et Chief Innovation Officer de Speedbird Aero
 
@@ -3579,7 +3579,7 @@ Co-fondateur et Chief Innovation Officer de Speedbird Aero
 X · Site personnel
 INSIDERS #1, #2
 
-## 🇺🇸Aman Sanger
+## États-Unis Aman Sanger
 
 Co-fondateur d'Anysphere / Cursor
 
@@ -3590,7 +3590,7 @@ Co-fondateur d'Anysphere / Cursor
 X
 Miroir Brésil
 
-## 🇧🇷Eric Santos
+## Brésil Eric Santos
 
 Co-fondateur de RD Station (écosystème SaaS de Florianópolis)
 
@@ -3599,7 +3599,7 @@ Co-fondateur de RD Station (écosystème SaaS de Florianópolis)
 Site officiel
 Miroir Brésil
 
-## 🇺🇸Sapphire Ventures
+## États-Unis Sapphire Ventures
 
 Fonds de capital-risque américain (investisseur dans Tractian) — co-fondé par Nino Marakovic et Doug Higgins
 
@@ -3608,7 +3608,7 @@ Fonds de capital-risque américain (investisseur dans Tractian) — co-fondé pa
 X
 INSIDERS #1, #2, #3
 
-## 🇧🇷🇺🇸Eduardo Saverin
+## Brésil États-Unis Eduardo Saverin
 
 Co-fondateur brésilien de Facebook / Meta et co-fondateur de B Capital
 
@@ -3617,7 +3617,7 @@ Co-fondateur brésilien de Facebook / Meta et co-fondateur de B Capital
 X · LinkedIn
 INSIDERS #2
 
-## 🇫🇷Augustin Sayer
+## France Augustin Sayer
 
 Partner chez OVNI Capital (capital-risque transatlantique)
 
@@ -3628,7 +3628,7 @@ Partner chez OVNI Capital (capital-risque transatlantique)
 Site officiel
 INSIDERS #2
 
-## 🇧🇷Scala Data Centers
+## Brésil Scala Data Centers
 
 Plateforme latino-américaine de data centers hyperscale durables (100 % énergie renouvelable, siège à São Paulo) — co-fondée par Marcos Peigo
 
@@ -3637,7 +3637,7 @@ Plateforme latino-américaine de data centers hyperscale durables (100 % énergi
 Site officiel
 INSIDERS #2
 
-## 🇺🇸Scale AI
+## États-Unis Scale AI
 
 Infrastructure de données et d'évaluation pour modèles d'IA frontière — co-fondée par Alexandr Wang et Lucy Guo
 
@@ -3646,7 +3646,7 @@ Infrastructure de données et d'évaluation pour modèles d'IA frontière — co
 LinkedIn
 INSIDERS #3
 
-## 🇩🇪Gundbert Scherf
+## Allemagne Gundbert Scherf
 
 Co-fondateur et co-CEO d'Helsing (IA de défense européenne)
 
@@ -3655,7 +3655,7 @@ Co-fondateur et co-CEO d'Helsing (IA de défense européenne)
 X · LinkedIn
 INSIDERS #3
 
-## 🇺🇸Brian Schimpf
+## États-Unis Brian Schimpf
 
 Co-fondateur et CEO d'Anduril Industries
 
@@ -3666,7 +3666,7 @@ Co-fondateur et CEO d'Anduril Industries
 X · LinkedIn · Site personnel
 Miroir France
 
-## 🇺🇸Eric Schmidt
+## États-Unis Eric Schmidt
 
 Ancien PDG de Google et co-fondateur du laboratoire open-science Kyutai
 
@@ -3679,7 +3679,7 @@ Ancien PDG de Google et co-fondateur du laboratoire open-science Kyutai
 Portail officiel
 INSIDERS #2
 
-## 🇺🇸SEC (Securities and Exchange Commission)
+## États-Unis SEC (Securities and Exchange Commission)
 
 Autorité fédérale américaine des marchés financiers (dépôts 10-K CoreWeave & NVIDIA)
 
@@ -3688,7 +3688,7 @@ Autorité fédérale américaine des marchés financiers (dépôts 10-K CoreWeav
 Site officiel
 INSIDERS #1, #2
 
-## 🇺🇸Sequoia Capital
+## États-Unis Sequoia Capital
 
 Fonds de capital-risque historique de la Silicon Valley — fondé par Don Valentine (1972)
 
@@ -3696,14 +3696,14 @@ Fonds de capital-risque historique de la Silicon Valley — fondé par Don Valen
 
 INSIDERS #1
 
-## 🇫🇷🇺🇸Ben Serra
+## France États-Unis Ben Serra
 
 Journaliste, créateur et vidéo-reporter
 
 Wayve
 INSIDERS #6
 
-## 🇬🇧Amar Shah
+## Royaume-Uni Amar Shah
 
 Co-fondateur de Wayve
 
@@ -3712,7 +3712,7 @@ Co-fondateur de Wayve
 X · Site personnel
 INSIDERS #6
 
-## 🇺🇸Noah Shinn
+## États-Unis Noah Shinn
 
 Fondateur et CEO d'Instinct AI, auteur de l'article Reflexion
 
@@ -3723,7 +3723,7 @@ Fondateur et CEO d'Instinct AI, auteur de l'article Reflexion
 Site officiel
 INSIDERS #6
 
-## 🇸🇬Shopee
+## Singapour Shopee
 
 Plateforme e-commerce majeure au Brésil (connecteur local Meta Muse, groupe Sea) — fondée par Forrest Li
 
@@ -3732,7 +3732,7 @@ Plateforme e-commerce majeure au Brésil (connecteur local Meta Muse, groupe Sea
 iFood
 INSIDERS #3
 
-## 🇧🇷Patrick Sigrist
+## Brésil Patrick Sigrist
 
 Co-fondateur d'iFood
 
@@ -3741,7 +3741,7 @@ Co-fondateur d'iFood
 X · LinkedIn · Site personnel
 INSIDERS #1
 
-## 🇳🇱🇺🇸Sid Sijbrandij
+## Pays-Bas États-Unis Sid Sijbrandij
 
 Co-fondateur de GitLab
 
@@ -3754,7 +3754,7 @@ Co-fondateur de GitLab
 Site officiel
 INSIDERS #1, #2, #3, #4, #5, #6
 
-## 🇫🇷🇺🇸Silicon Carne
+## France États-Unis Silicon Carne
 
 Média d'investigation Tech à San Francisco co-producteur d'INSIDERS — fondé par Carlos Diaz
 
@@ -3763,7 +3763,7 @@ Média d'investigation Tech à San Francisco co-producteur d'INSIDERS — fondé
 LinkedIn
 Miroir Brésil
 
-## 🇧🇷Luis Silva
+## Brésil Luis Silva
 
 Fondateur et CEO de CloudWalk / InfinitePay (paiements IA & assistant JIM)
 
@@ -3772,7 +3772,7 @@ Fondateur et CEO de CloudWalk / InfinitePay (paiements IA & assistant JIM)
 Wikipedia
 INSIDERS #3
 
-## 🇧🇷Ozires Silva
+## Brésil Ozires Silva
 
 Ingénieur aéronautique (ITA) et fondateur d'Embraer
 
@@ -3781,7 +3781,7 @@ Ingénieur aéronautique (ITA) et fondateur d'Embraer
 Site officiel
 INSIDERS #3
 
-## 🇨🇳SMIC
+## Chine SMIC
 
 Principal fondeur chinois de semi-conducteurs cité dans la souveraineté matérielle face aux embargos — fondé par Richard Chang (2000)
 
@@ -3790,7 +3790,7 @@ Principal fondeur chinois de semi-conducteurs cité dans la souveraineté matér
 X · LinkedIn · Site personnel
 Miroir Brésil
 
-## 🇧🇷Prof. Anderson Soares
+## Brésil Prof. Anderson Soares
 
 Directeur du CEIA-UFG, créateur du 1er Bacharelado en IA du Brésil (Goiânia)
 
@@ -3803,7 +3803,7 @@ Directeur du CEIA-UFG, créateur du 1er Bacharelado en IA du Brésil (Goiânia)
 Wikipedia
 Miroir Brésil
 
-## 🇺🇸🇧🇷Clifford Sobel
+## États-Unis Brésil Clifford Sobel
 
 Co-fondateur de Valor Capital Group et ancien ambassadeur des États-Unis au Brésil
 
@@ -3812,7 +3812,7 @@ Co-fondateur de Valor Capital Group et ancien ambassadeur des États-Unis au Br�
 LinkedIn
 Miroir Brésil
 
-## 🇺🇸🇧🇷Scott Sobel
+## États-Unis Brésil Scott Sobel
 
 Co-fondateur et Founding Partner de Valor Capital Group
 
@@ -3821,7 +3821,7 @@ Co-fondateur et Founding Partner de Valor Capital Group
 Site officiel
 INSIDERS #2
 
-## 🇯🇵SoftBank
+## Japon SoftBank
 
 Groupe technologique et d'investissement japonais (investisseur dans Blip et Stargate) — fondé par Masayoshi Son
 
@@ -3830,7 +3830,7 @@ Groupe technologique et d'investissement japonais (investisseur dans Blip et Sta
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Solinftec
+## Brésil Solinftec
 
 Pionnier brésilien de la Physical AI et robotique agricole autonome (Araçatuba) — fondé par Britaldo Hernandez
 
@@ -3839,7 +3839,7 @@ Pionnier brésilien de la Physical AI et robotique agricole autonome (Araçatuba
 X
 INSIDERS #2
 
-## 🇯🇵Masayoshi Son
+## Japon Masayoshi Son
 
 Fondateur et PDG de SoftBank Group
 
@@ -3848,7 +3848,7 @@ Fondateur et PDG de SoftBank Group
 Vega Robotics
 Miroir Brésil
 
-## 🇧🇷Danilo C. Souza
+## Brésil Danilo C. Souza
 
 Co-fondateur de Vega Robotics (Campinas, spin-off Unicamp)
 
@@ -3857,7 +3857,7 @@ Co-fondateur de Vega Robotics (Campinas, spin-off Unicamp)
 Site officiel
 INSIDERS #2, #3
 
-## 🇺🇸SpaceX & Starlink
+## États-Unis SpaceX & Starlink
 
 Aérospatiale et réseau mondial de connectivité par satellite — fondés par Elon Musk
 
@@ -3866,7 +3866,7 @@ Aérospatiale et réseau mondial de connectivité par satellite — fondés par 
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Speedbird Aero
+## Brésil Speedbird Aero
 
 Pionnier brésilien des drones autonomes de livraison (Franca, SP) — co-fondé par Manoel Coelho et Samuel Salomão
 
@@ -3875,7 +3875,7 @@ Pionnier brésilien des drones autonomes de livraison (Franca, SP) — co-fondé
 X
 Miroir France
 
-## 🇵🇱Mati Staniszewski
+## Pologne Mati Staniszewski
 
 Co-fondateur et CEO d'ElevenLabs (IA vocale)
 
@@ -3884,7 +3884,7 @@ Co-fondateur et CEO d'ElevenLabs (IA vocale)
 Portail officiel
 Miroir France
 
-## 🇫🇷Station F
+## France Station F
 
 Campus parisien emblématique rassemblant plus de 1 000 startups et des programmes IA dédiés (Paris)
 
@@ -3893,7 +3893,7 @@ Campus parisien emblématique rassemblant plus de 1 000 startups et des programm
 X · LinkedIn
 INSIDERS #3
 
-## 🇺🇸Trae Stephens
+## États-Unis Trae Stephens
 
 Co-fondateur d'Anduril Industries et Partner chez Founders Fund
 
@@ -3904,7 +3904,7 @@ Co-fondateur d'Anduril Industries et Partner chez Founders Fund
 X · Site personnel
 INSIDERS #1, #4, #5
 
-## 🇬🇧Mustafa Suleyman
+## Royaume-Uni Mustafa Suleyman
 
 Co-fondateur de DeepMind et CEO de Microsoft AI
 
@@ -3915,7 +3915,7 @@ Co-fondateur de DeepMind et CEO de Microsoft AI
 X · LinkedIn
 INSIDERS #4, #5
 
-## 🇨🇦🇺🇸Ilya Sutskever
+## Canada États-Unis Ilya Sutskever
 
 Co-fondateur d'OpenAI et fondateur de Safe Superintelligence
 
@@ -3926,7 +3926,7 @@ Co-fondateur d'OpenAI et fondateur de Safe Superintelligence
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Suzano
+## Brésil Suzano
 
 Leader mondial de la pâte à papier (client de Tractian) — fondé par Leon Feffer (1924)
 
@@ -3935,7 +3935,7 @@ Leader mondial de la pâte à papier (client de Tractian) — fondé par Leon Fe
 Kaszek
 Miroir Brésil
 
-## 🇦🇷Nicolás Szekasy
+## Argentine Nicolás Szekasy
 
 Co-fondateur et Managing Partner de Kaszek (principal fonds VC d'Amérique latine)
 
@@ -3946,7 +3946,7 @@ T
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Tako
+## Brésil Tako
 
 Startup IA RH & paie, lauréate CB Insights AI 100 2026 (São Paulo) — co-fondée par Fernando Gadotti
 
@@ -3955,7 +3955,7 @@ Startup IA RH & paie, lauréate CB Insights AI 100 2026 (São Paulo) — co-fond
 X · LinkedIn · Blog
 INSIDERS #1, #3, #4
 
-## 🇺🇸Garry Tan
+## États-Unis Garry Tan
 
 Président et PDG de Y Combinator
 
@@ -3968,7 +3968,7 @@ Président et PDG de Y Combinator
 Manus
 INSIDERS #6
 
-## 🇨🇳🇸🇬Zhang Tao
+## Chine Singapour Zhang Tao
 
 Co-fondateur et responsable produit de Manus
 
@@ -3977,7 +3977,7 @@ Co-fondateur et responsable produit de Manus
 X
 INSIDERS #2, #3
 
-## 🇺🇸Marc Tarpenning
+## États-Unis Marc Tarpenning
 
 Co-fondateur historique de Tesla Motors (2003)
 
@@ -3986,7 +3986,7 @@ Co-fondateur historique de Tesla Motors (2003)
 NeuralMind
 INSIDERS #1
 
-## 🇧🇷Patricia Tavares
+## Brésil Patricia Tavares
 
 Co-fondatrice et CEO de NeuralMind (Campinas, spin-off Unicamp)
 
@@ -3995,7 +3995,7 @@ Co-fondatrice et CEO de NeuralMind (Campinas, spin-off Unicamp)
 Gradium
 INSIDERS #3, #4
 
-## 🇫🇷Olivier Teboul
+## France Olivier Teboul
 
 Co-fondateur et CTO de Gradium
 
@@ -4004,7 +4004,7 @@ Co-fondateur et CTO de Gradium
 Site officiel
 INSIDERS #2
 
-## 🇧🇷Tecto Data Centers
+## Brésil Tecto Data Centers
 
 Unité de data centers edge et hyperscale issue de V.tal (Brésil)
 
@@ -4013,7 +4013,7 @@ Unité de data centers edge et hyperscale issue de V.tal (Brésil)
 X
 INSIDERS #5
 
-## 🇸🇪🇺🇸Max Tegmark
+## Suède États-Unis Max Tegmark
 
 Professeur au MIT, Président du Future of Life Institute
 
@@ -4022,7 +4022,7 @@ Professeur au MIT, Président du Future of Life Institute
 Site officiel
 INSIDERS #2, #3
 
-## 🇺🇸Tesla
+## États-Unis Tesla
 
 Véhicules électriques, conduite autonome et robotique — fondée par Martin Eberhard et Marc Tarpenning (co-fondateur et PDG : Elon Musk)
 
@@ -4031,7 +4031,7 @@ Véhicules électriques, conduite autonome et robotique — fondée par Martin E
 Site officiel
 INSIDERS #6
 
-## 🇧🇷Tess AI
+## Brésil Tess AI
 
 Plateforme brésilienne multi-LLM et d'agents IA d'entreprise issue de Pareto (Rio / SF) — co-fondée par Ricardo Barros, Renato Ferreira et Milena Maia
 
@@ -4040,7 +4040,7 @@ Plateforme brésilienne multi-LLM et d'agents IA d'entreprise issue de Pareto (R
 Site officiel
 INSIDERS #4
 
-## 🇫🇷🇺🇸The Bridge
+## France États-Unis The Bridge
 
 Résidence intensive de 8 semaines à San Francisco — programme d'Entrepreneurs First (co-fondé par Matt Clifford et Alice Bentinck)
 
@@ -4049,7 +4049,7 @@ Résidence intensive de 8 semaines à San Francisco — programme d'Entrepreneur
 Site officiel
 INSIDERS #1, #2, #3, #4, #5, #6
 
-## 🇫🇷🇺🇸The Roum
+## France États-Unis The Roum
 
 Organisme de formation et d'acculturation à l'IA — co-fondé par Chloé Roumengas
 
@@ -4058,7 +4058,7 @@ Organisme de formation et d'acculturation à l'IA — co-fondé par Chloé Roume
 X · LinkedIn
 INSIDERS #1, #2, #3
 
-## 🇺🇸Peter Thiel
+## États-Unis Peter Thiel
 
 Co-fondateur de PayPal, Palantir et Founders Fund
 
@@ -4069,7 +4069,7 @@ Co-fondateur de PayPal, Palantir et Founders Fund
 Site officiel
 INSIDERS #4
 
-## 🇺🇸Thinking Machines
+## États-Unis Thinking Machines
 
 Laboratoire d'IA (Thinking Machines Lab, produit Tinker) — fondé par Mira Murati
 
@@ -4078,7 +4078,7 @@ Laboratoire d'IA (Thinking Machines Lab, produit Tinker) — fondé par Mira Mur
 X · LinkedIn
 INSIDERS #6
 
-## 🇩🇪🇺🇸Sebastian Thrun
+## Allemagne États-Unis Sebastian Thrun
 
 Fondateur du projet de conduite autonome Google / Waymo
 
@@ -4089,7 +4089,7 @@ Fondateur du projet de conduite autonome Google / Waymo
 Site officiel
 Miroir Brésil
 
-## 🇧🇷TideWise
+## Brésil TideWise
 
 Startup brésilienne de navires de surface autonomes pour l'inspection maritime (Rio de Janeiro) — co-fondée par Rafael Coelho et Sylvain Joyeux
 
@@ -4098,7 +4098,7 @@ Startup brésilienne de navires de surface autonomes pour l'inspection maritime 
 LinkedIn
 Miroir Brésil
 
-## 🇧🇷Marcos Toledo
+## Brésil Marcos Toledo
 
 Co-fondateur de Canary (fonds VC early-stage IA, São Paulo)
 
@@ -4107,7 +4107,7 @@ Co-fondateur de Canary (fonds VC early-stage IA, São Paulo)
 Ascenty
 INSIDERS #2
 
-## 🇧🇷Chris Torto
+## Brésil Chris Torto
 
 Fondateur et CEO d'Ascenty (infrastructure data centers, Brésil)
 
@@ -4116,7 +4116,7 @@ Fondateur et CEO d'Ascenty (infrastructure data centers, Brésil)
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Tractian
+## Brésil Tractian
 
 Licorne brésilienne d'IA industrielle et capteurs de maintenance prédictive (São Paulo) — co-fondée par Igor Marinelli, Gabriel Lameirinhas et Leonardo Vieira
 
@@ -4125,7 +4125,7 @@ Licorne brésilienne d'IA industrielle et capteurs de maintenance prédictive (S
 X
 INSIDERS #6
 
-## 🇧🇷Luiza Helena Trajano
+## Brésil Luiza Helena Trajano
 
 Présidente du conseil de Magazine Luiza (Magalu)
 
@@ -4134,7 +4134,7 @@ Présidente du conseil de Magazine Luiza (Magalu)
 X · LinkedIn · Site personnel
 INSIDERS #1, #2
 
-## 🇺🇸Michael Truell
+## États-Unis Michael Truell
 
 Co-fondateur et CEO d'Anysphere / Cursor (éditeur de code IA)
 
@@ -4147,7 +4147,7 @@ Co-fondateur et CEO d'Anysphere / Cursor (éditeur de code IA)
 X
 INSIDERS #1, #3
 
-## 🇺🇸Donald Trump
+## États-Unis Donald Trump
 
 45e et 47e Président des États-Unis
 
@@ -4156,7 +4156,7 @@ INSIDERS #1, #3
 Site officiel
 INSIDERS #1
 
-## 🇹🇼TSMC
+## Taïwan TSMC
 
 Premier fondeur mondial de semi-conducteurs basé à Taïwan — fondé par Morris Chang (1987)
 
@@ -4165,7 +4165,7 @@ Premier fondeur mondial de semi-conducteurs basé à Taïwan — fondé par Morr
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Tucano (tucano.sh)
+## Brésil Tucano (tucano.sh)
 
 Agent personnel IA open-source brésilien natif sur WhatsApp — fondé par Eduardo Machado
 
@@ -4174,7 +4174,7 @@ Agent personnel IA open-source brésilien natif sur WhatsApp — fondé par Edua
 Hugging Face
 Miroir Brésil
 
-## 🇧🇷🇩🇪Tucano 3 (Polygl0t)
+## Brésil Allemagne Tucano 3 (Polygl0t)
 
 Initiative open-source de modèles de langage portugais (Université de Bonn / Brésil)
 
@@ -4185,7 +4185,7 @@ U
 Portail officiel
 INSIDERS #5
 
-## 🇺🇸UC Berkeley
+## États-Unis UC Berkeley
 
 Université californienne de référence en sécurité de l'IA
 
@@ -4194,7 +4194,7 @@ Université californienne de référence en sécurité de l'IA
 Portail officiel
 Miroir Brésil
 
-## 🇧🇷UFMG — Universidade Federal de Minas Gerais
+## Brésil UFMG — Universidade Federal de Minas Gerais
 
 Département d'informatique (DCC) de référence en apprentissage automatique (Belo Horizonte)
 
@@ -4203,7 +4203,7 @@ Département d'informatique (DCC) de référence en apprentissage automatique (B
 Portail officiel
 Miroir Brésil
 
-## 🇧🇷UFRGS
+## Brésil UFRGS
 
 Université fédérale du Rio Grande do Sul, pôle de recherche en IA (Porto Alegre)
 
@@ -4212,7 +4212,7 @@ Université fédérale du Rio Grande do Sul, pôle de recherche en IA (Porto Ale
 Portail officiel
 Miroir Brésil
 
-## 🇧🇷UFRJ / COPPE
+## Brésil UFRJ / COPPE
 
 Université fédérale de Rio de Janeiro et son institut d'ingénierie COPPE (recherche IA)
 
@@ -4221,7 +4221,7 @@ Université fédérale de Rio de Janeiro et son institut d'ingénierie COPPE (re
 Portail officiel
 Miroir Brésil
 
-## 🇧🇷UnB — Universidade de Brasília
+## Brésil UnB — Universidade de Brasília
 
 Université fédérale de Brasília (recherche numérique, droit et IA dans la capitale fédérale)
 
@@ -4230,7 +4230,7 @@ Université fédérale de Brasília (recherche numérique, droit et IA dans la c
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Uncover
+## Brésil Uncover
 
 Startup brésilienne d'IA pour la mesure et l'optimisation des investissements marketing (São Paulo) — co-fondée par Daniel Guinezi
 
@@ -4239,7 +4239,7 @@ Startup brésilienne d'IA pour la mesure et l'optimisation des investissements m
 Portail officiel
 Miroir Brésil
 
-## 🇧🇷Unicamp (Recod.ai & Abaporu)
+## Brésil Unicamp (Recod.ai & Abaporu)
 
 Université d'État de Campinas : licence IA, supercalculateur Abaporu et berceau de Maritaca AI
 
@@ -4248,7 +4248,7 @@ Université d'État de Campinas : licence IA, supercalculateur Abaporu et bercea
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Unico
+## Brésil Unico
 
 Licorne brésilienne d'identité numérique, biométrie IA et Human Token (São Paulo) — co-fondée par Diego Martins
 
@@ -4257,7 +4257,7 @@ Licorne brésilienne d'identité numérique, biométrie IA et Human Token (São 
 Portail officiel
 INSIDERS #1, #3
 
-## 🇺🇸Université Cornell
+## États-Unis Université Cornell
 
 Université américaine de recherche (affiliation de l'historien Charles Petersen)
 
@@ -4266,7 +4266,7 @@ Université américaine de recherche (affiliation de l'historien Charles Peterse
 Portail officiel
 INSIDERS #2, #4, #5, #6
 
-## 🇺🇸Université Stanford
+## États-Unis Université Stanford
 
 Université de recherche au cœur de la Silicon Valley & Stanford HAI
 
@@ -4275,7 +4275,7 @@ Université de recherche au cœur de la Silicon Valley & Stanford HAI
 Portail officiel
 INSIDERS #5
 
-## 🇺🇸US AI Safety Institute (NIST)
+## États-Unis US AI Safety Institute (NIST)
 
 Organisme public américain d'audit des modèles de frontière
 
@@ -4284,7 +4284,7 @@ Organisme public américain d'audit des modèles de frontière
 Portail officiel
 Miroir Brésil
 
-## 🇧🇷USP — Universidade de São Paulo (C4AI)
+## Brésil USP — Universidade de São Paulo (C4AI)
 
 Premier pôle universitaire IA d'Amérique latine, hôte du C4AI (USP / IBM / FAPESP)
 
@@ -4295,7 +4295,7 @@ V
 Wikipedia
 INSIDERS #1, #2
 
-## 🇺🇸Don Valentine
+## États-Unis Don Valentine
 
 Fondateur historique de Sequoia Capital (1972)
 
@@ -4304,7 +4304,7 @@ Fondateur historique de Sequoia Capital (1972)
 Site officiel
 Miroir Brésil
 
-## 🇧🇷🇺🇸Valor Capital Group
+## Brésil États-Unis Valor Capital Group
 
 Fonds de capital-risque transfrontalier États-Unis / Brésil — co-fondé par Scott Sobel et Clifford Sobel
 
@@ -4313,7 +4313,7 @@ Fonds de capital-risque transfrontalier États-Unis / Brésil — co-fondé par 
 X
 INSIDERS #3
 
-## 🇺🇸JD Vance
+## États-Unis JD Vance
 
 Vice-Président des États-Unis, ancien investisseur (Mithril Capital)
 
@@ -4322,7 +4322,7 @@ Vice-Président des États-Unis, ancien investisseur (Mithril Capital)
 X · LinkedIn · Blog
 Miroir France
 
-## 🇫🇷🇺🇸Roxanne Varza
+## France États-Unis Roxanne Varza
 
 Directrice de Station F (campus parisien de plus de 1 000 startups)
 
@@ -4335,7 +4335,7 @@ Directrice de Station F (campus parisien de plus de 1 000 startups)
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Vega Robotics
+## Brésil Vega Robotics
 
 Startup brésilienne de vision par ordinateur et robotique industrielle (Empresa-Filha Unicamp, Campinas) — co-fondée par Rafael da Silva Maciel et Danilo C. Souza
 
@@ -4344,7 +4344,7 @@ Startup brésilienne de vision par ordinateur et robotique industrielle (Empresa
 X · LinkedIn
 INSIDERS #1, #3
 
-## 🇨🇴🇧🇷David Vélez
+## Colombie Brésil David Vélez
 
 Co-fondateur et CEO de Nubank
 
@@ -4355,7 +4355,7 @@ Co-fondateur et CEO de Nubank
 Site officiel
 INSIDERS #2
 
-## 🇺🇸Velo Partners
+## États-Unis Velo Partners
 
 Société d'investissement Tech (Partner : Juan Pablo Zurcher)
 
@@ -4364,7 +4364,7 @@ Société d'investissement Tech (Partner : Juan Pablo Zurcher)
 X · LinkedIn
 INSIDERS #2
 
-## 🇺🇸Brian Venturo
+## États-Unis Brian Venturo
 
 Co-fondateur et Chief Strategy Officer de CoreWeave
 
@@ -4375,7 +4375,7 @@ Co-fondateur et Chief Strategy Officer de CoreWeave
 99
 INSIDERS #6
 
-## 🇧🇷Paulo Veras
+## Brésil Paulo Veras
 
 Co-fondateur de 99 (mobilité urbaine, Brésil)
 
@@ -4384,7 +4384,7 @@ Co-fondateur de 99 (mobilité urbaine, Brésil)
 X · LinkedIn
 INSIDERS #1, #3
 
-## 🇨🇦🇺🇸Guillaume Verdon
+## Canada États-Unis Guillaume Verdon
 
 Physicien et fondateur du mouvement e/acc (Beff Jezos)
 
@@ -4395,7 +4395,7 @@ Physicien et fondateur du mouvement e/acc (Beff Jezos)
 X · LinkedIn · Site personnel
 Miroir France
 
-## 🇫🇷Jean-Philippe Vert
+## France Jean-Philippe Vert
 
 Co-fondateur et CEO de Bioptimus (modèles de fondation IA pour la biologie)
 
@@ -4408,7 +4408,7 @@ Co-fondateur et CEO de Bioptimus (modèles de fondation IA pour la biologie)
 Tractian
 Miroir Brésil
 
-## 🇧🇷Leonardo Vieira
+## Brésil Leonardo Vieira
 
 Co-fondateur de Tractian (licorne brésilienne d'IA industrielle)
 
@@ -4417,7 +4417,7 @@ Co-fondateur de Tractian (licorne brésilienne d'IA industrielle)
 Site officiel
 INSIDERS #2
 
-## 🇫🇷🇧🇷Voltalia
+## France Brésil Voltalia
 
 Producteur d'énergies renouvelables partenaire du projet de data center IA ByteDance à Pecém (Ceará) — fondé par Robert Klein (2005)
 
@@ -4428,7 +4428,7 @@ W
 X
 Miroir France
 
-## 🇫🇷Gilles Wainrib
+## France Gilles Wainrib
 
 Co-fondateur d'Owkin (IA pour la recherche biomédicale)
 
@@ -4437,7 +4437,7 @@ Co-fondateur d'Owkin (IA pour la recherche biomédicale)
 X · LinkedIn
 INSIDERS #2
 
-## 🇺🇸Alexandr Wang
+## États-Unis Alexandr Wang
 
 Co-fondateur de Scale AI
 
@@ -4448,7 +4448,7 @@ Co-fondateur de Scale AI
 Site officiel
 Miroir Brésil
 
-## 🇺🇸Warburg Pincus
+## États-Unis Warburg Pincus
 
 Fonds international de private equity investisseur dans Blip — co-fondé par Eric Warburg et Lionel Pincus
 
@@ -4457,7 +4457,7 @@ Fonds international de private equity investisseur dans Blip — co-fondé par E
 X · LinkedIn
 Miroir France
 
-## 🇺🇸Jason Warner
+## États-Unis Jason Warner
 
 Co-fondateur et co-CEO de Poolside (modèles IA de génie logiciel, États-Unis)
 
@@ -4468,7 +4468,7 @@ Co-fondateur et co-CEO de Poolside (modèles IA de génie logiciel, États-Unis)
 Site officiel
 INSIDERS #6
 
-## 🇺🇸Waymo
+## États-Unis Waymo
 
 Véhicules autonomes et flottes de robotaxis (filiale d'Alphabet) — issu du projet Google lancé par Sebastian Thrun, Larry Page et Sergey Brin (co-CEO : Dmitri Dolgov)
 
@@ -4477,7 +4477,7 @@ Véhicules autonomes et flottes de robotaxis (filiale d'Alphabet) — issu du pr
 X · Site personnel
 INSIDERS #4
 
-## 🇺🇸Ronald Wayne
+## États-Unis Ronald Wayne
 
 Co-fondateur d'Apple
 
@@ -4488,7 +4488,7 @@ Co-fondateur d'Apple
 Site officiel
 INSIDERS #6
 
-## 🇬🇧Wayve
+## Royaume-Uni Wayve
 
 Pionnier britannique de l'IA embarquée (Embodied AI) pour la conduite autonome — co-fondé par Alex Kendall et Amar Shah
 
@@ -4497,7 +4497,7 @@ Pionnier britannique de l'IA embarquée (Embodied AI) pour la conduite autonome 
 Site officiel
 INSIDERS #6
 
-## 🇧🇷Wellhub
+## Brésil Wellhub
 
 Plateforme de bien-être d'entreprise (ex-Gympass), connectée à Meta Muse au Brésil — fondée par Cesar Carvalho, João Thayro et Vinicius Ferriani
 
@@ -4506,7 +4506,7 @@ Plateforme de bien-être d'entreprise (ex-Gympass), connectée à Meta Muse au B
 Nubank
 INSIDERS #1, #3
 
-## 🇺🇸🇧🇷Edward Wible
+## États-Unis Brésil Edward Wible
 
 Co-fondateur de Nubank
 
@@ -4515,7 +4515,7 @@ Co-fondateur de Nubank
 Site officiel
 Miroir Brésil
 
-## 🇧🇷WideLabs
+## Brésil WideLabs
 
 Fonderie d'IA souveraine brésilienne, créatrice d'Amazônia IA (Porto Alegre) — co-fondée par Nelson Leoni
 
@@ -4524,7 +4524,7 @@ Fonderie d'IA souveraine brésilienne, créatrice d'Amazônia IA (Porto Alegre) 
 Site officiel
 Miroir Brésil
 
-## 🇧🇷Winnin
+## Brésil Winnin
 
 Plateforme carioca d'analyse de tendances vidéo et culturelles par IA (Rio de Janeiro) — co-fondée par Gian Martinez, Erich Oliveira et Carlos Camolese
 
@@ -4533,7 +4533,7 @@ Plateforme carioca d'analyse de tendances vidéo et culturelles par IA (Rio de J
 X · LinkedIn · Site personnel
 INSIDERS #2
 
-## 🇫🇷🇺🇸Thomas Wolf
+## France États-Unis Thomas Wolf
 
 Co-fondateur et Chief Science Officer de Hugging Face
 
@@ -4546,7 +4546,7 @@ Co-fondateur et Chief Science Officer de Hugging Face
 X · Site personnel
 INSIDERS #4
 
-## 🇺🇸Steve Wozniak
+## États-Unis Steve Wozniak
 
 Co-fondateur d'Apple
 
@@ -4559,7 +4559,7 @@ X
 Site officiel
 INSIDERS #1, #2, #3
 
-## 🇺🇸xAI
+## États-Unis xAI
 
 Laboratoire d'IA créateur de Grok — fondé par Elon Musk (2023)
 
@@ -4570,7 +4570,7 @@ Y
 Site officiel
 INSIDERS #1, #2, #3, #4
 
-## 🇺🇸Y Combinator
+## États-Unis Y Combinator
 
 Accélérateur de startups emblématique basé à San Francisco — co-fondé par Paul Graham, Jessica Livingston, Trevor Blackwell et Robert Tappan Morris
 
@@ -4579,7 +4579,7 @@ Accélérateur de startups emblématique basé à San Francisco — co-fondé pa
 X
 INSIDERS #6
 
-## 🇨🇳🇸🇬Ji Yichao
+## Chine Singapour Ji Yichao
 
 Co-fondateur et Chief Scientist de Manus
 
@@ -4588,7 +4588,7 @@ Co-fondateur et Chief Scientist de Manus
 Wikipedia
 Miroir Brésil
 
-## 🇨🇳Zhang Yiming
+## Chine Zhang Yiming
 
 Fondateur de ByteDance (TikTok)
 
@@ -4599,7 +4599,7 @@ Z
 X · LinkedIn · Page personnelle
 INSIDERS #2
 
-## 🇨🇦🇺🇸Matei Zaharia
+## Canada États-Unis Matei Zaharia
 
 Co-fondateur et CTO de Databricks, créateur d'Apache Spark
 
@@ -4612,7 +4612,7 @@ Co-fondateur et CTO de Databricks, créateur d'Apache Spark
 Site officiel
 INSIDERS #1, #3, #6
 
-## 🇺🇾Zapia
+## Uruguay Zapia
 
 Assistant personnel IA sur WhatsApp très adopté au Brésil (>8 M d'utilisateurs, 19,3 M$ levés, saisine du CADE) — co-fondé par Juan Pablo Pereira, Nicolás Loeff, Martín Alcalá Rubí, Juan Olloniego et Pablo Rodríguez-Bocca
 
@@ -4621,7 +4621,7 @@ Assistant personnel IA sur WhatsApp très adopté au Brésil (>8 M d'utilisateur
 X
 INSIDERS #3, #4
 
-## 🇫🇷Neil Zeghidour
+## France Neil Zeghidour
 
 Co-fondateur et CEO de Gradium (spin-off IA vocale de Kyutai, ex-DeepMind / Meta FAIR)
 
@@ -4630,7 +4630,7 @@ Co-fondateur et CEO de Gradium (spin-off IA vocale de Kyutai, ex-DeepMind / Meta
 Wikipedia
 INSIDERS #3
 
-## 🇨🇳Ren Zhengfei
+## Chine Ren Zhengfei
 
 Fondateur et CEO de Huawei
 
@@ -4639,7 +4639,7 @@ Fondateur et CEO de Huawei
 Wikipedia
 Miroir Brésil
 
-## 🇧🇷Nívio Ziviani
+## Brésil Nívio Ziviani
 
 Professeur émérite à l'UFMG et co-fondateur de Kunumi
 
@@ -4648,7 +4648,7 @@ Professeur émérite à l'UFMG et co-fondateur de Kunumi
 X
 INSIDERS #1, #2, #3, #4, #5
 
-## 🇺🇸Mark Zuckerberg
+## États-Unis Mark Zuckerberg
 
 Co-fondateur et CEO de Meta (stratégie open-weight Llama & IA)
 
@@ -4656,7 +4656,7 @@ Co-fondateur et CEO de Meta (stratégie open-weight Llama & IA)
 
 INSIDERS #2
 
-## 🇺🇸Juan Pablo Zurcher
+## États-Unis Juan Pablo Zurcher
 
 Partner chez Velo Partners, ex-Head of Global Supercharger chez Tesla
 

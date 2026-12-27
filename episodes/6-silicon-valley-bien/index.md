@@ -156,7 +156,7 @@ Silicon Valley (INSIDERS #6) : Les robotaxis Waymo circulent déjà tous les jou
 
 Au Brésil (Pierre, Brasília) : L'application 99 évoque des voitures sans chauffeur au Brésil seulement à l'horizon 2032, avec de lourds obstacles d'infrastructure et de législation ([Gazeta do Povo, 19 déc. 2026](https://www.gazetadopovo.com.br/automoveis/99-carros-sem-motorista-robotaxi-brasil-plano-pode-esbarrar-legislacao/)). Vu de Brasília, l'IA au Brésil ne se résume pas à copier San Francisco : elle se joue sur la capacité du pays à transformer son adoption fulgurante en valeur locale, formation de talents et cadre juridique équilibré.
 
-Miroir France · Bonus éditorial 🇫🇷
+Miroir France · Bonus éditorial France
 
 ## En miroir de INSIDERS #6 : ce qui se passe en France
 

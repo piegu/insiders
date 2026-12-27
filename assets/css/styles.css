@@ -4510,3 +4510,100 @@ a.suggest-source-btn:focus-visible {
         min-width: 4.6rem;
       }
     }
+
+
+/* Drapeaux en images SVG locales (lisibles sous Windows, contrairement aux emojis) */
+.flag-img {
+  width: 1.28em;
+  height: 0.96em;
+  object-fit: cover;
+  display: inline-block;
+  vertical-align: -0.12em;
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px rgba(28, 25, 23, 0.14);
+  flex-shrink: 0;
+}
+.entity-flag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.18rem;
+}
+.entity-flag .flag-img {
+  width: 1.35rem;
+  height: 1.02rem;
+}
+.section-kicker .flag-img,
+.eyebrow-row .flag-img,
+.br-edu-region .flag-img {
+  width: 1.15em;
+  height: 0.86em;
+  margin: 0 0.15em;
+}
+.dir-country-picker {
+  position: relative;
+  min-width: 15rem;
+  flex: 1 1 15rem;
+}
+.dir-country-native {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+.dir-country-picker:not(.is-enhanced) .dir-country-native {
+  position: static;
+  width: 100%;
+  height: auto;
+  opacity: 1;
+  pointer-events: auto;
+}
+.dir-country-btn {
+  display: none;
+  width: 100%;
+  align-items: center;
+  gap: 0.45rem;
+  text-align: left;
+  cursor: pointer;
+}
+.dir-country-picker.is-enhanced .dir-country-btn {
+  display: inline-flex;
+}
+.dir-country-btn-label {
+  flex: 1 1 auto;
+}
+.dir-country-menu {
+  position: absolute;
+  z-index: 40;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  max-height: 18rem;
+  overflow: auto;
+  margin: 0;
+  padding: 0.3rem;
+  list-style: none;
+  background: var(--surface-card, #fff);
+  border: 1px solid var(--outline-variant, #ddd);
+  border-radius: 12px;
+  box-shadow: var(--shadow-card, 0 8px 24px rgba(0,0,0,.08));
+}
+.dir-country-menu[hidden] { display: none; }
+.dir-country-option {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  width: 100%;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  padding: 0.42rem 0.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font: inherit;
+  color: inherit;
+}
+.dir-country-option:hover,
+.dir-country-option[aria-selected="true"] {
+  background: rgba(28, 25, 23, 0.06);
+}

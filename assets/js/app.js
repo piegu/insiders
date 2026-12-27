@@ -294,6 +294,7 @@ function resetFactCheckFilters() {
 // ANNUAIRE (FILTRES & INDEX A-Z SUR HTML PRÉ-RENDU)
 // =========================================================================
 function updateDirectoryUI() {
+  if (typeof syncCountryFlagPicker === 'function') syncCountryFlagPicker();
   const grid = document.getElementById('directory-grid');
   if (!grid) return;
 
@@ -1298,3 +1299,121 @@ document.addEventListener('DOMContentLoaded', function () {
   initStickySubnavAndBackToTop();
   initCleanAnchorScroll();
 });
+
+
+// Filtre pays : menu personnalisé avec drapeaux SVG (les <option> ne peuvent pas afficher d'image).
+function flagAssetRoot() {
+  const link = document.querySelector('link[rel="stylesheet"][href*="assets/css/"]');
+  if (!link) return './';
+  return link.getAttribute('href').replace(/assets\/css\/styles\.css.*$/, '');
+}
+
+function flagImgsForCodes(codes, root) {
+  return String(codes || '').split(',').filter(Boolean).map(code => {
+    const img = document.createElement('img');
+    img.className = 'flag-img';
+    img.src = root + 'assets/images/flags/' + code.trim().toLowerCase() + '.svg';
+    img.alt = '';
+    img.width = 20;
+    img.height = 15;
+    img.decoding = 'async';
+    return img;
+  });
+}
+
+function syncCountryFlagPicker() {
+  const select = document.getElementById('dir-country-select');
+  const picker = document.getElementById('dir-country-picker');
+  if (!select || !picker) return;
+  const btn = picker.querySelector('.dir-country-btn');
+  if (!btn) return;
+  const opt = select.options[select.selectedIndex];
+  const flags = btn.querySelector('.dir-country-btn-flags');
+  const label = btn.querySelector('.dir-country-btn-label');
+  if (label) label.textContent = opt ? opt.textContent.trim() : '';
+  if (flags) {
+    flags.replaceChildren(...flagImgsForCodes(opt ? opt.getAttribute('data-flag-codes') : '', flagAssetRoot()));
+  }
+  picker.querySelectorAll('.dir-country-option').forEach(item => {
+    item.setAttribute('aria-selected', String(item.getAttribute('data-value') === select.value));
+  });
+}
+
+function initCountryFlagPicker() {
+  const select = document.getElementById('dir-country-select');
+  if (!select || document.getElementById('dir-country-picker')) return;
+  const picker = document.createElement('div');
+  picker.className = 'dir-country-picker is-enhanced';
+  picker.id = 'dir-country-picker';
+  select.parentNode.insertBefore(picker, select);
+  picker.appendChild(select);
+  select.classList.add('dir-country-native');
+  select.setAttribute('tabindex', '-1');
+  select.setAttribute('aria-hidden', 'true');
+
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'dir-country-btn form-control';
+  btn.setAttribute('aria-haspopup', 'listbox');
+  btn.setAttribute('aria-expanded', 'false');
+  btn.setAttribute('aria-label', 'Filtrer par pays');
+  const flags = document.createElement('span');
+  flags.className = 'dir-country-btn-flags';
+  const label = document.createElement('span');
+  label.className = 'dir-country-btn-label';
+  btn.appendChild(flags);
+  btn.appendChild(label);
+  picker.appendChild(btn);
+
+  const menu = document.createElement('ul');
+  menu.className = 'dir-country-menu';
+  menu.hidden = true;
+  menu.setAttribute('role', 'listbox');
+  const root = flagAssetRoot();
+  Array.from(select.options).forEach(opt => {
+    const li = document.createElement('li');
+    li.setAttribute('role', 'none');
+    const item = document.createElement('button');
+    item.type = 'button';
+    item.className = 'dir-country-option';
+    item.setAttribute('role', 'option');
+    item.setAttribute('data-value', opt.value);
+    flagImgsForCodes(opt.getAttribute('data-flag-codes'), root).forEach(img => item.appendChild(img));
+    const text = document.createElement('span');
+    text.textContent = opt.textContent.trim();
+    item.appendChild(text);
+    item.addEventListener('click', () => {
+      select.value = opt.value;
+      select.dispatchEvent(new Event('change', { bubbles: true }));
+      if (typeof renderDirectory === 'function') renderDirectory();
+      menu.hidden = true;
+      btn.setAttribute('aria-expanded', 'false');
+      syncCountryFlagPicker();
+    });
+    li.appendChild(item);
+    menu.appendChild(li);
+  });
+  picker.appendChild(menu);
+
+  btn.addEventListener('click', () => {
+    const open = menu.hidden;
+    menu.hidden = !open;
+    btn.setAttribute('aria-expanded', String(open));
+  });
+  document.addEventListener('click', (e) => {
+    if (!picker.contains(e.target)) {
+      menu.hidden = true;
+      btn.setAttribute('aria-expanded', 'false');
+    }
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      menu.hidden = true;
+      btn.setAttribute('aria-expanded', 'false');
+    }
+  });
+  select.addEventListener('change', syncCountryFlagPicker);
+  syncCountryFlagPicker();
+}
+
+document.addEventListener('DOMContentLoaded', initCountryFlagPicker);

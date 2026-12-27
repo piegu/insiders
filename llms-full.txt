@@ -739,7 +739,7 @@ Verdict : Un maillage solide pour lancer et internationaliser, mais le passage p
 
 URL : https://piegu.github.io/insiders/miroir-france/
 
-Bonus éditorial · 🇫🇷 Regard d'un Français installé à Brasília
+Bonus éditorial · France Regard d'un Français installé à Brasília
 
 ### Bonus : Miroir France — le pôle IA européen entre Silicon Valley et Brésil
 
@@ -827,35 +827,35 @@ Le pont Silicon Valley ↔ France ↔ Brésil : la France brille par ses modèle
 
 #### Inria
 
-🇫🇷 National · Recherche numérique · Pilote recherche IA
+France National · Recherche numérique · Pilote recherche IA
 
 - Institut national de recherche en sciences et technologies du numérique, au cœur de la stratégie nationale IA.
 - Joue un rôle moteur dans le transfert technologique et l'essaimage de startups deep tech IA en France.
 
 #### CNRS
 
-🇫🇷 National · Recherche fondamentale · PEPR IA · France 2030
+France National · Recherche fondamentale · PEPR IA · France 2030
 
 - Centre national de la recherche scientifique, co-pilote du programme prioritaire de recherche (PEPR IA) France 2030.
 - Opère via l'IDRIS le supercalculateur Jean Zay, dont la puissance IA a été multipliée par 4 en 2025.
 
 #### Institut PR[AI]RIE-PSAI
 
-🇫🇷 Paris · IA-Cluster France 2030 · 75 M€ France 2030
+France Paris · IA-Cluster France 2030 · 75 M€ France 2030
 
 - Porté par l'ENS-PSL, le CNRS, Inria et l'Université Paris Cité, avec des partenaires industriels internationaux.
 - Devenu PR[AI]RIE-PSAI (dotation 75 M€) pour former et retenir les chercheurs IA de rang mondial à Paris.
 
 #### Institut Polytechnique de Paris (X) & Hi! PARIS
 
-🇫🇷 Saclay · Grandes Écoles · Vivier de fondateurs
+France Saclay · Grandes Écoles · Vivier de fondateurs
 
 - École polytechnique, ENSAE, Télécom Paris et centre interdisciplinaire Hi! PARIS (avec HEC Paris).
 - Fournit une part majeure des chercheurs et co-fondateurs des licornes IA françaises et franco-américaines.
 
 #### Station F
 
-🇫🇷 Paris 13e · Campus startups · Plus de 1 000 startups
+France Paris 13e · Campus startups · Plus de 1 000 startups
 
 - Fondé par Xavier Niel et dirigé par Roxanne Varza, rassemblant plus de 1 000 startups au cœur de Paris (présenté à son inauguration en 2017 comme le plus grand campus de startups au monde).
 - Accueille des programmes dédiés à l'IA (Meta, Microsoft, Mistral AI…) et fait le pont avec les VC internationaux.

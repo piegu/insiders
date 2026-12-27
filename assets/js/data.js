@@ -1914,7 +1914,7 @@ const BRAZIL_MIRROR = {
 };
 
 const FRANCE_MIRROR = {
-  kicker: "Bonus éditorial · 🇫🇷 Regard d'un Français installé à Brasília",
+  kicker: "Bonus éditorial · France Regard d'un Français installé à Brasília",
   title: "Bonus : Miroir France — le pôle IA européen entre Silicon Valley et Brésil",
   lead: "Parce que ce dossier est rédigé par un Français vivant à Brasília, impossible d'observer la Silicon Valley et le Brésil sans un regard analytique sur la France. Paris s'est imposé comme le premier pôle IA d'Europe continentale grâce à son école de mathématiques, à une diaspora française omniprésente dans la Silicon Valley (Yann LeCun, Nicolas Dessaigne, Julien Chaumond, Clément Delangue, Carlos Diaz) et à une stratégie assumée de modèles open-weight et d'infrastructures souveraines. Cette section suit la même ossature que le Miroir Brésil : synthèse, usages, investissements, startups, géographie académique et réglementation.",
   kpis: [
@@ -1973,7 +1973,7 @@ const FRANCE_MIRROR = {
   },
   institutions: [
     {
-      region: "🇫🇷 National · Recherche numérique",
+      region: "France National · Recherche numérique",
       name: "Inria",
       badge: "Pilote recherche IA",
       points: [
@@ -1982,7 +1982,7 @@ const FRANCE_MIRROR = {
       ]
     },
     {
-      region: "🇫🇷 National · Recherche fondamentale",
+      region: "France National · Recherche fondamentale",
       name: "CNRS",
       badge: "PEPR IA · France 2030",
       points: [
@@ -1991,7 +1991,7 @@ const FRANCE_MIRROR = {
       ]
     },
     {
-      region: "🇫🇷 Paris · IA-Cluster France 2030",
+      region: "France Paris · IA-Cluster France 2030",
       name: "Institut PR[AI]RIE-PSAI",
       badge: "75 M€ France 2030",
       points: [
@@ -2000,7 +2000,7 @@ const FRANCE_MIRROR = {
       ]
     },
     {
-      region: "🇫🇷 Saclay · Grandes Écoles",
+      region: "France Saclay · Grandes Écoles",
       name: "Institut Polytechnique de Paris (X) & Hi! PARIS",
       badge: "Vivier de fondateurs",
       points: [
@@ -2009,7 +2009,7 @@ const FRANCE_MIRROR = {
       ]
     },
     {
-      region: "🇫🇷 Paris 13e · Campus startups",
+      region: "France Paris 13e · Campus startups",
       name: "Station F",
       badge: "Plus de 1 000 startups",
       points: [

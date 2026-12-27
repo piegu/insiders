@@ -160,7 +160,7 @@ Bonus législation (regard d'un Français au Brésil — INSIDERS #4)
 
 Le développement rapide de la robotique agricole, des drones (Speedbird) et de l'IA juridique (Enter face à l'OAB) crée au Brésil des frictions réglementaires très concrètes (ANAC pour les drones, ordres professionnels pour le droit et la médecine) qui se règlent souvent avant même l'adoption du Marco Legal général.
 
-Miroir France · Bonus éditorial 🇫🇷
+Miroir France · Bonus éditorial France
 
 ## En miroir de INSIDERS #4 : ce qui se passe en France
 

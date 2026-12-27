@@ -158,7 +158,7 @@ Enjeux loi, gouvernance & éthique (INSIDERS #3)
 
 C'est ici que le regard d'un Français vivant à Brasília prend tout son sens : le Brésil partage avec l'Europe la volonté d'utiliser le droit de la concurrence (CADE ≈ Commission européenne) pour empêcher un monopole d'accès aux agents IA sur WhatsApp, mais sans disposer de la taille de marché de l'UE ni de l'industrie de semi-conducteurs américaine.
 
-Miroir France · Bonus éditorial 🇫🇷
+Miroir France · Bonus éditorial France
 
 ## En miroir de INSIDERS #3 : ce qui se passe en France
 

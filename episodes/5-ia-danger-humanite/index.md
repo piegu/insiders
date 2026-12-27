@@ -156,7 +156,7 @@ Silicon Valley (INSIDERS #5) : Opposition philosophique sur le devenir de l'huma
 
 Au Brésil (Pierre, Brasília) : Le débat porte sur l'inclusion éducative, la réduction des inégalités d'accès à l'IA et la souveraineté des données nationales.
 
-Miroir France · Bonus éditorial 🇫🇷
+Miroir France · Bonus éditorial France
 
 ## En miroir de INSIDERS #5 : ce qui se passe en France
 
