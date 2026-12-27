@@ -26,11 +26,16 @@ const state = {
   glossaryCat: 'all'
 };
 
+let spotlightActiveIndex = -1;
 let macroChartInstance = null;
 let brazilUsageChartInstance = null;
 
 function relUrl(subpath) {
   return ROOT + subpath.replace(/^\/+/, '');
+}
+
+function anchorSlug(name) {
+  return String(name || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 }
 
 function episodeUrl(epId) {
@@ -551,7 +556,8 @@ function handleSpotlightInput(rawQuery) {
           badgeClass: 'badge-terracotta',
           title: ep.code + ' — ' + ep.shortTitle,
           sub: ep.hook,
-          href: episodeUrl(ep.id)
+          href: episodeUrl(ep.id) + '#ep-video',
+          hubHref: relUrl('episodes/#ep-hub-' + ep.id)
         });
       }
     });
@@ -581,7 +587,7 @@ function handleSpotlightInput(rawQuery) {
           badgeClass: 'badge-amber',
           title: ent.name,
           sub: ent.role,
-          href: relUrl('annuaire/?q=' + encodeURIComponent(ent.name))
+          href: relUrl('annuaire/#ent-' + anchorSlug(ent.name))
         });
       }
     });
@@ -596,7 +602,7 @@ function handleSpotlightInput(rawQuery) {
           badgeClass: 'badge-petrol',
           title: g.term,
           sub: g.definition.slice(0, 110) + '…',
-          href: relUrl('glossaire-ia/')
+          href: relUrl('glossaire-ia/#gl-' + anchorSlug(g.term))
         });
       }
     });
@@ -608,7 +614,7 @@ function handleSpotlightInput(rawQuery) {
       badgeClass: 'badge-sage',
       title: 'Dossier Miroir Brésil (8 sections, 9 tableaux)',
       sub: 'Usages, PBIA, PL 2338, startups IA, universités et VC au Brésil',
-      href: relUrl('miroir-bresil/')
+      href: relUrl('miroir-bresil/#br-sec-summary')
     });
   }
   if ('france mistral ai act cnil bpifrance paris saclay'.includes(q)) {
@@ -617,7 +623,7 @@ function handleSpotlightInput(rawQuery) {
       badgeClass: 'badge-petrol',
       title: 'Dossier Miroir France (6 sections, 6 tableaux)',
       sub: 'Usages INSEE, investissements, startups, clusters IA et AI Act',
-      href: relUrl('miroir-france/')
+      href: relUrl('miroir-france/#fr-sec-summary')
     });
   }
 
@@ -627,15 +633,18 @@ function handleSpotlightInput(rawQuery) {
     return;
   }
 
-  resultsEl.innerHTML = matches.slice(0, 10).map(m =>
-    '<a class="spotlight-item" href="' + m.href + '">' +
-      '<div style="display:flex;align-items:center;justify-content:space-between;gap:0.5rem;">' +
+  const onEpisodesHub = !!document.getElementById('ep-hub-1');
+  resultsEl.innerHTML = matches.slice(0, 10).map((m, i) => {
+    const href = (onEpisodesHub && m.hubHref) ? m.hubHref : m.href;
+    return '<a class="spotlight-item" id="spotlight-opt-' + i + '" role="option" href="' + href + '">' +
+      '<span class="spotlight-item-head">' +
         '<span class="spotlight-item-title">' + m.title + '</span>' +
         '<span class="badge ' + m.badgeClass + '">' + m.type + '</span>' +
-      '</div>' +
+      '</span>' +
       '<span class="spotlight-item-sub">' + m.sub + '</span>' +
-    '</a>'
-  ).join('');
+    '</a>';
+  }).join('');
+  spotlightActiveIndex = -1;
   resultsEl.classList.add('is-open');
 }
 
@@ -650,6 +659,156 @@ function clearSpotlight() {
   }
   if (clearBtn) clearBtn.classList.remove('is-visible');
 }
+
+// --- Spotlight : aller à la cible exacte (fiche, épisode, fact-check, concept) ---
+function spotlightItems() {
+  const resultsEl = document.getElementById('spotlight-results');
+  if (!resultsEl || !resultsEl.classList.contains('is-open')) return [];
+  return Array.from(resultsEl.querySelectorAll('a.spotlight-item'));
+}
+
+function setSpotlightActive(index) {
+  const items = spotlightItems();
+  if (!items.length) { spotlightActiveIndex = -1; return; }
+  const n = items.length;
+  spotlightActiveIndex = ((index % n) + n) % n;
+  items.forEach((it, i) => {
+    const active = i === spotlightActiveIndex;
+    it.classList.toggle('is-active', active);
+    it.setAttribute('aria-selected', active ? 'true' : 'false');
+  });
+  const el = items[spotlightActiveIndex];
+  if (el && typeof el.scrollIntoView === 'function') el.scrollIntoView({ block: 'nearest' });
+  const input = document.getElementById('spotlight-search');
+  if (input) input.setAttribute('aria-activedescendant', el.id);
+}
+
+function closeSpotlightResults() {
+  const resultsEl = document.getElementById('spotlight-results');
+  if (resultsEl) resultsEl.classList.remove('is-open');
+  spotlightActiveIndex = -1;
+  const input = document.getElementById('spotlight-search');
+  if (input) input.removeAttribute('aria-activedescendant');
+}
+
+// Si les filtres de la page masquent la cible, on les réinitialise pour la rendre visible.
+function revealSearchTarget(target) {
+  if (!target) return false;
+  const hidden = () => target.style.display === 'none' || getComputedStyle(target).display === 'none';
+  if (!hidden()) return false;
+  if (target.classList.contains('entity-card') && typeof resetDirectory === 'function') resetDirectory();
+  else if (target.classList.contains('glossary-card') && typeof setGlossaryCat === 'function') setGlossaryCat('all');
+  else if (target.classList.contains('fc-card') && typeof resetFactCheckFilters === 'function') resetFactCheckFilters();
+  else if (target.closest && target.closest('[data-br-startup-group]') && typeof setBrazilStartupFilter === 'function') setBrazilStartupFilter('all');
+  if (hidden()) {
+    // Dernier recours : on réaffiche la cible elle-même.
+    target.style.display = '';
+  }
+  return true;
+}
+
+function highlightSearchTarget(target) {
+  if (!target) return;
+  document.querySelectorAll('.is-search-target').forEach(el => el.classList.remove('is-search-target'));
+  // Relance l'animation même si la même cible est choisie deux fois.
+  void target.offsetWidth;
+  target.classList.add('is-search-target');
+  clearTimeout(highlightSearchTarget._t);
+  highlightSearchTarget._t = setTimeout(() => target.classList.remove('is-search-target'), 3600);
+}
+
+function idFromHash(hash) {
+  if (!hash || hash.length < 2) return '';
+  try { return decodeURIComponent(hash.slice(1)); } catch (_) { return hash.slice(1); }
+}
+
+function goToSearchTarget(hash, updateHistory) {
+  const id = idFromHash(hash);
+  const target = id ? document.getElementById(id) : null;
+  if (!target) return false;
+  revealSearchTarget(target);
+  closeSpotlightResults();
+  if (updateHistory) {
+    if (history && history.pushState) history.pushState(null, '', '#' + id);
+    else location.hash = '#' + id;
+  }
+  const settle = () => { if (typeof scrollToAnchorCleanly === 'function') scrollToAnchorCleanly('#' + id, 'auto'); };
+  settle();
+  [80, 220, 450, 800].forEach(ms => setTimeout(settle, ms));
+  highlightSearchTarget(target);
+  if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
+  try { target.focus({ preventScroll: true }); } catch (_) {}
+  return true;
+}
+
+function samePageUrl(url) {
+  const norm = p => p.replace(/index\.html$/, '');
+  return url.origin === location.origin && norm(url.pathname) === norm(location.pathname);
+}
+
+function activateSpotlightItem(link) {
+  if (!link) return;
+  const href = link.getAttribute('href') || '';
+  let url;
+  try { url = new URL(href, location.href); } catch (_) { return; }
+  if (url.hash && samePageUrl(url) && document.getElementById(idFromHash(url.hash))) {
+    goToSearchTarget(url.hash, true);
+    return;
+  }
+  // Autre page : navigation normale ; à l'arrivée, l'ancre est révélée, recalée et surlignée.
+  closeSpotlightResults();
+  window.location.href = url.href;
+}
+
+function initSpotlightNavigation() {
+  const input = document.getElementById('spotlight-search');
+  const resultsEl = document.getElementById('spotlight-results');
+  if (!input || !resultsEl) return;
+  resultsEl.setAttribute('role', 'listbox');
+  input.setAttribute('role', 'combobox');
+  input.setAttribute('aria-controls', 'spotlight-results');
+  input.setAttribute('aria-autocomplete', 'list');
+
+  resultsEl.addEventListener('click', (e) => {
+    const link = e.target.closest && e.target.closest('a.spotlight-item');
+    if (!link || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    activateSpotlightItem(link);
+  });
+
+  input.addEventListener('keydown', (e) => {
+    const items = spotlightItems();
+    if (e.key === 'ArrowDown' && items.length) {
+      e.preventDefault();
+      setSpotlightActive(spotlightActiveIndex + 1);
+    } else if (e.key === 'ArrowUp' && items.length) {
+      e.preventDefault();
+      setSpotlightActive(spotlightActiveIndex <= 0 ? items.length - 1 : spotlightActiveIndex - 1);
+    } else if (e.key === 'Enter' && items.length) {
+      e.preventDefault();
+      activateSpotlightItem(items[spotlightActiveIndex >= 0 ? spotlightActiveIndex : 0]);
+    } else if (e.key === 'Escape') {
+      closeSpotlightResults();
+    }
+  });
+
+  // Arrivée par URL avec ancre (même page rechargée ou autre page) : révéler puis surligner.
+  function revealFromHash() {
+    const id = idFromHash(location.hash);
+    const target = id ? document.getElementById(id) : null;
+    if (!target) return;
+    const changed = revealSearchTarget(target);
+    if (/^(ent-|gl-|fc-|ep-hub-|ep-video$|br-sec-summary$|fr-sec-summary$)/.test(id)) highlightSearchTarget(target);
+    if (changed && typeof scrollToAnchorCleanly === 'function') {
+      [0, 120, 400].forEach(ms => setTimeout(() => scrollToAnchorCleanly(location.hash, 'auto'), ms));
+    }
+  }
+  revealFromHash();
+  window.addEventListener('hashchange', () => setTimeout(revealFromHash, 0));
+  window.addEventListener('pageshow', () => setTimeout(revealFromHash, 0));
+}
+
+document.addEventListener('DOMContentLoaded', initSpotlightNavigation);
 
 // =========================================================================
 // FORMULAIRE DE CONTACT

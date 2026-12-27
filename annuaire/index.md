@@ -318,14 +318,14 @@ Startup brésilienne d'audit médical et détection de fraudes santé par IA (S�
 
 [arvo.com.br](https://arvo.com.br)
 
-Mapa IA Brasil
+Site officiel
 INSIDERS #2
 
 ## 🇧🇷ASALYS
 
 Technologie brésilienne d'optimisation et de réduction des coûts d'appels aux modèles IA (couche FinOps locale)
 
-[mapaiabr.com.br](https://mapaiabr.com.br)
+[asalys.com.br](https://asalys.com.br)
 
 Site officiel
 INSIDERS #2
@@ -673,14 +673,14 @@ Plateforme d'analyse de startups et auteure du classement annuel AI 100 — co-f
 
 [cbinsights.com](https://cbinsights.com)
 
-UFG / Jornal UFG
+Portail officiel
 Miroir Brésil
 
 ## 🇧🇷CEIA-UFG (Université fédérale de Goiás)
 
 Centre d'excellence en IA & incubateur / pépinière de startups IA, dirigé par le Prof. Anderson Soares (Goiânia)
 
-[jornal.ufg.br/n/119862-ufg-cria-a-primeira-graduacao-em-inteligencia-artificial-do-pais](https://jornal.ufg.br/n/119862-ufg-cria-a-primeira-graduacao-em-inteligencia-artificial-do-pais)
+[ceia.ufg.br](https://ceia.ufg.br)
 
 Portail officiel
 INSIDERS #5
@@ -1089,14 +1089,14 @@ Plateforme collaborative d'agents IA d'entreprise multi-modèles (Paris) — co-
 
 [dust.tt](https://dust.tt)
 
-LinkedIn
+Site officiel
 INSIDERS #4
 
 ## 🇫🇷🇺🇸Dyssonance AI
 
 Laboratoire d'IA fondé par Jennifer Prendki (ex-Google DeepMind)
 
-[linkedin.com/in/jennifer-prendki](https://linkedin.com/in/jennifer-prendki)
+[dyssonance.ai](https://dyssonance.ai)
 
 E
 
@@ -1183,14 +1183,14 @@ Investisseur de talents et opérateur du programme The Bridge à San Francisco �
 
 F
 
-Archives Silicon Valley
+Site officiel (archive)
 INSIDERS #1
 
 ## 🇺🇸Fairchild Semiconductor
 
 Pionnier historique du silicium dans la Silicon Valley (financé par la défense US) — fondé en 1957 par les « Traitorous Eight » (dont Robert Noyce et Gordon Moore)
 
-[intel.com](https://intel.com)
+[web.archive.org/web/2017/https://www.fairchildsemi.com/](https://web.archive.org/web/2017/https://www.fairchildsemi.com/)
 
 Portail officiel
 Miroir Brésil
@@ -1210,14 +1210,14 @@ Agence fédérale américaine de concurrence et d'antitrust
 
 [ftc.gov](https://ftc.gov)
 
-CEIA-UFG
+Site officiel
 Miroir Brésil
 
 ## 🇧🇷Feixe Labs
 
 Startup brésilienne d'IA issue de l'écosystème CEIA-UFG (Goiânia)
 
-[ceia.ufg.br](https://ceia.ufg.br)
+[feixe.ai](https://feixe.ai)
 
 Pareto / Tess AI
 INSIDERS #6
@@ -1455,14 +1455,14 @@ Co-fondateur de Y Combinator et essayiste
 
 [linkedin.com/in/paulgraham](https://linkedin.com/in/paulgraham)
 
-Mapa IA Brasil
+Site officiel
 Miroir Brésil
 
 ## 🇧🇷Graviq AI Workforce
 
 Plateforme brésilienne d'agents IA opérationnels pour PME (Curitiba)
 
-[mapaiabr.com.br](https://mapaiabr.com.br)
+[graviq.com.br](https://graviq.com.br)
 
 Anduril
 INSIDERS #3
@@ -1711,14 +1711,14 @@ Institut de mathématiques pures et appliquées et licence mathématiques & IA (
 
 [impa.br](https://impa.br)
 
-MCTI
+Portail officiel
 INSIDERS #1
 
 ## 🇧🇷INIA — Instituto Nacional de Inteligência Artificial
 
 Institut national brésilien d'IA adossé au CIn-UFPE et à Porto Digital (Recife)
 
-[gov.br/mcti](https://gov.br/mcti)
+[inia.org.br](https://inia.org.br)
 
 Site officiel
 INSIDERS #6
@@ -1765,14 +1765,14 @@ Miroir Brésil
 
 [insper.edu.br](https://insper.edu.br)
 
-Business Insider
+Site officiel
 INSIDERS #6
 
 ## 🇺🇸Instinct
 
 Assistant personnel IA viral sur WhatsApp (sauvé sur WhatsApp au Brésil par le CADE) et appli mobile — fondé par Noah Shinn
 
-[businessinsider.com/noah-shinn-instinct-ai-competes-meta-muse-2026-9](https://businessinsider.com/noah-shinn-instinct-ai-competes-meta-muse-2026-9)
+[instinct.com](https://instinct.com)
 
 Portail officiel
 Miroir France
@@ -2882,14 +2882,14 @@ Co-fondateur et directeur de l'ingénierie de Zapia
 
 [zapia.com/about?lang=pt](https://zapia.com/about?lang=pt)
 
-Patria
+Site officiel
 INSIDERS #2
 
 ## 🇧🇷Omnia
 
 Plateforme latino-américaine de data centers IA soutenue par Patria Investimentos
 
-[patria.com](https://patria.com)
+[omniadc.com](https://omniadc.com)
 
 Site officiel
 INSIDERS #1, #2, #3, #4, #5, #6
