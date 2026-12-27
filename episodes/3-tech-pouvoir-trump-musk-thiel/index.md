@@ -5,7 +5,9 @@ description: "Analyse de INSIDERS #3 : influence politique de la Silicon Valley,
 canonical: https://piegu.github.io/insiders/episodes/3-tech-pouvoir-trump-musk-thiel/
 markdown: https://piegu.github.io/insiders/episodes/3-tech-pouvoir-trump-musk-thiel/index.md
 json: https://piegu.github.io/insiders/api/fr/episodes.json
-alternates: {}
+alternates:
+  fr: https://piegu.github.io/insiders/episodes/3-tech-pouvoir-trump-musk-thiel/
+  pt-BR: https://piegu.github.io/insiders/pt-br/episodios/3-tech-poder-trump-musk-thiel/
 datePublished: 2026-12-24
 dateModified: 2026-12-27
 ---

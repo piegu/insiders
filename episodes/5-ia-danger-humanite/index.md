@@ -5,7 +5,9 @@ description: "Analyse de INSIDERS #5 : alignement, sûreté IA, budget sécurit�
 canonical: https://piegu.github.io/insiders/episodes/5-ia-danger-humanite/
 markdown: https://piegu.github.io/insiders/episodes/5-ia-danger-humanite/index.md
 json: https://piegu.github.io/insiders/api/fr/episodes.json
-alternates: {}
+alternates:
+  fr: https://piegu.github.io/insiders/episodes/5-ia-danger-humanite/
+  pt-BR: https://piegu.github.io/insiders/pt-br/episodios/5-ia-perigo-para-humanidade/
 datePublished: 2026-12-24
 dateModified: 2026-12-27
 ---

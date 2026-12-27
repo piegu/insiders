@@ -5,7 +5,9 @@ description: "Décryptage de INSIDERS #2 : revenus IA face aux 2 500 Md$ de CapE
 canonical: https://piegu.github.io/insiders/episodes/2-bulle-ia/
 markdown: https://piegu.github.io/insiders/episodes/2-bulle-ia/index.md
 json: https://piegu.github.io/insiders/api/fr/episodes.json
-alternates: {}
+alternates:
+  fr: https://piegu.github.io/insiders/episodes/2-bulle-ia/
+  pt-BR: https://piegu.github.io/insiders/pt-br/episodios/2-bolha-da-ia/
 datePublished: 2026-12-24
 dateModified: 2026-12-27
 ---

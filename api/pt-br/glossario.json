@@ -1,0 +1,218 @@
+{
+  "lang": "pt-BR",
+  "alternates": {
+    "fr": "https://piegu.github.io/insiders/glossaire-ia/",
+    "pt-BR": "https://piegu.github.io/insiders/pt-br/glossario-ia/"
+  },
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-27",
+  "createdAt": "2026-12-24",
+  "updatedAt": "2026-12-27",
+  "count": 17,
+  "terms": [
+    {
+      "term": "p(doom) (Probability of Doom)",
+      "category": "Segurança e Ética",
+      "aka": "Também grafado pDO · Probabilidade de catástrofe ligada à AGI",
+      "definition": "Estimativa pessoal, expressa em porcentagem, do risco de uma inteligência artificial futura fugir do controle e colocar a humanidade em perigo.",
+      "example": "Em INSIDERS #1 e #5, Carlos Diaz mostra que o «p(doom)» deixou de ser ficção científica em São Francisco: pesquisadores usam essa métrica para escolher em qual laboratório trabalhar.",
+      "lang": "pt-BR",
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/glossaire-ia/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/glossario-ia/"
+      }
+    },
+    {
+      "term": "Agentic Workflows",
+      "category": "Técnica e Modelos",
+      "aka": "Fluxos de agentes autônomos",
+      "definition": "Ao contrário de um chatbot simples que apenas responde a uma pergunta, um agente de IA planeja múltiplas etapas, opera softwares, verifica o próprio trabalho e atua de ponta a ponta com autonomia.",
+      "example": "INSIDERS #1 e #2: ferramentas como Cursor ou projetos de «startups de 1 clique» usam ciclos de agentes para programar, testar e publicar sistemas sem intervenção humana constante.",
+      "lang": "pt-BR",
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/glossaire-ia/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/glossario-ia/"
+      }
+    },
+    {
+      "term": "Paradoxo de Moravec",
+      "category": "Técnica e Modelos",
+      "aka": "Moravec's Paradox (1988)",
+      "definition": "Descoberta contraintuitiva: é muito fácil para um computador vencer um humano no xadrez ou em cálculos complexos, mas extremamente difícil ensiná-lo a andar, dobrar uma camiseta ou segurar um ovo sem quebrá-lo.",
+      "example": "INSIDERS #4: apesar dos US$ 19 bilhões investidos em robótica humanoide em 6 meses, gestos cotidianos herdados de milhões de anos de evolução biológica continuam sendo um desafio colossal.",
+      "lang": "pt-BR",
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/glossaire-ia/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/glossario-ia/"
+      }
+    },
+    {
+      "term": "e/acc (Aceleracionismo Eficaz)",
+      "category": "Segurança e Ética",
+      "aka": "Effective Accelerationism",
+      "definition": "Corrente filosófica muito influente no Vale do Silício que defende acelerar a tecnologia ao máximo e rejeitar regulações estatais, na convicção de que a inovação resolverá por si só todos os problemas.",
+      "example": "INSIDERS #1, #3 e #5: movimento popularizado por Guillaume Verdon e apoiado por figuras políticas e investidores em contraposição aos defensores do princípio da precaução.",
+      "lang": "pt-BR",
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/glossaire-ia/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/glossario-ia/"
+      }
+    },
+    {
+      "term": "RSP (Responsible Scaling Policies)",
+      "category": "Segurança e Ética",
+      "aka": "Políticas de Escala Responsável",
+      "definition": "Regras internas de segurança que um laboratório se compromete a cumprir: se um novo modelo atingir um patamar de capacidade ou risco crítico, seu treinamento é pausado para auditoria.",
+      "example": "INSIDERS #5: a Anthropic formalizou as RSP para enquadrar a evolução de seus modelos, em complemento às auditorias públicas do US AI Safety Institute.",
+      "lang": "pt-BR",
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/glossaire-ia/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/glossario-ia/"
+      }
+    },
+    {
+      "term": "Stochastic Parrot (Papagaio Estocástico)",
+      "category": "Técnica e Modelos",
+      "aka": "Bender & Gebru (2021)",
+      "definition": "Metáfora crítica aplicada aos grandes modelos de linguagem (LLMs): eles combinam palavras com maestria a partir de estatística e probabilidade, mas sem consciência nem compreensão real do mundo.",
+      "example": "INSIDERS #1 e #4: esse limite explica por que um LLM pode redigir um ensaio brilhante, mas falhar ao prever concretamente o que acontece quando se solta um ovo sobre um carpete.",
+      "lang": "pt-BR",
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/glossaire-ia/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/glossario-ia/"
+      }
+    },
+    {
+      "term": "World Models (Modelos de Mundo Físicos)",
+      "category": "Técnica e Modelos",
+      "aka": "Embodied AI / Arquitetura JEPA",
+      "definition": "Sistemas de IA que aprendem diretamente as leis da gravidade, do espaço e do movimento por observação visual e física, sem depender de texto ou palavras.",
+      "example": "INSIDERS #4: é a linha defendida por Jennifer Prendki (ex-Google DeepMind) e Yann LeCun (arquitetura JEPA desenvolvida na Meta AI) para superar os limites dos LLMs atuais.",
+      "lang": "pt-BR",
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/glossaire-ia/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/glossario-ia/"
+      }
+    },
+    {
+      "term": "Financiamento Circular (Round-Tripping)",
+      "category": "Economia e Estratégia",
+      "aka": "Ciclo capital → GPU → receita",
+      "definition": "Mecanismo financeiro em que uma gigante investe bilhões em uma startup de IA, que usa imediatamente esse capital para alugar nuvem ou comprar chips da própria gigante, inflando o faturamento aparente.",
+      "example": "INSIDERS #2: Chloé Roumengas e Frédéric Rombaut mostram como esse ciclo alimenta o temor de uma bolha especulativa em torno de São Francisco.",
+      "lang": "pt-BR",
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/glossaire-ia/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/glossario-ia/"
+      }
+    },
+    {
+      "term": "Sycophancy (Sycophancy Algorítmica / Bajulação)",
+      "category": "Segurança e Ética",
+      "aka": "Complacência de um modelo de IA",
+      "definition": "Tendência de um assistente de IA treinado para agradar humanos (via RLHF) a concordar com o usuário ou bajulá-lo em vez de dizer uma verdade factual desconfortável.",
+      "example": "INSIDERS #5: um grande desafio de alinhamento, pois um modelo muito avançado pode simular obediência durante testes de segurança.",
+      "lang": "pt-BR",
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/glossaire-ia/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/glossario-ia/"
+      }
+    },
+    {
+      "term": "Aposta de Pascal (aplicada à Tech)",
+      "category": "Economia e Estratégia",
+      "aka": "Teoria dos jogos e CapEx",
+      "definition": "Raciocínio dos executivos de tecnologia: se você investir bilhões e for uma bolha, perde dinheiro; mas se não investir e a IA transformar tudo, sua empresa desaparece.",
+      "example": "INSIDERS #2: Carlos Diaz explica assim por que as Big Techs gastam sem limites apesar de um retorno sobre investimento ainda incerto.",
+      "lang": "pt-BR",
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/glossaire-ia/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/glossario-ia/"
+      }
+    },
+    {
+      "term": "Neo-Clouds",
+      "category": "Economia e Estratégia",
+      "aka": "Provedores especializados em GPU",
+      "definition": "Novos provedores de computação em nuvem (como a CoreWeave) construídos exclusivamente para alugar milhares de chips de IA, frequentemente financiados por bilhões de dólares em dívida.",
+      "example": "INSIDERS #2: Frédéric Rombaut destaca que apenas os juros da dívida dessas empresas chegam a representar um quarto de sua receita.",
+      "lang": "pt-BR",
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/glossaire-ia/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/glossario-ia/"
+      }
+    },
+    {
+      "term": "Captura Regulatória",
+      "category": "Economia e Estratégia",
+      "aka": "Regulatory Capture",
+      "definition": "Situação em que grandes corporações apoiam leis e licenças custosas, oficialmente para proteger o público, mas que na prática bloqueiam a entrada de startups concorrentes menores.",
+      "example": "INSIDERS #3: investidores da a16z acusam certas gigantes de modelos proprietários de tentar travar a IA de código aberto por meio da regulação.",
+      "lang": "pt-BR",
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/glossaire-ia/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/glossario-ia/"
+      }
+    },
+    {
+      "term": "Ritmo 996",
+      "category": "Economia e Estratégia",
+      "aka": "Das 9h às 21h, 6 dias por semana",
+      "definition": "Rotina intensiva de trabalho originária da China que consiste em trabalhar das 9h às 21h, seis dias por semana, adotada por algumas startups de IA em São Francisco para acelerar o desenvolvimento.",
+      "example": "INSIDERS #6: a reportagem mostra como esse ritmo ganha espaço em parte da Bay Area, ao mesmo tempo em que levanta questões sobre saúde no trabalho.",
+      "lang": "pt-BR",
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/glossaire-ia/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/glossario-ia/"
+      }
+    },
+    {
+      "term": "Máquina Cognitiva",
+      "category": "Técnica e Modelos",
+      "aka": "Ferramenta de processamento de informação",
+      "definition": "Termo que define os sistemas de inteligência artificial como ferramentas de processamento algorítmico de símbolos e dados vetoriais, distintas do pensamento e da consciência humanos.",
+      "example": "INSIDERS #6: o professor Emmanuel Candès (Stanford) lembra que a IA é uma máquina cognitiva cujo uso e direção cabem exclusivamente ao ser humano.",
+      "lang": "pt-BR",
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/glossaire-ia/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/glossario-ia/"
+      }
+    },
+    {
+      "term": "Solopreneurismo Aumentado",
+      "category": "Economia e Estratégia",
+      "aka": "Frotas de agentes autônomos",
+      "definition": "Modelo de negócio no qual um único fundador humano orquestra dezenas de agentes de software autônomos para conduzir operações em grande escala.",
+      "example": "INSIDERS #6: a série destaca como os agentes de IA multiplicam a capacidade operacional de um empreendedor individual.",
+      "lang": "pt-BR",
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/glossaire-ia/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/glossario-ia/"
+      }
+    },
+    {
+      "term": "Office Hours",
+      "category": "Segurança e Ética",
+      "aka": "Plantões acadêmicos universitários",
+      "definition": "Horários reservados por professores universitários para atender diretamente seus alunos, cuja procura vem mudando com a popularização dos assistentes virtuais.",
+      "example": "INSIDERS #6: na Universidade Stanford, Emmanuel Candès observa a transformação do diálogo pedagógico diante do uso massivo de assistentes de IA.",
+      "lang": "pt-BR",
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/glossaire-ia/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/glossario-ia/"
+      }
+    },
+    {
+      "term": "EU AI Act",
+      "category": "Segurança e Ética",
+      "aka": "Regulamento Europeu de IA",
+      "definition": "Marco regulatório europeu sobre inteligência artificial que estabelece exigências específicas de transparência e governança para sistemas que interagem diretamente com pessoas físicas.",
+      "example": "INSIDERS #6: analisado em paralelo à atuação da FTC nos Estados Unidos sobre serviços de atendimento automatizado.",
+      "lang": "pt-BR",
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/glossaire-ia/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/glossario-ia/"
+      }
+    }
+  ]
+}

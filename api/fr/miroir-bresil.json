@@ -1,10 +1,13 @@
 {
-  "lang": "fr",
-  "alternates": {},
   "datePublished": "2026-12-24",
   "dateModified": "2026-12-27",
   "createdAt": "2026-12-24",
   "updatedAt": "2026-12-27",
+  "lang": "fr",
+  "alternates": {
+    "fr": "https://piegu.github.io/insiders/miroir-bresil/",
+    "pt-BR": "https://piegu.github.io/insiders/pt-br/espelho-brasil/"
+  },
   "html": "https://piegu.github.io/insiders/miroir-bresil/",
   "markdown": "https://piegu.github.io/insiders/miroir-bresil/index.md",
   "title": "Miroir Brésil IA : 8 dossiers, usages, startups et lois",

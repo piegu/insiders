@@ -5,7 +5,9 @@ description: "Décryptage de INSIDERS #6 : utopie tech, impact social et travail
 canonical: https://piegu.github.io/insiders/episodes/6-silicon-valley-bien/
 markdown: https://piegu.github.io/insiders/episodes/6-silicon-valley-bien/index.md
 json: https://piegu.github.io/insiders/api/fr/episodes.json
-alternates: {}
+alternates:
+  fr: https://piegu.github.io/insiders/episodes/6-silicon-valley-bien/
+  pt-BR: https://piegu.github.io/insiders/pt-br/episodios/6-vale-do-silicio-quer-nosso-bem/
 datePublished: 2026-12-24
 dateModified: 2026-12-27
 ---

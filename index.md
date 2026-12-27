@@ -5,7 +5,9 @@ description: "Exploration et fact-checking sourcé par Pierre Guillou sur la ré
 canonical: https://piegu.github.io/insiders/
 markdown: https://piegu.github.io/insiders/index.md
 json: https://piegu.github.io/insiders/api/index.json
-alternates: {}
+alternates:
+  fr: https://piegu.github.io/insiders/
+  pt-BR: https://piegu.github.io/insiders/pt-br/
 datePublished: 2026-12-24
 dateModified: 2026-12-27
 ---
@@ -16,7 +18,7 @@ Site créé le 24 décembre 2026 · Dernière mise à jour le 27 décembre 2026.
 
 Dossier d'Investigation & Vérification Scientifique
 
-# INSIDERS Dans les coulisses de l'IA dans la Silicon Valley ... vue depuis le Brésil et la France
+# INSIDERS Dans les coulisses del'IA dans la Silicon Valley... vue depuis le Brésil et la France
 
 Série appréciée et enrichie par
 [Pierre Guillou](https://www.linkedin.com/in/pierreguillou/)
@@ -55,56 +57,23 @@ Série documentaire · 6 volets (Intégrale)
 
 Chaque épisode dispose de sa propre page dédiée: vidéo YouTube intégrée, 5 thèses majeures, opportunités business, verbatims, fact-checking ciblé et regard croisé depuis le Brésil et la France.
 
-INSIDERS #1
-24:48 · 197K vues
-
-### Au cœur de la Silicon Valley
-
-San Francisco, ses origines militaires oubliées, les agents autonomes et le choc entre accélérationnistes et « Doomers ».
-
-Explorer INSIDERS #1→
+INSIDERS #1 24:48 · 197K vues ### Au cœur de la Silicon Valley San Francisco, ses origines militaires oubliées, les agents autonomes et le choc entre accélérationnistes et « Doomers ». Explorer INSIDERS #1→
 
 [Lire la page](./episodes/1-au-coeur-silicon-valley/)
 
-INSIDERS #2
-25:13 · 156K vues
-
-### La bulle de l'IA va-t-elle exploser ?
-
-Financement circulaire, Neo-Clouds surendettés, comparaison avec l'Ozempic et crise du compute à l'université Stanford.
-
-Explorer INSIDERS #2→
+INSIDERS #2 25:13 · 156K vues ### La bulle de l'IA va-t-elle exploser ? Financement circulaire, Neo-Clouds surendettés, comparaison avec l'Ozempic et crise du compute à l'université Stanford. Explorer INSIDERS #2→
 
 [Lire la page](./episodes/2-bulle-ia/)
 
-INSIDERS #3
-20:46 · 134K vues
-
-### Trump, Musk, Thiel… la Tech prend le pouvoir ?
-
-Du bastion démocrate à la Maison-Blanche : PayPal Mafia, JD Vance, DOGE, Defense Tech et révolte contre la FTC.
-
-Explorer INSIDERS #3→
+INSIDERS #3 20:46 · 134K vues ### Trump, Musk, Thiel… la Tech prend le pouvoir ? Du bastion démocrate à la Maison-Blanche : PayPal Mafia, JD Vance, DOGE, Defense Tech et révolte contre la FTC. Explorer INSIDERS #3→
 
 [Lire la page](./episodes/3-tech-pouvoir-trump-musk-thiel/)
 
-INSIDERS #4
-20:47 · 129K vues
-
-### La fabrique des géants de demain
-
-Immersion chez Y Combinator et la Hacker House The Bridge, essor de la robotique et remise en cause des LLM par Jennifer Prendki.
-
-Explorer INSIDERS #4→
+INSIDERS #4 20:47 · 129K vues ### La fabrique des géants de demain Immersion chez Y Combinator et la Hacker House The Bridge, essor de la robotique et remise en cause des LLM par Jennifer Prendki. Explorer INSIDERS #4→
 
 [Lire la page](./episodes/4-fabrique-geants-demain/)
 
-INSIDERS #5
-26:30 · 84K vues
-
-### L'IA est-elle un danger pour l'humanité ?
-
-Alignement, sycophantie, départs d'OpenAI pour la sécurité (Note éditoriale
+INSIDERS #5 26:30 · 84K vues ### L'IA est-elle un danger pour l'humanité ? Alignement, sycophantie, départs d'OpenAI pour la sécurité (Note éditoriale
 
 Pierre Guillou (Français vivant à Brasília) a analysé l'ensemble des 6 épisodes d'INSIDERS pour structurer les thèses exposées, les confronter aux études économiques et scientifiques de référence, et les mettre en miroir avec l'écosystème IA au Brésil et en France.
 

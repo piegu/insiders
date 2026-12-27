@@ -5,7 +5,9 @@ description: "Décryptage de INSIDERS #4 : capital-risque, vitesse de valorisati
 canonical: https://piegu.github.io/insiders/episodes/4-fabrique-geants-demain/
 markdown: https://piegu.github.io/insiders/episodes/4-fabrique-geants-demain/index.md
 json: https://piegu.github.io/insiders/api/fr/episodes.json
-alternates: {}
+alternates:
+  fr: https://piegu.github.io/insiders/episodes/4-fabrique-geants-demain/
+  pt-BR: https://piegu.github.io/insiders/pt-br/episodios/4-fabrica-gigantes-do-amanha/
 datePublished: 2026-12-24
 dateModified: 2026-12-27
 ---

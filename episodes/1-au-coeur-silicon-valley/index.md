@@ -5,7 +5,9 @@ description: "Analyse de INSIDERS #1 : 5 thèses sur l'IA à San Francisco, oppo
 canonical: https://piegu.github.io/insiders/episodes/1-au-coeur-silicon-valley/
 markdown: https://piegu.github.io/insiders/episodes/1-au-coeur-silicon-valley/index.md
 json: https://piegu.github.io/insiders/api/fr/episodes.json
-alternates: {}
+alternates:
+  fr: https://piegu.github.io/insiders/episodes/1-au-coeur-silicon-valley/
+  pt-BR: https://piegu.github.io/insiders/pt-br/episodios/1-coracao-do-vale-do-silicio/
 datePublished: 2026-12-24
 dateModified: 2026-12-27
 ---

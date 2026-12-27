@@ -5,7 +5,9 @@ description: "17 définitions claires et illustrées des concepts clés d'INSIDE
 canonical: https://piegu.github.io/insiders/glossaire-ia/
 markdown: https://piegu.github.io/insiders/glossaire-ia/index.md
 json: https://piegu.github.io/insiders/api/fr/glossaire.json
-alternates: {}
+alternates:
+  fr: https://piegu.github.io/insiders/glossaire-ia/
+  pt-BR: https://piegu.github.io/insiders/pt-br/glossario-ia/
 datePublished: 2026-12-24
 dateModified: 2026-12-27
 ---

@@ -5,7 +5,9 @@ description: "Méthodologie de vérification, profil de Pierre Guillou (Françai
 canonical: https://piegu.github.io/insiders/demarche-sources/
 markdown: https://piegu.github.io/insiders/demarche-sources/index.md
 json: https://piegu.github.io/insiders/api/index.json
-alternates: {}
+alternates:
+  fr: https://piegu.github.io/insiders/demarche-sources/
+  pt-BR: https://piegu.github.io/insiders/pt-br/metodologia-fontes/
 datePublished: 2026-12-24
 dateModified: 2026-12-27
 ---

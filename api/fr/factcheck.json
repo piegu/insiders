@@ -1,6 +1,9 @@
 {
   "lang": "fr",
-  "alternates": {},
+  "alternates": {
+    "fr": "https://piegu.github.io/insiders/fact-checking/",
+    "pt-BR": "https://piegu.github.io/insiders/pt-br/fact-checking/"
+  },
   "datePublished": "2026-12-24",
   "dateModified": "2026-12-27",
   "createdAt": "2026-12-24",
@@ -10,7 +13,10 @@
     {
       "id": "fc-1",
       "lang": "fr",
-      "alternates": {},
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/fact-checking/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/fact-checking/"
+      },
       "episode": 1,
       "episodeLabel": "INSIDERS #1",
       "theme": "Emploi & LLM",
@@ -38,7 +44,10 @@
     {
       "id": "fc-2",
       "lang": "fr",
-      "alternates": {},
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/fact-checking/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/fact-checking/"
+      },
       "episode": 1,
       "episodeLabel": "INSIDERS #1",
       "theme": "Emploi & LLM",
@@ -62,7 +71,10 @@
     {
       "id": "fc-3",
       "lang": "fr",
-      "alternates": {},
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/fact-checking/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/fact-checking/"
+      },
       "episode": 1,
       "episodeLabel": "INSIDERS #1",
       "theme": "Régulation & Défense",
@@ -90,7 +102,10 @@
     {
       "id": "fc-4",
       "lang": "fr",
-      "alternates": {},
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/fact-checking/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/fact-checking/"
+      },
       "episode": 2,
       "episodeLabel": "INSIDERS #2",
       "theme": "Économie & Bulle",
@@ -126,7 +141,10 @@
     {
       "id": "fc-5",
       "lang": "fr",
-      "alternates": {},
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/fact-checking/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/fact-checking/"
+      },
       "episode": 2,
       "episodeLabel": "INSIDERS #2",
       "theme": "Économie & Bulle",
@@ -158,7 +176,10 @@
     {
       "id": "fc-6",
       "lang": "fr",
-      "alternates": {},
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/fact-checking/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/fact-checking/"
+      },
       "episode": 3,
       "episodeLabel": "INSIDERS #3",
       "theme": "Régulation & Défense",
@@ -194,7 +215,10 @@
     {
       "id": "fc-7",
       "lang": "fr",
-      "alternates": {},
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/fact-checking/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/fact-checking/"
+      },
       "episode": 3,
       "episodeLabel": "INSIDERS #3",
       "theme": "Régulation & Défense",
@@ -218,7 +242,10 @@
     {
       "id": "fc-8",
       "lang": "fr",
-      "alternates": {},
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/fact-checking/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/fact-checking/"
+      },
       "episode": 4,
       "episodeLabel": "INSIDERS #4",
       "theme": "Robotique & Sécurité",
@@ -250,7 +277,10 @@
     {
       "id": "fc-9",
       "lang": "fr",
-      "alternates": {},
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/fact-checking/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/fact-checking/"
+      },
       "episode": 4,
       "episodeLabel": "INSIDERS #4",
       "theme": "Robotique & Sécurité",
@@ -278,7 +308,10 @@
     {
       "id": "fc-10",
       "lang": "fr",
-      "alternates": {},
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/fact-checking/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/fact-checking/"
+      },
       "episode": 5,
       "episodeLabel": "INSIDERS #5",
       "theme": "Robotique & Sécurité",
@@ -306,7 +339,10 @@
     {
       "id": "fc-11",
       "lang": "fr",
-      "alternates": {},
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/fact-checking/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/fact-checking/"
+      },
       "episode": 6,
       "episodeLabel": "INSIDERS #6",
       "theme": "Emploi & LLM",
@@ -334,7 +370,10 @@
     {
       "id": "fc-12",
       "lang": "fr",
-      "alternates": {},
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/fact-checking/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/fact-checking/"
+      },
       "episode": 6,
       "episodeLabel": "INSIDERS #6",
       "theme": "Régulation & Défense",
@@ -366,7 +405,10 @@
     {
       "id": "fc-13",
       "lang": "fr",
-      "alternates": {},
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/fact-checking/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/fact-checking/"
+      },
       "episode": 6,
       "episodeLabel": "INSIDERS #6",
       "theme": "Robotique & Sécurité",

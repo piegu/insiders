@@ -5,7 +5,9 @@ description: "Dossier complet sur l'IA en France : adoption, levées, startups (
 canonical: https://piegu.github.io/insiders/miroir-france/
 markdown: https://piegu.github.io/insiders/miroir-france/index.md
 json: https://piegu.github.io/insiders/api/fr/miroir-france.json
-alternates: {}
+alternates:
+  fr: https://piegu.github.io/insiders/miroir-france/
+  pt-BR: https://piegu.github.io/insiders/pt-br/espelho-franca/
 datePublished: 2026-12-24
 dateModified: 2026-12-27
 ---

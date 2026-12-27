@@ -6,8 +6,33 @@
 // =========================================================================
 
 const ROOT = typeof window.__INSIDERS_ROOT__ === 'string' ? window.__INSIDERS_ROOT__ : './';
+const IS_PT = /^pt/i.test((document.documentElement && document.documentElement.lang) || window.__INSIDERS_LANG__ || '');
+const ROUTES = IS_PT ? {
+  episodes: 'episodios/',
+  brazil: 'espelho-brasil/',
+  france: 'espelho-franca/',
+  factcheck: 'fact-checking/',
+  directory: 'diretorio/',
+  glossary: 'glossario-ia/',
+  demarche: 'metodologia-fontes/'
+} : {
+  episodes: 'episodes/',
+  brazil: 'miroir-bresil/',
+  france: 'miroir-france/',
+  factcheck: 'fact-checking/',
+  directory: 'annuaire/',
+  glossary: 'glossaire-ia/',
+  demarche: 'demarche-sources/'
+};
 
-const EPISODE_SLUGS = {
+const EPISODE_SLUGS = IS_PT ? {
+  1: '1-coracao-do-vale-do-silicio',
+  2: '2-bolha-da-ia',
+  3: '3-tech-poder-trump-musk-thiel',
+  4: '4-fabrica-gigantes-do-amanha',
+  5: '5-ia-perigo-para-humanidade',
+  6: '6-vale-do-silicio-quer-nosso-bem'
+} : {
   1: '1-au-coeur-silicon-valley',
   2: '2-bulle-ia',
   3: '3-tech-pouvoir-trump-musk-thiel',
@@ -40,7 +65,7 @@ function anchorSlug(name) {
 
 function episodeUrl(epId) {
   const slug = EPISODE_SLUGS[epId];
-  return slug ? relUrl('episodes/' + slug + '/') : relUrl('episodes/');
+  return slug ? relUrl(ROUTES.episodes + slug + '/') : relUrl(ROUTES.episodes);
 }
 
 function scrollToElement(id) {
@@ -129,12 +154,18 @@ function renderChart() {
 
   let config;
   if (state.chartMode === 'revenue') {
-    if (titleEl) titleEl.textContent = "L'équation économique de l'IA : Revenus réels vs Attentes (Md$)";
-    if (capEl) capEl.textContent = "Données citées dans INSIDERS #2 (Frédéric Rombaut & Carlos Diaz) : l'écart entre le chiffre d'affaires actuel des labos IA, le marché médical GLP-1 et les 2 500 Md$ d'ARR requis d'ici 5 ans.";
+    if (titleEl) titleEl.textContent = IS_PT ? "A equação econômica da IA: Receitas reais vs. Expectativas (US$ bi)" : "L'équation économique de l'IA : Revenus réels vs Attentes (Md$)";
+    if (capEl) capEl.textContent = IS_PT ? "Dados citados no INSIDERS #2 (Frédéric Rombaut & Carlos Diaz): a distância entre a receita atual dos laboratórios de IA, o mercado médico GLP-1 e os US$ 2,5 trilhões de ARR necessários em 5 anos." : "Données citées dans INSIDERS #2 (Frédéric Rombaut & Carlos Diaz) : l'écart entre le chiffre d'affaires actuel des labos IA, le marché médical GLP-1 et les 2 500 Md$ d'ARR requis d'ici 5 ans.";
     config = {
       type: 'bar',
       data: {
-        labels: [
+        labels: IS_PT ? [
+          'Labs de IA (est. ano)',
+          'Medicamentos GLP-1 (atual)',
+          'Mercado global de IA (atual)',
+          'VC investidos (6 meses)',
+          'ARR necessário em 5 anos'
+        ] : [
           'Labos IA (est. année)',
           'Médicaments GLP-1 (actuel)',
           'Marché IA global (actuel)',
@@ -142,7 +173,7 @@ function renderChart() {
           'ARR requis dans 5 ans'
         ],
         datasets: [{
-          label: 'Milliards de dollars ($)',
+          label: IS_PT ? 'Bilhões de dólares (US$)' : 'Milliards de dollars ($)',
           data: [65, 110, 150, 600, 2500],
           backgroundColor: [colTerracotta, colSage, colAmber, colPetrol, colTerracotta],
           borderRadius: 8,
@@ -154,13 +185,13 @@ function renderChart() {
         maintainAspectRatio: false,
         plugins: {
           legend: { display: false },
-          tooltip: { callbacks: { label: ctx => ctx.parsed.y + ' Md$' } }
+          tooltip: { callbacks: { label: ctx => ctx.parsed.y + (IS_PT ? ' US$ bi' : ' Md$') } }
         },
         scales: {
           y: {
             beginAtZero: true,
             grid: { color: colGrid },
-            ticks: { color: colText, callback: v => v + ' Md$' }
+            ticks: { color: colText, callback: v => v + (IS_PT ? ' US$ bi' : ' Md$') }
           },
           x: {
             grid: { display: false },
@@ -170,14 +201,14 @@ function renderChart() {
       }
     };
   } else {
-    if (titleEl) titleEl.textContent = "Temps nécessaire pour atteindre > 1 000 Md$ de valorisation (années)";
-    if (capEl) capEl.textContent = "Contraste souligné par Chloé Roumengas dans INSIDERS #4 : Anthropic atteint 1 500 Md$ en 5 ans d'existence, contre 42 ans pour qu'Apple franchisse le seuil des 1 000 Md$.";
+    if (titleEl) titleEl.textContent = IS_PT ? "Tempo necessário para atingir > US$ 1 trilhão de valuation (anos)" : "Temps nécessaire pour atteindre > 1 000 Md$ de valorisation (années)";
+    if (capEl) capEl.textContent = IS_PT ? "Contraste destacado por Chloé Roumengas no INSIDERS #4: a Anthropic atingiu US$ 1,5 trilhão em 5 anos de existência, contra 42 anos para a Apple ultrapassar a marca de US$ 1 trilhão." : "Contraste souligné par Chloé Roumengas dans INSIDERS #4 : Anthropic atteint 1 500 Md$ en 5 ans d'existence, contre 42 ans pour qu'Apple franchisse le seuil des 1 000 Md$.";
     config = {
       type: 'bar',
       data: {
-        labels: ['Apple (pour 1 000 Md$)', 'Anthropic (pour 1 500 Md$)'],
+        labels: IS_PT ? ['Apple (para US$ 1 tri)', 'Anthropic (para US$ 1,5 tri)'] : ['Apple (pour 1 000 Md$)', 'Anthropic (pour 1 500 Md$)'],
         datasets: [{
-          label: 'Années depuis la fondation',
+          label: IS_PT ? 'Anos desde a fundação' : 'Années depuis la fondation',
           data: [42, 5],
           backgroundColor: [colPetrol, colTerracotta],
           borderRadius: 10,
@@ -190,13 +221,13 @@ function renderChart() {
         maintainAspectRatio: false,
         plugins: {
           legend: { display: false },
-          tooltip: { callbacks: { label: ctx => ctx.parsed.x + ' ans' } }
+          tooltip: { callbacks: { label: ctx => ctx.parsed.x + (IS_PT ? ' anos' : ' ans') } }
         },
         scales: {
           x: {
             beginAtZero: true,
             grid: { color: colGrid },
-            ticks: { color: colText, callback: v => v + ' ans' }
+            ticks: { color: colText, callback: v => v + (IS_PT ? ' anos' : ' ans') }
           },
           y: {
             grid: { display: false },
@@ -241,7 +272,7 @@ function updateFactCheckUI() {
   if (banner) {
     if (state.fcEpisode !== 'all') {
       banner.style.display = 'flex';
-      banner.innerHTML = '<span>Filtre actif : <strong>INSIDERS #' + state.fcEpisode + '</strong></span><button type="button" class="pill-tab is-sage is-active" onclick="resetFactCheckFilters()">Afficher tous les épisodes</button>';
+      banner.innerHTML = IS_PT ? ('<span>Filtro ativo: <strong>INSIDERS #' + state.fcEpisode + '</strong></span><button type="button" class="pill-tab is-sage is-active" onclick="resetFactCheckFilters()">Mostrar todos os episódios</button>') : ('<span>Filtre actif : <strong>INSIDERS #' + state.fcEpisode + '</strong></span><button type="button" class="pill-tab is-sage is-active" onclick="resetFactCheckFilters()">Afficher tous les épisodes</button>');
     } else {
       banner.style.display = 'none';
       banner.innerHTML = '';
@@ -265,7 +296,7 @@ function updateFactCheckUI() {
       emptyEl = document.createElement('div');
       emptyEl.id = 'fc-empty-state';
       emptyEl.className = 'empty-state';
-      emptyEl.innerHTML = '<strong>Aucune fiche de fact-checking ne correspond à cette combinaison.</strong><span>Réinitialisez les filtres pour afficher l\'ensemble des vérifications.</span><button type="button" class="pill-tab is-sage is-active" onclick="resetFactCheckFilters()">Afficher tout</button>';
+      emptyEl.innerHTML = IS_PT ? '<strong>Nenhuma ficha de fact-checking corresponde a esta combinação.</strong><span>Redefina os filtros para exibir todas as verificações.</span><button type="button" class="pill-tab is-sage is-active" onclick="resetFactCheckFilters()">Mostrar tudo</button>' : '<strong>Aucune fiche de fact-checking ne correspond à cette combinaison.</strong><span>Réinitialisez les filtres pour afficher l\'ensemble des vérifications.</span><button type="button" class="pill-tab is-sage is-active" onclick="resetFactCheckFilters()">Afficher tout</button>';
       listEl.appendChild(emptyEl);
     }
     emptyEl.style.display = '';
@@ -349,7 +380,7 @@ function updateDirectoryUI() {
       emptyEl.id = 'dir-empty-state';
       emptyEl.className = 'empty-state';
       emptyEl.style.gridColumn = '1 / -1';
-      emptyEl.innerHTML = '<strong>Aucune entité trouvée pour ce filtre.</strong><span>Essayez un autre mot-clé ou réinitialisez les filtres.</span><button type="button" class="pill-tab is-petrol is-active" onclick="resetDirectory()">Réinitialiser l\'annuaire</button>';
+      emptyEl.innerHTML = IS_PT ? '<strong>Nenhuma entidade encontrada para este filtro.</strong><span>Tente outra palavra-chave ou redefina os filtros.</span><button type="button" class="pill-tab is-petrol is-active" onclick="resetDirectory()">Redefinir diretório</button>' : '<strong>Aucune entité trouvée pour ce filtre.</strong><span>Essayez un autre mot-clé ou réinitialisez les filtres.</span><button type="button" class="pill-tab is-petrol is-active" onclick="resetDirectory()">Réinitialiser l\'annuaire</button>';
       grid.appendChild(emptyEl);
     }
     emptyEl.style.display = '';
@@ -412,7 +443,7 @@ function toggleGlossaryExample(targetId, btn) {
   btn.setAttribute('aria-expanded', String(isOpen));
   const labelSpan = btn.querySelector('span');
   if (labelSpan) {
-    labelSpan.textContent = isOpen ? "Masquer l'exemple" : "Voir l'exemple du documentaire";
+    labelSpan.textContent = IS_PT ? (isOpen ? "Ocultar exemplo" : "Ver exemplo do documentário") : (isOpen ? "Masquer l'exemple" : "Voir l'exemple du documentaire");
   }
 }
 
@@ -554,12 +585,12 @@ function handleSpotlightInput(rawQuery) {
       const hay = (ep.title + ' ' + ep.shortTitle + ' ' + ep.pitch + ' ' + ep.theses.map(t => t.title + ' ' + t.desc).join(' ')).toLowerCase();
       if (hay.includes(q)) {
         matches.push({
-          type: 'Épisode',
+          type: IS_PT ? 'Episódio' : 'Épisode',
           badgeClass: 'badge-terracotta',
           title: ep.code + ' — ' + ep.shortTitle,
           sub: ep.hook,
           href: episodeUrl(ep.id) + '#ep-video',
-          hubHref: relUrl('episodes/#ep-hub-' + ep.id)
+          hubHref: relUrl(ROUTES.episodes + '#ep-hub-' + ep.id)
         });
       }
     });
@@ -574,7 +605,7 @@ function handleSpotlightInput(rawQuery) {
           badgeClass: 'badge-sage',
           title: fc.title,
           sub: 'INSIDERS #' + fc.episode + ' · ' + fc.verdict,
-          href: relUrl('fact-checking/#' + fc.id)
+          href: relUrl(ROUTES.factcheck + '#' + fc.id)
         });
       }
     });
@@ -585,11 +616,11 @@ function handleSpotlightInput(rawQuery) {
       const hay = (ent.name + ' ' + ent.role + ' ' + (ent.platform || '') + ' ' + (ent.section || '')).toLowerCase();
       if (hay.includes(q)) {
         matches.push({
-          type: 'Annuaire',
+          type: IS_PT ? 'Diretório' : 'Annuaire',
           badgeClass: 'badge-amber',
           title: ent.name,
           sub: ent.role,
-          href: relUrl('annuaire/#ent-' + anchorSlug(ent.name))
+          href: relUrl(ROUTES.directory + '#ent-' + anchorSlug(ent.name))
         });
       }
     });
@@ -600,37 +631,37 @@ function handleSpotlightInput(rawQuery) {
       const hay = (g.term + ' ' + g.aka + ' ' + g.definition + ' ' + g.example).toLowerCase();
       if (hay.includes(q)) {
         matches.push({
-          type: 'Glossaire',
+          type: IS_PT ? 'Glossário' : 'Glossaire',
           badgeClass: 'badge-petrol',
           title: g.term,
           sub: g.definition.slice(0, 110) + '…',
-          href: relUrl('glossaire-ia/#gl-' + anchorSlug(g.term))
+          href: relUrl(ROUTES.glossary + '#gl-' + anchorSlug(g.term))
         });
       }
     });
   }
 
-  if ('brésil bresil brasilia pbia pl 2338 ceia ufg maritaca pix whatsapp'.includes(q)) {
+  if ('brésil bresil brasil brasilia brasília pbia pl 2338 ceia ufg maritaca pix whatsapp'.includes(q)) {
     matches.push({
-      type: 'Miroir Brésil',
+      type: IS_PT ? 'Espelho Brasil' : 'Miroir Brésil',
       badgeClass: 'badge-sage',
-      title: 'Dossier Miroir Brésil (8 sections, 9 tableaux)',
-      sub: 'Usages, PBIA, PL 2338, startups IA, universités et VC au Brésil',
-      href: relUrl('miroir-bresil/#br-sec-summary')
+      title: IS_PT ? 'Dossiê Espelho Brasil (8 seções, 9 tabelas)' : 'Dossier Miroir Brésil (8 sections, 9 tableaux)',
+      sub: IS_PT ? 'Usos, PBIA, PL 2338, startups de IA, universidades e VC no Brasil' : 'Usages, PBIA, PL 2338, startups IA, universités et VC au Brésil',
+      href: relUrl(ROUTES.brazil + '#br-sec-summary')
     });
   }
-  if ('france mistral ai act cnil bpifrance paris saclay'.includes(q)) {
+  if ('france frança franca mistral ai act cnil bpifrance paris saclay'.includes(q)) {
     matches.push({
-      type: 'Miroir France',
+      type: IS_PT ? 'Espelho França' : 'Miroir France',
       badgeClass: 'badge-petrol',
-      title: 'Dossier Miroir France (6 sections, 6 tableaux)',
-      sub: 'Usages INSEE, investissements, startups, clusters IA et AI Act',
-      href: relUrl('miroir-france/#fr-sec-summary')
+      title: IS_PT ? 'Dossiê Espelho França (6 seções, 6 tabelas)' : 'Dossier Miroir France (6 sections, 6 tableaux)',
+      sub: IS_PT ? 'Usos INSEE, investimentos, startups, clusters de IA e EU AI Act' : 'Usages INSEE, investissements, startups, clusters IA et AI Act',
+      href: relUrl(ROUTES.france + '#fr-sec-summary')
     });
   }
 
   if (matches.length === 0) {
-    resultsEl.innerHTML = '<div class="spotlight-item" style="cursor:default;"><span class="spotlight-item-title">Aucun résultat pour « ' + rawQuery.replace(/</g, '&lt;') + ' »</span><span class="spotlight-item-sub">Essayez un autre mot-clé (ex. CoreWeave, Acemoglu, PBIA, Mistral, Moravec).</span></div>';
+    resultsEl.innerHTML = IS_PT ? '<div class="spotlight-item" style="cursor:default;"><span class="spotlight-item-title">Nenhum resultado para "' + rawQuery.replace(/</g, '&lt;') + '"</span><span class="spotlight-item-sub">Tente outra palavra-chave (ex.: CoreWeave, Acemoglu, PBIA, Mistral, Moravec).</span></div>' : '<div class="spotlight-item" style="cursor:default;"><span class="spotlight-item-title">Aucun résultat pour « ' + rawQuery.replace(/</g, '&lt;') + ' »</span><span class="spotlight-item-sub">Essayez un autre mot-clé (ex. CoreWeave, Acemoglu, PBIA, Mistral, Moravec).</span></div>';
     resultsEl.classList.add('is-open');
     return;
   }
@@ -833,7 +864,7 @@ async function handleContactSubmit(e) {
   const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
   if (!name || !email || !emailRegex.test(email) || !message) {
     feedback.className = 'contact-feedback is-error';
-    feedback.textContent = "Merci de renseigner votre nom, une adresse e-mail valide et votre message avant d'envoyer.";
+    feedback.textContent = IS_PT ? "Por favor, informe seu nome, um e-mail válido e sua mensagem antes de enviar." : "Merci de renseigner votre nom, une adresse e-mail valide et votre message avant d'envoyer.";
     if (!name) nameEl.focus();
     else if (!email || !emailRegex.test(email)) emailEl.focus();
     else msgEl.focus();
@@ -845,9 +876,9 @@ async function handleContactSubmit(e) {
   const submitLabel = submitBtn ? submitBtn.querySelector('span') : null;
   const originalLabel = submitLabel ? submitLabel.textContent : '';
   if (submitBtn) submitBtn.disabled = true;
-  if (submitLabel) submitLabel.textContent = 'Envoi en cours...';
+  if (submitLabel) submitLabel.textContent = IS_PT ? 'Enviando...' : 'Envoi en cours...';
   feedback.className = 'contact-feedback';
-  feedback.textContent = 'Envoi de votre message en cours…';
+  feedback.textContent = IS_PT ? 'Enviando sua mensagem…' : 'Envoi de votre message en cours…';
 
   try {
     if (!endpoint) throw new Error('no_endpoint');
@@ -859,15 +890,15 @@ async function handleContactSubmit(e) {
     });
     const data = await res.json().catch(() => null);
     if (!res.ok || !data || !data.ok) {
-      throw new Error((data && data.error) || 'Erreur serveur');
+      throw new Error((data && data.error) || (IS_PT ? 'Erro no servidor' : 'Erreur serveur'));
     }
     const safeName = name.replace(/</g, '&lt;');
     feedback.className = 'contact-feedback is-success';
-    feedback.innerHTML = '<strong>Merci ' + safeName + ' !</strong> Votre message a bien été transmis à Pierre. Il vous répondra à l\'adresse e-mail indiquée.';
+    feedback.innerHTML = IS_PT ? ('<strong>Obrigado, ' + safeName + '!</strong> Sua mensagem foi enviada para Pierre. Ele responderá no e-mail informado.') : ('<strong>Merci ' + safeName + ' !</strong> Votre message a bien été transmis à Pierre. Il vous répondra à l\'adresse e-mail indiquée.');
     form.reset();
   } catch (_) {
     feedback.className = 'contact-feedback is-error';
-    feedback.innerHTML = 'Désolé, votre message n\'a pas pu être envoyé pour le moment. Merci de réessayer dans quelques instants, ou d\'écrire à Pierre via <a href="https://www.linkedin.com/in/pierreguillou/" target="_blank" rel="noopener noreferrer">LinkedIn</a>.';
+    feedback.innerHTML = IS_PT ? 'Desculpe, sua mensagem não pôde ser enviada no momento. Tente novamente em alguns instantes ou escreva para Pierre pelo <a href="https://www.linkedin.com/in/pierreguillou/" target="_blank" rel="noopener noreferrer">LinkedIn</a>.' : 'Désolé, votre message n\'a pas pu être envoyé pour le moment. Merci de réessayer dans quelques instants, ou d\'écrire à Pierre via <a href="https://www.linkedin.com/in/pierreguillou/" target="_blank" rel="noopener noreferrer">LinkedIn</a>.';
   } finally {
     if (submitBtn) submitBtn.disabled = false;
     if (submitLabel) submitLabel.textContent = originalLabel;
@@ -885,7 +916,7 @@ function copyText(text, btn) {
   const label = btn.querySelector('span');
   const orig = label ? label.textContent : 'Copier';
   btn.classList.add('is-copied');
-  if (label) label.textContent = 'Copié !';
+  if (label) label.textContent = IS_PT ? 'Copiado!' : 'Copié !';
   setTimeout(() => {
     btn.classList.remove('is-copied');
     if (label) label.textContent = orig;
@@ -967,7 +998,7 @@ function applyContributionPrefill() {
 
   const msgEl = document.getElementById('contact-message');
   if (msgEl && !msgEl.value) {
-    msgEl.placeholder = 'Indiquez la source vérifiable, le chiffre récent ou le complément utile…';
+    msgEl.placeholder = IS_PT ? 'Informe a fonte verificável, o dado recente ou o complemento útil…' : 'Indiquez la source vérifiable, le chiffre récent ou le complément utile…';
   }
 }
 
@@ -1357,7 +1388,7 @@ function initCountryFlagPicker() {
   btn.className = 'dir-country-btn form-control';
   btn.setAttribute('aria-haspopup', 'listbox');
   btn.setAttribute('aria-expanded', 'false');
-  btn.setAttribute('aria-label', 'Filtrer par pays');
+  btn.setAttribute('aria-label', IS_PT ? 'Filtrar por país' : 'Filtrer par pays');
   const flags = document.createElement('span');
   flags.className = 'dir-country-btn-flags';
   const label = document.createElement('span');

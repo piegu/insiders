@@ -1,0 +1,547 @@
+{
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-27",
+  "createdAt": "2026-12-24",
+  "updatedAt": "2026-12-27",
+  "lang": "pt-BR",
+  "alternates": {
+    "fr": "https://piegu.github.io/insiders/miroir-france/",
+    "pt-BR": "https://piegu.github.io/insiders/pt-br/espelho-franca/"
+  },
+  "html": "https://piegu.github.io/insiders/pt-br/espelho-franca/",
+  "markdown": "https://piegu.github.io/insiders/pt-br/espelho-franca/index.md",
+  "title": "Espelho França IA: usos, investimentos, AI Act e polos",
+  "description": "Dossiê completo sobre a IA na França: adoção, rodadas, startups (Mistral AI, Kyutai, Dust), instituições, polos regionais, EU AI Act e 6 tabelas.",
+  "kicker": "Bônus editorial · França Olhar de um francês residente em Brasília",
+  "lead": "Como este dossiê é escrito por um francês que vive em Brasília, é impossível observar o Vale do Silício e o Brasil sem um olhar analítico sobre a França. Paris se firmou como o primeiro polo de IA da Europa continental graças à sua escola matemática, a uma diáspora francesa onipresente no Vale do Silício (Yann LeCun, Nicolas Dessaigne, Julien Chaumond, Clément Delangue, Carlos Diaz) e a uma estratégia assumida de modelos open-weight e infraestruturas soberanas. Esta seção segue a mesma estrutura do Espelho Brasil: síntese, usos, investimentos, startups, geografia acadêmica e regulação.",
+  "kpis": [
+    {
+      "value": "€ 109 bi",
+      "label": "Compromissos de IA anunciados",
+      "sub": "Cúpula de Ação sobre IA em Paris (fev. 2025)"
+    },
+    {
+      "value": "18%",
+      "label": "Empresas que usam IA",
+      "sub": "10 funcionários ou mais, 2025 (INSEE, jul. 2026) — contra 10% em 2024"
+    },
+    {
+      "value": "> € 21 bi",
+      "label": "Avaliação da Mistral AI",
+      "sub": "Série D de € 3 bi (set. 2026) após ASML (2025)"
+    },
+    {
+      "value": "9",
+      "label": "IA-Clusters France 2030",
+      "sub": "2 em Paris, 2 em Saclay, Grenoble, Toulouse, Nice, Rennes, Lorraine (€ 360 milhões)"
+    }
+  ],
+  "summary": {
+    "headers": [
+      "Dimensão",
+      "Forças estruturais da França",
+      "Desafios frente ao Vale do Silício"
+    ],
+    "rows": [
+      [
+        "<strong>Talentos e pesquisa</strong>",
+        "Escola matemática de nível mundial (Medalhas Fields, ENS, Polytechnique); Inria, CNRS e 9 IA-Clusters France 2030.",
+        "Fuga e disputa por talentos: parte dos melhores pesquisadores franceses trabalha no Vale do Silício ou em grupos americanos."
+      ],
+      [
+        "<strong>Energia e compute</strong>",
+        "Eletricidade amplamente de baixo carbono (<strong>95,2%</strong> em 2025, dos quais <strong>68,1%</strong> de nuclear — 373,0 TWh de 547,5 TWh segundo o <a href=\"https://analysesetdonnees.rte-france.com/bilan-electrique-2025/production\" target=\"_blank\" rel=\"noopener noreferrer\">balanço elétrico RTE 2025</a>): um trunfo para data centers de IA.",
+        "Capacidade computacional ainda modesta frente aos megaclusters americanos; projetos de data centers sujeitos a prazos de conexão à rede."
+      ],
+      [
+        "<strong>Modelos e estratégia</strong>",
+        "Estratégia assumida de modelos abertos (open-weight) liderada pela Mistral AI e por laboratórios de ciência aberta como o Kyutai.",
+        "Diferença de escala financeira: as rodadas americanas chegam às dezenas de bilhões de dólares."
+      ],
+      [
+        "<strong>Capital</strong>",
+        "A <a href=\"https://presse.bpifrance.fr/bpifrance-dresse-le-bilan-sur-le-deploiement-de-ses-dispositifs-visant-a-developper-lecosysteme-ia-et-soutenir-lappropriation-de-lintelligence-artificielle-par-les-entreprises-francaises/?lang=fra\" target=\"_blank\" rel=\"noopener noreferrer\">Bpifrance</a> investiu € 240 milhões em capital de crescimento em 9 empresas de IA em 2025 segundo seu balanço (contra € 17 milhões em 2024; algumas notas da Caisse des Dépôts / imprensa mencionam € 220 milhões); ecossistema Station F.",
+        "Capital late-stage mais escasso que nos Estados Unidos; dependência de fundos americanos para rodadas muito grandes."
+      ],
+      [
+        "<strong>Mercado</strong>",
+        "Mercado francês solvente, grandes grupos industriais e setor público engajados em IA.",
+        "Fragmentação do mercado europeu (idiomas, regulações nacionais, compras públicas)."
+      ],
+      [
+        "<strong>Diáspora e pontes</strong>",
+        "Diáspora francesa muito presente no Vale do Silício (pesquisa, Y Combinator, Hugging Face, Silicon Carne).",
+        "Risco de ver o valor criado por fundadores franceses capturado fora (ex.: <a href=\"https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/\" target=\"_blank\" rel=\"noopener noreferrer\">aquisição da Hugging Face pela Nvidia</a> anunciada em set. 2026 por US$ 12,93 bilhões / ~US$ 12,9 bi, fechamento previsto para o 1S 2027)."
+      ]
+    ]
+  },
+  "usage": {
+    "headers": [
+      "Indicador",
+      "Dado verificado",
+      "Fonte"
+    ],
+    "rows": [
+      [
+        "Empresas (10 funcionários ou mais) que usam IA",
+        "<strong>18%</strong> em 2025, contra 10% em 2024 e <strong>6% em 2023</strong> (proporção triplicada em dois anos)",
+        "<a href=\"https://www.insee.fr/fr/statistiques/9025878\" target=\"_blank\" rel=\"noopener noreferrer\">INSEE, Insee Première nº 2120 (FR)</a> · <a href=\"https://www.insee.fr/en/statistiques/9031103\" target=\"_blank\" rel=\"noopener noreferrer\">EN</a>"
+      ],
+      [
+        "Comparação europeia",
+        "Próxima da média da União Europeia (<strong>20%</strong>)",
+        "INSEE, jul. 2026"
+      ],
+      [
+        "Grandes empresas (250 funcionários ou mais)",
+        "<strong>58%</strong> usam IA",
+        "INSEE, jul. 2026"
+      ],
+      [
+        "Pequenas empresas (10 a 49 funcionários)",
+        "<strong>15%</strong> usam IA",
+        "INSEE, jul. 2026"
+      ],
+      [
+        "Setor de informação e comunicação",
+        "<strong>59%</strong> usam IA",
+        "INSEE, jul. 2026"
+      ],
+      [
+        "Barreiras declaradas (empresas que não usam)",
+        "71% não veem utilidade; 54% citam falta de expertise",
+        "INSEE, jul. 2026"
+      ]
+    ],
+    "note": "<strong>Leitura:</strong> a adoção avança rápido, mas segue muito desigual conforme o porte: mais de uma em cada duas grandes empresas usa IA, contra cerca de uma em cada sete pequenas empresas. A falta de expertise é o entrave mais citado pelas grandes empresas."
+  },
+  "investments": {
+    "headers": [
+      "Alavanca",
+      "Marco verificado (2025–2026)",
+      "Leitura"
+    ],
+    "rows": [
+      [
+        "Cúpula de Ação sobre IA (Paris, fev. 2025)",
+        "<strong>€ 109 bilhões</strong> em compromissos privados plurianuais anunciados na França (<a href=\"https://www.vie-publique.fr/discours/297334-emmanuel-macron-10022025-intelligence-artificielle\" target=\"_blank\" rel=\"noopener noreferrer\">Vie-publique</a>)",
+        "Compromissos privados (franceses e estrangeiros, em grande parte data centers) ao longo de vários anos, ainda não desembolsados."
+      ],
+      [
+        "Supercomputador Jean Zay (IDRIS-CNRS)",
+        "4ª extensão: poder de cálculo <strong>multiplicado por 4</strong> (maio 2025)",
+        "Base pública de computação de IA para a pesquisa francesa."
+      ],
+      [
+        "AI Factory France (EuroHPC)",
+        "Projeto vencedor do programa europeu EuroHPC, lançado em 2025",
+        "Abrir a computação de IA para pesquisa, indústria e serviços públicos."
+      ],
+      [
+        "Bpifrance",
+        "<strong>€ 240 milhões</strong> investidos em capital de crescimento em 9 empresas de IA em 2025 (€ 17 milhões em 2024; <a href=\"https://presse.bpifrance.fr/bpifrance-dresse-le-bilan-sur-le-deploiement-de-ses-dispositifs-visant-a-developper-lecosysteme-ia-et-soutenir-lappropriation-de-lintelligence-artificielle-par-les-entreprises-francaises/?lang=fra\" target=\"_blank\" rel=\"noopener noreferrer\">balanço Bpifrance fev. 2026</a> — algumas notas CDC/imprensa citam € 220 milhões); compromisso anunciado de € 10 bilhões em IA em cinco anos (fev. 2025)",
+        "Braço financeiro público da estratégia francesa de IA."
+      ],
+      [
+        "Infraestrutura privada soberana",
+        "Mistral AI: empréstimo bancário de <strong>€ 229 milhões</strong> para seu data center em Les Ulis (Essonne), dez. 2026",
+        "As campeãs francesas passam a investir em seu próprio compute."
+      ],
+      [
+        "IA-Clusters France 2030",
+        "<strong>9</strong> clusters credenciados, <strong>€ 360 milhões</strong> no total (<a href=\"https://anr.fr/fr/actus/details/news/intelligence-artificielle-9-nouveaux-ia-clusters-et-2-nouveaux-laureats-competences-et-metie/\" target=\"_blank\" rel=\"noopener noreferrer\">ANR / France 2030</a>)",
+        "Rede territorial de pesquisa e formação em IA."
+      ]
+    ]
+  },
+  "startupsTable": {
+    "headers": [
+      "Startup / Lab",
+      "Área de IA",
+      "Fundadores-chave",
+      "Marcos verificados (2025–2026)"
+    ],
+    "rows": [
+      [
+        "<strong>Mistral AI</strong> (Paris)",
+        "Modelos de fronteira e open-weight",
+        "Arthur Mensch, Guillaume Lample, Timothée Lacroix",
+        "Série C de € 1,7 bilhão liderada pela ASML (set. 2025), depois Série D de € 3 bilhões avaliando a empresa em mais de € 21 bilhões (set. 2026; <a href=\"https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/\" target=\"_blank\" rel=\"noopener noreferrer\">Mistral AI</a>)."
+      ],
+      [
+        "<strong>Hugging Face</strong> (Paris / Nova York)",
+        "Plataforma global de IA open-source",
+        "Clément Delangue, Julien Chaumond, Thomas Wolf",
+        "Fundada por três franceses; a <a href=\"https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/\" target=\"_blank\" rel=\"noopener noreferrer\">Nvidia anunciou sua aquisição</a> por US$ 12,93 bilhões (~US$ 12,9 bi, set. 2026), operação ainda não concluída (fechamento previsto para o 1S 2027, sujeita à análise da Comissão Europeia)."
+      ],
+      [
+        "<strong>Photoroom</strong> (Paris)",
+        "Estúdio visual de IA generativa",
+        "Matthieu Rouif, Eliot Andres",
+        "Aplicativo global de edição de fotos com IA para e-commerce e criadores; Série B de US$ 43 milhões a US$ 500 milhões de avaliação em fev. 2024 (US$ 64 milhões captados no total, <a href=\"https://techcrunch.com/2024/02/27/confirmed-photoroom-the-ai-image-editor-raised-43m-at-a-500m-valuation/\" target=\"_blank\" rel=\"noopener noreferrer\">TechCrunch</a>); aceleração em vídeo e comércio agêntico em nov. 2026 (<a href=\"https://www.maddyness.com/2026/11/30/ia-photoroom-accelere-dans-la-video-en-pleine-revolution-du-commerce-agentique/\" target=\"_blank\" rel=\"noopener noreferrer\">Maddyness</a>)."
+      ],
+      [
+        "<strong>Dust</strong> (Paris)",
+        "Agentes corporativos de IA multimodelo",
+        "Stanislas Polu, Gabriel Hubert",
+        "Plataforma colaborativa de agentes de IA conectados ao conhecimento interno; Série B de US$ 40 milhões (Abstract e Sequoia)."
+      ],
+      [
+        "<strong>Kyutai</strong> (Paris)",
+        "Laboratório de IA open-science",
+        "Xavier Niel, Rodolphe Saadé, Eric Schmidt (dir. Patrick Pérez)",
+        "Laboratório sem fins lucrativos dotado de cerca de € 300 milhões; criador do modelo de voz em tempo real Moshi e da spin-off Gradium (US$ 70 milhões seed, dez. 2025)."
+      ],
+      [
+        "<strong>Poolside</strong> (Estados Unidos / Europa)",
+        "IA dedicada à engenharia de software",
+        "Jason Warner, Eiso Kant",
+        "Empresa americana (Delaware); Série B de US$ 500 milhões (out. 2024, Bain Capital Ventures, eBay, Nvidia; <a href=\"https://techcrunch.com/2024/10/02/ai-coding-startup-poolside-raises-500m-from-ebay-nvidia-and-others/\" target=\"_blank\" rel=\"noopener noreferrer\">TechCrunch</a>). Presença francesa muito reduzida em 2026 (equipes europeias maiores em Londres, Amsterdã e Zurique; semanas mensais de equipe em Paris)."
+      ],
+      [
+        "<strong>Owkin</strong> (Paris / Nova York)",
+        "IA para pesquisa biomédica",
+        "Thomas Clozel, Gilles Wainrib",
+        "Fundada em Paris em 2016; <strong>US$ 304,1 milhões captados</strong> segundo seu <a href=\"https://www.owkin.com/faqs/how-much-investment-has-owkin-recieved\" target=\"_blank\" rel=\"noopener noreferrer\">press kit oficial</a>; modelos de raciocínio biológico (OwkinZero) e parceria com a Nvidia."
+      ],
+      [
+        "<strong>Nabla</strong> (Paris)",
+        "Assistente de IA para médicos",
+        "Alexandre Lebrun, Delphine Groll, Martin Raison",
+        "Fundada em 2018; Série C de US$ 70 milhões (jun. 2025), US$ 120 milhões captados no total; diretoria-geral confiada a Brian Manning em 2026."
+      ],
+      [
+        "<strong>Bioptimus</strong> (Paris)",
+        "Modelos de fundação para biologia",
+        "Jean-Philippe Vert (cofundador e CEO)",
+        "Fundada em 2024 por cientistas vindos do Google DeepMind e da Owkin; US$ 76 milhões captados no total (jan. 2025) para um \"GPT da biologia\"."
+      ]
+    ]
+  },
+  "institutions": [
+    {
+      "region": "França Nacional · Pesquisa digital",
+      "name": "Inria",
+      "badge": "Líder em pesquisa de IA",
+      "points": [
+        "Instituto nacional de pesquisa em ciências e tecnologias digitais, no centro da estratégia nacional de IA.",
+        "Desempenha papel motor na transferência tecnológica e na criação de spin-offs deep tech de IA na França."
+      ]
+    },
+    {
+      "region": "França Nacional · Pesquisa fundamental",
+      "name": "CNRS",
+      "badge": "PEPR IA · France 2030",
+      "points": [
+        "Centro Nacional de Pesquisa Científica, colíder do programa prioritário de pesquisa (PEPR IA) France 2030.",
+        "Opera via IDRIS o supercomputador Jean Zay, cuja potência para IA foi multiplicada por 4 em 2025."
+      ]
+    },
+    {
+      "region": "França Paris · IA-Cluster France 2030",
+      "name": "Institut PR[AI]RIE-PSAI",
+      "badge": "€ 75 mi France 2030",
+      "points": [
+        "Conduzido por ENS-PSL, CNRS, Inria e Université Paris Cité, com parceiros industriais internacionais.",
+        "Tornou-se PR[AI]RIE-PSAI (dotação de € 75 milhões) para formar e reter pesquisadores de IA de nível mundial em Paris."
+      ]
+    },
+    {
+      "region": "França Saclay · Grandes Écoles",
+      "name": "Institut Polytechnique de Paris (X) & Hi! PARIS",
+      "badge": "Celeiro de fundadores",
+      "points": [
+        "École polytechnique, ENSAE, Télécom Paris e centro interdisciplinar Hi! PARIS (com a HEC Paris).",
+        "Forma parcela decisiva dos pesquisadores e cofundadores dos unicórnios de IA franceses e franco-americanos."
+      ]
+    },
+    {
+      "region": "França Paris 13e · Campus de startups",
+      "name": "Station F",
+      "badge": "Mais de 1.000 startups",
+      "points": [
+        "Fundado por Xavier Niel e dirigido por Roxanne Varza, reunindo mais de 1.000 startups no coração de Paris (apresentado em sua inauguração em 2017 como o maior campus de startups do mundo).",
+        "Abriga programas dedicados à IA (Meta, Microsoft, Mistral AI…) e faz ponte com fundos de VC internacionais."
+      ]
+    }
+  ],
+  "geography": {
+    "headers": [
+      "Polo",
+      "IA-Cluster / atores-chave",
+      "Especialidade"
+    ],
+    "rows": [
+      [
+        "<strong>Paris</strong>",
+        "PR[AI]RIE-PSAI (PSL), PostGenAI@PARIS (Sorbonne), Station F, sedes de Mistral AI, Kyutai, Dust, Photoroom",
+        "Coração do ecossistema: pesquisa, startups e capital"
+      ],
+      [
+        "<strong>Paris-Saclay</strong>",
+        "Hi! PARIS Cluster 2030 (Institut Polytechnique de Paris), DATAIA-Cluster (Université Paris-Saclay), IDRIS / Jean Zay",
+        "Grandes écoles, matemática aplicada e supercomputação"
+      ],
+      [
+        "<strong>Grenoble</strong>",
+        "MIAI Cluster (Université Grenoble Alpes)",
+        "IA e sistemas embarcados, conexão com microeletrônica"
+      ],
+      [
+        "<strong>Toulouse</strong>",
+        "ANITI IA Cluster (Université de Toulouse)",
+        "IA confiável para aeronáutica, espaço e transportes"
+      ],
+      [
+        "<strong>Nice / Sophia Antipolis</strong>",
+        "3IA Côte d'Azur 2030 (Université Côte d'Azur), lançado em mar. 2025",
+        "IA interdisciplinar, saúde e territórios"
+      ],
+      [
+        "<strong>Rennes e Lorraine</strong>",
+        "SequoIA (Université de Rennes), ENACT (Université de Lorraine)",
+        "Polos regionais da rede dos 9 IA-Clusters"
+      ]
+    ],
+    "note": "<strong>Uma geografia multipolar, como no Brasil:</strong> Paris e Saclay concentram a maior parte dos recursos, mas o France 2030 credenciou 9 IA-Clusters distribuídos por todo o território (€ 360 milhões)."
+  },
+  "regulation": {
+    "headers": [
+      "Dimensão",
+      "União Europeia / França (EU AI Act)",
+      "Estados Unidos",
+      "Brasil (PL 2338)"
+    ],
+    "rows": [
+      [
+        "Abordagem",
+        "Regulamento horizontal baseado em riscos (proibido, alto risco, transparência, risco mínimo)",
+        "Sem lei federal geral: decreto executivo de dez. 2025 contra leis estaduais, disputas judiciais em curso",
+        "Projeto de lei inspirado na abordagem europeia por níveis de risco"
+      ],
+      [
+        "Calendário",
+        "Obrigações para modelos de uso geral desde 2 de agosto de 2025; obrigações de \"alto risco\" do Anexo III adiadas para <strong>2 dez. 2027</strong> pelo Digital Omnibus (<a href=\"https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng\" target=\"_blank\" rel=\"noopener noreferrer\">Regulamento (UE) 2026/1744</a>)",
+        "Desregulamentação federal declarada; iniciativas estaduais (Califórnia, Colorado) contestadas",
+        "Urgência aprovada na Câmara em dez. 2026; votação final adiada para fevereiro de 2027"
+      ],
+      [
+        "Autoridades",
+        "AI Office europeu; na França, nenhum texto em vigor designa ainda as autoridades nacionais em 26 dez. 2026 — a <strong>CNIL</strong> (competente no âmbito do GDPR) é cotada no texto aprovado pelo <a href=\"https://www.senat.fr/amendements/2025-2026/348/Amdt_442.html\" target=\"_blank\" rel=\"noopener noreferrer\">Senado em 18 fev. 2026</a> (ainda não promulgado)",
+        "Agências federais setoriais",
+        "Governança em definição no texto"
+      ],
+      [
+        "Ponto de atenção",
+        "Articulação com o GDPR, cuja autoridade de controle na França também é a CNIL",
+        "Disputa entre estados e governo federal",
+        "Texto ainda em discussão no fim de 2026"
+      ]
+    ]
+  },
+  "bridgeNote": "<strong>A ponte Vale do Silício ↔ França ↔ Brasil:</strong> a França brilha por seus modelos fundamentais, talentos matemáticos e eletricidade de baixo carbono; o Vale do Silício, por seu capital de risco descomunal e velocidade de execução; o Brasil, pela escala do mercado interno (<strong>214,2 milhões de habitantes</strong>, estimativa <a href=\"https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/47878-populacao-estimada-do-pais-chega-a-214-2-milhoes-de-pessoas-em-2026\" target=\"_blank\" rel=\"noopener noreferrer\">IBGE 2026</a>), pela adoção móvel massiva (WhatsApp, Pix) e por suas campeãs verticais. Três modelos complementares, nenhum deles mera cópia do outro.",
+  "episodeMirrors": {
+    "1": {
+      "id": 1,
+      "summary": "Paris como principal polo de IA da Europa continental, 18% das empresas francesas adotando IA (INSEE 2026) e estratégia open-weight.",
+      "points": [
+        {
+          "num": 1,
+          "title": "Paris e 9 IA-Clusters diante de São Francisco",
+          "statusKey": "different",
+          "statusLabel": "Polo europeu multipolar",
+          "svHtml": "São Francisco concentra uma densidade única de capital, pesquisadores e fundadores de IA.",
+          "frHtml": "Paris consolidou-se como o principal polo de IA da Europa continental (Station F, Mistral AI, Kyutai, Dust, Photoroom), apoiado por <strong>9 IA-Clusters France 2030</strong> com dotação de <strong>€ 360 milhões</strong> (2 em Paris, 2 em Saclay, Grenoble, Toulouse, Nice, Rennes e Lorraine) e por uma escola matemática de nível mundial (ENS, Polytechnique, Inria, CNRS)."
+        },
+        {
+          "num": 2,
+          "title": "Papel indutor do Estado e da computação pública",
+          "statusKey": "exists",
+          "statusLabel": "Forte alavanca pública",
+          "svHtml": "O Vale do Silício foi construído sobre encomendas públicas americanas (DARPA, NASA).",
+          "frHtml": "Na França, o Estado estrutura a base de computação e financiamento: 4ª expansão do supercomputador <strong>Jean Zay</strong> (potência de IA multiplicada por 4 em maio de 2025), projeto <strong>AI Factory France</strong> (EuroHPC) e <strong>Bpifrance</strong> (€ 240 milhões investidos em capital de crescimento em 9 empresas de IA em 2025 segundo seu balanço, contra € 17 milhões em 2024)."
+        },
+        {
+          "num": 3,
+          "title": "Adoção de IA nas empresas e agentes colaborativos",
+          "statusKey": "exists",
+          "statusLabel": "Aceleração rápida",
+          "svHtml": "Virada rápida para agentes autônomos nas empresas americanas.",
+          "frHtml": "Segundo o <strong>INSEE</strong> (jul. 2026), <strong>18%</strong> das empresas francesas com 10 ou mais funcionários usavam IA em 2025 (contra 10% em 2024), chegando a <strong>58%</strong> entre grandes empresas e <strong>59%</strong> no setor de informação e comunicação. Startups parisienses como a <strong>Dust</strong> (US$ 40 milhões em Série B) implantam agentes de IA multimodelo."
+        },
+        {
+          "num": 4,
+          "title": "EU AI Act e CNIL: regular sem travar",
+          "statusKey": "different",
+          "statusLabel": "Marco europeu escalonado",
+          "svHtml": "Os Estados Unidos priorizam a desregulamentação federal e contestam leis estaduais.",
+          "frHtml": "A França aplica o <strong>EU AI Act</strong> (obrigações para modelos de propósito geral desde agosto de 2025; adiamento para <strong>2 de dezembro de 2027</strong> das obrigações de «alto risco» do Anexo III pelo Digital Omnibus, Regulamento UE 2026/1744); a <strong>CNIL</strong>, autoridade competente pela LGPD europeia (GDPR), é cotada como autoridade nacional de referência (texto aprovado pelo Senado em fev. 2026, ainda não promulgado no fim de 2026)."
+        }
+      ],
+      "takeaway": "A França combina pesquisa matemática de ponta, eletricidade de baixo carbono (95,2%, sendo 68,1% nuclear em 2025 segundo a RTE) e campeãs open-weight, mas ainda enfrenta escassez de capital late-stage diante do Vale do Silício."
+    },
+    "2": {
+      "id": 2,
+      "summary": "€ 109 bilhões em compromissos privados plurianuais anunciados na Cúpula de Paris, Mistral AI avaliada acima de € 21 bilhões e empréstimo de € 229 milhões para seu data center em Les Ulis.",
+      "points": [
+        {
+          "num": 1,
+          "title": "Compromissos de infraestrutura e trunfo nuclear",
+          "statusKey": "exists",
+          "statusLabel": "Grande vantagem energética",
+          "svHtml": "Os hyperscalers americanos mobilizam centenas de bilhões em CapEx e disputam eletricidade.",
+          "frHtml": "A Cúpula de Ação sobre IA em Paris (fev. 2025) anunciou <strong>€ 109 bilhões</strong> em compromissos privados plurianuais na França (em grande parte data centers, ainda não desembolsados). A eletricidade francesa com <strong>95,2% de baixo carbono</strong> (incluindo <strong>68,1%</strong> nuclear em 2025 segundo o balanço da RTE) é uma vantagem decisiva para data centers, embora os prazos de conexão à rede continuem sendo um desafio."
+        },
+        {
+          "num": 2,
+          "title": "Escala das rodadas: Mistral AI e o capital late-stage",
+          "statusKey": "different",
+          "statusLabel": "Diferença de escala frente aos EUA",
+          "svHtml": "As rodadas californianas chegam a dezenas de bilhões e o financiamento circular se intensifica.",
+          "frHtml": "A <strong>Mistral AI</strong> captou € 1,7 bilhão na Série C (liderada pela ASML, set. 2025) e depois <strong>€ 3 bilhões na Série D</strong> com avaliação acima de <strong>€ 21 bilhões</strong> (set. 2026), além de garantir um empréstimo bancário de <strong>€ 229 milhões</strong> para seu data center em Les Ulis (dez. 2026). Além dos líderes, o capital late-stage segue mais escasso do que nos Estados Unidos."
+        },
+        {
+          "num": 3,
+          "title": "Computação universitária: Jean Zay diante da escassez",
+          "statusKey": "exists",
+          "statusLabel": "Resposta pública estruturada",
+          "svHtml": "Em Stanford, laboratórios universitários têm dificuldade para competir com os orçamentos privados de GPU.",
+          "frHtml": "A França conta com o supercomputador público <strong>Jean Zay</strong> (IDRIS-CNRS), cuja potência de IA foi <strong>multiplicada por 4</strong> em maio de 2025, complementado pela <strong>AI Factory France</strong> (EuroHPC) para abrir capacidade computacional a pesquisadores, indústrias e serviços públicos."
+        },
+        {
+          "num": 4,
+          "title": "Adoção nas PMEs: a lacuna de especialização",
+          "statusKey": "different",
+          "statusLabel": "Gargalo de competências",
+          "svHtml": "O Vale do Silício aposta em um ROI massivo em até 5 anos para justificar o CapEx.",
+          "frHtml": "Na França, a adoção permanece muito polarizada: <strong>58%</strong> nas grandes empresas contra <strong>15%</strong> nas pequenas empresas (10 a 49 funcionários, INSEE 2026). Entre as não usuárias, <strong>71%</strong> não veem utilidade e <strong>54%</strong> citam falta de especialização."
+        }
+      ],
+      "takeaway": "Menos exposta às engrenagens de financiamento circular californianas, a França avança com um modelo híbrido que combina investimento público (Bpifrance, Jean Zay) e campeãs privadas (Mistral AI)."
+    },
+    "3": {
+      "id": 3,
+      "summary": "Soberania digital, estratégia open-weight, diáspora franco-californiana e análise europeia da aquisição da Hugging Face.",
+      "points": [
+        {
+          "num": 1,
+          "title": "Soberania tecnológica em vez de tecnoconservadorismo",
+          "statusKey": "different",
+          "statusLabel": "Linha soberana europeia",
+          "svHtml": "Virada política de magnatas do Vale do Silício para o campo conservador e desregulamentação federal.",
+          "frHtml": "Na França, o debate político sobre IA é dominado pela <strong>soberania digital e industrial</strong>: apoio público via France 2030 (€ 360 milhões para 9 IA-Clusters), compromisso anunciado de <strong>€ 10 bilhões da Bpifrance em 5 anos</strong> e defesa da autonomia europeia em computação e modelos."
+        },
+        {
+          "num": 2,
+          "title": "Open-weight e open-science como alavanca geopolítica",
+          "statusKey": "exists",
+          "statusLabel": "Posicionamento assumido",
+          "svHtml": "Debate intenso entre defensores do código aberto e partidários do controle proprietário.",
+          "frHtml": "A França fez dos modelos abertos um eixo estratégico: a <strong>Mistral AI</strong> no open-weight, o laboratório sem fins lucrativos <strong>Kyutai</strong> (~€ 300 milhões, criador do modelo de voz Moshi e da spin-off Gradium) na ciência aberta, e a <strong>Hugging Face</strong> como plataforma global."
+        },
+        {
+          "num": 3,
+          "title": "Diáspora francesa e captura de valor (Hugging Face)",
+          "statusKey": "different",
+          "statusLabel": "Questão antitruste",
+          "svHtml": "Revolta do Vale do Silício contra o antitruste (FTC) e concentração em torno das gigantes americanas.",
+          "frHtml": "A diáspora francesa irriga o Vale do Silício (Yann LeCun, Nicolas Dessaigne, Clément Delangue, Julien Chaumond, Carlos Diaz), mas o valor criado corre o risco de ser capturado fora da Europa: o anúncio da aquisição da <strong>Hugging Face pela Nvidia por US$ 12,93 bilhões</strong> (~US$ 12,9 bilhões, set. 2026, operação ainda não concluída — fechamento previsto para o 1º semestre de 2027) passa pelo crivo da Comissão Europeia."
+        }
+      ],
+      "takeaway": "Diante da dupla Washington–Vale do Silício, a França joga a carta do open-weight, da computação pública europeia (EuroHPC) e do controle concorrencial no âmbito da União Europeia."
+    },
+    "4": {
+      "id": 4,
+      "summary": "Station F, celeiro Polytechnique/ENS/Inria, destaques em biologia com IA (Owkin, Bioptimus), voz (Kyutai/Gradium) e criação visual (Photoroom).",
+      "points": [
+        {
+          "num": 1,
+          "title": "Station F e escolas de engenharia diante da Y Combinator",
+          "statusKey": "exists",
+          "statusLabel": "Celeiro de classe mundial",
+          "svHtml": "A Y Combinator e as residências intensivas de São Francisco (8 semanas) aceleram a formação de equipes de IA.",
+          "frHtml": "Em Paris, a <strong>Station F</strong> (mais de 1.000 startups, programas de IA com Meta, Microsoft, Mistral AI) atua como catalisador, alimentado por um celeiro acadêmico excepcional: <strong>ENS-PSL</strong>, <strong>Institut Polytechnique de Paris (X)</strong>, <strong>Hi! PARIS</strong>, <strong>Inria</strong> e <strong>CNRS</strong>."
+        },
+        {
+          "num": 2,
+          "title": "Além do texto: biologia com IA, voz em tempo real e código",
+          "statusKey": "exists",
+          "statusLabel": "Especialidades deep tech",
+          "svHtml": "Pesquisadores alertam para o aprisionamento em LLMs de texto e apostam nos World Models.",
+          "frHtml": "O ecossistema parisiense já se destaca além do texto puro: <strong>Bioptimus</strong> (US$ 76 milhões captados, fundada por ex-integrantes da DeepMind e da Owkin para criar um «GPT da biologia»), <strong>Owkin</strong> (US$ 304,1 milhões captados segundo seu press kit, raciocínio biológico), <strong>Kyutai / Gradium</strong> (voz em tempo real, US$ 70 milhões seed) e <strong>Photoroom</strong> (Série B de US$ 43 milhões com avaliação de US$ 500 milhões em fev. 2024, US$ 64 milhões captados no total); no segmento de código, a americana <strong>Poolside</strong> (Série B de US$ 500 milhões, out. 2024) mantém semanas mensais de equipe em Paris, mas com presença local reduzida em 2026."
+        },
+        {
+          "num": 3,
+          "title": "Capilaridade territorial dos 9 IA-Clusters",
+          "statusKey": "different",
+          "statusLabel": "Malha nacional",
+          "svHtml": "Hiperconcentração geográfica na Baía de São Francisco.",
+          "frHtml": "Embora Paris e Saclay concentrem a maior parte do capital, polos especializados estruturam o país: <strong>Grenoble</strong> (MIAI, microeletrônica e sistemas embarcados), <strong>Toulouse</strong> (ANITI, aeronáutica e IA confiável) e <strong>Nice / Sophia Antipolis</strong> (3IA Côte d'Azur)."
+        }
+      ],
+      "takeaway": "A França forma fundadores deep tech reconhecidos mundialmente; seu principal desafio segue sendo ganhar escala comercial em um mercado europeu ainda fragmentado."
+    },
+    "5": {
+      "id": 5,
+      "summary": "Abordagem europeia baseada em riscos (EU AI Act), IA confiável (ANITI Toulouse) e regulação CNIL / AI Office.",
+      "points": [
+        {
+          "num": 1,
+          "title": "Governança de riscos: AI Office e EU AI Act",
+          "statusKey": "different",
+          "statusLabel": "Marco vinculante por riscos",
+          "svHtml": "Laboratórios californianos apoiam-se sobretudo em compromissos voluntários (RSP), com menos de 2% da computação alocada à segurança.",
+          "frHtml": "Na França e na União Europeia, o controle de riscos passa por um <strong>regulamento horizontal baseado em riscos</strong> (usos proibidos, alto risco, transparência) supervisionado pelo <strong>AI Office europeu</strong>; na França, nenhum texto em vigor designa ainda as autoridades nacionais no fim de 2026, sendo a <strong>CNIL</strong> (competente pelo GDPR) cotada no texto aprovado pelo Senado em fev. 2026."
+        },
+        {
+          "num": 2,
+          "title": "Pesquisa acadêmica em IA confiável",
+          "statusKey": "exists",
+          "statusLabel": "Expertise industrial dedicada",
+          "svHtml": "Debate polarizado entre «Doomers» e aceleracionistas sobre a segurança da AGI.",
+          "frHtml": "A pesquisa francesa aborda a segurança pela engenharia de sistemas críticos: o <strong>ANITI IA Cluster em Toulouse</strong> trabalha especificamente em <strong>IA confiável</strong> para aeronáutica, espaço e transportes, enquanto o <strong>PR[AI]RIE-PSAI</strong> (€ 75 milhões) articula a pesquisa fundamental."
+        },
+        {
+          "num": 3,
+          "title": "Ciência aberta e transparência dos modelos",
+          "statusKey": "exists",
+          "statusLabel": "Transparência verificável",
+          "svHtml": "Especialistas cobram auditorias independentes diante da opacidade dos modelos proprietários.",
+          "frHtml": "Atores franceses como o <strong>Kyutai</strong> (pesquisa aberta sem fins lucrativos) e a articulação estrita com o <strong>GDPR</strong> conduzida pela CNIL reforçam as exigências de transparência, rastreabilidade e proteção de dados."
+        }
+      ],
+      "takeaway": "Em vez do debate americano sobre extinção existencial, a França prioriza confiabilidade operacional, conformidade GDPR/AI Act e IA confiável em setores críticos."
+    },
+    "6": {
+      "id": 6,
+      "summary": "Assistentes de IA profissionais (Nabla na saúde, Dust em empresas), modelo social francês diante do 996 e formação universitária.",
+      "points": [
+        {
+          "num": 1,
+          "title": "Assistentes de IA concretos: saúde e trabalho diário",
+          "statusKey": "exists",
+          "statusLabel": "Usos profissionais sustentáveis",
+          "svHtml": "Avanço de companheiros de voz para o público geral e debate sobre dependência afetiva.",
+          "frHtml": "Na França, as implantações mais visíveis miram a assistência profissional: a <strong>Nabla</strong> (US$ 120 milhões captados no total, Série C de US$ 70 milhões em jun. 2025) equipa médicos com um assistente clínico de IA, enquanto a <strong>Dust</strong> conecta agentes colaborativos ao conhecimento corporativo."
+        },
+        {
+          "num": 2,
+          "title": "Direito do trabalho e modelo social diante do ritmo «996»",
+          "statusKey": "different",
+          "statusLabel": "Modelo social protetor",
+          "svHtml": "Algumas startups de IA em São Francisco adotam o ritmo extremo 996 (das 9h às 21h, 6 dias por semana).",
+          "frHtml": "O arcabouço jurídico e cultural francês (código trabalhista, proteção de dados sob supervisão da <strong>CNIL</strong>) opõe-se frontalmente ao modelo 996. A competitividade francesa apoia-se na produtividade das equipes, na formação de engenheiros e na integração criteriosa da IA."
+        },
+        {
+          "num": 3,
+          "title": "Formação e superação do déficit de especialização",
+          "statusKey": "exists",
+          "statusLabel": "Prioridade nacional",
+          "svHtml": "A IA transforma os métodos de aprendizagem na universidade e o solopreneurismo.",
+          "frHtml": "Enquanto <strong>54%</strong> das empresas francesas não usuárias alegam falta de especialização (INSEE 2026), os <strong>9 IA-Clusters France 2030</strong> (€ 360 milhões) e as grandes escolas (Polytechnique, ENS, universidades de Paris-Saclay, Grenoble, Toulouse, Nice, Rennes e Lorraine) ampliam sua escala para formar talentos."
+        }
+      ],
+      "takeaway": "Entre a velocidade californiana e a adoção móvel brasileira, a França busca uma terceira via centrada em usos profissionais comprovados, soberania e proteção das pessoas."
+    }
+  }
+}

@@ -5,7 +5,9 @@ description: "Dossier complet sur l'IA au Brésil par Pierre Guillou (Brasília)
 canonical: https://piegu.github.io/insiders/miroir-bresil/
 markdown: https://piegu.github.io/insiders/miroir-bresil/index.md
 json: https://piegu.github.io/insiders/api/fr/miroir-bresil.json
-alternates: {}
+alternates:
+  fr: https://piegu.github.io/insiders/miroir-bresil/
+  pt-BR: https://piegu.github.io/insiders/pt-br/espelho-brasil/
 datePublished: 2026-12-24
 dateModified: 2026-12-27
 ---

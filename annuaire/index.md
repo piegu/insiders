@@ -5,7 +5,9 @@ description: "Index complet A–Z des 483 personnalités, entreprises, fonds et 
 canonical: https://piegu.github.io/insiders/annuaire/
 markdown: https://piegu.github.io/insiders/annuaire/index.md
 json: https://piegu.github.io/insiders/api/fr/annuaire.json
-alternates: {}
+alternates:
+  fr: https://piegu.github.io/insiders/annuaire/
+  pt-BR: https://piegu.github.io/insiders/pt-br/diretorio/
 datePublished: 2026-12-24
 dateModified: 2026-12-27
 ---

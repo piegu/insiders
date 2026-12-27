@@ -27,13 +27,18 @@ Site créé le : 2026-12-24 (24 décembre 2026). Dernière mise à jour : 2026-1
 
 - [Version intégrale (llms-full.txt)](https://piegu.github.io/insiders/llms-full.txt): Contenu éditorial complet en Markdown : accueil, 6 épisodes et leurs miroirs Brésil, dossiers Brésil et France, 13 fact-checks, glossaire et démarche.
 
-## Langue active : Français (fr)
+## Langues publiées : Français (fr) & Português do Brasil (pt-BR)
 
-Langue publiée : français (fr). Structure prête pour le portugais du Brésil (pt-BR) et l’anglais (en), qui seront ajoutés plus tard sous /api/pt-BR/ et /api/en/, avec leurs propres miroirs Markdown. Aucune traduction n’est publiée pour l’instant.
+Langue principale : français (fr, à la racine https://piegu.github.io/insiders/). Version complète en portugais du Brésil (pt-BR) publiée sous https://piegu.github.io/insiders/pt-br/. Structure prête pour l’anglais (en).
+
+### Autres langues / Other languages
+
+- [Português do Brasil — llms.txt](https://piegu.github.io/insiders/pt-br/llms.txt): version brésilienne complète (14 pages, espelhos Markdown e API JSON /api/pt-br/).
+- [Português do Brasil — llms-full.txt](https://piegu.github.io/insiders/pt-br/llms-full.txt): contenu éditorial intégral en portugais du Brésil.
 
 ### Manifeste
 
-- [Manifeste JSON](https://piegu.github.io/insiders/api/index.json): langues disponibles et prévues, 14 pages (HTML + Markdown) et endpoints de la langue active.
+- [Manifeste JSON](https://piegu.github.io/insiders/api/index.json): langues disponibles (fr, pt-BR) et prévues (en), 14 pages (HTML + Markdown) et endpoints de chaque langue.
 
 ### Endpoints JSON (fr)
 

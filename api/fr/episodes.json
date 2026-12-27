@@ -1,6 +1,9 @@
 {
   "lang": "fr",
-  "alternates": {},
+  "alternates": {
+    "fr": "https://piegu.github.io/insiders/episodes/",
+    "pt-BR": "https://piegu.github.io/insiders/pt-br/episodios/"
+  },
   "datePublished": "2026-12-24",
   "dateModified": "2026-12-27",
   "createdAt": "2026-12-24",
@@ -11,7 +14,10 @@
       "id": 1,
       "label": "INSIDERS #1",
       "lang": "fr",
-      "alternates": {},
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/episodes/1-au-coeur-silicon-valley/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/episodios/1-coracao-do-vale-do-silicio/"
+      },
       "title": "INSIDERS #1 : On a enquêté au cœur de la Silicon Valley !",
       "shortTitle": "Au cœur de la Silicon Valley",
       "duration": "24:48",
@@ -185,7 +191,10 @@
       "id": 2,
       "label": "INSIDERS #2",
       "lang": "fr",
-      "alternates": {},
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/episodes/2-bulle-ia/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/episodios/2-bolha-da-ia/"
+      },
       "title": "INSIDERS #2 : La bulle de l'IA va-t-elle exploser ?",
       "shortTitle": "La bulle de l'IA va-t-elle exploser ?",
       "duration": "25:13",
@@ -355,7 +364,10 @@
       "id": 3,
       "label": "INSIDERS #3",
       "lang": "fr",
-      "alternates": {},
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/episodes/3-tech-pouvoir-trump-musk-thiel/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/episodios/3-tech-poder-trump-musk-thiel/"
+      },
       "title": "INSIDERS #3 : Trump, Musk, Thiel… la Tech prend le pouvoir ?",
       "shortTitle": "Trump, Musk, Thiel… la Tech prend le pouvoir ?",
       "duration": "20:46",
@@ -515,7 +527,10 @@
       "id": 4,
       "label": "INSIDERS #4",
       "lang": "fr",
-      "alternates": {},
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/episodes/4-fabrique-geants-demain/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/episodios/4-fabrica-gigantes-do-amanha/"
+      },
       "title": "INSIDERS #4 : La Silicon Valley, la fabrique des géants de demain !",
       "shortTitle": "La fabrique des géants de demain",
       "duration": "20:47",
@@ -679,7 +694,10 @@
       "id": 5,
       "label": "INSIDERS #5",
       "lang": "fr",
-      "alternates": {},
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/episodes/5-ia-danger-humanite/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/episodios/5-ia-perigo-para-humanidade/"
+      },
       "title": "INSIDERS #5 : L'intelligence artificielle représente-t-elle un danger pour l'humanité ?",
       "shortTitle": "L'IA est-elle un danger pour l'humanité ?",
       "duration": "26:30",
@@ -841,7 +859,10 @@
       "id": 6,
       "label": "INSIDERS #6",
       "lang": "fr",
-      "alternates": {},
+      "alternates": {
+        "fr": "https://piegu.github.io/insiders/episodes/6-silicon-valley-bien/",
+        "pt-BR": "https://piegu.github.io/insiders/pt-br/episodios/6-vale-do-silicio-quer-nosso-bem/"
+      },
       "title": "INSIDERS #6 : La Silicon Valley nous veut-elle vraiment du bien ?",
       "shortTitle": "La Silicon Valley nous veut-elle du bien ?",
       "duration": "23:45",

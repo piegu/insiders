@@ -1,3 +1,6 @@
+# LLMs (FR): https://piegu.github.io/insiders/llms.txt
+# LLMs (PT-BR): https://piegu.github.io/insiders/pt-br/llms.txt
+
 User-agent: *
 Allow: /
 

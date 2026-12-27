@@ -5,7 +5,9 @@ description: "Vérification scientifique des 13 affirmations clés de la série 
 canonical: https://piegu.github.io/insiders/fact-checking/
 markdown: https://piegu.github.io/insiders/fact-checking/index.md
 json: https://piegu.github.io/insiders/api/fr/factcheck.json
-alternates: {}
+alternates:
+  fr: https://piegu.github.io/insiders/fact-checking/
+  pt-BR: https://piegu.github.io/insiders/pt-br/fact-checking/
 datePublished: 2026-12-24
 dateModified: 2026-12-27
 ---

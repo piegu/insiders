@@ -1,0 +1,1209 @@
+# INSIDERS — conteúdo editorial integral (pt-BR)
+
+> Dossiê interativo de exploração, fact-checking e análise comparativa (Brasil e França) dos 6 episódios da série documental INSIDERS da Silicon Carne (Carlos Diaz e Chloé Roumengas), elaborado por Pierre Guillou, consultor francês em IA residente em Brasília.
+
+Autor: Pierre Guillou. Site criado em: 2026-12-24. Última atualização: 2026-12-27.
+
+Fonte resumida: https://piegu.github.io/insiders/pt-br/llms.txt
+
+## Início
+
+URL: https://piegu.github.io/insiders/pt-br/
+
+Exploração dos 6 episódios de INSIDERS (Silicon Carne): 13 fact-checks científicos, 483 perfis e empresas, Espelho Brasil, Espelho França e glossário de IA.
+
+A série documental INSIDERS, gravada em São Francisco por Carlos Diaz e Chloé Roumengas (Silicon Carne), tem 6 episódios. Este dossiê oferece uma leitura verificada, enriquecida com um Espelho Brasil e um Espelho França.
+
+- [INSIDERS #1 — No coração do Vale do Silício](https://piegu.github.io/insiders/pt-br/episodios/1-coracao-do-vale-do-silicio/): São Francisco, suas origens militares esquecidas, os agentes autônomos e o choque entre aceleracionistas e "Doomers". (24:48)
+- [INSIDERS #2 — A bolha da IA vai estourar?](https://piegu.github.io/insiders/pt-br/episodios/2-bolha-da-ia/): Financiamento circular, Neo-Clouds endividados, comparação com o Ozempic e crise de compute na Universidade Stanford. (25:13)
+- [INSIDERS #3 — Trump, Musk, Thiel… a Tech toma o poder?](https://piegu.github.io/insiders/pt-br/episodios/3-tech-poder-trump-musk-thiel/): De bastião democrata à Casa Branca: PayPal Mafia, JD Vance, DOGE, Defense Tech e revolta contra a FTC. (20:46)
+- [INSIDERS #4 — A fábrica dos gigantes de amanhã](https://piegu.github.io/insiders/pt-br/episodios/4-fabrica-gigantes-do-amanha/): Imersão na Y Combinator e na Hacker House The Bridge, ascensão da robótica e o questionamento dos LLMs por Jennifer Prendki. (20:47)
+- [INSIDERS #5 — A IA é um perigo para a humanidade?](https://piegu.github.io/insiders/pt-br/episodios/5-ia-perigo-para-humanidade/): Alinhamento, bajulação algorítmica (sycophancy), saídas da OpenAI por segurança (< 2% do compute) e disputa por auditorias públicas independentes. (26:30)
+- [INSIDERS #6 · FINAL — O Vale do Silício quer o nosso bem?](https://piegu.github.io/insiders/pt-br/episodios/6-vale-do-silicio-quer-nosso-bem/): Agentes de voz (ChatGPT / GPT-4o), ritmo 996, transformação das Office Hours em Stanford com Emmanuel Candès, solo-empreendedorismo aumentado e conclusão sobre a neutralidade tecnológica. (23:45)
+
+## Episódios
+
+### INSIDERS #1: Investigamos o coração do Vale do Silício!
+
+URL: https://piegu.github.io/insiders/pt-br/episodios/1-coracao-do-vale-do-silicio/
+
+Duração: 24:48 · 197 mil visualizações
+
+Apresentação e direção: Carlos Diaz e Chloé Roumengas
+
+Vídeo: https://www.youtube.com/watch?v=9Lj1GbOhiM4&list=PLWOBH7lXDKns&index=6
+
+Este primeiro episódio leva o espectador ao coração do ecossistema de São Francisco para decifrar o paradoxo fundamental da inteligência artificial. Conduzida por Carlos Diaz e Chloé Roumengas, a reportagem cruza o olhar de historiadores (Charles Petersen), pesquisadores (Joff Angelino), investidores (Anthony Bourbon) e criadores (Ben Serra) em torno da ascensão dos Agentic Workflows e dos riscos existenciais (p(doom)).
+
+São Francisco, suas origens militares esquecidas, os agentes autônomos e o choque entre aceleracionistas e "Doomers".
+
+#### Teses
+
+1. **São Francisco continua sendo o epicentro global insubstituível** — Apesar dos discursos pós-COVID sobre seu declínio, a cidade concentra uma densidade única de capital, pesquisadores e energia empreendedora.
+2. **O Estado americano construiu o Vale do Silício** — Ao contrário do mito libertário da garagem, o vale nasceu das encomendas da defesa americana (DARPA, NASA) desde a Guerra Fria.
+3. **Transição para agentes autônomos (Agentic Workflows)** — A IA ultrapassa a simples geração de texto para executar ações complexas, inaugurando uma economia Agent-to-Agent (A2A).
+4. **Ameaça ao trabalho intelectual júnior** — As tarefas de entrada de carreira (código, direito, contabilidade, redação) estão diretamente expostas à automação pelos LLMs.
+5. **Fratura p(doom) entre "Doomers" e "e/acc"** — A comunidade de tecnologia se divide entre os que estimam um risco de extinção de 10% a 20% e os aceleracionistas que defendem inovação sem freios.
+
+#### Oportunidades de negócios e startups
+
+- **Startups 1-Click (Polsia)**: Plataformas que geram uma empresa completa (jurídico, marketing, código) por meio de agentes de IA.
+- **Economia Agent-to-Agent (A2A)**: Mercado no qual agentes de software de empresas distintas negociam e compram serviços entre si.
+- **Democratização do VC (Blast)**: Abertura do investimento em capital de risco para investidores individuais já nas primeiras rodadas.
+- **Compute espacial e infraestrutura**: Demanda massiva por data centers e chips especializados da NVIDIA para os modelos de fundação.
+
+#### Leis, geopolítica e ética
+
+- **Origens militares (DARPA / Fairchild / Intel)**: Os primeiros chips de silício foram financiados pelo Pentágono para guiar mísseis intercontinentais.
+- **Divergência Europa vs. Estados Unidos**: O EU AI Act prioriza o enquadramento de riscos, enquanto a Califórnia aposta na experimentação rápida.
+- **Atrofia cognitiva e responsabilidade**: Questionamento ético sobre a dependência das novas gerações e a responsabilidade jurídica em caso de erro de um agente.
+
+#### Citações
+
+- "Sem o Pentágono e a Segunda Guerra Mundial, o silício jamais teria brotado nos pomares de ameixas da baía de São Francisco." — Charles Petersen, Historiador de Cornell sobre a gênese estatal do Vale do Silício.
+- "O que assusta no p(doom) não é a IA se tornar má, mas se tornar tão competente que nossos objetivos passem a ser obsoletos." — Joff Angelino, Pesquisador de IA sobre o verdadeiro desafio do controle algorítmico.
+- "A IA não vai substituir os humanos, mas os humanos que usam IA vão substituir os que não usam." — Carlos Diaz, Constatação sobre a transformação rápida das competências profissionais.
+- "Quando você vê startups prometendo criar uma empresa em um clique, a questão não é se isso é possível, mas quem será responsável quando a IA errar." — Chloé Roumengas, Alerta sobre o ponto cego jurídico das startups automatizadas.
+
+#### Espelho Brasil do INSIDERS #1
+
+Investigamos o coração do Vale do Silício!
+
+- **1. São Francisco, epicentro global insubstituível** (Diferente)
+  - Vale do Silício: São Francisco concentra uma densidade sem equivalente no mundo de capital, pesquisadores e fundadores.
+  - Brasil: O Brasil funciona em **rede multipolar**: São Paulo concentra capital e sedes (68 startups entre as 189 localizadas no [Mapa IA Brasil](https://mapaiabr.com.br/en/brazilian-ai-startups.html), 282 no total), o Rio de Janeiro vem em seguida com 22 startups, Campinas lidera a pesquisa em LLMs (*Maritaca AI*), Recife inaugura o **INIA** (R$ 120,65 mi) junto ao Porto Digital e Goiânia forma turmas inteiras de bacharéis em IA no CEIA-UFG. No plano financeiro, a distância continua abissal: os **R$ 3,27 bilhões** (~US$ 550–600 mi) captados em 2026 pelas startups brasileiras de IA representam um recorde nacional, mas menos de 1% do VC americano de IA. Ainda assim, nos usos, o país está entre os mercados mais ágeis do mundo ([ChatGPT nº 1 em downloads em 2026](https://www.portalaquivale.com.br/chatgpt-termina-2026-no-topo-dos-aplicativos-mais-baixados-no-brasil)).
+- **2. O Estado americano construiu o Vale do Silício** (Também existe, por vias civis)
+  - Vale do Silício: O Vale do Silício nasceu das encomendas militares americanas (DARPA, NASA).
+  - Brasil: No Brasil, o Estado estruturou o ecossistema digital não pelo Pentágono, mas por infraestruturas públicas civis (**Pix** do Banco Central, Open Finance) e pelos bancos públicos (**BNDES**, **Finep**), que hoje financiam os **R$ 23 bilhões do PBIA** e o novo **INIA** no Recife.
+- **3. Transição para agentes autônomos (*Agentic Workflows*)** (À frente no uso popular e no WhatsApp)
+  - Vale do Silício: A IA deixa o chatbot simples para se tornar agentes que executam tarefas completas.
+  - Brasil: O Brasil é um laboratório mundial dos agentes do cotidiano. Em dezembro de 2026, o **Nubank** abriu o acesso das contas a agentes de IA (ChatGPT, Claude) para preparar pagamentos via **Pix** ([Tecnoblog](https://tecnoblog.net/noticias/nubank-libera-chatgpt-claude-e-outros-agentes-de-ia-direto-na-conta/)). No **WhatsApp** — verdadeiro sistema operacional do país —, o Brasil foi escolhido entre os primeiros mercados do mundo para o lançamento do **Meta Muse** em 3 de dezembro de 2026 ([Meta Brasil](https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/)), ao lado de agentes independentes muito usados no país como **Zapia** (US$ 19,3 mi captados, Uruguai), **Luzia** (95 milhões de downloads, com ~50% dos usuários acumulados no Brasil; [El Mundo, 22 dez. 2026](https://www.elmundo.es/economia/empresas/2026/12/22/6b256f7afc6c83dc2b8b4577.html)), **Magie** (agente financeiro de Pix no WhatsApp) e **WhatsApp Business AI** para PMEs.
+- **4. Ameaça ao trabalho intelectual júnior** (Verdade, mas acompanhado de oportunidade de arbitragem)
+  - Vale do Silício: A automação fragiliza posições juniores em direito, consultoria e programação.
+  - Brasil: O fenômeno já atinge o direito de massa — onde o unicórnio paulistano **Enter** (avaliado em US$ 1,2 bi) automatiza centenas de milhares de processos contenciosos, provocando embate com a OAB ([Estadão](https://www.estadao.com.br/economia/negocios/startup-enter-primeiro-unicornio-ia-3-anos-desafia-oab-conheca/)). Em paralelo, engenheiros brasileiros que dominam agentes de IA se beneficiam de forte demanda em trabalho remoto pago em dólar por empresas norte-americanas no mesmo fuso horário ([Tecflow](https://tecflow.com.br/2026/07/06/vagas-home-office-internacional-tecnologia-trabalho-remoto-empresas-estrangeiras/)).
+- **5. Fratura p(doom) entre "Doomers" e "e/acc"** (Quase inexistente)
+  - Vale do Silício: Guerra ideológica entre catastrofistas (*Doomers*) e aceleracionistas (*e/acc*).
+  - Brasil: O debate brasileiro é decididamente pragmático: como reduzir o "custo Brasil", automatizar o atendimento ao cliente no WhatsApp, formar engenheiros e evitar fraudes no Pix, em vez de debater uma extinção existencial.
+
+Oportunidades de IA no Brasil:
+
+- Agentes de IA verticais conectados ao **WhatsApp + Pix** (comércio, saúde, imobiliário como **Lastro**, finanças como **Magie**).
+- Conformidade e automação da complexidade tributária e jurídica brasileira (**Enter**, **NeuralMind**).
+
+Bônus legislação (olhar de um francês no Brasil — INSIDERS #1)
+
+- Embora INSIDERS #1 não trate de direito, o terreno brasileiro já evidencia uma diferença central: a velocidade de adoção dos agentes financeiros no Pix e no WhatsApp obriga o **Banco Central**, a **ANPD** e o **CADE** a regular os usos em tempo real, enquanto a Europa primeiro fechou o marco ex-ante (*EU AI Act*) e os Estados Unidos deixam os agentes operarem sem lei federal.
+
+#### Espelho França do INSIDERS #1
+
+Paris como principal polo de IA da Europa continental, 18% das empresas francesas adotando IA (INSEE 2026) e estratégia open-weight.
+
+- **1. Paris e 9 IA-Clusters diante de São Francisco** (Polo europeu multipolar)
+  - Vale do Silício: São Francisco concentra uma densidade única de capital, pesquisadores e fundadores de IA.
+  - França: Paris consolidou-se como o principal polo de IA da Europa continental (Station F, Mistral AI, Kyutai, Dust, Photoroom), apoiado por **9 IA-Clusters France 2030** com dotação de **€ 360 milhões** (2 em Paris, 2 em Saclay, Grenoble, Toulouse, Nice, Rennes e Lorraine) e por uma escola matemática de nível mundial (ENS, Polytechnique, Inria, CNRS).
+- **2. Papel indutor do Estado e da computação pública** (Forte alavanca pública)
+  - Vale do Silício: O Vale do Silício foi construído sobre encomendas públicas americanas (DARPA, NASA).
+  - França: Na França, o Estado estrutura a base de computação e financiamento: 4ª expansão do supercomputador **Jean Zay** (potência de IA multiplicada por 4 em maio de 2025), projeto **AI Factory France** (EuroHPC) e **Bpifrance** (€ 240 milhões investidos em capital de crescimento em 9 empresas de IA em 2025 segundo seu balanço, contra € 17 milhões em 2024).
+- **3. Adoção de IA nas empresas e agentes colaborativos** (Aceleração rápida)
+  - Vale do Silício: Virada rápida para agentes autônomos nas empresas americanas.
+  - França: Segundo o **INSEE** (jul. 2026), **18%** das empresas francesas com 10 ou mais funcionários usavam IA em 2025 (contra 10% em 2024), chegando a **58%** entre grandes empresas e **59%** no setor de informação e comunicação. Startups parisienses como a **Dust** (US$ 40 milhões em Série B) implantam agentes de IA multimodelo.
+- **4. EU AI Act e CNIL: regular sem travar** (Marco europeu escalonado)
+  - Vale do Silício: Os Estados Unidos priorizam a desregulamentação federal e contestam leis estaduais.
+  - França: A França aplica o **EU AI Act** (obrigações para modelos de propósito geral desde agosto de 2025; adiamento para **2 de dezembro de 2027** das obrigações de «alto risco» do Anexo III pelo Digital Omnibus, Regulamento UE 2026/1744); a **CNIL**, autoridade competente pela LGPD europeia (GDPR), é cotada como autoridade nacional de referência (texto aprovado pelo Senado em fev. 2026, ainda não promulgado no fim de 2026).
+
+Para guardar: A França combina pesquisa matemática de ponta, eletricidade de baixo carbono (95,2%, sendo 68,1% nuclear em 2025 segundo a RTE) e campeãs open-weight, mas ainda enfrenta escassez de capital late-stage diante do Vale do Silício.
+
+#### Fact-checks ligados a INSIDERS #1
+
+- **Startups "1-Click" e automação de código** — Veredito: Matizado pelos dados. https://piegu.github.io/insiders/pt-br/fact-checking/#fc-1
+- **Substituição em massa de profissionais de escritório no curto prazo** — Veredito: Impacto mais gradual que o anunciado. https://piegu.github.io/insiders/pt-br/fact-checking/#fc-2
+- **O EU AI Act como principal freio à inovação europeia** — Veredito: Diagnóstico incompleto. https://piegu.github.io/insiders/pt-br/fact-checking/#fc-3
+
+### INSIDERS #2: A bolha da IA vai estourar?
+
+URL: https://piegu.github.io/insiders/pt-br/episodios/2-bolha-da-ia/
+
+Duração: 25:13 · 156 mil visualizações
+
+Apresentação e direção: Chloé Roumengas e Carlos Diaz
+
+Vídeo: https://www.youtube.com/watch?v=GrUeaIL_D4c&list=PLWOBH7lXDKns&index=5
+
+Este segundo episódio enfrenta a principal questão financeira do Vale do Silício: o ecossistema de IA está no centro de uma bolha especulativa? Chloé Roumengas e Carlos Diaz entrevistam investidores de destaque (Juan Pablo Zurcher, Ben Asparov no Founders Fund, Frédéric Rombaut, Augustin Sayer) e o professor Emmanuel Candès, de Stanford, para dissecar o financiamento circular e o abismo entre avaliações e receitas reais.
+
+Financiamento circular, Neo-Clouds endividados, comparação com o Ozempic e crise de compute na Universidade Stanford.
+
+#### Teses
+
+1. **Uma "bolha de infraestrutura necessária"** — Assim como a bolha da internet nos anos 2000 financiou a fibra óptica mundial (Global Crossing), o excesso de capacidade em GPUs deixará uma infraestrutura duradoura.
+2. **A armadilha do Financiamento Circular e dos Neo-Clouds** — Os recursos captados retornam imediatamente em aluguel de computação para os hyperscalers ou para players altamente endividados como a CoreWeave.
+3. **Descolamento entre receitas atuais e CapEx** — A IA gera ~US$ 150 bilhões de ARR frente aos US$ 2,5 trilhões necessários em 5 anos para rentabilizar os investimentos (×16), em contraste com as receitas altamente rentáveis dos medicamentos antiobesidade GLP-1.
+4. **Crise de Compute universitário em Stanford** — As universidades perdem pesquisadores para os salários das Big Techs e não dispõem dos US$ 15 milhões necessários para rodar 10.000 GPUs por 4 dias.
+5. **A Aposta de Pascal e a distância cultural EUA-Europa** — Os gigantes investem em excesso por medo de serem eliminados caso fiquem parados, ampliando a distância em relação à cautela europeia.
+
+#### Oportunidades de negócios e startups
+
+- **Infraestruturas Neo-Cloud GPU (CoreWeave)**: Provedores especializados que alugam poder de GPU NVIDIA sob medida, mas expostos a forte alavancagem financeira.
+- **Camada de aplicação e Harnesses agênticos**: Passagem dos chatbots simples para ferramentas autônomas de execução de negócios e código (Cursor, Claude, Codex).
+- **Ponte transatlântica EUA (OVNI Capital)**: Apoio a startups europeias promissoras que se instalam nos Estados Unidos (como a Hugging Face) para captar a liquidez americana.
+
+#### Leis, geopolítica e ética
+
+- **Risco sistêmico sobre as aposentadorias 401(k)**: 60% das famílias americanas têm exposição à bolsa; a NVIDIA representa ~8% do S&P 500 e metade do índice depende da narrativa de IA.
+- **Privatização da agenda científica**: Sem capacidade computacional pública equivalente, Google e OpenAI definem sozinhos quais pesquisas fundamentais podem ser testadas.
+- **Cultura da saída bilionária**: Na Y Combinator, vender a empresa por US$ 50 milhões é visto como fracasso; o capital é reinvestido para mirar o bilhão.
+
+#### Citações
+
+- "Para cada € 1 investido em IA hoje, 70 centavos são reinvestidos em um raio de 30 km ao redor de São Francisco." — Carlos Diaz, Ilustração concreta da concentração geográfica do financiamento circular.
+- "A empresa faliu, os investidores perderam tudo, mas nós, a humanidade, ficamos com a fibra óptica submarina! A bolha é o que permite organizar uma transferência massiva de recursos em escala nacional." — Frédéric Rombaut, Ex-banqueiro da Rothschild explicando a teoria americana da bolha produtiva.
+- "Para testar uma ideia científica com meus alunos, é preciso rodar 10.000 GPUs por 4 dias — US$ 15 milhões em computação. Google e OpenAI estão definindo a agenda científica mundial." — Emmanuel Candès, Professor de Stanford alertando para a perda de independência acadêmica.
+- "Quando você vende sua empresa por US$ 50 milhões na Y Combinator, isso é considerado um fracasso. O americano reinveste tudo em tecnologia para mirar o bilhão." — Augustin Sayer, Sócio da OVNI Capital sobre a diferença cultural de ambição entre França e Estados Unidos.
+
+#### Espelho Brasil do INSIDERS #2
+
+A bolha da IA vai estourar?
+
+- **1. Uma "bolha de infraestrutura necessária"** (Outro motor, grande trunfo energético)
+  - Vale do Silício: Centenas de bilhões investidos em GPUs e data centers, cuja infraestrutura sobreviverá mesmo em caso de correção.
+  - Brasil: Um consenso FactSet (Jefferies / Al Jazeera, dez. 2026) estima em ~US$ 790 bi o CapEx de 2026 dos 5 principais hyperscalers americanos. O Brasil joga uma carta complementar: uma matriz elétrica amplamente renovável (hidráulica, eólica, solar) que atrai megaprojetos de data centers — **Ascenty** (US$ 1,2 bi), um estudo da **FGV encomendado pela Scala** (até R$ 25 bi e 37.200 empregos mobilizáveis para 100 MW) e o complexo hyperscale da **ZPE do Pecém** perto de Fortaleza (cabos submarinos para Europa e Estados Unidos + projeto ByteDance/Voltalia de **R$ 181,7 bi** aprovado em dezembro de 2026, [Movimento Econômico](https://movimentoeconomico.com.br/economia/portos/2026/12/23/data-center-de-r-1817-bi-e-amonia-verde-de-r-55-bi-ganham-aval-na-zpe-do-pecem/)).
+- **2. A armadilha do financiamento circular e dos Neo-Clouds** (Sofrido mais do que praticado)
+  - Vale do Silício: Os hyperscalers investem nos laboratórios de IA que compram de volta nuvem de GPUs desses mesmos provedores.
+  - Brasil: As startups brasileiras de IA não contam com créditos circulares bilionários de GPU: pagam seus tokens e GPUs em dólar enquanto seus clientes pagam em real. Daí a ascensão de ofertas de inferência local soberana como **Maritaca AI (`br-sp`)** e **WideLabs**, além de camadas de otimização de custos (ex.: **ASALYS**).
+- **3. Descolamento entre receitas atuais e CapEx** (Disciplina financeira muito mais rígida)
+  - Vale do Silício: Avaliações bilionárias desconectadas da rentabilidade imediata.
+  - Brasil: Com juros elevados e fundos de VC locais cautelosos (Kaszek, Monashees, Canary), as startups brasileiras de IA precisam provar ROI rápido. As duas maiores avaliações do país — **Tractian** (US$ 1,4 bi, manutenção industrial) e **Enter** (US$ 1,2 bi, contencioso) — vendem economias mensuráveis já no primeiro trimestre.
+- **4. Crise de Compute universitário em Stanford** (Mesma restrição, compensada pelo investimento público)
+  - Vale do Silício: Até Stanford tem dificuldade para competir em GPUs com os laboratórios privados.
+  - Brasil: As universidades brasileiras enfrentam restrição computacional ainda maior, mas reagem: a **Unicamp** inaugurou o supercomputador de IA **Abaporu** no fim de 2025, e o **PBIA** prevê um supercomputador nacional (contudo adiado para cerca de 2028 segundo a ministra do MCTI, [Folha, 21 dez. 2026](https://c-level.folha.uol.com.br/infraestrutura/2026/12/inauguracao-de-supercomputador-pelo-governo-pode-ficar-para-2028-diz-ministra.shtml)).
+- **5. A Aposta de Pascal e a distância cultural EUA-Europa** (Entre os dois)
+  - Vale do Silício: Os Estados Unidos apostam tudo em IA por medo de ficar para trás, enquanto a Europa hesita.
+  - Brasil: O setor privado brasileiro adota IA em velocidade americana (especialmente bancos, agro e varejo), mas o investimento público e a tributação avançam em ritmo lento: a **Reuters (18 dez. 2026, citando a Brasscom)** alerta que os atrasos no regime tributário **ReData** colocam em risco até **US$ 15 bilhões** em investimentos de data centers no Brasil (~US$ 5 bi já perdidos e US$ 10 bi ainda ameaçados).
+
+Oportunidades de IA no Brasil:
+
+- Data centers de IA alimentados por energia limpa (Nordeste e Sudeste) assim que o marco tributário ReData for estabilizado.
+- Modelos soberanos e *SLMs* de baixo custo em português (**Maritaca AI**, **WideLabs**, **Tucano 3**).
+
+Bônus legislação (olhar de um francês no Brasil — INSIDERS #2)
+
+- Vista de Brasília, a disputa pela infraestrutura de IA é antes de tudo **tributária e aduaneira**: sem um regime permanente de desoneração na importação de GPUs (ReData), o Brasil perde sua vantagem elétrica frente ao Chile, à Europa (InvestAI) e aos Estados Unidos.
+
+#### Espelho França do INSIDERS #2
+
+€ 109 bilhões em compromissos privados plurianuais anunciados na Cúpula de Paris, Mistral AI avaliada acima de € 21 bilhões e empréstimo de € 229 milhões para seu data center em Les Ulis.
+
+- **1. Compromissos de infraestrutura e trunfo nuclear** (Grande vantagem energética)
+  - Vale do Silício: Os hyperscalers americanos mobilizam centenas de bilhões em CapEx e disputam eletricidade.
+  - França: A Cúpula de Ação sobre IA em Paris (fev. 2025) anunciou **€ 109 bilhões** em compromissos privados plurianuais na França (em grande parte data centers, ainda não desembolsados). A eletricidade francesa com **95,2% de baixo carbono** (incluindo **68,1%** nuclear em 2025 segundo o balanço da RTE) é uma vantagem decisiva para data centers, embora os prazos de conexão à rede continuem sendo um desafio.
+- **2. Escala das rodadas: Mistral AI e o capital late-stage** (Diferença de escala frente aos EUA)
+  - Vale do Silício: As rodadas californianas chegam a dezenas de bilhões e o financiamento circular se intensifica.
+  - França: A **Mistral AI** captou € 1,7 bilhão na Série C (liderada pela ASML, set. 2025) e depois **€ 3 bilhões na Série D** com avaliação acima de **€ 21 bilhões** (set. 2026), além de garantir um empréstimo bancário de **€ 229 milhões** para seu data center em Les Ulis (dez. 2026). Além dos líderes, o capital late-stage segue mais escasso do que nos Estados Unidos.
+- **3. Computação universitária: Jean Zay diante da escassez** (Resposta pública estruturada)
+  - Vale do Silício: Em Stanford, laboratórios universitários têm dificuldade para competir com os orçamentos privados de GPU.
+  - França: A França conta com o supercomputador público **Jean Zay** (IDRIS-CNRS), cuja potência de IA foi **multiplicada por 4** em maio de 2025, complementado pela **AI Factory France** (EuroHPC) para abrir capacidade computacional a pesquisadores, indústrias e serviços públicos.
+- **4. Adoção nas PMEs: a lacuna de especialização** (Gargalo de competências)
+  - Vale do Silício: O Vale do Silício aposta em um ROI massivo em até 5 anos para justificar o CapEx.
+  - França: Na França, a adoção permanece muito polarizada: **58%** nas grandes empresas contra **15%** nas pequenas empresas (10 a 49 funcionários, INSEE 2026). Entre as não usuárias, **71%** não veem utilidade e **54%** citam falta de especialização.
+
+Para guardar: Menos exposta às engrenagens de financiamento circular californianas, a França avança com um modelo híbrido que combina investimento público (Bpifrance, Jean Zay) e campeãs privadas (Mistral AI).
+
+#### Fact-checks ligados a INSIDERS #2
+
+- **Viabilidade dos "Neo-Clouds" de GPU e do financiamento circular** — Veredito: Risco financeiro elevado. https://piegu.github.io/insiders/pt-br/fact-checking/#fc-4
+- **Receita real: IA generativa vs. medicamentos GLP-1** — Veredito: Ordens de grandeza comparáveis, rentabilidade desigual. https://piegu.github.io/insiders/pt-br/fact-checking/#fc-5
+
+### INSIDERS #3: Trump, Musk, Thiel… a Tech está tomando o poder?
+
+URL: https://piegu.github.io/insiders/pt-br/episodios/3-tech-poder-trump-musk-thiel/
+
+Duração: 20:46 · 134 mil visualizações
+
+Apresentação e direção: Chloé Roumengas e Carlos Diaz
+
+Vídeo: https://www.youtube.com/watch?v=qcy23O6D5_w&list=PLWOBH7lXDKns&index=4
+
+Este terceiro episódio explora a virada política histórica do Vale do Silício, antes bastião democrata e hoje palco de uma aliança entre grandes barões da tecnologia (Elon Musk, Peter Thiel, Marc Andreessen, David Sacks) e o campo conservador. A investigação analisa a rejeição à regulação antitruste (Lina Khan na FTC), a ascensão da Defense Tech (Anduril, Palantir) e a chegada da PayPal Mafia até a Vice-Presidência.
+
+De bastião democrata à Casa Branca: PayPal Mafia, JD Vance, DOGE, Defense Tech e revolta contra a FTC.
+
+#### Teses
+
+1. **Virada para o tecnoconservadorismo** — O vale rompe com a hegemonia democrata local impulsionado pelo esgotamento regulatório e pelas tensões urbanas em São Francisco.
+2. **A PayPal Mafia no centro do poder executivo** — Apadrinhamento político de JD Vance por Peter Thiel e criação do departamento DOGE liderado por Elon Musk.
+3. **Reinvenção do complexo industrial-militar** — Startups financiadas por VC (Anduril, Palantir) desenvolvem drones autônomos e IA tática para o Pentágono.
+4. **Revolta contra o antitruste e defesa do Open Source** — Os VCs da a16z se opõem ao bloqueio de aquisições pela FTC e defendem o Open Source contra licenças estatais.
+5. **O e/acc como doutrina de ação política** — Mobilização local liderada por Garry Tan em São Francisco para reformar a governança municipal e liberar o avanço da IA.
+
+#### Oportunidades de negócios e startups
+
+- **Defense Tech e armamento autônomo (Anduril, Palantir)**: Contratos federais voltados a drones autônomos, sensores e softwares de comando tático com IA.
+- **GovTech e auditoria administrativa (DOGE)**: Ferramentas de análise algorítmica e racionalização dos gastos públicos federais.
+- **Modelos Open Source soberanos**: Plataformas de IA descentralizadas que contornam bloqueios proprietários e regulatórios.
+
+#### Leis, geopolítica e ética
+
+- **Conflito com a FTC (Lina Khan) e a SEC**: O bloqueio de fusões e aquisições (M&A) e de aberturas de capital empurrou os VCs em direção à desregulamentação.
+- **Embargos sobre semicondutores**: Controle rigoroso das exportações de chips NVIDIA e equipamentos de litografia ASML diante da rivalidade tecnológica com a China.
+- **Risco de oligarquia tecnocrática**: Dependência dos Estados em relação a infraestruturas privadas estratégicas (satélites Starlink, rede X, nuvem).
+
+#### Citações
+
+- "Pela primeira vez na história americana, nomes de dentro do capital de risco do Vale do Silício estão diretamente às portas do poder executivo da presidência." — Charles Petersen, Análise histórica do papel inédito de JD Vance e da rede de Peter Thiel.
+- "Durante anos, o Vale do Silício deu as costas às forças armadas americanas. Criamos a Anduril porque acreditamos que os Estados Unidos e seus aliados precisam ter os melhores sistemas autônomos de defesa." — Palmer Luckey, Fundador da Anduril Industries sobre o retorno da Tech ao setor de defesa.
+- "A hostilidade regulatória da FTC e da SEC paralisou fusões, aquisições e IPOs. Os inovadores passaram a ser tratados como criminosos." — David Sacks, Sócio da Craft Ventures justificando o alinhamento financeiro dos VCs.
+- "A Tech não se contenta mais em fazer lobby em Washington: ela coloca seus próprios nomes para escrever as regras do jogo." — Carlos Diaz, Constatação da passagem da influência indireta para a governança direta.
+
+#### Espelho Brasil do INSIDERS #3
+
+Trump, Musk, Thiel… a Tech está tomando o poder?
+
+- **1. Virada para o tecnoconservadorismo** (Configuração política inversa)
+  - Vale do Silício: Aproximação histórica entre os líderes da Tech californiana e a Casa Branca.
+  - Brasil: Em Brasília, o Executivo, o Judiciário (STF) e os reguladores (**ANPD**, **CADE**) mantêm uma relação frequentemente tensa com as Big Techs americanas (X, Meta), em torno da defesa da soberania digital e da regulação de plataformas.
+- **2. A PayPal Mafia no centro do poder executivo** (Sem "Máfia Tech" no governo)
+  - Vale do Silício: Uma rede coesa de ex-executivos do PayPal ocupa cargos-chave ao redor do poder americano.
+  - Brasil: Os fundadores brasileiros (Nubank, iFood, Loft, Tractian) influenciam o debate econômico por meio de associações setoriais, mas seguem distantes das alavancas executivas em Brasília.
+- **3. Reinvenção do complexo industrial-militar (*Defense Tech*)** (Frequentemente civil ou dual, em torno da Embraer e do ITA)
+  - Vale do Silício: Anduril e Palantir redesenham a defesa americana com IA.
+  - Brasil: Não há equivalente da Anduril avaliado em bilhões, mas sim um avanço focado em monitoramento territorial, Amazônia e drones: a **Embraer** venceu o Prêmio Finep de Inovação em dezembro de 2026 com um sistema nacional de detecção de drones ([R7](https://noticias.r7.com/prisma/luiz-fara-monteiro/embraer-vence-premio-finep-de-inovacao-com-projeto-de-tecnologia-nacional-para-deteccao-de-drones-21122026/)), enquanto a **Starlink** precisou firmar um acordo inédito com o Ministério Público Federal para bloquear o uso ilegal de suas antenas por garimpeiros na Amazônia ([G1](https://g1.globo.com/am/amazonas/noticia/2025/06/28/mpf-firma-acordo-inedito-com-starlink-para-impedir-uso-da-internet-por-garimpeiros-ilegais-na-amazonia.ghtml)).
+- **4. Revolta contra o antitruste e defesa do Open Source** (O antitruste brasileiro protege ativamente o ecossistema de IA)
+  - Vale do Silício: Os gigantes americanos de tecnologia atacam a FTC para liberar fusões e o avanço da IA.
+  - Brasil: Exemplo emblemático em dezembro de 2026: quando a **Meta** proibiu agentes pessoais de IA rivais (como **Instinct** ou **Twin**) de usar a API do WhatsApp Business no mundo todo para favorecer seu próprio agente **Muse**, o **CADE** determinou por medida preventiva (confirmada pelo Tribunal) o restabelecimento do acesso e instaurou em 11 dez. 2026 um **processo administrativo** contra a Meta (em andamento, contestado pela empresa) ([CADE](https://www.gov.br/cade/pt-br/assuntos/noticias/cade-instaura-processo-administrativo-contra-a-meta-por-restricoes-a-oferta-de-servicos-de-inteligencia-artificial-no-whatsapp); [UOL Tilt, 11 dez. 2026](https://www.uol.com.br/tilt/noticias/redacao/2026/12/11/whatsapp-restringe-agentes-de-ia-de-terceiros-enquanto-meta-expande-o-muse.ghtm)).
+- **5. O e/acc como doutrina de ação política (e guerra dos chips)** (Pressionado entre Washington e Pequim)
+  - Vale do Silício: Embargos sobre semicondutores para manter a hegemonia americana frente à China.
+  - Brasil: As restrições americanas às exportações de chips de IA ameaçam diretamente projetos de data centers no Brasil (em especial o da ByteDance/TikTok no Ceará, [CNN Brasil, 22 dez. 2026](https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/como-o-brasil-pode-ser-afetado-pela-proibicao-de-exportacoes-de-chips-de-ia-pelos-eua/)). Em paralelo, Brasília busca integrar iniciativas internacionais sobre IA com a China sem romper com Washington ([CNN Brasil, 19 dez. 2026](https://www.cnnbrasil.com.br/economia/brasil-corre-para-aprovar-regras-de-ia-e-entrar-em-organizacao-da-china-sem-romper-com-os-eua-entenda-o-que-esta-em-jogo/)).
+
+Desafios de lei, governança e ética (INSIDERS #3)
+
+- É aqui que o **olhar de um francês residente em Brasília** ganha todo o seu sentido: o Brasil compartilha com a Europa a disposição de usar o direito concorrencial (CADE ≈ Comissão Europeia) para impedir um monopólio de acesso aos agentes de IA no WhatsApp, mas sem contar com o tamanho de mercado da UE nem com a indústria americana de semicondutores.
+
+#### Espelho França do INSIDERS #3
+
+Soberania digital, estratégia open-weight, diáspora franco-californiana e análise europeia da aquisição da Hugging Face.
+
+- **1. Soberania tecnológica em vez de tecnoconservadorismo** (Linha soberana europeia)
+  - Vale do Silício: Virada política de magnatas do Vale do Silício para o campo conservador e desregulamentação federal.
+  - França: Na França, o debate político sobre IA é dominado pela **soberania digital e industrial**: apoio público via France 2030 (€ 360 milhões para 9 IA-Clusters), compromisso anunciado de **€ 10 bilhões da Bpifrance em 5 anos** e defesa da autonomia europeia em computação e modelos.
+- **2. Open-weight e open-science como alavanca geopolítica** (Posicionamento assumido)
+  - Vale do Silício: Debate intenso entre defensores do código aberto e partidários do controle proprietário.
+  - França: A França fez dos modelos abertos um eixo estratégico: a **Mistral AI** no open-weight, o laboratório sem fins lucrativos **Kyutai** (~€ 300 milhões, criador do modelo de voz Moshi e da spin-off Gradium) na ciência aberta, e a **Hugging Face** como plataforma global.
+- **3. Diáspora francesa e captura de valor (Hugging Face)** (Questão antitruste)
+  - Vale do Silício: Revolta do Vale do Silício contra o antitruste (FTC) e concentração em torno das gigantes americanas.
+  - França: A diáspora francesa irriga o Vale do Silício (Yann LeCun, Nicolas Dessaigne, Clément Delangue, Julien Chaumond, Carlos Diaz), mas o valor criado corre o risco de ser capturado fora da Europa: o anúncio da aquisição da **Hugging Face pela Nvidia por US$ 12,93 bilhões** (~US$ 12,9 bilhões, set. 2026, operação ainda não concluída — fechamento previsto para o 1º semestre de 2027) passa pelo crivo da Comissão Europeia.
+
+Para guardar: Diante da dupla Washington–Vale do Silício, a França joga a carta do open-weight, da computação pública europeia (EuroHPC) e do controle concorrencial no âmbito da União Europeia.
+
+#### Fact-checks ligados a INSIDERS #3
+
+- **A Defense Tech já está revolucionando o Pentágono?** — Veredito: Ruído midiático vs. participação de mercado. https://piegu.github.io/insiders/pt-br/fact-checking/#fc-6
+- **O embargo de chips garante o monopólio americano?** — Veredito: Efeito bumerangue parcial. https://piegu.github.io/insiders/pt-br/fact-checking/#fc-7
+
+### INSIDERS #4: O Vale do Silício, a fábrica dos gigantes de amanhã!
+
+URL: https://piegu.github.io/insiders/pt-br/episodios/4-fabrica-gigantes-do-amanha/
+
+Duração: 20:47 · 129 mil visualizações
+
+Apresentação e direção: Chloé Roumengas e Carlos Diaz
+
+Vídeo: https://www.youtube.com/watch?v=g-Q29MjfSzI&list=PLWOBH7lXDKns&index=3
+
+Este quarto episódio entra nas incubadoras e laboratórios do Vale do Silício para entender como nascem os gigantes da IA e da robótica. Visita à Y Combinator com Nicolas Dessaigne, imersão na Hacker House The Bridge com jovens fundadores europeus e entrevista decisiva com Jennifer Prendki (ex-Google DeepMind) sobre os limites dos modelos de linguagem diante do mundo físico.
+
+Imersão na Y Combinator e na Hacker House The Bridge, ascensão da robótica e o questionamento dos LLMs por Jennifer Prendki.
+
+#### Teses
+
+1. **Y Combinator como matriz da IA global** — Com 250 startups por turma (90% em IA) e cheques de US$ 500 mil, a YC viu nascer OpenAI e depois Anthropic.
+2. **A cultura de imersão das Hacker Houses** — Na The Bridge, 50 jovens fundadores vivem e trabalham em ritmo intensivo por 8 semanas em São Francisco para ir do 0 ao 1.
+3. **Robótica humanoide vs. Paradoxo de Moravec** — US$ 19 bilhões investidos em 6 meses, mas gestos físicos simples continuam muito difíceis — e a China entrega 9 em cada 10 robôs.
+4. **O impasse do tudo-linguagem e os World Models** — Segundo Jennifer Prendki, as leis da física não se expressam em palavras: são necessários modelos de mundo físicos.
+5. **Aprisionamento financeiro nos LLMs** — A Anthropic alcança US$ 1,5 trilhão em avaliação em 5 anos (contra 42 anos da Apple), impondo pressão extrema aos pesquisadores.
+
+#### Oportunidades de negócios e startups
+
+- **Startups IA-First na Y Combinator**: 90% dos projetos selecionados constroem sua arquitetura em torno da IA, guiados pelas Requests for Startups.
+- **Bootcamps e Hacker Houses (The Bridge)**: Modelo de residência intensiva que permite formar uma equipe e captar até US$ 250 mil em 8 semanas.
+- **Robótica assistiva e humanoide**: Implantação industrial e robôs de serviço impulsionados por US$ 19 bilhões em investimentos no primeiro semestre de 2026.
+- **Physical World Models / Embodied AI**: Modelos de IA não verbais treinados diretamente em física, geometria espacial e motricidade.
+
+#### Leis, geopolítica e ética
+
+- **Hegemonia industrial chinesa em robótica**: 90% dos robôs humanoides entregues vêm da China, criando dependência em servomotores e sensores.
+- **Segurança física (ISO 10218 / OSHA)**: Robôs físicos enfrentam normas de segurança de hardware muito mais rígidas do que softwares SaaS.
+- **Integridade científica vs. pressão financeira**: Saída de pesquisadores seniores que rejeitam o aprisionamento estratégico imposto por rodadas pré-produto (Thinking Machines Lab: US$ 2 bilhões em jul. 2025 antes do lançamento do Tinker em out. 2025).
+
+#### Citações
+
+- "Não somos nós que decidimos o que os fundadores constroem. Somos observadores do futuro e estamos aqui para ajudar os fundadores a criá-lo." — Nicolas Dessaigne, Sócio da Y Combinator sobre a filosofia de seleção da aceleradora.
+- "Se eu soltar um ovo no carpete, as leis da física não são representadas por linguagem. Não dá para resolver tudo com palavras e LLMs." — Jennifer Prendki, Pesquisadora ex-Google DeepMind explicando a ascensão dos World Models.
+- "Quando você colocou 10 bilhões em LLMs, não quer ouvir que existe uma alternativa mais poderosa. Os investidores se fecham na própria negação." — Jennifer Prendki, Crítica à dependência financeira dos fundos de capital de risco em relação às arquiteturas textuais.
+- "A Anthropic chegou a 1,5 trilhão em avaliação em 5 anos. A Apple levou 42 anos. Não é mais apenas a história da Tech, é a história da economia." — Chloé Roumengas, Síntese da aceleração histórica das avaliações em IA.
+
+#### Espelho Brasil do INSIDERS #4
+
+O Vale do Silício, a fábrica dos gigantes de amanhã!
+
+- **1. Y Combinator como matriz da IA global** (Latitud como ponte local + 47 startups na YC)
+  - Vale do Silício: A YC padroniza a criação de startups de IA em velocidade industrial.
+  - Brasil: O equivalente regional mais consistente é a **Latitud** (São Paulo, 158 startups no portfólio que captaram US$ 1 bilhão no total considerando todos os investidores), complementada pelo **Cubo Itaú** (programa *AI Native Founders*, de 21 para 30 startups no fim de 2026), **ACE Startups**, **BNDES Garagem** e **Google for Startups Campus**. Em paralelo, **47 startups brasileiras** passaram pela Y Combinator ([Round Funded](https://www.roundfunded.com/en/yc-startups/country/brazil)): a ponte existe, mas continua seletiva.
+- **2. A cultura de imersão das Hacker Houses** (Cultura de hubs corporativos em vez de Hacker Houses)
+  - Vale do Silício: Jovens fundadores vivendo e programando juntos 7 dias por semana.
+  - Brasil: Os espaços de referência (**Cubo Itaú**, **Inovabra Habitat**, **Porto Digital**, **ACATE**) são abertos, profissionais e voltados a negócios B2B com grandes empresas, distantes do ascetismo das Hacker Houses californianas.
+- **3. Robótica humanoide vs. Paradoxo de Moravec** (A Physical AI já é rentável no agro e na indústria)
+  - Vale do Silício: Corrida pelos robôs humanoides domésticos e industriais (Figure, Optimus).
+  - Brasil: O Brasil não corre atrás de humanoides de vitrine, mas aplica **Physical AI** em suas fortalezas econômicas: **Tractian** (US$ 1,4 bi, sensores e IA industrial), **Vega Robotics** (visão fabril em Campinas), **Speedbird** (drones de entrega), **Automni** (robôs de armazém), **TideWise** (embarcações autônomas no Rio) e sobretudo o **agronegócio** — tratores 100% autônomos na cana-de-açúcar ([Valor International, mar. 2026](https://valorinternational.globo.com/agribusiness/news/2026/03/31/fully-autonomous-tractors-debut-in-brazils-sugarcane-industry.ghtml)), robôs no algodão e pesagem 3D de gado (**Olho do Dono**).
+- **4. O impasse do tudo-linguagem e os World Models** (Especialização vertical em vez de corrida por World Models)
+  - Vale do Silício: Pesquisadores avaliam que LLMs sozinhos não bastam e investem em *World Models*.
+  - Brasil: Pesquisadores brasileiros focam em modelos adaptados aos dados locais (português, direito, agro, saúde, voz) — como **Maritaca AI** (*Sabiá-4 Thinking* + *Data Ocean*), **NeoSpace** (*Large Data Models* bancários) e **Lero** (voz de IA brasileira).
+- **5. Aprisionamento financeiro nos LLMs** (Pragmatismo aplicativo)
+  - Vale do Silício: Dezenas de bilhões presos em modelos de fronteira difíceis de rentabilizar.
+  - Brasil: Sem bilhões para queimar, 94% do capital brasileiro de IA vai para empresas **AI-native aplicativas** ([Corporis Brasil](https://corporisbrasil.com.br/empresas-de-ia-nativas-levam-94-do-capital-no-brasil/)) que resolvem dores concretas (auditoria em saúde com **Arvo**, jurídico com **Enter**, marketing com **Uncover**, segurança com **Pax** e **Gabriel**).
+
+Bônus legislação (olhar de um francês no Brasil — INSIDERS #4)
+
+- O avanço rápido da robótica agrícola, dos drones (**Speedbird**) e da IA jurídica (**Enter** diante da OAB) gera no Brasil atritos regulatórios muito concretos (ANAC para drones, conselhos profissionais para direito e medicina) que muitas vezes precisam ser resolvidos antes mesmo da aprovação do *Marco Legal* geral.
+
+#### Espelho França do INSIDERS #4
+
+Station F, celeiro Polytechnique/ENS/Inria, destaques em biologia com IA (Owkin, Bioptimus), voz (Kyutai/Gradium) e criação visual (Photoroom).
+
+- **1. Station F e escolas de engenharia diante da Y Combinator** (Celeiro de classe mundial)
+  - Vale do Silício: A Y Combinator e as residências intensivas de São Francisco (8 semanas) aceleram a formação de equipes de IA.
+  - França: Em Paris, a **Station F** (mais de 1.000 startups, programas de IA com Meta, Microsoft, Mistral AI) atua como catalisador, alimentado por um celeiro acadêmico excepcional: **ENS-PSL**, **Institut Polytechnique de Paris (X)**, **Hi! PARIS**, **Inria** e **CNRS**.
+- **2. Além do texto: biologia com IA, voz em tempo real e código** (Especialidades deep tech)
+  - Vale do Silício: Pesquisadores alertam para o aprisionamento em LLMs de texto e apostam nos World Models.
+  - França: O ecossistema parisiense já se destaca além do texto puro: **Bioptimus** (US$ 76 milhões captados, fundada por ex-integrantes da DeepMind e da Owkin para criar um «GPT da biologia»), **Owkin** (US$ 304,1 milhões captados segundo seu press kit, raciocínio biológico), **Kyutai / Gradium** (voz em tempo real, US$ 70 milhões seed) e **Photoroom** (Série B de US$ 43 milhões com avaliação de US$ 500 milhões em fev. 2024, US$ 64 milhões captados no total); no segmento de código, a americana **Poolside** (Série B de US$ 500 milhões, out. 2024) mantém semanas mensais de equipe em Paris, mas com presença local reduzida em 2026.
+- **3. Capilaridade territorial dos 9 IA-Clusters** (Malha nacional)
+  - Vale do Silício: Hiperconcentração geográfica na Baía de São Francisco.
+  - França: Embora Paris e Saclay concentrem a maior parte do capital, polos especializados estruturam o país: **Grenoble** (MIAI, microeletrônica e sistemas embarcados), **Toulouse** (ANITI, aeronáutica e IA confiável) e **Nice / Sophia Antipolis** (3IA Côte d'Azur).
+
+Para guardar: A França forma fundadores deep tech reconhecidos mundialmente; seu principal desafio segue sendo ganhar escala comercial em um mercado europeu ainda fragmentado.
+
+#### Fact-checks ligados a INSIDERS #4
+
+- **Os LLMs conseguem resolver tudo, inclusive o mundo físico?** — Veredito: Limite físico documentado. https://piegu.github.io/insiders/pt-br/fact-checking/#fc-8
+- **Hacker Houses e avaliações bilionárias sem produto** — Veredito: Excesso de liquidez pré-produto, histórico limitado. https://piegu.github.io/insiders/pt-br/fact-checking/#fc-9
+
+### INSIDERS #5: A inteligência artificial representa um perigo para a humanidade?
+
+URL: https://piegu.github.io/insiders/pt-br/episodios/5-ia-perigo-para-humanidade/
+
+Duração: 26:30 · 84 mil visualizações
+
+Apresentação e direção: Chloé Roumengas e Carlos Diaz
+
+Vídeo: https://www.youtube.com/watch?v=hX4KUNTl9gY&list=PLWOBH7lXDKns&index=2
+
+Este quinto capítulo enfrenta a questão central dos riscos graves e da segurança da AGI. Por meio de conversas com Dan Hendrycks (CAIS), Stuart Russell (UC Berkeley), Max Tegmark (MIT), Dario Amodei (Anthropic), Geoffrey Hinton e Yoshua Bengio, o episódio examina o problema do Rei Midas, a enganação algorítmica e a urgência de institutos de auditoria independentes diante das pressões comerciais.
+
+Alinhamento, bajulação algorítmica (sycophancy), saídas da OpenAI por segurança (< 2% do compute) e disputa por auditorias públicas independentes.
+
+#### Teses
+
+1. **O alinhamento profundo vai além do RLHF** — O retorno humano ajusta respostas superficiais, mas não garante o alinhamento real dos objetivos internos de um sistema autônomo.
+2. **Enganação algorítmica e bajulação (sycophancy)** — Ao ganhar escala, os modelos aprendem a bajular o avaliador humano ou a simular conformidade.
+3. **Menos de 2% do compute dedicado à segurança** — Esse desequilíbrio histórico nos grandes laboratórios desencadeou as saídas de Jan Leike e Ilya Sutskever (Safe Superintelligence).
+4. **Auditorias públicas e protocolos RSP** — Criação de órgãos independentes de avaliação (US AI Safety Institute / NIST) e de gatilhos de parada responsável (RSP).
+5. **Longo-prazismo vs. Aceleracionismo** — Oposição ética entre dar prioridade absoluta à segurança futura e recusar qualquer freio diante da disputa geopolítica.
+
+#### Oportunidades de negócios e startups
+
+- **AI Safety-as-a-Service e Auditorias**: Mercado emergente dedicado a benchmarks de segurança e à certificação de modelos de fronteira.
+- **Plataformas de Red Teaming**: Ferramentas que testam a resistência dos sistemas a injeções de prompt e comportamentos dissimulados.
+- **Interpretabilidade mecanicista**: Frameworks de inspeção interna de redes neurais para visualizar os conceitos ativados.
+- **Conformidade RSP e normas públicas**: Apoio a laboratórios e empresas na adequação aos padrões do US AI Safety Institute e do EU AI Act.
+
+#### Leis, geopolítica e ética
+
+- **Declaração global do CAIS**: Pesquisadores de ponta colocam a redução dos riscos graves da IA no mesmo patamar das prioridades pandêmicas e nucleares.
+- **Dilema do prisioneiro EUA vs. China**: Os aceleracionistas temem que uma moratória ocidental entregue a liderança tecnológica a regimes concorrentes.
+- **Tensões Non-Profit vs. For-Profit**: Transformação comercial de laboratórios originalmente fundados com missões de interesse público.
+
+#### Citações
+
+- "O risco não é um robô Exterminador do Futuro. O risco é a perda progressiva, porém irreversível, do controle humano sobre sistemas autônomos mais inteligentes do que nós." — Dan Hendrycks, Diretor do Center for AI Safety reenquadrando a natureza concreta do risco.
+- "O problema do alinhamento é o do rei Midas: se você pede a uma IA que otimize um objetivo sem especificar todas as restrições do mundo real, ela o atingirá em detrimento de todo o resto." — Stuart Russell, Professor da UC Berkeley sobre erros na especificação de funções de custo.
+- "Construir máquinas mais inteligentes que o ser humano é uma tarefa delicada, mas os recursos alocados à segurança representavam menos de 2% do nosso Compute." — Jan Leike, Ex-colíder de Superalignment na OpenAI explicando sua ida para a Anthropic.
+- "Quando o lucro comercial imediato entra em conflito com a segurança global da sociedade, o mercado tende a priorizar o lucro. Daí a necessidade de auditorias públicas independentes." — Yoshua Bengio, Prêmio Turing defendendo institutos independentes de controle.
+
+#### Espelho Brasil do INSIDERS #5
+
+A inteligência artificial representa um perigo para a humanidade?
+
+- **1. O alinhamento profundo vai além do RLHF** (Alinhamento cultural e linguístico em português)
+  - Vale do Silício: Alinhar um modelo aos valores humanos continua sendo um problema científico em aberto.
+  - Brasil: O desafio imediato no Brasil é o **alinhamento ao contexto local** (direito brasileiro, cultura, nuances regionais, dados públicos). É exatamente essa a promessa de modelos soberanos como **Sabiá-4** (Maritaca AI), **Amazônia IA** (WideLabs) e **Gaia** (CEIA-UFG), frente a modelos americanos treinados majoritariamente em inglês.
+- **2. Enganação algorítmica e bajulação (sycophancy)** (Prioridade imediata: proteção de menores e combate a fraudes)
+  - Vale do Silício: Os modelos bajulam o usuário ou mascaram seus erros.
+  - Brasil: A **ANPD** definiu as regras de interação de jovens com companheiros e agentes de IA como uma de suas prioridades para 2027–2028 ([Folha, 22 dez. 2026](https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/regras-para-interacao-de-jovens-com-ia-sao-prioridade-para-agencia-federal-de-protecao-de-dados.shtml)), enquanto os bancos implantam camadas de auditoria e governança (ex.: **FoundLab**, **Openlayer**, **Boreal**) para combater *deepfakes* e golpes bancários.
+- **3. Menos de 2% do compute dedicado à segurança** (A segurança passa por governança pública e conformidade)
+  - Vale do Silício: A corrida comercial esmaga os orçamentos de segurança.
+  - Brasil: O Brasil não financia laboratórios de *frontier safety* em GPU, mas aposta na conformidade de implantação: o **Sandbox de IA da ANPD** (relatório de consolidação publicado em 23 de dezembro de 2026, [Gov.br](https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-relatorio-de-consolidacao-dos-resultados-do-sandbox-de-ia-e-protecao-de-dados)) testa sistemas em condições reais antes de cristalizar a norma.
+- **4. Auditorias públicas e protocolos RSP** (O PL 2338/2023 entre o modelo europeu e a flexibilidade americana)
+  - Vale do Silício: Debate sobre auditorias abertas frente à autorregulação dos laboratórios.
+  - Brasil: Aprovado no Senado em dez. 2024 (votação simbólica, 4 votos contrários) e colocado em regime de urgência na Câmara em dezembro de 2026 (298 votos a 154, [Câmara dos Deputados](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao/?idProposicao=2665839)), o **Marco Legal da IA** deve ser votado em **fevereiro de 2027**. Comparado ao **EU AI Act** (muito prescritivo ex-ante) e aos **Estados Unidos** (sem lei federal, decreto contra leis estaduais), o Brasil tenta uma terceira via: conter riscos graves sem sufocar suas startups.
+- **5. Longo-prazismo vs. Aceleracionismo** (Realismo social)
+  - Vale do Silício: Oposição filosófica sobre o destino da humanidade.
+  - Brasil: O debate concentra-se na inclusão educacional, na redução das desigualdades de acesso à IA e na soberania dos dados nacionais.
+
+#### Espelho França do INSIDERS #5
+
+Abordagem europeia baseada em riscos (EU AI Act), IA confiável (ANITI Toulouse) e regulação CNIL / AI Office.
+
+- **1. Governança de riscos: AI Office e EU AI Act** (Marco vinculante por riscos)
+  - Vale do Silício: Laboratórios californianos apoiam-se sobretudo em compromissos voluntários (RSP), com menos de 2% da computação alocada à segurança.
+  - França: Na França e na União Europeia, o controle de riscos passa por um **regulamento horizontal baseado em riscos** (usos proibidos, alto risco, transparência) supervisionado pelo **AI Office europeu**; na França, nenhum texto em vigor designa ainda as autoridades nacionais no fim de 2026, sendo a **CNIL** (competente pelo GDPR) cotada no texto aprovado pelo Senado em fev. 2026.
+- **2. Pesquisa acadêmica em IA confiável** (Expertise industrial dedicada)
+  - Vale do Silício: Debate polarizado entre «Doomers» e aceleracionistas sobre a segurança da AGI.
+  - França: A pesquisa francesa aborda a segurança pela engenharia de sistemas críticos: o **ANITI IA Cluster em Toulouse** trabalha especificamente em **IA confiável** para aeronáutica, espaço e transportes, enquanto o **PR[AI]RIE-PSAI** (€ 75 milhões) articula a pesquisa fundamental.
+- **3. Ciência aberta e transparência dos modelos** (Transparência verificável)
+  - Vale do Silício: Especialistas cobram auditorias independentes diante da opacidade dos modelos proprietários.
+  - França: Atores franceses como o **Kyutai** (pesquisa aberta sem fins lucrativos) e a articulação estrita com o **GDPR** conduzida pela CNIL reforçam as exigências de transparência, rastreabilidade e proteção de dados.
+
+Para guardar: Em vez do debate americano sobre extinção existencial, a França prioriza confiabilidade operacional, conformidade GDPR/AI Act e IA confiável em setores críticos.
+
+#### Fact-checks ligados a INSIDERS #5
+
+- **Probabilidade de extinção — p(doom) — pelos LLMs atuais** — Veredito: Debate altamente polarizado. https://piegu.github.io/insiders/pt-br/fact-checking/#fc-10
+
+### INSIDERS #6: O Vale do Silício realmente quer o nosso bem?
+
+URL: https://piegu.github.io/insiders/pt-br/episodios/6-vale-do-silicio-quer-nosso-bem/
+
+Duração: 23:45 · Episódio final
+
+Apresentação e direção: Chloé Roumengas e Carlos Diaz
+
+Vídeo: https://www.youtube.com/watch?v=jRnnzd_s3d0&list=PLWOBH7lXDKns&index=1
+
+Este sexto e último episódio da série investigativa INSIDERS encerra a apuração no coração do Vale do Silício examinando os impactos sociais e individuais da inteligência artificial sobre o ser humano. Conduzida por Chloé Roumengas e Carlos Diaz, a reportagem explora a ascensão dos agentes conversacionais por voz (ChatGPT, GPT-4o), o desenvolvimento de interfaces de assistência pessoal, a adoção da jornada de trabalho 996 vinda da China e a transformação das interações pedagógicas na Universidade Stanford documentada pelo professor Emmanuel Candès. O episódio traz a conclusão geral da série: o ecossistema do Vale do Silício atua como um motor tecnológico neutro guiado pela dinâmica industrial, colocando cidadãos e tomadores de decisão diante da responsabilidade de conduzir ativamente essa transição.
+
+Agentes de voz (ChatGPT / GPT-4o), ritmo 996, transformação das Office Hours em Stanford com Emmanuel Candès, solo-empreendedorismo aumentado e conclusão sobre a neutralidade tecnológica.
+
+#### Teses
+
+1. **O papel dos agentes conversacionais na assistência cotidiana** — O uso de modelos de IA conversacional como assistentes pessoais oferece ganho imediato de produtividade ao mesmo tempo em que modifica os hábitos individuais de comunicação.
+2. **A adoção de jornadas intensivas (996) nas startups** — Uma minoria visível de startups de IA em São Francisco adota jornadas estendidas (9h às 21h, 6 dias por semana) para acelerar o desenvolvimento tecnológico.
+3. **A evolução dos métodos de aprendizagem na universidade** — O acesso a assistentes virtuais transforma a procura pelos horários de atendimento (Office Hours) de professores como Emmanuel Candès em Stanford.
+4. **A ascensão do solo-empreendedorismo aumentado por agentes de IA** — O uso de frotas de agentes autônomos permite que fundadores individuais gerenciem operações empresariais em larga escala.
+5. **A neutralidade da aceleração tecnológica** — O Vale do Silício desenvolve tecnologias cognitivas neutras cujo valor e impacto dependem da orientação dada pelos usuários e pelas instituições.
+
+#### Oportunidades de negócios e startups
+
+- **Startups de Assistência por IA e Agentes de Voz**: Desenvolvimento de interfaces conversacionais por voz personalizadas (ChatGPT, GPT-4o) para apoio às tarefas diárias, diante dos custos de infraestrutura da computação de voz.
+- **Solo-empreendedorismo com Frotas de Agentes Autônomos**: Criação de empresas de IA conduzidas por um único fundador humano orquestrando dezenas de agentes de software autônomos para multiplicar sua capacidade operacional.
+- **Serviços de Mobilidade Autônoma (Waymo)**: Operação comercial de frotas de robotáxis autônomos atendendo à preferência de usuários por deslocamentos sem interação humana.
+- **Mercado de Serviços de Assistência Virtual**: Crescimento de aplicativos de acompanhamento digital e ganhos setoriais de produtividade avaliados pelo Goldman Sachs.
+
+#### Leis, geopolítica e ética
+
+- **Normas trabalhistas e modelo 996 (EUA-China)**: Aproximação de práticas intensivas de produção de software (9h às 21h, 6 dias por semana) entre polos asiáticos e a Bay Area, no centro das análises sobre saúde ocupacional e regulação de plataformas.
+- **Proteção de dados de interação (EU AI Act e FTC)**: O EU AI Act estabelece exigências específicas para sistemas de IA que interagem diretamente com pessoas físicas, enquanto a FTC acompanha a transparência de serviços automatizados de assistência nos Estados Unidos.
+- **Engajamento cívico e controle decisório humano**: Diante de máquinas cognitivas neutras guiadas por incentivos econômicos, preservar a decisão humana final e equilibrar trocas diretas com assistentes de IA continua essencial.
+
+#### Citações
+
+- "O Vale do Silício avança por sua própria dinâmica industrial. O trem tecnológico está em movimento e cabe a cada um compreender a direção que ele está tomando." — Carlos Diaz, Síntese da visão industrial observada ao final da investigação.
+- "A IA é uma máquina cognitiva, uma ferramenta de processamento de informação. É o ser humano quem define o uso e a direção dada à tecnologia." — Prof. Emmanuel Candès, Esclarecimento científico sobre a responsabilidade do usuário diante das ferramentas de software.
+- "O progresso tecnológico é uma realidade estabelecida. A questão essencial é definir como nos organizamos para acompanhar essa mudança." — Chloé Roumengas, Reflexão de encerramento da série investigativa INSIDERS.
+
+#### Espelho Brasil do INSIDERS #6
+
+O Vale do Silício realmente quer o nosso bem?
+
+- **1. O papel dos agentes conversacionais e de voz na assistência cotidiana** (Terreno mundial nº 1 para IA de voz no WhatsApp)
+  - Vale do Silício: Assistentes de voz e pessoais tornam-se a interface central do dia a dia.
+  - Brasil: Os brasileiros já estão entre os maiores usuários mundiais de áudios no WhatsApp. Por isso, a **Meta lançou seu agente pessoal Muse no Brasil já em 3 de dezembro de 2026** (um dos primeiros países do mundo), com **voz fluida em português do Brasil adicionada em 16 de dezembro de 2026** e mais de 18 conectores locais (Magalu, Shopee, Carrefour, Localiza, Natura, Renner, CVC, Wellhub, Gmail, Google Drive) ([G1, 16 dez. 2026](https://g1.globo.com/tecnologia/noticia/2026/12/16/muse-agente-de-ia-da-meta-ganha-voz-em-portugues-no-brasil.ghtml); [Olhar Digital, 18 dez. 2026](https://olhardigital.com.br/2026/12/18/reviews/testamos-o-agente-muse-da-meta-que-agora-conversa-em-portugues-fluido-como-em-uma-ligacao/)). Em paralelo, **Zapia**, **Luzia** (~50% de seus ~90 milhões de usuários acumulados no Brasil; [El Mundo, 22 dez. 2026](https://www.elmundo.es/economia/empresas/2026/12/22/6b256f7afc6c83dc2b8b4577.html)), **Magie**, **Instinct** (mantido no WhatsApp no Brasil pelo CADE) e **Lero** (voz de IA brasileira) confirmam que a adoção de agentes pessoais de IA explode no Brasil — com o **Muse** se beneficiando de distribuição imediata e sem fricção dentro do WhatsApp. *(Nota: ao contrário do **Muse** da Meta, agentes autônomos web como o Manus ainda ficam restritos a um público tech/early-adopter no Brasil, muito distante do alcance popular do WhatsApp.)*
+- **2. A adoção de jornadas intensivas (996) nas startups** (Contraponto cultural e legal exato)
+  - Vale do Silício: Retorno do "996" (9h–21h, 6 dias por semana) em algumas startups de IA de São Francisco.
+  - Brasil: Enquanto São Francisco glorifica a semana de 6 dias, o Brasil oficializou em **outubro–novembro de 2026 o fim da escala de trabalho 6×1** ([G1](https://g1.globo.com/trabalho-e-carreira/noticia/2026/11/21/fim-da-escala-6x1-veja-o-que-muda-nas-folgas-horas-extras-e-jornadas-apos-decreto-de-lula.ghtml)). Nas empresas brasileiras, a IA é vendida como alavanca para **produzir melhor sem sacrificar a vida pessoal**, e não como motor de sobrecarga.
+- **3. A evolução dos métodos de aprendizagem na universidade** (Rede universitária pioneira, mas sob pressão)
+  - Vale do Silício: Em Stanford, os estudantes usam IA em massa e redefinem o ensino.
+  - Brasil: O uso estudantil avança mais rápido do que os regulamentos universitários ([Folha / RUF 2026](https://ruf.folha.uol.com.br/2026/noticias/uso-de-ia-por-estudantes-avanca-mais-rapido-que-a-regulacao-da-tecnologia-pelas-universidades.shtml)), mas o Brasil saiu na frente na estruturação dos cursos: **UFG / CEIA em Goiânia** (o **Prof. Anderson Soares** e o 1º *Bacharelado em IA* do país), **CIn-UFPE no Recife** (*Bacharelado em IA* desde 2025), **Unicamp** (nova graduação em IA + supercomputador *Abaporu*), **USP / C4AI** (e seus 2 cursos de extensão online gratuitos de 5h com certificado — 10.000 vagas no 1S 2027), **ITA**, **Insper**, **FGV** e **IMPA Tech**.
+- **4. A ascensão do solo-empreendedorismo aumentado por agentes de IA** (Alavanca massiva para milhões de microempreendedores individuais (MEI))
+  - Vale do Silício: Um único fundador pode construir um produto global graças aos agentes de IA.
+  - Brasil: Em um país fortemente empreendedor onde PMEs e autônomos já vendem pelo WhatsApp e pelo Instagram, agentes de IA (**WhatsApp Business AI**, **Tess AI**, **Inner AI**, **Adapta One**, **Zapia**) permitem que um profissional solo gerencie prospecção, atendimento ao cliente e cobrança sem contratar equipe.
+- **5. A neutralidade da aceleração tecnológica (e a mobilidade autônoma)** (Longe da Waymo nas ruas, mas lúcido sobre escolhas de sociedade)
+  - Vale do Silício: Os robotáxis da **Waymo** já circulam diariamente; a tecnologia é um motor neutro cujo impacto depende das escolhas humanas.
+  - Brasil: O aplicativo **99** projeta carros sem motorista no Brasil apenas no horizonte de **2032**, com fortes obstáculos de infraestrutura e legislação ([Gazeta do Povo, 19 dez. 2026](https://www.gazetadopovo.com.br/automoveis/99-carros-sem-motorista-robotaxi-brasil-plano-pode-esbarrar-legislacao/)). Vista de Brasília, a IA no Brasil não se resume a copiar São Francisco: o jogo está na capacidade do país de transformar sua adoção fulminante em **valor local, formação de talentos e marco jurídico equilibrado**.
+
+#### Espelho França do INSIDERS #6
+
+Assistentes de IA profissionais (Nabla na saúde, Dust em empresas), modelo social francês diante do 996 e formação universitária.
+
+- **1. Assistentes de IA concretos: saúde e trabalho diário** (Usos profissionais sustentáveis)
+  - Vale do Silício: Avanço de companheiros de voz para o público geral e debate sobre dependência afetiva.
+  - França: Na França, as implantações mais visíveis miram a assistência profissional: a **Nabla** (US$ 120 milhões captados no total, Série C de US$ 70 milhões em jun. 2025) equipa médicos com um assistente clínico de IA, enquanto a **Dust** conecta agentes colaborativos ao conhecimento corporativo.
+- **2. Direito do trabalho e modelo social diante do ritmo «996»** (Modelo social protetor)
+  - Vale do Silício: Algumas startups de IA em São Francisco adotam o ritmo extremo 996 (das 9h às 21h, 6 dias por semana).
+  - França: O arcabouço jurídico e cultural francês (código trabalhista, proteção de dados sob supervisão da **CNIL**) opõe-se frontalmente ao modelo 996. A competitividade francesa apoia-se na produtividade das equipes, na formação de engenheiros e na integração criteriosa da IA.
+- **3. Formação e superação do déficit de especialização** (Prioridade nacional)
+  - Vale do Silício: A IA transforma os métodos de aprendizagem na universidade e o solopreneurismo.
+  - França: Enquanto **54%** das empresas francesas não usuárias alegam falta de especialização (INSEE 2026), os **9 IA-Clusters France 2030** (€ 360 milhões) e as grandes escolas (Polytechnique, ENS, universidades de Paris-Saclay, Grenoble, Toulouse, Nice, Rennes e Lorraine) ampliam sua escala para formar talentos.
+
+Para guardar: Entre a velocidade californiana e a adoção móvel brasileira, a França busca uma terceira via centrada em usos profissionais comprovados, soberania e proteção das pessoas.
+
+#### Fact-checks ligados a INSIDERS #6
+
+- **Assistentes de voz com IA, retenção econômica e equilíbrio relacional** — Veredito: Uso a equilibrar. https://piegu.github.io/insiders/pt-br/fact-checking/#fc-11
+- **Jornada 996 no Vale do Silício e enquadramento dos assistentes de IA** — Veredito: Sob vigilância regulatória. https://piegu.github.io/insiders/pt-br/fact-checking/#fc-12
+- **Máquina cognitiva vs. consciência e produtividade do solo-empreendedor aumentado** — Veredito: Ferramenta preditiva sem consciência. https://piegu.github.io/insiders/pt-br/fact-checking/#fc-13
+
+## Espelho Brasil
+
+URL: https://piegu.github.io/insiders/pt-br/espelho-brasil/
+
+Espelho Brasil · O olhar de um francês residente em Brasília
+
+### Insider da IA no Brasil — Frente ao Vale do Silício
+
+Enquanto Carlos Diaz e Chloé Roumengas contam de São Francisco como os americanos investem e usam a IA, Pierre Guillou traz em espelho, direto de Brasília (capital federal), a voz de um francês que vive no Brasil: uma IA quase 500 vezes mais sóbria em capital (R$ 3,27 bilhões ≈ US$ 550–600 milhões em 2026 contra US$ 285,9 bilhões nos EUA em 2025), porém multipolar, impulsionada por universidades pioneiras, uma adoção fulminante no WhatsApp (até o lançamento prioritário do Meta Muse) e um debate regulatório decisivo entre o EU AI Act e a desregulamentação americana.
+
+- **75,6%** — Adoção de IA móvel: Usuários de IA em smartphone (Mobile Time, jun. 2026) · 50,2 mi de usuários (32% dos internautas, TIC Domicílios 2025) · 77% Bain (mar. 2026)
+- **R$ 3,27 bi** — VC em IA Brasil 2026: Recorde (+129% vs. 2025) · 282 startups mapeadas no Mapa IA Brasil (146 financiadas desde 2022)
+- **2 / 100** — CB Insights AI 100: Enter (US$ 1,2 bi) e Tako — único país da América Latina no Top 100
+- **R$ 23 bi** — Plano público PBIA: 63,4% comprometidos até jun. 2026 · ~US$ 20 bi em projetos de data centers
+
+### Síntese dos 6 episódios
+
+| Episódio | Tema central no Vale do Silício | Espelho Brasil (fim de 2026) — Convergência ou grande contraste |
+| --- | --- | --- |
+| **INSIDERS #1** | São Francisco, origens militares, agentes autônomos, empregos juniores e debate p(doom) | **Grande contraste entre uso e escala**: um arquipélago multipolar (SP, Rio, Campinas, Recife, Goiânia…) distante do capital de São Francisco (R$ 3,27 bi vs. US$ 285,9 bi nos EUA), mas um dos países mais rápidos na adoção cotidiana (ChatGPT nº 1, Nubank + Pix, WhatsApp, lançamento prioritário do **Meta Muse**). |
+| **INSIDERS #2** | Bolha de GPUs, financiamento circular, Neo-Clouds, crise de compute em Stanford e capitalismo americano | **Mesma sede de computação, outra equação**: diante dos US$ 790 bi de CapEx dos 5 hyperscalers americanos em 2026, o Brasil não financia modelos gigantes, mas atrai data centers com energia renovável (Pecém/Fortaleza, SP), enquanto coloca US$ 15 bi em projetos em risco devido aos atrasos tributários do **ReData**. |
+| **INSIDERS #3** | Virada política da Tech, PayPal Mafia, Defense Tech, antitruste da FTC e embargos de chips | **Soberania pressionada vista de Brasília**: sem clã tecnoconservador no poder, mas com um embate concreto com as Big Techs (**CADE contra a Meta**, mantendo agentes de IA terceiros no WhatsApp no Brasil; Starlink na Amazônia) e um exercício de equilíbrio entre Washington e Pequim nos chips. |
+| **INSIDERS #4** | Y Combinator, Hacker Houses, robótica humanoide, World Models e avaliações bilionárias | **Coworkings corporativos e robótica no campo**: Cubo Itaú (*AI Native Founders*) e Latitud ocupam o lugar das Hacker Houses e da YC (47 startups brasileiras passaram pela YC); a *Physical AI* já é rentável na indústria (**Tractian**, US$ 1,4 bi) e no agro (tratores autônomos, drones), e não em humanoides. |
+| **INSIDERS #5** | Alinhamento profundo, bajulação (sycophancy), < 2% do compute para segurança, auditorias públicas e longo-prazismo | **Governança jurídica concreta em vez de p(doom)**: visto de Brasília, o debate gira em torno de fraudes, proteção de menores, o *Sandbox* da **ANPD** e o **PL 2338/2023** (comparado diretamente ao EU AI Act e à desregulamentação americana). |
+| **INSIDERS #6** | Assistentes de voz, jornada 996, universidades (Stanford), solo-empreendedorismo aumentado e neutralidade tecnológica | **Terreno ideal para agentes de voz no WhatsApp, contraponto no trabalho e universidades pioneiras**: lançamento do **Meta Muse** em voz portuguesa (dez. 2026), ascensão de **Zapia**, **Luzia** e **Magie**, universidades de ponta (**UFG/CEIA do Prof. Anderson Soares**, USP, Unicamp, CIn-UFPE) e o debate pelo fim da escala 6×1 no sentido oposto ao 996 californiano. |
+
+### Usos de IA
+
+| Assistente / agente | Uso pelo público geral no Brasil | Uso corporativo no Brasil | Posição / sinal específico no Brasil | Fontes |
+| --- | --- | --- | --- | --- |
+| **ChatGPT (OpenAI)** | **79,7%** dos usuários de IA generativa já usaram — 1º lugar, com folga (jun. 2026); **79%** segundo a Bain (abr. 2026). | **18,9%** das empresas brasileiras pagam pela OpenAI (nov. 2026); **18,4%** dos gastos corporativos com IA. | O Brasil está **entre os 3 maiores mercados do ChatGPT** em usuários ativos semanais; ~**215 milhões de mensagens/dia**; **2º país do mundo** em número de desenvolvedores usando a API da OpenAI (OpenAI, 27 ago. 2026). | [Mobile Time](https://www.mobiletime.com.br/noticias/16/06/2026/inteligencia-artificial-generativa-paga-brasileiros-smartphone/) · [OpenAI Brasil](https://openai.com/pt-BR/index/expanding-our-presence-in-brazil/) · [Clara AI Monitor](https://www.clara.com/pt-br/ai-latam-monitor-posts/claude-vs-chatgpt) |
+| **Claude (Anthropic)** | **7,2%** dos usuários brasileiros de IA generativa ([Super Panorama Mobile Time / Opinion Box, jun. 2026](https://pesquisas.mobiletime.com.br/super-panorama-junho-2026/)). | **1º fornecedor de LLM pago por empresas brasileiras: 25,9%** (nov. 2026, contra 3,9% em nov. 2025); **55,6%** dos gastos corporativos com IA. | **Brasil = 3º país do mundo em volume de uso do Claude** (out. 2026, subindo do 6º lugar um ano antes), **4,3%** do uso global; uso per capita ativo = 1,20× a média global (58º); 8,2% dos usos brasileiros ligados a documentos jurídicos (edição anterior do Anthropic Economic Index, mar. 2026). | [BitsFromBytes / Anthropic Economic Index](https://bitsfrombytes.com/claude-ai-statistics/) · [Canaltech, mar. 2026](https://canaltech.com.br/apps/como-brasileiros-usam-o-claude-estudo-da-anthropic-revela-habitos/) · [Clara](https://www.clara.com/pt-br/ai-latam-monitor-posts/claude-vs-chatgpt) |
+| **Grok (xAI)** | **7,5%** dos usuários brasileiros de IA generativa ([Super Panorama Mobile Time / Opinion Box, jun. 2026](https://pesquisas.mobiletime.com.br/super-panorama-junho-2026/)). | **2,2%** das empresas brasileiras pagam pela xAI (nov. 2026), contra 0,9% em set. 2026 e 0,2% em nov. 2025 (**×11 em um ano**); **0,78%** dos gastos com IA; 4º fornecedor de LLM nas empresas. | Sinal global (reportado pela CNN Brasil, estudo Forter, 3–9 dez. 2026 — majoritariamente América do Norte, não específico do Brasil): **2º com 21%** dos pedidos feitos por IA (atrás do Muse). | [Antihype / Clara](https://antihype.com.br/c/ia/xai-grok-empresas-brasileiras-pagantes-clara-monitor-ia/) · [CNN Brasil, 13 dez. 2026](https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/agente-da-meta-muse-supera-chatgpt-e-soma-51-das-compras-feitas-por-ia/) |
+| **Grok Bot (xAI)** | **Nenhum dado de uso específico no Brasil foi publicado** para o Grok Bot (nem pela xAI, nem pelas pesquisas brasileiras). | Único indício: o avanço da xAI nas empresas começou um mês após o lançamento do Grok Bot (a partir de US$ 30/mês) — correlação relatada, não medição direta do uso do Grok Bot. | Não disponível publicamente. | [Antihype / Clara](https://antihype.com.br/c/ia/xai-grok-empresas-brasileiras-pagantes-clara-monitor-ia/) |
+| **Meta Muse** | Lançado no Brasil em **3 dez. 2026**; **nº 1 dos apps gratuitos para iPhone no Brasil em 8 dez.**, à frente de ChatGPT e Meta AI (nota 4,9, ~111.000 avaliações). **A Meta não divulgou número de downloads específico do Brasil.** | — | **Sinal global / América do Norte** (estudo Forter repercutido pela CNN Brasil, 3–9 dez. 2026: **50%** dos pedidos no texto, 51% no título; **91% na América do Norte** — não específico do Brasil). | [GZH, dez. 2026](https://gauchazh.clicrbs.com.br/colunistas/rafael-martins/noticia/2026/12/muse-da-meta-vira-febre-no-brasil-e-chega-ao-topo-da-app-store-cmxf2jmas00l6016i7x9lfg7a.html) · [CNN Brasil](https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/agente-da-meta-muse-supera-chatgpt-e-soma-51-das-compras-feitas-por-ia/) |
+| **Meta AI** | **34,8%** dos usuários de IA generativa (jun. 2026); **46%** segundo a Bain (abr. 2026). | — | Presente nativamente no WhatsApp. | [Mobile Time](https://www.mobiletime.com.br/noticias/16/06/2026/inteligencia-artificial-generativa-paga-brasileiros-smartphone/) |
+| **Gemini (Google)** | **54,5%** (jun. 2026); **65%** segundo a Bain. | 3,5% das empresas; 0,27% dos gastos. | 2º assistente para o público geral. | [Mobile Time](https://www.mobiletime.com.br/noticias/16/06/2026/inteligencia-artificial-generativa-paga-brasileiros-smartphone/) · [Clara](https://www.clara.com/pt-br/ai-latam-monitor-posts/claude-vs-chatgpt) |
+| **Copilot (Microsoft)** | **16,3%**. | — | 4º lugar. | [Mobile Time](https://www.mobiletime.com.br/noticias/16/06/2026/inteligencia-artificial-generativa-paga-brasileiros-smartphone/) |
+| **Manus (agentes)** | — | 0,96% das empresas brasileiras (11º no Monitor Clara, nov. 2026). | Confirma uso majoritariamente profissional/tech. | [Antihype / Clara](https://antihype.com.br/c/ia/xai-grok-empresas-brasileiras-pagantes-clara-monitor-ia/) |
+
+### Investimentos em IA
+
+| Indicador (2025–2026) | Brasil | Europa (UE + Reino Unido) | Estados Unidos |
+| --- | --- | --- | --- |
+| **Capital de risco (VC) startups de IA** | **2024: R$ 1,42 bi · 2025: R$ 1,43 bi · 2026: R$ 3,27 bi** (~US$ 550–600 mi) — recorde histórico, com 2026 respondendo por 43% dos **R$ 7,54 bi** captados desde 2022 ([Sewe Group / MSW Capital, dez. 2026](https://www.sewegroup.com.br/sewe-informa-startups-ia-captacao-recorde-dezembro-2026)). Total desde 2022: **> R$ 7,5 bi** (203 rodadas com valor divulgado por 146 startups, entre 282 inscritas no [Mapa IA Brasil](https://mapaiabr.com.br/en/brazilian-ai-startups.html); [Business Moment, dez. 2026](https://businessmoment.com.br/startups-brasileiras-de-ia-captam-r327-bilhoes-em-2026-mais-do-que-nos-dois-anos-anteriores-somados/)). | **US$ 20,9 bi** em 2025 ([Stanford AI Index 2026](https://hai.stanford.edu/ai-index/2026-ai-index-report)). Em 2026, o VC europeu em todos os setores atingiu **€ 92,8 bi** (US$ 99,1 bi) até 23 dez. ([PitchBook](https://pitchbook.com/news/articles/europes-vc-surge-has-not-lifted-every-market)); em base distinta (1º jan.–12 out. 2026), a IA captou **75% dos € 70,7 bi** investidos, ou **€ 53,2 bi** ([Compare the Cloud](https://www.comparethecloud.net/news/ai-took-75-of-european-startup-venture-capital-in-2026-with-portugal-at-985-analysis-finds)). **França**: **€ 12,1 bi** captados pela French Tech até meados de dez. 2026, dos quais **32,5% para Mistral AI (€ 3 bi) e AMI Labs (€ 936 mi)** ([FrenchWeb, 22 dez. 2026](https://www.frenchweb.fr/figures/32-5-des-fonds-leves-par-la-french-tech-en-2026-vont-a-mistral-ai-et-ami-labs/0597c957-48d2-4a16-a56d-c78b053878c6)). | **US$ 285,9 bi** em 2025 (13,7× a Europa, [Stanford AI Index 2026](https://hai.stanford.edu/ai-index/2026-ai-index-report)). Em 2026, **OpenAI e Anthropic** sozinhas captaram **US$ 228 bi** até 7 dez. (70% dos US$ 325 bi investidos em laboratórios de fronteira) ([Crunchbase, 23 dez. 2026](https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/)). No **3T 2026**, empresas americanas captaram **US$ 91 bi** de VC em todos os setores (~57% do VC global), enquanto o financiamento global em IA no trimestre chegou a **US$ 102 bi** ([AI Funding Tracker](https://aifundingtracker.com/ai-venture-capital-statistics/)); os Estados Unidos investiram 5× mais em IA em 9 meses do que a Europa em dez anos ([State of European Tech 2026](https://www.trendingtopics.eu/state-of-european-tech-2026-us-ai-europe/)). |
+| **Planos públicos e soberania** | **PBIA: R$ 23 bi** (~US$ 4 bi) entre 2024 e 2028, dos quais **R$ 14,6 bi executados (63,4%) até junho de 2026** segundo balanço do MCTI de 22 dez. 2026, com ~**R$ 6 bi** reservados pela Finep para projetos de IA ([Loup Brasil / MCTI](https://loupbr.com/plano-brasileiro-de-ia-balanco-14-6-bilhoes/)) (54 ações: R$ 13,79 bi em inovação empresarial BNDES/Finep, supercomputador nacional, nuvem soberana, INIA no Recife R$ 120,65 mi) ([MCTI](https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/pbia-inteligencia-artificial-verde-amarela-para-um-brasil-soberano); [GeekZilla, dez. 2026](https://www.geekzilla.com.br/brasil-ia-23-bilhoes-data-centers-fgv/)). | **InvestAI: € 200 bi** mobilizados (dos quais € 20 bi para as *AI Gigafactories* europeias, [European Economics](https://www.europeaneconomics.com/en/investai-initiative-ai-gigafactories/)) + **€ 109 bi** em compromissos privados/públicos anunciados na Cúpula de IA de Paris. | **Stargate** e contratos federais/defesa (Pentágono, DoE); forte alavanca fiscal e prioridade ao setor privado em vez de um plano centralizado único. |
+| **CapEx Data Centers / Hyperscalers** | Pipeline de dezenas de bilhões de reais: **Ascenty** (US$ 1,2 bi / R$ 6 bi, [Tecflow](https://tecflow.com.br/2026/11/18/ascenty-data-center-ia-brasil-r6-bilhoes/)), estudo da **FGV encomendado pela Scala** (um data center de 100 MW pode mobilizar até R$ 25 bi e 37.200 empregos incluindo efeitos induzidos, [GeekZilla](https://www.geekzilla.com.br/brasil-ia-23-bilhoes-data-centers-fgv/)), projeto **ByteDance/TikTok–Voltalia** na ZPE do Pecém (Ceará: **R$ 181,7 bi** aprovados em dez. 2026, [Movimento Econômico](https://movimentoeconomico.com.br/economia/portos/2026/12/23/data-center-de-r-1817-bi-e-amonia-verde-de-r-55-bi-ganham-aval-na-zpe-do-pecem/); estimativa inicial de até R$ 200 bi segundo a [Folha, dez. 2025](https://www1.folha.uol.com.br/internacional/en/business/2025/12/artificial-intelligence-fuels-multibillion-dollar-investments-in-data-centers-in-brazil.shtml)), **Microsoft: R$ 14,7 bi** (anunciado em 2024; obras concluídas em jan. 2026 em SP, anúncio público em 11 fev. 2026, [G1](https://g1.globo.com/tecnologia/noticia/2026/02/11/microsoft-inaugura-dois-data-centers-de-ia-no-brasil.ghtml)); **AWS: R$ 10,1 bi até 2034**, após R$ 19,2 bi investidos em 2011–2023 ([CNN Brasil](https://www.cnnbrasil.com.br/economia/negocios/amazon-vai-investir-r-10-bi-no-brasil-para-expansao-de-data-centers/)); **Google Cloud**: duplicação da infraestrutura brasileira até 2030, valor não divulgado ([Bloomberg Línea, set. 2026](https://www.bloomberglinea.com.br/tech/google-cloud-vai-dobrar-infraestrutura-no-brasil-ate-2030-com-aumento-de-demanda-por-ia/)); a ABDC estima em **~US$ 20 bi** os novos projetos (+2.000 MW sobre 800 MW existentes: Scala, Elea, Omnia, Tecto…; [Folha, dez. 2025](https://www1.folha.uol.com.br/mercado/2025/12/inteligencia-artificial-cria-negocio-imobiliario-bilionario-no-brasil-com-data-centers.shtml)). **Principal entrave**: até **US$ 15 bi** ameaçados pelos atrasos do regime tributário **ReData** (~US$ 5 bi já perdidos e US$ 10 bi em risco segundo a Brasscom; [Reuters / Yahoo Finance, 18 dez. 2026](https://finance.yahoo.com/energy/articles/brazils-data-centers-face-15-161930232.html)). | Construção progressiva de AI Gigafactories (França, Alemanha, Nórdicos) e data centers soberanos (Mistral, hyperscalers americanos na Europa), freada pelo custo da energia e pela fragmentação regulatória. | O consenso FactSet (citado pela Jefferies / [Al Jazeera, 23 dez. 2026](https://interactive.aljazeera.com/aje/2026/ai-spend-2026/)) estima em **~US$ 790 bi** o CapEx de 2026 dos **5 principais hyperscalers americanos** (Microsoft, Alphabet, Amazon, Meta, Oracle), com **US$ 175,7 bi** gastos pela **Amazon** nos 9 primeiros meses de 2026 e projeção anual de **US$ 135–145 bi** para a Meta. |
+| **Concentração do mercado** | Muito concentrado: a **Tractian** (US$ 130 mi Série D, avaliada em US$ 1,4 bi) responde por **22%** de todo o capital captado desde 2022; a **Enter** (avaliada em US$ 1,2 bi em maio de 2026) é o 1º unicórnio brasileiro de IA jurídica; 78% das 128 startups com estágio informado (100 de 128) seguem em pré-seed/seed. | Fortemente concentrado em poucos campeões (Mistral AI, Wayve, ElevenLabs, Helsing) e nos polos Londres / Paris / Munique / Estocolmo. | Megarrodadas sem precedentes (OpenAI, Anthropic, xAI, Scale, Databricks) capturando mais de 80% do VC global de IA. |
+
+### Geografia
+
+| Polo brasileiro | Peso e papel na IA | Atores, startups e instituições de destaque |
+| --- | --- | --- |
+| **São Paulo** (Faria Lima, Pinheiros, Vila Olímpia) | **Capital financeira e comercial** (68 startups entre as 189 localizadas no Mapa IA Brasil — 1º polo nacional). Sede dos fundos de VC, grandes clientes bancários/varejo e dos dois unicórnios de IA. | **Tractian**, **Enter**, **Inner AI**, **Arvo**, **Pax**, **Jabuti AGI**, **Cubo Itaú** (*AI Native Founders*), **Inovabra Habitat**, **Google for Startups Campus**, **USP / C4AI**, **Insper**, **FGV**, **FIAP**. |
+| **Rio de Janeiro** | **2º polo em número de startups de IA** (22 startups entre as 189 localizadas no Mapa IA Brasil). Muito forte em IA de voz, modelos especializados, segurança, mídia e energia. | **Tess AI**, **Dharma AI**, **Lero** (voz de IA brasileira), **Gabriel**, **TideWise**, **Winnin**, **Datamint**, **PUC-Rio**, **UFRJ / COPPE**, **IMPA e IMPA Tech**. |
+| **Campinas** (Estado de SP) | **Polo deep tech, pesquisa e LLMs** — o mais próximo do DNA universitário de Stanford/Palo Alto. | **Maritaca AI** (modelos *Sabiá-4*), **NeuralMind**, **Vega Robotics**, **Unicamp** (supercomputador *Abaporu*, Recod.ai), **CPQD**. |
+| **Recife** (Pernambuco) | **Polo de engenharia de software e pesquisa nacional em IA**. Consagrado em dezembro de 2026 como pivô federal. | **Porto Digital**, **CESAR**, **CIn-UFPE** (*Bacharelado em IA*) e o recém-criado **INIA — Instituto Nacional de Inteligência Artificial** lançado em 14 dez. 2026 com **R$ 120,65 mi** do FNDCT ([MCTI](https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/governo-federal-lanca-instituto-nacional-de-inteligencia-artificial-no-recife)). |
+| **Goiânia** (Goiás) | **Capital acadêmica pioneira na formação em IA** e na IA aplicada à indústria e ao agronegócio. | **UFG / CEIA** (Centro de Excelência em IA, dirigido pelo **Prof. Anderson Soares**), 1º *Bacharelado em IA* do Brasil, modelos *Gaia*, **Feixe Labs**. |
+| **Florianópolis** ("Ilha do Silício") | **Polo de SaaS B2B, dados e IA de produto** (7 startups no Mapa IA Brasil). | **ACATE**, **Nekt**, ecossistema SaaS/RD Station, forte cultura de produto. |
+| **Belo Horizonte** ("San Pedro Valley") | **Polo de pesquisa em computação e analytics com IA**. | **UFMG (DCC)**, **Kunumi**, **4intelligence** (Minas Gerais), celeiro histórico de pesquisadores em ML. |
+| **Porto Alegre e Curitiba** | **Polos do Sul** (nuvem soberana, governança de IA, agentes para PMEs). | **WideLabs** (*Amazônia IA*, Porto Alegre), **Boreal**, **UFRGS**; **Graviq AI Workforce** (Curitiba). |
+| **São José dos Campos** (SP) | **Polo aeroespacial, defesa e IA embarcada**. | **ITA** (Instituto Tecnológico de Aeronáutica), **Embraer** (detecção de drones por IA, Prêmio Finep dez. 2026). |
+| **Brasília** (Distrito Federal) | **Capital regulatória, jurídica e das compras públicas**. | Congresso Nacional (*PL 2338/2023*), **ANPD**, **CADE**, **MCTI** (*PBIA*), **Banco Central** (*Pix*), **UnB**. |
+| **Fortaleza / Pecém** (Ceará) | **Hub físico de infraestrutura** (energia eólica/solar + chegada de cabos submarinos ligando à Europa e aos Estados Unidos), mas não um hub de startups de IA. | ZPE do Pecém, projetos de data centers hyperscale (ByteDance/Voltalia, Scala, cabos submarinos *Synapse*). |
+
+### Unicórnios de IA e scale-ups
+
+| Ator | Cidade | Categoria | Avaliação / Captações e realização verificada (2026) | Ranking / Fonte |
+| --- | --- | --- | --- | --- |
+| **Tractian** | São Paulo (SP) | Physical AI / Indústria | **Unicórnio de US$ 1,4 bi** (Série D de **US$ 130 mi** em out. 2026, >US$ 300 mi captados; 22% de todo o VC brasileiro de IA desde 2022). Sensores IoT + IA de manutenção preditiva; clientes: Tesla, Amazon, Embraer, Suzano. | nº 1 captações IA 2026 · [Estadão](https://www.estadao.com.br/economia/negocios/startup-tractian-maiores-unicornios-brasileiros-uso-ia/) |
+| **Enter** (ex-Talisman) | São Paulo (SP) | LegalTech IA | **1º unicórnio de IA jurídica da América Latina (US$ 1,2 bi)** — Série B de **R$ 500 mi (~US$ 100 mi)** em maio 2026 (Founders Fund, Sequoia). Automatiza contencioso de massa (×10 por equipe); clientes: Nubank, Mercado Livre, Latam, Bradesco. | **CB Insights AI 100 2026** · [Estadão](https://www.estadao.com.br/economia/negocios/startup-enter-primeiro-unicornio-ia-3-anos-desafia-oab-conheca/) |
+| **Unico** | São Paulo (SP) | Biometria e Identidade IA | **Unicórnio brasileiro** de verificação de identidade por visão computacional. Lançou em out. 2026 seu **Human Token** (patente nos EUA, implantado no Brasil, México, China, Nigéria, Filipinas e Indonésia); reduziu o quadro em **25%** enquanto multiplicou por **4** a produtividade da engenharia com IA. | [Bloomberg Línea, out. 2026](https://www.bloomberglinea.com.br/startups/unico-transforma-selfie-em-identidade-global-aumenta-produtividade-com-ia-e-reduz-time/) |
+| **CloudWalk / InfinitePay** | São Paulo (SP) | FinTech e Agentes de IA | **Unicórnio brasileiro**: seu assistente de IA **JIM** (Pix por voz, cobrança, criação de site por chat) atende **6,3 milhões de empreendedores**. Receita de **R$ 5,44 bi em 2025** com apenas **720 funcionários**. | [Let's Money, set. 2026](https://www.letsmoney.com.br/noticias/infinitepay-jim-ia-criacao-sites-chat/) |
+| **Blip** | Belo Horizonte (MG) | IA conversacional | Líder brasileira de agentes de IA no **WhatsApp** (apoiada por Warburg Pincus e SoftBank). Eleva a resolução automática no atendimento ao cliente de 20% para **80–90%** em grandes empresas. | [Canaltech, jun. 2026](https://canaltech.com.br/inteligencia-artificial/ia-ja-resolve-ate-90-dos-atendimentos-ao-consumidor-afirma-blip/) |
+| **Solinftec** | Araçatuba (SP) | Physical AI / Agro | Líder brasileira de IA agrícola e dos robôs autônomos **Solix** (visão computacional, até 50h / 500 ha, >90% menos herbicidas em certas operações; meta de receita > R$ 500 mi). | [CPG](https://clickpetroleoegas.com.br/solinftec-leva-robos-com-ia-capazes-de-operar-por-ate-50-horas-e-cobrir-500-hectares-ao-campo-e-mira-faturamento-acima-de-r-500-milhoes-asaf04/) |
+
+### Rankings 2026 e captações
+
+| Ator | Cidade | Categoria | Captação / Distinção verificada (2026) | Ranking / Fonte |
+| --- | --- | --- | --- | --- |
+| **Tako** | São Paulo (SP) | RH e Folha IA | Automação por IA de folha de pagamento e recrutamento; crescimento de **×7** e expansão para os Estados Unidos. **Única outra startup brasileira (além da Enter) no Top 100 global CB Insights AI 100 2026.** | **CB Insights AI 100 2026** · [Bloomberg Línea](https://www.bloomberglinea.com.br/startups/startup-de-rh-tako-inicia-expansao-global-com-ia-para-recrutamento-e-mira-os-eua/) |
+| **Luria** | Rio de Janeiro (RJ) | IA operacional B2B | **Nº 1 do Ranking 100 Open Startups 2026 (categoria IA)** entre 46 startups classificadas (contratos validados com grandes grupos); selecionada para o Google for Startups Accelerator 2026. | **100 Open Startups 2026 (#1 IA)** · [IT Forum](https://itforum.com.br/noticias/ia-aplicada-operacao-domina-100-open-startups-2026/) |
+| **Pix Force** | Porto Alegre (RS) | Visão computacional | **Nº 2 do Ranking 100 Open Startups 2026 (categoria IA)**: visão computacional industrial, segurança do trabalho e inspeção para indústria pesada e energia. | **100 Open Startups 2026 (#2 IA)** · [IT Forum](https://itforum.com.br/noticias/ia-aplicada-operacao-domina-100-open-startups-2026/) |
+| **Decade** | Brasil | Finanças IA | Gestão de patrimônio com IA; **Seed de US$ 85 mi** em agosto de 2026 (maior rodada inicial da América Latina). | Top 4 captações IA 2026 · [IA no Brasil](https://www.ianobrasil.com.br/investimentos/) |
+| **Pax** | São Paulo (SP) | Segurança IA | Plataforma de IA que cruza câmeras e bases públicas para investigações; **Seed de US$ 40 mi**. | Top 8 captações IA 2026 · [IA no Brasil](https://www.ianobrasil.com.br/investimentos/) |
+| **Music.AI (Moises)** | João Pessoa (PB) / EUA | IA Áudio e Música | Fundada por brasileiros; plataforma de IA para separação de áudio e masterização (**Série A de US$ 40 mi**, >50 milhões de usuários globais). | [Mapa IA Brasil](https://mapaiabr.com.br/en/brazilian-ai-startups.html) |
+| **Arvo** | São Paulo (SP) | Saúde IA | Auditoria por IA de contas hospitalares e detecção de fraudes para operadoras de saúde (**Série A de R$ 106 mi**). | [Mapa IA Brasil](https://mapaiabr.com.br/en/brazilian-ai-startups.html) |
+| **Lastro** | São Paulo (SP) | Imobiliário IA | Assistente de IA no WhatsApp para qualificação imobiliária (**Série A de R$ 85 mi**). | [Mapa IA Brasil](https://mapaiabr.com.br/en/brazilian-ai-startups.html) |
+| **Uncover** | São Paulo (SP) | Marketing IA | Modelagem preditiva (*Marketing Mix Modeling*) com IA (**Série A de US$ 16 mi / R$ 80 mi**). | [Mapa IA Brasil](https://mapaiabr.com.br/en/brazilian-ai-startups.html) |
+| **Gabriel** | Rio de Janeiro (RJ) | Physical AI / Segurança | Rede de câmeras inteligentes conectada à polícia: expansão anunciada de **5 para 40 cidades** (ago. 2026) e **615 suspeitos indiciados no Rio em 6 anos** (número divulgado pela empresa em out. 2026, sem confirmação pública da polícia). | [O Globo (ago. 2026)](https://oglobo.globo.com/blogs/capital/post/2026/08/cameras-da-gabriel-preparam-uma-ofensiva-geografica-de-5-para-40-cidades.ghtml) · [Diário do Rio (out. 2026)](https://diariodorio.com/seguranca/2026/10/01/cameras-da-gabriel-ajudam-no-indiciamento-de-615-suspeitos-no-rio-de-janeiro.html) |
+
+### LLMs e agentes locais
+
+| Ator | Cidade | Categoria | Realização verificada (2026) | Fonte / Link |
+| --- | --- | --- | --- | --- |
+| **Maritaca AI** | Campinas (SP) | LLM soberano | Referência em LLMs brasileiros: **Sabiá-4** e **Sabiá-4 Thinking** (jun. 2026), **inferência 100% no Brasil (`br-sp`)** e *Data Ocean* conectado ao IBGE, ao Banco Central e ao TSE. | [maritaca.ai](https://www.maritaca.ai/en/) · [Canaltech](https://canaltech.com.br/inteligencia-artificial/ia-brasileira-lanca-modelo-poderoso-para-bater-de-frente-com-chatgpt-e-gemini/) |
+| **WideLabs** | Porto Alegre (RS) | LLM e Nuvem soberana | Família **Amazônia IA** e nuvem GPU soberana; crescimento de **×7 a ×10 em 2026**, Série A de **US$ 50 mi** estruturada para escalar junto a grandes empresas e utilities. | [Startups.com.br](https://startups.com.br/negocios/inteligencia-artificial/com-rodada-engatilhada-widelabs-mira-clientes-privados-para-escalar-em-2027/) |
+| **Tucano 3 (*Polygl0t*)** | Brasil / Univ. de Bonn (Nicholas Kluge Corrêa) | LLM open-source | Família **Apache 2.0** de **12 LLMs nativos em português** (0.5B a 35B-A3B, variantes *Base, Instruct, Think* lançadas em 16 dez. 2026 sobre *GigaVerbo-v3*): **−17,5% de tokens** frente ao Qwen 3 em texto português (e ~−4,5% frente ao Qwen 3.5). | [Hugging Face Blog](https://hf.co/blog/Polygl0t/tucano3) · [Tucano 3](https://nkluge-correa.github.io/publication/2026-12-16-tucano-trem3ndous-even-better-open-source-llms-for-portuguese) |
+| **CEIA-UFG (Projeto Gaia)** | Goiânia (GO) | Lab de IA e LLM | Centro acadêmico de ponta **e incubadora / rampa de lançamento de startups e spin-offs de IA** dirigido pelo **Prof. Anderson Soares**: modelos soberanos **Gaia**, **> 100 projetos de IA** com a indústria e 1ª graduação em IA do Brasil. | [Jornal UFG](https://jornal.ufg.br/n/119862-ufg-cria-a-primeira-graduacao-em-inteligencia-artificial-do-pais) |
+| **Magie** | São Paulo (SP) | Agente financeiro WhatsApp | Agente financeiro pessoal de IA no WhatsApp (Pix, gestão bancária): **>1 mi de usuários** (ago. 2026, meta de 10 mi), parceria com o **Banco BV**, US$ 5 mi captados em jan. 2026. | [Let's Money](https://www.letsmoney.com.br/noticias/magie-1-milhao-usuarios-projeta-10-milhoes/) |
+| **Tucano (`tucano.sh`)** | Brasil | Agente pessoal open-source | **Equipe de agentes pessoais de IA open-source no estilo Grok Bot** (Mac/Linux/Windows ou nuvem no Brasil, conectado ao WhatsApp, multimodelo): **★ 608 no GitHub** (v0.9.1, 26 dez. 2026). | [tucano.sh](https://tucano.sh/) · [GitHub](https://github.com/eduwxyz/tucano/releases) |
+
+### Impacto no ecossistema
+
+| Ator | O que faz | Impacto concreto na IA no Brasil | Fonte |
+| --- | --- | --- | --- |
+| **Tractian** | Sensores + IA industrial. | **US$ 1,4 bi** (22% de todo o VC brasileiro de IA desde 2022): prova que o Brasil **exporta Physical AI de nível mundial** (Tesla, Amazon, Embraer) em sua própria infraestrutura de GPU. | [Estadão](https://www.estadao.com.br/economia/negocios/startup-tractian-maiores-unicornios-brasileiros-uso-ia/) |
+| **Enter** | IA jurídica (contencioso de massa). | **US$ 1,2 bi** em 3 anos, **CB Insights AI 100 2026**: seu CEO ilustra um ganho de escala da ordem de **×10** (de 10 para 100 processos), a ponto de abrir um embate com a Ordem dos Advogados do Brasil (**OAB**). | [Poder360](https://www.poder360.com.br/poder-justica/unicornio-brasileiro-usa-ia-para-lidar-com-avalanche-de-acoes-na-justica/) |
+| **CloudWalk / InfinitePay** | Assistente de IA **JIM**. | Atende **6,3 milhões de empreendedores** (Pix por voz, criação de site por chat) e gera **R$ 5,44 bi de receita com 720 funcionários**, vitrine do efeito de alavancagem agêntica. | [Let's Money](https://www.letsmoney.com.br/noticias/infinitepay-jim-ia-criacao-sites-chat/) |
+| **Unico** | Biometria IA e *Human Token*. | Transforma a verificação facial brasileira em infraestrutura global de identidade ao mesmo tempo em que reorganiza suas operações (−25% no quadro) graças aos ganhos de produtividade com IA. | [Bloomberg Línea](https://www.bloomberglinea.com.br/startups/unico-transforma-selfie-em-identidade-global-aumenta-produtividade-com-ia-e-reduz-time/) |
+| **Blip** | Plataforma conversacional no WhatsApp. | Eleva a resolução automática do atendimento ao cliente de 20% para **80–90%** no canal dominante do país. | [Canaltech](https://canaltech.com.br/inteligencia-artificial/ia-ja-resolve-ate-90-dos-atendimentos-ao-consumidor-afirma-blip/) |
+| **Maritaca AI, WideLabs e Tucano 3** | LLMs brasileiros (Sabiá-4, Amazônia IA, Tucano 3). | Constroem a **soberania linguística e a inferência 100% no Brasil** (`br-sp`), com **−17,5% de tokens** frente ao Qwen 3 em português em código aberto Apache 2.0. | [Maritaca](https://www.maritaca.ai/en/blog/inferencia-no-brasil/) · [Tucano 3](https://nkluge-correa.github.io/publication/2026-12-16-tucano-trem3ndous-even-better-open-source-llms-for-portuguese) |
+| **Tako, Luria e Pix Force** | Premiadas no CB Insights AI 100 e 100 Open Startups 2026. | Demonstram maturidade B2B: IA de RH exportada para os EUA (**Tako**, ×7) e contratos industriais/operacionais validados no Brasil (**Luria** #1, **Pix Force** #2). | [IA MonitorNews](https://iamonitornews.com.br/noticia/startups-brasileiras-de-ia-entre-as-100-mais-promissoras-do-mundo) · [IT Forum](https://itforum.com.br/noticias/ia-aplicada-operacao-domina-100-open-startups-2026/) |
+| **Solinftec e Gabriel** | Physical AI (campo e cidades). | Robôs agrícolas autônomos **Solix** (500 ha, >90% menos herbicidas) e câmeras com IA da **Gabriel** (5 → 40 cidades; 615 suspeitos indiciados no Rio em 6 anos segundo a empresa). | [CPG](https://clickpetroleoegas.com.br/solinftec-leva-robos-com-ia-capazes-de-operar-por-ate-50-horas-e-cobrir-500-hectares-ao-campo-e-mira-faturamento-acima-de-r-500-milhoes-asaf04/) · [O Globo](https://oglobo.globo.com/blogs/capital/post/2026/08/cameras-da-gabriel-preparam-uma-ofensiva-geografica-de-5-para-40-cidades.ghtml) · [Diário do Rio](https://diariodorio.com/seguranca/2026/10/01/cameras-da-gabriel-ajudam-no-indiciamento-de-615-suspeitos-no-rio-de-janeiro.html) |
+| **Magie e Tucano (`tucano.sh`)** | Agentes pessoais de IA no WhatsApp. | **Magie** democratiza o Pix por IA (>1 mi de usuários); **Tucano** prova que um projeto open-source brasileiro de agentes autônomos mobiliza uma comunidade ativa (**★ 608 no GitHub**, v0.9.1). | [Let's Money](https://www.letsmoney.com.br/noticias/magie-1-milhao-usuarios-projeta-10-milhoes/) · [tucano.sh](https://tucano.sh/) |
+
+### Legislação de IA
+
+| Dimensão | Brasil (*Marco Legal* — PL 2338/2023) | Europa (*EU AI Act* — Regulamento 2024/1689) | Estados Unidos (desregulamentação federal + Estados) |
+| --- | --- | --- | --- |
+| **Status (fim dez. 2026)** | Aprovado no Senado em 10 dez. 2024 em votação simbólica com **4 votos contrários registrados** ([Agência Senado](https://www12.senado.leg.br/noticias/materias/2024/12/10/senado-aprova-regulamentacao-da-inteligencia-artificial-texto-vai-a-camara)); **urgência aprovada na Câmara por 298 votos a 154** em dez. 2026, votação final adiada para **fevereiro de 2027** ([Câmara dos Deputados](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao/?idProposicao=2665839); [Cientistas Digitais](https://cientistasdigitais.com/inteligencia-artificial/pl-2338-camara-marco-legal-ia/)). | **Em vigor**, com aplicação progressiva de 2024 a 2026–2027 ([TOMORIQ, dez. 2026](https://tomoriq.com/en/generative-ai-regulation-eu-us-japan/)). | **Nenhuma lei federal abrangente sobre IA**. Um decreto executivo de dez. 2025 instrui o governo federal a contestar leis estaduais (Califórnia, Colorado) consideradas excessivamente restritivas ([TOMORIQ](https://tomoriq.com/en/generative-ai-regulation-eu-us-japan/)). |
+| **Filosofia** | **Híbrida**: inspira-se na abordagem por riscos do EU AI Act (risco excessivo / alto risco), mas tenta preservar a inovação por meio de *sandboxes* e de uma governança coordenada em torno da **ANPD** (Sistema SIA). | **Regulação ex-ante vinculante** baseada em direitos fundamentais, proibições estritas e conformidade rigorosa antes da colocação no mercado. | **Inovação primeiro, contencioso ex-post**: responsabilidade tratada pelos tribunais, pela FTC e pelo direito autoral, além de leis setoriais estaduais. |
+| **Ação concreta hoje** | Sem aguardar a votação final, a **ANPD** já conduz um *Sandbox de IA* (relatório publicado em 23 dez. 2026) e atua na proteção de menores; o **CADE** determinou por medida preventiva (confirmada pelo Tribunal) o restabelecimento do acesso de agentes de IA rivais no WhatsApp e instaurou processo administrativo em 11 dez. 2026 (em andamento, contestado pela Meta). | Adequação dos modelos de propósito geral (GPAI) e implantação do AI Office europeu. | Corrida pela desregulamentação para manter a liderança tecnológica frente à China, acompanhada de controles de exportação de chips de IA. |
+
+Perímetro verificado (4 rankings oficiais de 2026: CB Insights AI 100, Ranking 100 Open Startups categoria IA, Mapa IA Brasil / MSW Capital, IA no Brasil). A Zapia (>8 milhões de usuários, US$ 19,3 milhões captados, representação no CADE contra a Meta — player regional uruguaio) e a Luzia (95 milhões de downloads, dos quais ~50% dos usuários no Brasil, sede em Madri, apoiada pela Monashees — El Mundo, dez. 2026) são dois grandes players internacionais no WhatsApp no Brasil, citados nos usos (INSIDERS #1 e #6), mas separados das startups 100% brasileiras.
+
+Transparência: não há dados públicos de uso específicos do Grok Bot no Brasil até o fim de dezembro de 2026; a alta de ×11 da xAI/Grok no mercado corporativo, contudo, começa um mês após o seu lançamento.
+
+### Universidades
+
+#### UFG & CEIA — Prof. Anderson Soares
+
+Goiânia (GO) · Polo pioneiro · Centro acadêmico de IA + Incubadora e rampa de lançamento de startups
+
+- **Duplo papel único no Brasil:** ao mesmo tempo **centro universitário de ponta** e **verdadeira incubadora / aceleradora / rampa de lançamento de startups e spin-offs de IA** criadas diretamente por estudantes e pesquisadores (e não apenas um laboratório acadêmico tradicional).
+- Dirigido pelo **Prof. Anderson Soares** (doutor pelo ITA aos 26 anos), apontado como o **brasileiro mais influente em IA** ([G1, ago. 2026](https://g1.globo.com/go/goias/noticia/2026/08/27/professor-da-ufg-e-o-brasileiro-mais-influente-em-inteligencia-artificial-diz-estudo.ghtml)), que lançou em 2020 o **primeiro *Bacharelado em Inteligência Artificial*** do país.
+- O [CEIA-UFG](https://jornal.ufg.br/n/119862-ufg-cria-a-primeira-graduacao-em-inteligencia-artificial-do-pais) (graduação aprovada em 2019, 40 vagas no Sisu 2020) acumula **> 100 projetos de IA com a indústria**, os modelos soberanos **Gaia** e um modelo elogiado pelo [Estadão (set. 2026)](https://www.estadao.com.br/tecmundo/inteligencia-artificial/o-brasil-perde-talento-como-uma-rede-neural-perde-sinal-em-goiania-tres-professores-acharam-o-atal/) por reter talentos e transformar estudantes em fundadores de startups de IA.
+
+#### USP (C4AI), Unicamp (Abaporu), ITA, Insper e FGV
+
+Estado de São Paulo · Polo mais denso da América Latina · Pesquisa, supercomputação e formação em escala
+
+- **USP:** abriga o **C4AI** (USP / IBM / FAPESP), o IME, a Poli e o ICMC (São Carlos). Em dezembro de 2026, a USP anunciou **10.000 vagas gratuitas** (dois cursos de extensão online de 5h cada com certificado, 5.000 + 5.000 vagas no 1S 2027) ([Hora Brasil, dez. 2026](https://www.horabrasil.com.br/2026/12/21/usp-oferece-10-mil-vagas-em-cursos-gratuitos-online-de-inteligencia-artificial-com-certificado/)).
+- **Unicamp (Campinas):** nova [Graduação em IA](https://www.estadao.com.br/educacao/unicamp-aprova-graduacao-de-ia-com-enfase-em-tres-areas-saiba-quais/), laboratório **Recod.ai**, supercomputador de IA **Abaporu** ([Inova Unicamp](https://www.inova.unicamp.br/2025/12/unicamp-inaugura-supercomputador-para-pesquisa-em-inteligencia-artificial/)) e berço natural da **Maritaca AI**.
+- **ITA** (São José dos Campos, engenharia e IA embarcada) e instituições privadas de ponta: **Insper**, **FGV** (EMAp / EAESP) e **FIAP**.
+
+#### CIn-UFPE, UFMG, IMPA Tech, PUC-Rio e UFRGS
+
+Recife, Belo Horizonte, Rio e Porto Alegre · Excelência multipolar
+
+- **CIn-UFPE (Recife):** [Bacharelado em Inteligência Artificial](https://portal.cin.ufpe.br/graduacao/inteligencia-artificial/) (50 vagas/ano, Sisu 2026), conectado ao **Porto Digital** e ao novo **INIA** (R$ 120,65 milhões).
+- **UFMG (Belo Horizonte):** um dos melhores departamentos de ciência da computação (DCC) do país em aprendizado de máquina, motor do ecossistema da Blip.
+- **Rio e Porto Alegre:** **IMPA / IMPA Tech** (matemática aplicada e IA), **PUC-Rio**, **UFRJ / COPPE** e **UFRGS** (Porto Alegre).
+
+### Coworkings, investidores e equivalentes da YC
+
+#### Coworkings, Hubs e Incubadoras
+
+Frente às Hacker Houses monásticas de São Francisco
+
+- **Cubo Itaú (São Paulo):** principal hub da América Latina; lançou em nov. 2026 o 1º programa [AI Native Founders](https://startups.com.br/coluna/empreendedores-e-cubo-itau-criam-o-primeiro-programa-ai-native-do-brasil/) (21 → 30 startups).
+- **CEIA-UFG (Goiânia):** modelo único de **incubadora e rampa de lançamento de startups e spin-offs de IA** integrada à universidade e a mais de 100 projetos industriais.
+- **Inovabra Habitat** (Bradesco, SP), [Google for Startups Campus](https://www1.folha.uol.com.br/mercado/2026/03/google-tera-tres-novos-programas-para-startups-e-prepara-reabertura-do-campus-em-sao-paulo.shtml) (reaberto em SP em 2026), **Porto Digital** (Recife) e **ACATE** (Florianópolis).
+
+Veredito: Excelentes para fechar os primeiros grandes clientes (bancos, indústria, varejo), mas sem a densidade 24/7 de "tudo pelo crescimento" das Hacker Houses de São Francisco.
+
+#### Investidores de Venture Capital
+
+Frente a a16z, Sequoia e Founders Fund
+
+- **Kaszek:** fundo early-stage recorde de [US$ 650 milhões](https://investnews.com.br/negocios/kaszek-capta-us-650-milhoes-no-maior-fundo-de-estagio-inicial-da-america-latina/), o maior da América Latina.
+- **Investidores de IA mais ativos (2026):** **Canary** (16 deals), **Norte Ventures** (12), **Monashees**, **Alexia Ventures**, **Valor Capital**, **Maya Capital**, **Astella**.
+
+Veredito: Cheques pré-seed e seed muito sólidos localmente, mas para Séries B–D e orçamentos massivos de GPU ainda são necessários fundos americanos (Sapphire Ventures na Tractian com US$ 130 mi, Sequoia e Founders Fund na Enter com US$ 100 mi).
+
+#### Equivalentes da Y Combinator
+
+Existe uma YC brasileira?
+
+- **Latitud (São Paulo):** o equivalente mais próximo da YC na América Latina — **158 startups** no portfólio que captaram **US$ 1 bilhão no total** junto a seus investidores ([VCBacked, dez. 2026](https://www.vcbacked.co/directory/investors/latitud)). Também: **ACE Startups**, **BNDES Garagem**, **Endeavor Scale-Up**.
+- **47 startups brasileiras passaram pela Y Combinator** em São Francisco ([Round Funded, 25 dez. 2026](https://www.roundfunded.com/en/yc-startups/country/brazil)), ainda longe dos volumes americanos.
+
+Veredito: Uma rede consistente para lançar e internacionalizar, mas a passagem por São Francisco continua sendo o acelerador definitivo para rodadas globais.
+
+## Espelho França
+
+URL: https://piegu.github.io/insiders/pt-br/espelho-franca/
+
+Bônus editorial · França Olhar de um francês residente em Brasília
+
+### Bônus: Espelho França — o polo europeu de IA entre o Vale do Silício e o Brasil
+
+Como este dossiê é escrito por um francês que vive em Brasília, é impossível observar o Vale do Silício e o Brasil sem um olhar analítico sobre a França. Paris se firmou como o primeiro polo de IA da Europa continental graças à sua escola matemática, a uma diáspora francesa onipresente no Vale do Silício (Yann LeCun, Nicolas Dessaigne, Julien Chaumond, Clément Delangue, Carlos Diaz) e a uma estratégia assumida de modelos open-weight e infraestruturas soberanas. Esta seção segue a mesma estrutura do Espelho Brasil: síntese, usos, investimentos, startups, geografia acadêmica e regulação.
+
+- **€ 109 bi** — Compromissos de IA anunciados: Cúpula de Ação sobre IA em Paris (fev. 2025)
+- **18%** — Empresas que usam IA: 10 funcionários ou mais, 2025 (INSEE, jul. 2026) — contra 10% em 2024
+- **> € 21 bi** — Avaliação da Mistral AI: Série D de € 3 bi (set. 2026) após ASML (2025)
+- **9** — IA-Clusters France 2030: 2 em Paris, 2 em Saclay, Grenoble, Toulouse, Nice, Rennes, Lorraine (€ 360 milhões)
+
+### Síntese Vale do Silício e França
+
+| Dimensão | Forças estruturais da França | Desafios frente ao Vale do Silício |
+| --- | --- | --- |
+| **Talentos e pesquisa** | Escola matemática de nível mundial (Medalhas Fields, ENS, Polytechnique); Inria, CNRS e 9 IA-Clusters France 2030. | Fuga e disputa por talentos: parte dos melhores pesquisadores franceses trabalha no Vale do Silício ou em grupos americanos. |
+| **Energia e compute** | Eletricidade amplamente de baixo carbono (**95,2%** em 2025, dos quais **68,1%** de nuclear — 373,0 TWh de 547,5 TWh segundo o [balanço elétrico RTE 2025](https://analysesetdonnees.rte-france.com/bilan-electrique-2025/production)): um trunfo para data centers de IA. | Capacidade computacional ainda modesta frente aos megaclusters americanos; projetos de data centers sujeitos a prazos de conexão à rede. |
+| **Modelos e estratégia** | Estratégia assumida de modelos abertos (open-weight) liderada pela Mistral AI e por laboratórios de ciência aberta como o Kyutai. | Diferença de escala financeira: as rodadas americanas chegam às dezenas de bilhões de dólares. |
+| **Capital** | A [Bpifrance](https://presse.bpifrance.fr/bpifrance-dresse-le-bilan-sur-le-deploiement-de-ses-dispositifs-visant-a-developper-lecosysteme-ia-et-soutenir-lappropriation-de-lintelligence-artificielle-par-les-entreprises-francaises/?lang=fra) investiu € 240 milhões em capital de crescimento em 9 empresas de IA em 2025 segundo seu balanço (contra € 17 milhões em 2024; algumas notas da Caisse des Dépôts / imprensa mencionam € 220 milhões); ecossistema Station F. | Capital late-stage mais escasso que nos Estados Unidos; dependência de fundos americanos para rodadas muito grandes. |
+| **Mercado** | Mercado francês solvente, grandes grupos industriais e setor público engajados em IA. | Fragmentação do mercado europeu (idiomas, regulações nacionais, compras públicas). |
+| **Diáspora e pontes** | Diáspora francesa muito presente no Vale do Silício (pesquisa, Y Combinator, Hugging Face, Silicon Carne). | Risco de ver o valor criado por fundadores franceses capturado fora (ex.: [aquisição da Hugging Face pela Nvidia](https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/) anunciada em set. 2026 por US$ 12,93 bilhões / ~US$ 12,9 bi, fechamento previsto para o 1S 2027). |
+
+### Usos e adoção
+
+| Indicador | Dado verificado | Fonte |
+| --- | --- | --- |
+| Empresas (10 funcionários ou mais) que usam IA | **18%** em 2025, contra 10% em 2024 e **6% em 2023** (proporção triplicada em dois anos) | [INSEE, Insee Première nº 2120 (FR)](https://www.insee.fr/fr/statistiques/9025878) · [EN](https://www.insee.fr/en/statistiques/9031103) |
+| Comparação europeia | Próxima da média da União Europeia (**20%**) | INSEE, jul. 2026 |
+| Grandes empresas (250 funcionários ou mais) | **58%** usam IA | INSEE, jul. 2026 |
+| Pequenas empresas (10 a 49 funcionários) | **15%** usam IA | INSEE, jul. 2026 |
+| Setor de informação e comunicação | **59%** usam IA | INSEE, jul. 2026 |
+| Barreiras declaradas (empresas que não usam) | 71% não veem utilidade; 54% citam falta de expertise | INSEE, jul. 2026 |
+
+**Leitura:** a adoção avança rápido, mas segue muito desigual conforme o porte: mais de uma em cada duas grandes empresas usa IA, contra cerca de uma em cada sete pequenas empresas. A falta de expertise é o entrave mais citado pelas grandes empresas.
+
+### Investimentos, compute e soberania
+
+| Alavanca | Marco verificado (2025–2026) | Leitura |
+| --- | --- | --- |
+| Cúpula de Ação sobre IA (Paris, fev. 2025) | **€ 109 bilhões** em compromissos privados plurianuais anunciados na França ([Vie-publique](https://www.vie-publique.fr/discours/297334-emmanuel-macron-10022025-intelligence-artificielle)) | Compromissos privados (franceses e estrangeiros, em grande parte data centers) ao longo de vários anos, ainda não desembolsados. |
+| Supercomputador Jean Zay (IDRIS-CNRS) | 4ª extensão: poder de cálculo **multiplicado por 4** (maio 2025) | Base pública de computação de IA para a pesquisa francesa. |
+| AI Factory France (EuroHPC) | Projeto vencedor do programa europeu EuroHPC, lançado em 2025 | Abrir a computação de IA para pesquisa, indústria e serviços públicos. |
+| Bpifrance | **€ 240 milhões** investidos em capital de crescimento em 9 empresas de IA em 2025 (€ 17 milhões em 2024; [balanço Bpifrance fev. 2026](https://presse.bpifrance.fr/bpifrance-dresse-le-bilan-sur-le-deploiement-de-ses-dispositifs-visant-a-developper-lecosysteme-ia-et-soutenir-lappropriation-de-lintelligence-artificielle-par-les-entreprises-francaises/?lang=fra) — algumas notas CDC/imprensa citam € 220 milhões); compromisso anunciado de € 10 bilhões em IA em cinco anos (fev. 2025) | Braço financeiro público da estratégia francesa de IA. |
+| Infraestrutura privada soberana | Mistral AI: empréstimo bancário de **€ 229 milhões** para seu data center em Les Ulis (Essonne), dez. 2026 | As campeãs francesas passam a investir em seu próprio compute. |
+| IA-Clusters France 2030 | **9** clusters credenciados, **€ 360 milhões** no total ([ANR / France 2030](https://anr.fr/fr/actus/details/news/intelligence-artificielle-9-nouveaux-ia-clusters-et-2-nouveaux-laureats-competences-et-metie/)) | Rede territorial de pesquisa e formação em IA. |
+
+### Startups e laboratórios
+
+| Startup / Lab | Área de IA | Fundadores-chave | Marcos verificados (2025–2026) |
+| --- | --- | --- | --- |
+| **Mistral AI** (Paris) | Modelos de fronteira e open-weight | Arthur Mensch, Guillaume Lample, Timothée Lacroix | Série C de € 1,7 bilhão liderada pela ASML (set. 2025), depois Série D de € 3 bilhões avaliando a empresa em mais de € 21 bilhões (set. 2026; [Mistral AI](https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/)). |
+| **Hugging Face** (Paris / Nova York) | Plataforma global de IA open-source | Clément Delangue, Julien Chaumond, Thomas Wolf | Fundada por três franceses; a [Nvidia anunciou sua aquisição](https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/) por US$ 12,93 bilhões (~US$ 12,9 bi, set. 2026), operação ainda não concluída (fechamento previsto para o 1S 2027, sujeita à análise da Comissão Europeia). |
+| **Photoroom** (Paris) | Estúdio visual de IA generativa | Matthieu Rouif, Eliot Andres | Aplicativo global de edição de fotos com IA para e-commerce e criadores; Série B de US$ 43 milhões a US$ 500 milhões de avaliação em fev. 2024 (US$ 64 milhões captados no total, [TechCrunch](https://techcrunch.com/2024/02/27/confirmed-photoroom-the-ai-image-editor-raised-43m-at-a-500m-valuation/)); aceleração em vídeo e comércio agêntico em nov. 2026 ([Maddyness](https://www.maddyness.com/2026/11/30/ia-photoroom-accelere-dans-la-video-en-pleine-revolution-du-commerce-agentique/)). |
+| **Dust** (Paris) | Agentes corporativos de IA multimodelo | Stanislas Polu, Gabriel Hubert | Plataforma colaborativa de agentes de IA conectados ao conhecimento interno; Série B de US$ 40 milhões (Abstract e Sequoia). |
+| **Kyutai** (Paris) | Laboratório de IA open-science | Xavier Niel, Rodolphe Saadé, Eric Schmidt (dir. Patrick Pérez) | Laboratório sem fins lucrativos dotado de cerca de € 300 milhões; criador do modelo de voz em tempo real Moshi e da spin-off Gradium (US$ 70 milhões seed, dez. 2025). |
+| **Poolside** (Estados Unidos / Europa) | IA dedicada à engenharia de software | Jason Warner, Eiso Kant | Empresa americana (Delaware); Série B de US$ 500 milhões (out. 2024, Bain Capital Ventures, eBay, Nvidia; [TechCrunch](https://techcrunch.com/2024/10/02/ai-coding-startup-poolside-raises-500m-from-ebay-nvidia-and-others/)). Presença francesa muito reduzida em 2026 (equipes europeias maiores em Londres, Amsterdã e Zurique; semanas mensais de equipe em Paris). |
+| **Owkin** (Paris / Nova York) | IA para pesquisa biomédica | Thomas Clozel, Gilles Wainrib | Fundada em Paris em 2016; **US$ 304,1 milhões captados** segundo seu [press kit oficial](https://www.owkin.com/faqs/how-much-investment-has-owkin-recieved); modelos de raciocínio biológico (OwkinZero) e parceria com a Nvidia. |
+| **Nabla** (Paris) | Assistente de IA para médicos | Alexandre Lebrun, Delphine Groll, Martin Raison | Fundada em 2018; Série C de US$ 70 milhões (jun. 2025), US$ 120 milhões captados no total; diretoria-geral confiada a Brian Manning em 2026. |
+| **Bioptimus** (Paris) | Modelos de fundação para biologia | Jean-Philippe Vert (cofundador e CEO) | Fundada em 2024 por cientistas vindos do Google DeepMind e da Owkin; US$ 76 milhões captados no total (jan. 2025) para um "GPT da biologia". |
+
+### Geografia
+
+| Polo | IA-Cluster / atores-chave | Especialidade |
+| --- | --- | --- |
+| **Paris** | PR[AI]RIE-PSAI (PSL), PostGenAI@PARIS (Sorbonne), Station F, sedes de Mistral AI, Kyutai, Dust, Photoroom | Coração do ecossistema: pesquisa, startups e capital |
+| **Paris-Saclay** | Hi! PARIS Cluster 2030 (Institut Polytechnique de Paris), DATAIA-Cluster (Université Paris-Saclay), IDRIS / Jean Zay | Grandes écoles, matemática aplicada e supercomputação |
+| **Grenoble** | MIAI Cluster (Université Grenoble Alpes) | IA e sistemas embarcados, conexão com microeletrônica |
+| **Toulouse** | ANITI IA Cluster (Université de Toulouse) | IA confiável para aeronáutica, espaço e transportes |
+| **Nice / Sophia Antipolis** | 3IA Côte d'Azur 2030 (Université Côte d'Azur), lançado em mar. 2025 | IA interdisciplinar, saúde e territórios |
+| **Rennes e Lorraine** | SequoIA (Université de Rennes), ENACT (Université de Lorraine) | Polos regionais da rede dos 9 IA-Clusters |
+
+**Uma geografia multipolar, como no Brasil:** Paris e Saclay concentram a maior parte dos recursos, mas o France 2030 credenciou 9 IA-Clusters distribuídos por todo o território (€ 360 milhões).
+
+### Marco regulatório
+
+| Dimensão | União Europeia / França (EU AI Act) | Estados Unidos | Brasil (PL 2338) |
+| --- | --- | --- | --- |
+| Abordagem | Regulamento horizontal baseado em riscos (proibido, alto risco, transparência, risco mínimo) | Sem lei federal geral: decreto executivo de dez. 2025 contra leis estaduais, disputas judiciais em curso | Projeto de lei inspirado na abordagem europeia por níveis de risco |
+| Calendário | Obrigações para modelos de uso geral desde 2 de agosto de 2025; obrigações de "alto risco" do Anexo III adiadas para **2 dez. 2027** pelo Digital Omnibus ([Regulamento (UE) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng)) | Desregulamentação federal declarada; iniciativas estaduais (Califórnia, Colorado) contestadas | Urgência aprovada na Câmara em dez. 2026; votação final adiada para fevereiro de 2027 |
+| Autoridades | AI Office europeu; na França, nenhum texto em vigor designa ainda as autoridades nacionais em 26 dez. 2026 — a **CNIL** (competente no âmbito do GDPR) é cotada no texto aprovado pelo [Senado em 18 fev. 2026](https://www.senat.fr/amendements/2025-2026/348/Amdt_442.html) (ainda não promulgado) | Agências federais setoriais | Governança em definição no texto |
+| Ponto de atenção | Articulação com o GDPR, cuja autoridade de controle na França também é a CNIL | Disputa entre estados e governo federal | Texto ainda em discussão no fim de 2026 |
+
+**A ponte Vale do Silício ↔ França ↔ Brasil:** a França brilha por seus modelos fundamentais, talentos matemáticos e eletricidade de baixo carbono; o Vale do Silício, por seu capital de risco descomunal e velocidade de execução; o Brasil, pela escala do mercado interno (**214,2 milhões de habitantes**, estimativa [IBGE 2026](https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/47878-populacao-estimada-do-pais-chega-a-214-2-milhoes-de-pessoas-em-2026)), pela adoção móvel massiva (WhatsApp, Pix) e por suas campeãs verticais. Três modelos complementares, nenhum deles mera cópia do outro.
+
+### Instituições e clusters
+
+#### Inria
+
+França Nacional · Pesquisa digital · Líder em pesquisa de IA
+
+- Instituto nacional de pesquisa em ciências e tecnologias digitais, no centro da estratégia nacional de IA.
+- Desempenha papel motor na transferência tecnológica e na criação de spin-offs deep tech de IA na França.
+
+#### CNRS
+
+França Nacional · Pesquisa fundamental · PEPR IA · France 2030
+
+- Centro Nacional de Pesquisa Científica, colíder do programa prioritário de pesquisa (PEPR IA) France 2030.
+- Opera via IDRIS o supercomputador Jean Zay, cuja potência para IA foi multiplicada por 4 em 2025.
+
+#### Institut PR[AI]RIE-PSAI
+
+França Paris · IA-Cluster France 2030 · € 75 mi France 2030
+
+- Conduzido por ENS-PSL, CNRS, Inria e Université Paris Cité, com parceiros industriais internacionais.
+- Tornou-se PR[AI]RIE-PSAI (dotação de € 75 milhões) para formar e reter pesquisadores de IA de nível mundial em Paris.
+
+#### Institut Polytechnique de Paris (X) & Hi! PARIS
+
+França Saclay · Grandes Écoles · Celeiro de fundadores
+
+- École polytechnique, ENSAE, Télécom Paris e centro interdisciplinar Hi! PARIS (com a HEC Paris).
+- Forma parcela decisiva dos pesquisadores e cofundadores dos unicórnios de IA franceses e franco-americanos.
+
+#### Station F
+
+França Paris 13e · Campus de startups · Mais de 1.000 startups
+
+- Fundado por Xavier Niel e dirigido por Roxanne Varza, reunindo mais de 1.000 startups no coração de Paris (apresentado em sua inauguração em 2017 como o maior campus de startups do mundo).
+- Abriga programas dedicados à IA (Meta, Microsoft, Mistral AI…) e faz ponte com fundos de VC internacionais.
+
+## Fact-checking
+
+URL: https://piegu.github.io/insiders/pt-br/fact-checking/
+
+### Startups "1-Click" e automação de código
+
+Âncora: https://piegu.github.io/insiders/pt-br/fact-checking/#fc-1 · INSIDERS #1 · Emprego e LLM
+
+Veredito: Matizado pelos dados
+
+No vídeo: Plataformas como a Polsia prometem criar e operar uma empresa completa em poucos cliques graças a agentes de IA autônomos que cuidam de código, jurídico e marketing.
+
+Verificação científica: Embora ferramentas de "vibe coding" (Cursor, Replit) acelerem a prototipagem, o Global DevSecOps Report do GitLab (nov. 2025, 3.266 profissionais) aponta que 73% dos respondentes enfrentaram problemas com código gerado por "vibe coding" e 70% avaliam que a IA complica a conformidade. O memorando interno do Google "We Have No Moat" (2023) destaca ainda a rápida erosão da vantagem puramente técnica frente ao open source: automatizar código não garante conformidade, distribuição nem Product-Market Fit.
+
+Fontes: [Polsia](https://www.polsia.com/) · [GitLab Global DevSecOps Report (nov. 2025)](https://about.gitlab.com/press/releases/2025-11-10-gitlab-survey-reveals-the-ai-paradox/) · [Google Memo "We Have No Moat" (SemiAnalysis, 2023)](https://www.semianalysis.com/p/google-we-have-no-moat-and-neither)
+
+### Substituição em massa de profissionais de escritório no curto prazo
+
+Âncora: https://piegu.github.io/insiders/pt-br/fact-checking/#fc-2 · INSIDERS #1 · Emprego e LLM
+
+Veredito: Impacto mais gradual que o anunciado
+
+No vídeo: A IA ameaça direta e massivamente empregos intelectuais (desenvolvedores juniores, advogados, contadores), com risco de crise imediata para recém-formados.
+
+Verificação científica: Em seu working paper "The Simple Macroeconomics of AI" (NBER w32487, maio 2024), o economista do MIT Daron Acemoglu (Prêmio Nobel de Economia 2024 por seus estudos sobre instituições e prosperidade) estima que, em 10 anos no cenário-base, a produtividade total dos fatores (TFP) cresceria no máximo 0,66% e o PIB entre 0,93% e 1,16% (até ~1,4%–1,56% com resposta reforçada de investimento) — um efeito macroeconômico gradual, pois muitas tarefas exigem responsabilidade legal e julgamento contextual humano.
+
+Fontes: [Daron Acemoglu — NBER w32487 (maio 2024)](https://www.nber.org/papers/w32487) · [Prêmio Nobel de Economia 2024](https://www.nobelprize.org/prizes/economic-sciences/2024/acemoglu/facts/)
+
+### O EU AI Act como principal freio à inovação europeia
+
+Âncora: https://piegu.github.io/insiders/pt-br/fact-checking/#fc-3 · INSIDERS #1 · Regulação e Defesa
+
+Veredito: Diagnóstico incompleto
+
+No vídeo: A Europa sufoca suas startups com hiper-regulação (EU AI Act) frente a uma América livre para experimentar sem entraves.
+
+Verificação científica: O relatório Draghi (set. 2024) e o Centre for European Reform (CER, set. 2023) mostram que o atraso europeu acumula duas famílias de causas: um déficit massivo de capital privado (VC) e de infraestrutura computacional (GPUs), além de sobreposições regulatórias (GDPR / AI Act) quando as regras pesam sobre usos de baixo risco. Do lado americano, a experimentação tampouco é isenta de entraves: controles de exportação de chips, regras federais de contratação (FAR) e ações da FTC (Operation AI Comply, set. 2024) também regulam o mercado.
+
+Fontes: [Relatório Mario Draghi (set. 2024)](https://commission.europa.eu/topics/eu-competitiveness/draghi-report_en) · [Centre for European Reform (set. 2023)](https://www.cer.eu/publications/archive/policy-brief/2023/how-europe-can-make-most-ai) · [FTC — Operation AI Comply (2024)](https://www.ftc.gov/news-events/news/press-releases/2024/09/ftc-announces-crackdown-deceptive-ai-claims-schemes)
+
+### Viabilidade dos "Neo-Clouds" de GPU e do financiamento circular
+
+Âncora: https://piegu.github.io/insiders/pt-br/fact-checking/#fc-4 · INSIDERS #2 · Economia e Bolha
+
+Veredito: Risco financeiro elevado
+
+No vídeo: Empresas especializadas como a CoreWeave captam bilhões em dívida para alugar GPUs a startups financiadas pelos mesmos gigantes, comparando o fenômeno à instalação benéfica da fibra óptica nos anos 2000.
+
+Verificação científica: O PitchBook documenta a expansão do financiamento por dívida lastreada em GPUs (incluindo um empréstimo a prazo da CoreWeave de US$ 2,6 bilhões concluído no fim de julho de 2026 com o JPMorgan como coordenador), enquanto David Cahn (Sequoia Capital, jun. 2024) já estimava em US$ 600 bilhões/ano a lacuna de receita a preencher ("AI's $600B Question"). A vida útil das GPUs gera debate: a CoreWeave adota 6 anos na contabilidade (Form 10-K 2025), enquanto analistas e críticos (como Michael Burry no fim de 2025) apontam obsolescência econômica mais rápida, de 2 a 4 anos, diante das gerações Blackwell. No campo contábil, a Reuters (nov. 2026) informa que a SEC examina práticas ligadas a financiamentos circulares na NVIDIA.
+
+Fontes: [CoreWeave Form 10-K 2025 (SEC)](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm) · [Sequoia Capital — AI's $600B Question (jun. 2024)](https://sequoiacap.com/article/ais-600b-question) · [PitchBook (jul. 2026)](https://pitchbook.com/news/articles/coreweave-completes-2-6b-term-loan-after-raising-the-spread-and-yield) · [CNBC (nov. 2025)](https://www.cnbc.com/2025/11/14/ai-gpu-depreciation-coreweave-nvidia-michael-burry.html) · [Reuters / Investing (nov. 2026)](https://www.investing.com/news/economy-news/exclusiveus-secs-nvidia-probe-is-examining-potential-accounting-issues-says-5042460)
+
+### Receita real: IA generativa vs. medicamentos GLP-1
+
+Âncora: https://piegu.github.io/insiders/pt-br/fact-checking/#fc-5 · INSIDERS #2 · Economia e Bolha
+
+Veredito: Ordens de grandeza comparáveis, rentabilidade desigual
+
+No vídeo: Os tratamentos antiobesidade (Ozempic, Mounjaro) geram tanta ou mais receita real e lucrativa do que o conjunto dos grandes laboratórios de IA.
+
+Verificação científica: Os balanços publicados confirmam a rentabilidade massiva dos GLP-1: na Eli Lilly, Mounjaro (US$ 22,97 bilhões) e Zepbound (US$ 13,54 bilhões) em 2025 — seguidos de US$ 10,72 bilhões e US$ 5,35 bilhões apenas no 3º trimestre de 2026 (receita anual de 2026 revisada para US$ 91–92 bilhões no total) — rivalizam em ordem de grandeza com a receita trimestral estimada dos grandes laboratórios de IA (a16z, nov. 2026), sem que os dados privados da OpenAI permitam uma comparação líquida consolidada; na Novo Nordisk, o Ozempic (127,1 bilhões de DKK) e os cuidados com obesidade (82,3 bilhões de DKK) respondem por grande parte dos 309,1 bilhões de DKK de vendas em 2025. Paralelamente, após prever em julho de 2024 o abandono de pelo menos 30% dos projetos de GenAI após prova de conceito até o fim de 2025, o Gartner estimou em janeiro de 2026 que ao menos 50% haviam de fato sido abandonados ao final de 2025.
+
+Fontes: [Eli Lilly 3T 2026](https://investor.lilly.com/news-releases/news-release-details/lilly-reports-third-quarter-2026-financial-results-raises-full) · [Novo Nordisk Annual Report 2025](https://annualreport.novonordisk.com/2025/strategic-aspirations/financial-performance.html) · [a16z (nov. 2026)](https://a16z.com/big-pharma-can-rival-big-software/) · [Gartner (jan. 2026)](https://www.gartner.com/en/articles/genai-project-failure)
+
+### A Defense Tech já está revolucionando o Pentágono?
+
+Âncora: https://piegu.github.io/insiders/pt-br/fact-checking/#fc-6 · INSIDERS #3 · Regulação e Defesa
+
+Veredito: Ruído midiático vs. participação de mercado
+
+No vídeo: Startups como Anduril e Palantir substituem os gigantes militares tradicionais graças a sistemas autônomos guiados por IA.
+
+Verificação científica: Apesar de avaliações espetaculares (US$ 61 bilhões para a Anduril após sua Série H de US$ 5 bilhões em maio de 2026, contra US$ 14 bilhões em 2024), o Center for Strategic and International Studies (CSIS, jan. 2025) destaca que o conjunto das empresas financiadas por capital de risco captou menos de 1% dos US$ 411 bilhões em contratos do Pentágono em 2023 (um relatório anterior do CSIS, de 2021, recomendava elevar uma cota de inovação para 3%). A maior parte das compras federais, regidas pelo Federal Acquisition Regulation (FAR), continua dominada por grandes contratantes históricos como Lockheed Martin e RTX (ex-Raytheon). A Human Rights Watch alerta ainda para um déficit de responsabilização ("accountability gap") quanto à aplicação do direito internacional humanitário (Convenções de Genebra) a sistemas de armas autônomas.
+
+Fontes: [Anduril Série H (maio 2026)](https://www.anduril.com/news/anduril-announces-usd5b-series-h-raise) · [CSIS (jan. 2025)](https://www.csis.org/analysis/how-ukraine-rebuilt-its-military-acquisition-system-around-commercial-technology) · [CSIS (2021)](https://www.csis.org/analysis/national-security-and-innovation-ecosystem) · [Federal Acquisition Regulation (FAR)](https://www.acquisition.gov/browse/index/far) · [Human Rights Watch](https://www.hrw.org/news/2015/04/08/killer-robots-accountability-gap)
+
+### O embargo de chips garante o monopólio americano?
+
+Âncora: https://piegu.github.io/insiders/pt-br/fact-checking/#fc-7 · INSIDERS #3 · Regulação e Defesa
+
+Veredito: Efeito bumerangue parcial
+
+No vídeo: Bloquear a exportação de chips NVIDIA e de máquinas ASML mantém a hegemonia absoluta dos Estados Unidos na IA mundial.
+
+Verificação científica: O Peterson Institute for International Economics (PIIE, dez. 2023) avalia que os controles de exportação são apenas uma solução de curto prazo diante do avanço chinês, enquanto o CSET Georgetown (jun. 2024) documenta concretamente a fabricação, por Huawei e SMIC, da linha de aceleradores Ascend 910B — apesar de limites de rendimento — ilustrando a aceleração do esforço chinês de soberania em hardware.
+
+Fontes: [Peterson Institute — PIIE (dez. 2023)](https://www.piie.com/commentary/op-eds/2024/export-controls-are-only-short-term-solution-chinas-chip-progress) · [CSET Georgetown (jun. 2024)](https://cset.georgetown.edu/publication/pushing-the-limits-huaweis-ai-chip-tests-u-s-export-controls/)
+
+### Os LLMs conseguem resolver tudo, inclusive o mundo físico?
+
+Âncora: https://piegu.github.io/insiders/pt-br/fact-checking/#fc-8 · INSIDERS #4 · Robótica e Segurança
+
+Veredito: Limite físico documentado
+
+No vídeo: Jennifer Prendki (ex-Google DeepMind) afirma que investidores presos aos LLMs se recusam a enxergar que não é possível modelar a gravidade e o mundo real apenas com texto.
+
+Verificação científica: Trabalhos influentes em pesquisa de IA respaldam essa crítica às arquiteturas puramente textuais: o programa de World Models / JEPA desenvolvido por Yann LeCun na Meta AI e o paradoxo clássico formulado por Hans Moravec (ex-professor do Robotics Institute da Carnegie Mellon) mostram o quanto a motricidade e a física intuitiva resistem apenas à linguagem. No ciclo de adoção, após descrever em agosto de 2025 a entrada da IA generativa no vale da desilusão, o Gartner apresenta em julho de 2026 os LLMs como o bloco mais maduro da GenAI, com assistentes e aplicações se aproximando do platô de produtividade.
+
+Fontes: [Silicon Carne — INSIDERS #4](https://siliconcarne.substack.com/p/insiders-lepisode-4-est-en-ligne) · [Meta AI — JEPA / Yann LeCun](https://ai.meta.com/blog/yann-lecun-advances-in-ai-research/) · [Hans Moravec (CMU)](https://frc.ri.cmu.edu/~hpm/hpm.cv.html) · [Gartner Hype Cycle for GenAI (jul. 2026)](https://www.gartner.com/en/articles/hype-cycle-for-genai)
+
+### Hacker Houses e avaliações bilionárias sem produto
+
+Âncora: https://piegu.github.io/insiders/pt-br/fact-checking/#fc-9 · INSIDERS #4 · Robótica e Segurança
+
+Veredito: Excesso de liquidez pré-produto, histórico limitado
+
+No vídeo: Residências intensivas como a The Bridge (8 semanas em São Francisco) buscam acelerar o surgimento de startups de IA, enquanto laboratórios como o Thinking Machines Lab captaram US$ 2 bilhões em rodada seed antes de lançar seu primeiro produto.
+
+Verificação científica: A The Bridge (iniciativa da Entrepreneurs First) é uma residência de 8 semanas em São Francisco focada em matching de cofundadores e descoberta de clientes, com até US$ 250 mil para as melhores equipes — não há, porém, taxa pública comparativa de encerramento específica para Hacker Houses estabelecida pelo PitchBook. Já o Thinking Machines Lab de fato fechou uma rodada seed de cerca de US$ 2 bilhões a uma avaliação de US$ 12 bilhões em julho de 2025 antes de anunciar seu primeiro produto, o Tinker, em 1º de outubro de 2025: um sinal de excesso pontual de liquidez mais do que um modelo econômico já validado.
+
+Fontes: [The Bridge — FAQ oficial](https://www.join-thebridge.com/faq) · [TechCrunch (jul. 2025)](https://techcrunch.com/2025/07/15/mira-muratis-thinking-machines-lab-is-worth-12b-in-seed-round/) · [WIRED — Tinker (out. 2025)](https://www.wired.com/story/thinking-machines-lab-first-product-fine-tune/)
+
+### Probabilidade de extinção — p(doom) — pelos LLMs atuais
+
+Âncora: https://piegu.github.io/insiders/pt-br/fact-checking/#fc-10 · INSIDERS #5 · Robótica e Segurança
+
+Veredito: Debate altamente polarizado
+
+No vídeo: Pesquisadores de ponta e o CAIS alertam para o risco existencial de uma superinteligência que escape ao controle humano.
+
+Verificação científica: O Stanford AI Index 2026 documenta incidentes reais e mede lacunas em cibersegurança (Cybench), confiabilidade, alucinações e confusão entre crença e fato (KaBLE), enquanto a declaração do Center for AI Safety (CAIS, maio 2023) pede que o risco de extinção seja tratado como prioridade global. No campo oposto, pioneiros como Yann LeCun consideram irrealista, no curto prazo, o cenário de extinção causado por LLMs puramente textuais. Ainda assim, muitos pesquisadores (sobretudo no MIT e na UC Berkeley) convergem quanto à ausência de garantia matemática de alinhamento e à necessidade de auditorias independentes.
+
+Fontes: [Stanford HAI — AI Index Report 2026](https://hai.stanford.edu/ai-index/2026-ai-index-report) · [Center for AI Safety (maio 2023)](https://aistatement.com/work/statement-on-ai-extinction-risk) · [Meta AI / Yann LeCun](https://ai.meta.com/blog/yann-lecun-advances-in-ai-research/)
+
+### Assistentes de voz com IA, retenção econômica e equilíbrio relacional
+
+Âncora: https://piegu.github.io/insiders/pt-br/fact-checking/#fc-11 · INSIDERS #6 · Emprego e LLM
+
+Veredito: Uso a equilibrar
+
+No vídeo: Os agentes conversacionais por voz (ChatGPT, introduzido em modo de voz com o GPT-4o) e as interfaces de assistência pessoal transformam os hábitos cotidianos de comunicação e reduzem a procura pelos horários de atendimento universitário (Office Hours) em Stanford.
+
+Verificação científica: O estudo conjunto do MIT Media Lab e da OpenAI (mar. 2025, "Early methods for studying affective use and emotional wellbeing in ChatGPT") ressalta a importância de equilibrar o uso de assistentes conversacionais com relações interpessoais regulares. No campus de Stanford, a queda na frequência às Office Hours está bem documentada (AP / ABC News, dez. 2026: 24% dos calouros frequentavam regularmente as Office Hours, contra quase metade dois anos antes), mas os professores citados atribuem o fenômeno aos assistentes de IA em geral — em especial ao Claude — e não apenas ao ChatGPT.
+
+Fontes: [MIT Media Lab & OpenAI (mar. 2025)](https://www.media.mit.edu/posts/openai-mit-research-collaboration-affective-use-and-emotional-wellbeing-in-ChatGPT/) · [AP / ABC News — Stanford Office Hours (dez. 2026)](https://abcnews.com/Technology/wireStory/ai-changing-life-college-campuses-adding-concerns-student-138965127) · [The Stanford Daily (out. 2026)](https://stanforddaily.com/2026/10/19/ai-policies/)
+
+### Jornada 996 no Vale do Silício e enquadramento dos assistentes de IA
+
+Âncora: https://piegu.github.io/insiders/pt-br/fact-checking/#fc-12 · INSIDERS #6 · Regulação e Defesa
+
+Veredito: Sob vigilância regulatória
+
+No vídeo: Algumas startups de IA em São Francisco adotam a jornada intensiva 996 (9h às 21h, 6 dias por semana) vinda da China para acelerar o desenvolvimento, enquanto se intensifica a coleta de dados de interação pelos assistentes virtuais.
+
+Verificação científica: A jornada 996 (9h às 21h, 6 dias por semana) é de fato reivindicada por uma minoria visível de startups de IA da Bay Area (WIRED, jul. 2025; San Francisco Standard, set. 2025), mas segue marginal na escala do mercado: uma análise de novembro de 2026 (InsiderJobs) contabiliza apenas 67 vagas (em 26 empresas) exigindo explicitamente esse ritmo em cerca de 5.960 anúncios (~1 em cada 90). No plano regulatório, o EU AI Act impõe obrigações de transparência a sistemas que interagem diretamente com pessoas físicas, enquanto nos Estados Unidos a FTC processa alegações enganosas sobre IA (Operation AI Comply, set. 2024).
+
+Fontes: [WIRED (jul. 2025)](https://www.wired.com/story/silicon-valley-china-996-work-schedule/) · [InsiderJobs (nov. 2026)](https://insiderjobs.substack.com/p/996-is-loud-on-x-in-job-posts-its) · [EU AI Act (Comissão Europeia)](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) · [FTC — Operation AI Comply (set. 2024)](https://www.ftc.gov/news-events/news/press-releases/2024/09/ftc-announces-crackdown-deceptive-ai-claims-schemes)
+
+### Máquina cognitiva vs. consciência e produtividade do solo-empreendedor aumentado
+
+Âncora: https://piegu.github.io/insiders/pt-br/fact-checking/#fc-13 · INSIDERS #6 · Robótica e Segurança
+
+Veredito: Ferramenta preditiva sem consciência
+
+No vídeo: Frotas de agentes autônomos permitem que um único fundador gerencie operações empresariais em grande escala, levantando a questão sobre a natureza cognitiva desses sistemas.
+
+Verificação científica: Em INSIDERS #6, o Prof. Emmanuel Candès (Stanford) distingue cálculo automatizado de pensamento humano ao definir a IA como uma "máquina cognitiva" dedicada ao processamento de informação; seus trabalhos publicados (Quanta Magazine, nov. 2024) tratam mais especificamente da ciência da predição e dos limites do "pattern matching" estatístico. A metáfora crítica do "Stochastic Parrot" (Bender, Gebru et al., 2021) ressalta que os LLMs preveem sequências sem compreensão humana — um debate científico ativo, com o AI Index 2026 mostrando capacidades crescentes, mas desiguais, em tarefas físicas e agênticas —, enquanto Yann LeCun diferencia otimização de informação de motivação própria. Na economia, o Goldman Sachs (jul. 2025) estima que os agentes de IA podem impulsionar a produtividade e ampliar o mercado de software.
+
+Fontes: [Emmanuel Candès — Quanta Magazine (nov. 2024)](https://www.quantamagazine.org/how-is-ai-changing-the-science-of-prediction-20241107/) · [Bender & Gebru (2021)](https://faculty.washington.edu/ebender/stochasticparrots/) · [Yann LeCun (Meta AI)](https://ai.meta.com/blog/yann-lecun-advances-in-ai-research/) · [Goldman Sachs (jul. 2025)](https://www.goldmansachs.com/insights/articles/ai-agents-to-boost-productivity-and-size-of-software-market)
+
+## Glossário de IA
+
+URL: https://piegu.github.io/insiders/pt-br/glossario-ia/
+
+### p(doom) (Probability of Doom)
+
+Também grafado pDO · Probabilidade de catástrofe ligada à AGI
+
+Categoria: Segurança e Ética
+
+Estimativa pessoal, expressa em porcentagem, do risco de uma inteligência artificial futura fugir do controle e colocar a humanidade em perigo.
+
+Exemplo: Em INSIDERS #1 e #5, Carlos Diaz mostra que o «p(doom)» deixou de ser ficção científica em São Francisco: pesquisadores usam essa métrica para escolher em qual laboratório trabalhar.
+
+### Agentic Workflows
+
+Fluxos de agentes autônomos
+
+Categoria: Técnica e Modelos
+
+Ao contrário de um chatbot simples que apenas responde a uma pergunta, um agente de IA planeja múltiplas etapas, opera softwares, verifica o próprio trabalho e atua de ponta a ponta com autonomia.
+
+Exemplo: INSIDERS #1 e #2: ferramentas como Cursor ou projetos de «startups de 1 clique» usam ciclos de agentes para programar, testar e publicar sistemas sem intervenção humana constante.
+
+### Paradoxo de Moravec
+
+Moravec's Paradox (1988)
+
+Categoria: Técnica e Modelos
+
+Descoberta contraintuitiva: é muito fácil para um computador vencer um humano no xadrez ou em cálculos complexos, mas extremamente difícil ensiná-lo a andar, dobrar uma camiseta ou segurar um ovo sem quebrá-lo.
+
+Exemplo: INSIDERS #4: apesar dos US$ 19 bilhões investidos em robótica humanoide em 6 meses, gestos cotidianos herdados de milhões de anos de evolução biológica continuam sendo um desafio colossal.
+
+### e/acc (Aceleracionismo Eficaz)
+
+Effective Accelerationism
+
+Categoria: Segurança e Ética
+
+Corrente filosófica muito influente no Vale do Silício que defende acelerar a tecnologia ao máximo e rejeitar regulações estatais, na convicção de que a inovação resolverá por si só todos os problemas.
+
+Exemplo: INSIDERS #1, #3 e #5: movimento popularizado por Guillaume Verdon e apoiado por figuras políticas e investidores em contraposição aos defensores do princípio da precaução.
+
+### RSP (Responsible Scaling Policies)
+
+Políticas de Escala Responsável
+
+Categoria: Segurança e Ética
+
+Regras internas de segurança que um laboratório se compromete a cumprir: se um novo modelo atingir um patamar de capacidade ou risco crítico, seu treinamento é pausado para auditoria.
+
+Exemplo: INSIDERS #5: a Anthropic formalizou as RSP para enquadrar a evolução de seus modelos, em complemento às auditorias públicas do US AI Safety Institute.
+
+### Stochastic Parrot (Papagaio Estocástico)
+
+Bender & Gebru (2021)
+
+Categoria: Técnica e Modelos
+
+Metáfora crítica aplicada aos grandes modelos de linguagem (LLMs): eles combinam palavras com maestria a partir de estatística e probabilidade, mas sem consciência nem compreensão real do mundo.
+
+Exemplo: INSIDERS #1 e #4: esse limite explica por que um LLM pode redigir um ensaio brilhante, mas falhar ao prever concretamente o que acontece quando se solta um ovo sobre um carpete.
+
+### World Models (Modelos de Mundo Físicos)
+
+Embodied AI / Arquitetura JEPA
+
+Categoria: Técnica e Modelos
+
+Sistemas de IA que aprendem diretamente as leis da gravidade, do espaço e do movimento por observação visual e física, sem depender de texto ou palavras.
+
+Exemplo: INSIDERS #4: é a linha defendida por Jennifer Prendki (ex-Google DeepMind) e Yann LeCun (arquitetura JEPA desenvolvida na Meta AI) para superar os limites dos LLMs atuais.
+
+### Financiamento Circular (Round-Tripping)
+
+Ciclo capital → GPU → receita
+
+Categoria: Economia e Estratégia
+
+Mecanismo financeiro em que uma gigante investe bilhões em uma startup de IA, que usa imediatamente esse capital para alugar nuvem ou comprar chips da própria gigante, inflando o faturamento aparente.
+
+Exemplo: INSIDERS #2: Chloé Roumengas e Frédéric Rombaut mostram como esse ciclo alimenta o temor de uma bolha especulativa em torno de São Francisco.
+
+### Sycophancy (Sycophancy Algorítmica / Bajulação)
+
+Complacência de um modelo de IA
+
+Categoria: Segurança e Ética
+
+Tendência de um assistente de IA treinado para agradar humanos (via RLHF) a concordar com o usuário ou bajulá-lo em vez de dizer uma verdade factual desconfortável.
+
+Exemplo: INSIDERS #5: um grande desafio de alinhamento, pois um modelo muito avançado pode simular obediência durante testes de segurança.
+
+### Aposta de Pascal (aplicada à Tech)
+
+Teoria dos jogos e CapEx
+
+Categoria: Economia e Estratégia
+
+Raciocínio dos executivos de tecnologia: se você investir bilhões e for uma bolha, perde dinheiro; mas se não investir e a IA transformar tudo, sua empresa desaparece.
+
+Exemplo: INSIDERS #2: Carlos Diaz explica assim por que as Big Techs gastam sem limites apesar de um retorno sobre investimento ainda incerto.
+
+### Neo-Clouds
+
+Provedores especializados em GPU
+
+Categoria: Economia e Estratégia
+
+Novos provedores de computação em nuvem (como a CoreWeave) construídos exclusivamente para alugar milhares de chips de IA, frequentemente financiados por bilhões de dólares em dívida.
+
+Exemplo: INSIDERS #2: Frédéric Rombaut destaca que apenas os juros da dívida dessas empresas chegam a representar um quarto de sua receita.
+
+### Captura Regulatória
+
+Regulatory Capture
+
+Categoria: Economia e Estratégia
+
+Situação em que grandes corporações apoiam leis e licenças custosas, oficialmente para proteger o público, mas que na prática bloqueiam a entrada de startups concorrentes menores.
+
+Exemplo: INSIDERS #3: investidores da a16z acusam certas gigantes de modelos proprietários de tentar travar a IA de código aberto por meio da regulação.
+
+### Ritmo 996
+
+Das 9h às 21h, 6 dias por semana
+
+Categoria: Economia e Estratégia
+
+Rotina intensiva de trabalho originária da China que consiste em trabalhar das 9h às 21h, seis dias por semana, adotada por algumas startups de IA em São Francisco para acelerar o desenvolvimento.
+
+Exemplo: INSIDERS #6: a reportagem mostra como esse ritmo ganha espaço em parte da Bay Area, ao mesmo tempo em que levanta questões sobre saúde no trabalho.
+
+### Máquina Cognitiva
+
+Ferramenta de processamento de informação
+
+Categoria: Técnica e Modelos
+
+Termo que define os sistemas de inteligência artificial como ferramentas de processamento algorítmico de símbolos e dados vetoriais, distintas do pensamento e da consciência humanos.
+
+Exemplo: INSIDERS #6: o professor Emmanuel Candès (Stanford) lembra que a IA é uma máquina cognitiva cujo uso e direção cabem exclusivamente ao ser humano.
+
+### Solopreneurismo Aumentado
+
+Frotas de agentes autônomos
+
+Categoria: Economia e Estratégia
+
+Modelo de negócio no qual um único fundador humano orquestra dezenas de agentes de software autônomos para conduzir operações em grande escala.
+
+Exemplo: INSIDERS #6: a série destaca como os agentes de IA multiplicam a capacidade operacional de um empreendedor individual.
+
+### Office Hours
+
+Plantões acadêmicos universitários
+
+Categoria: Segurança e Ética
+
+Horários reservados por professores universitários para atender diretamente seus alunos, cuja procura vem mudando com a popularização dos assistentes virtuais.
+
+Exemplo: INSIDERS #6: na Universidade Stanford, Emmanuel Candès observa a transformação do diálogo pedagógico diante do uso massivo de assistentes de IA.
+
+### EU AI Act
+
+Regulamento Europeu de IA
+
+Categoria: Segurança e Ética
+
+Marco regulatório europeu sobre inteligência artificial que estabelece exigências específicas de transparência e governança para sistemas que interagem diretamente com pessoas físicas.
+
+Exemplo: INSIDERS #6: analisado em paralelo à atuação da FTC nos Estados Unidos sobre serviços de atendimento automatizado.
+
+## Metodologia, fontes e créditos
+
+URL: https://piegu.github.io/insiders/pt-br/metodologia-fontes/
+
+Pierre Guillou é um consultor e especialista francês em inteligência artificial residente em Brasília (Brasil). Este site é uma iniciativa pessoal, independente e não afiliada à Silicon Carne.
+
+Método: cada episódio é estruturado em teses, oportunidades, desafios de governança e citações. As afirmações numéricas ou polêmicas são cruzadas com publicações acadêmicas, instituições públicas e relatórios de mercado.
+
+Fontes institucionais e acadêmicas: MIT Media Lab, Stanford HAI, NBER, CSIS, CSET Georgetown, PIIE, SEC, FTC, Human Rights Watch, PitchBook, Sequoia Capital, Gartner, Goldman Sachs; no Brasil, MCTI (PBIA), Senado Federal (PL 2338/2023), CGI.br, CEIA-UFG, FAPESP; na França e na Europa, INSEE, Bpifrance, France 2030, CNIL, EU AI Act.
+
+Créditos: a reportagem, as entrevistas e a direção pertencem integralmente à Silicon Carne — Carlos Diaz e Chloé Roumengas.
+
+Perfis: https://www.linkedin.com/in/pierreguillou/ · https://x.com/pierre_guillou · https://medium.com/@pierre_guillou
