@@ -643,7 +643,7 @@ Miroir France
 
 Institution financière publique française investisseuse dans les infrastructures et l'écosystème IA
 
-[caissedesdepots.fr](https://caissedesdepots.fr)
+[www.caissedesdepots.fr](https://www.caissedesdepots.fr)
 
 Winnin
 Miroir Brésil
@@ -2964,7 +2964,7 @@ INSIDERS #1
 
 Ordre des avocats du Brésil, cité dans le débat juridique autour de l'IA et d'Enter
 
-[oab.org.br](https://oab.org.br)
+[www.oab.org.br](https://www.oab.org.br)
 
 Wikipedia
 INSIDERS #2
