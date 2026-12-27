@@ -371,7 +371,8 @@ function jumpToDirLetter(letter) {
   const cards = document.querySelectorAll('#directory-grid .entity-card');
   for (const card of cards) {
     if (card.style.display !== 'none' && card.getAttribute('data-sort-letter') === letter) {
-      card.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      if (card.id && typeof scrollToAnchorCleanly === 'function') scrollToAnchorCleanly('#' + card.id, 'smooth');
+      else card.scrollIntoView({ behavior: 'smooth', block: 'start' });
       break;
     }
   }

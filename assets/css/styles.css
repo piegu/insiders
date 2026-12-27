@@ -4299,18 +4299,17 @@ a.ep-hub-link .ep-slide-actions {
   display: none;
 }
 .page-subnav.is-stuck .page-subnav-list {
-  flex-wrap: nowrap;
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
-  scrollbar-width: none;
+  flex-wrap: wrap;
+  overflow-x: visible;
   padding-bottom: 1px;
 }
 .page-subnav.is-stuck .page-subnav-list::-webkit-scrollbar {
   display: none;
 }
 .page-subnav.is-stuck .page-subnav-pill {
-  flex: 0 0 auto;
-  white-space: nowrap;
+  flex: 0 1 auto;
+  max-width: 100%;
+  white-space: normal;
   padding: 0.32rem 0.66rem;
   font-size: 0.81rem;
 }
