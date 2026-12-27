@@ -1216,16 +1216,16 @@
         "INSIDERS #2",
         "INSIDERS #6"
       ],
-      "url": "https://en.wikipedia.org/wiki/Emmanuel_Cand%C3%A8s",
-      "platform": "Wikipedia · Page personnelle",
+      "url": "https://profiles.stanford.edu/emmanuel-candes",
+      "platform": "Stanford · Wikipedia",
       "links": [
+        {
+          "label": "Stanford",
+          "url": "https://profiles.stanford.edu/emmanuel-candes"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Emmanuel_Cand%C3%A8s"
-        },
-        {
-          "label": "Page personnelle",
-          "url": "https://profiles.stanford.edu/emmanuel-candes"
         }
       ],
       "lang": "fr"

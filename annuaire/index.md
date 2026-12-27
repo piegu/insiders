@@ -663,16 +663,16 @@ Fonds VC early-stage parmi les plus actifs en IA au Brésil (São Paulo) — co-
 
 [canary.com.br](https://canary.com.br)
 
-Wikipedia · Page personnelle
+Stanford · Wikipedia
 INSIDERS #2, #6
 
 ## 🇫🇷🇺🇸Emmanuel Candès
 
 Professeur de statistique et mathématiques appliquées à Stanford
 
-- Wikipedia[https://en.wikipedia.org/wiki/Emmanuel_Cand%C3%A8s](https://en.wikipedia.org/wiki/Emmanuel_Cand%C3%A8s)
+- Stanford[https://profiles.stanford.edu/emmanuel-candes](https://profiles.stanford.edu/emmanuel-candes)
 
-- Page personnelle[https://profiles.stanford.edu/emmanuel-candes](https://profiles.stanford.edu/emmanuel-candes)
+- Wikipedia[https://en.wikipedia.org/wiki/Emmanuel_Cand%C3%A8s](https://en.wikipedia.org/wiki/Emmanuel_Cand%C3%A8s)
 
 Portail officiel
 INSIDERS #4
