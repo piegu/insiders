@@ -654,7 +654,7 @@ function handleSpotlightInput(rawQuery) {
     matches.push({
       type: IS_PT ? 'Espelho França' : 'Miroir France',
       badgeClass: 'badge-petrol',
-      title: IS_PT ? 'Dossiê Espelho França (6 seções, 6 tabelas)' : 'Dossier Miroir France (6 sections, 6 tableaux)',
+      title: IS_PT ? 'Dossiê Espelho França (6 seções, 6 tabelas)' : 'Dossier Miroir France (7 sections, 7 tableaux)',
       sub: IS_PT ? 'Usos INSEE, investimentos, startups, clusters de IA e EU AI Act' : 'Usages INSEE, investissements, startups, clusters IA et AI Act',
       href: relUrl(ROUTES.france + '#fr-sec-summary')
     });

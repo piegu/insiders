@@ -9,12 +9,12 @@ alternates:
   fr: https://piegu.github.io/insiders/episodes/
   pt-BR: https://piegu.github.io/insiders/pt-br/episodios/
 datePublished: 2026-12-24
-dateModified: 2026-12-27
+dateModified: 2026-12-28
 ---
 
 # Les 6 épisodes d'INSIDERS Silicon Valley — Guide complet
 
-Site créé le 24 décembre 2026 · Dernière mise à jour le 27 décembre 2026.
+Site créé le 24 décembre 2026 · Dernière mise à jour le 28 décembre 2026.
 
 Série documentaire · 6 volets intégraux
 

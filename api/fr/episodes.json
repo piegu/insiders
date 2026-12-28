@@ -5,9 +5,9 @@
     "pt-BR": "https://piegu.github.io/insiders/pt-br/episodios/"
   },
   "datePublished": "2026-12-24",
-  "dateModified": "2026-12-27",
+  "dateModified": "2026-12-28",
   "createdAt": "2026-12-24",
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "count": 6,
   "episodes": [
     {
@@ -166,7 +166,7 @@
             "title": "Rôle moteur de l'État & du calcul public",
             "status": "Fort levier public",
             "siliconValley": "La Silicon Valley s'est construite sur les commandes publiques américaines (DARPA, NASA).",
-            "france": "En France, l'État structure la base de calcul et de financement : 4ᵉ extension du supercalculateur Jean Zay (puissance IA multipliée par 4 en mai 2025), projet AI Factory France (EuroHPC) et Bpifrance (240 M€ investis en capital développement dans 9 sociétés IA en 2025 selon son bilan, contre 17 M€ en 2024)."
+            "france": "En France, l'État structure la base de calcul et de financement : 4ᵉ extension du supercalculateur Jean Zay (puissance IA multipliée par 4 en mai 2025), projet AI Factory France (EuroHPC) et Bpifrance (240 M€ investis en capital développement dans l'IA en 2025 selon son bilan, contre 17 M€ en 2024). Dans sa propre administration, il associe ce soutien industriel à un socle multi-modèles pragmatique hébergé en France (voir L'IA dans l'État)."
           },
           {
             "num": 3,
@@ -339,7 +339,7 @@
             "title": "Échelle des levées : Mistral AI et le capital late-stage",
             "status": "Écart de moyens face aux US",
             "siliconValley": "Les tours de table californiens se chiffrent en dizaines de milliards et le financement circulaire s'intensifie.",
-            "france": "Mistral AI a levé 1,7 Md€ en Série C (menée par ASML, sept. 2025) puis 3 Md€ en Série D à plus de 21 Md€ de valorisation (sept. 2026), et sécurisé un prêt bancaire de 229 M€ pour son data center aux Ulis (déc. 2026). Au-delà des leaders, le capital late-stage reste plus rare qu'aux États-Unis."
+            "france": "Mistral AI a levé 1,7 Md€ en Série C (menée par ASML, sept. 2025) puis 3 Md€ en Série D à plus de 21 Md€ de valorisation (sept. 2026), et sécurisé un prêt bancaire de 229 M€ pour son data center aux Ulis (déc. 2026), garanti à 50 % (114,5 M€) par l'État via la Garantie des projets stratégiques de Bpifrance. Au-delà des leaders, le capital late-stage reste plus rare qu'aux États-Unis."
           },
           {
             "num": 3,
@@ -502,7 +502,7 @@
             "title": "Souveraineté technologique plutôt que techno-conservatisme",
             "status": "Ligne souveraine européenne",
             "siliconValley": "Bascule politique de barons de la Silicon Valley vers le camp conservateur et dérégulation fédérale.",
-            "france": "En France, le débat politique autour de l'IA est dominé par la souveraineté numérique et industrielle : soutien public via France 2030 (360 M€ pour 9 IA-Clusters), engagement annoncé de 10 Md€ de Bpifrance sur 5 ans et défense d'une autonomie européenne en calcul et modèles."
+            "france": "En France, le débat politique autour de l'IA est dominé par la souveraineté numérique et industrielle : soutien public via France 2030 (360 M€ pour 9 IA-Clusters), engagement annoncé de 10 Md€ de Bpifrance sur 5 ans et défense d'une autonomie européenne en calcul et modèles. En pratique, l'écart avec le discours est net : le catalogue Albert API de l'État est composé en majorité de modèles ouverts étrangers (américains et chinois) hébergés en France sur clouds qualifiés SecNumCloud, sans aucun modèle de frontière en production (voir l'enquête complète sur Medium)."
           },
           {
             "num": 2,

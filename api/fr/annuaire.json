@@ -5,10 +5,10 @@
     "pt-BR": "https://piegu.github.io/insiders/pt-br/diretorio/"
   },
   "datePublished": "2026-12-24",
-  "dateModified": "2026-12-27",
+  "dateModified": "2026-12-28",
   "createdAt": "2026-12-24",
-  "updatedAt": "2026-12-27",
-  "count": 483,
+  "updatedAt": "2026-12-28",
+  "count": 516,
   "entities": [
     {
       "name": "3IA Côte d'Azur",
@@ -977,7 +977,7 @@
     },
     {
       "name": "Bpifrance",
-      "role": "Banque publique d'investissement : 240 M€ investis en capital développement dans 9 sociétés IA en 2025 (bilan Bpifrance)",
+      "role": "Banque publique d'investissement : 240 M€ investis en capital développement dans l'IA en 2025 (bilan Bpifrance) et Garantie des projets stratégiques de 114,5 M€ pour Mistral AI aux Ulis (déc. 2026)",
       "type": "org",
       "country": "FR",
       "episodes": [],
@@ -5005,7 +5005,7 @@
     },
     {
       "name": "Mistral AI",
-      "role": "Champion européen des modèles IA frontière et open-weight, valorisé > 21 Md € (Paris) — co-fondé par Arthur Mensch, Guillaume Lample et Timothée Lacroix",
+      "role": "Acteur européen majeur des modèles IA (open-weight et commerciaux), valorisé > 21 Md € (Paris), bénéficiaire d'une garantie publique de 114,5 M€ pour son centre de calcul aux Ulis (déc. 2026) — co-fondé par Arthur Mensch, Guillaume Lample et Timothée Lacroix",
       "type": "company",
       "country": "FR",
       "episodes": [],
@@ -8837,6 +8837,449 @@
       ],
       "url": null,
       "platform": "",
+      "lang": "fr"
+    },
+    {
+      "name": "DINUM",
+      "role": "Direction interministérielle du numérique : pilote le plan « Notre IA », le socle Albert API, L'Assistant et la doctrine de remplaçabilité — dirigée par Walter Arnaud (depuis juin 2026)",
+      "type": "org",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://numerique.gouv.fr",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "DGFiP",
+      "role": "Direction générale des Finances publiques : opère Nubo, le cloud interne de l'État cité pour le socle interministériel IA — dirigée par Amélie Verdier",
+      "type": "org",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://impots.gouv.fr",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Direction générale du Trésor",
+      "role": "Administration économique du ministère de l'Économie (DG Trésor), qui a interrompu un test hors ligne du modèle chinois Qwen en juin 2026 pour réponses orientées — dirigée par Bertrand Dumont",
+      "type": "org",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://tresor.economie.gouv.fr",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "BAAI",
+      "role": "Beijing Academy of Artificial Intelligence : institut de recherche chinois à l'origine des modèles bge-m3 et bge-reranker-v2-m3 du catalogue Albert API — fondé par Zhang Hongjiang, présidé par Wang Zhongyuan",
+      "type": "org",
+      "country": "CN",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://baai.ac.cn/en/about-us",
+      "platform": "Portail officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Campus AI",
+      "role": "Projet de campus de calcul IA à Fouju (Seine-et-Marne), porté par MGX, Bpifrance, Mistral AI et NVIDIA, où Mistral a sécurisé jusqu'à 200 MW (distinct du centre des Ulis)",
+      "type": "org",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://presse.bpifrance.fr/?p=244586",
+      "platform": "Communiqué Bpifrance",
+      "lang": "fr"
+    },
+    {
+      "name": "3DS Outscale",
+      "role": "Fournisseur français de cloud qualifié SecNumCloud, filiale de Dassault Systèmes, hébergeant les données de L'Assistant et d'Albert API — fondé par Laurent Seror, dirigé par Philippe Miltin",
+      "type": "company",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://fr.outscale.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Dassault Systèmes",
+      "role": "Groupe logiciel industriel français, maison mère de 3DS Outscale — co-fondé par Charles Edelstenne et Francis Bernard, présidé par Pascal Daloz",
+      "type": "company",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://3ds.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "S3NS",
+      "role": "Entreprise française de cloud de confiance qualifié SecNumCloud (coentreprise Thales et Google Cloud), hébergeant les enregistrements de Transcripts — présidée par Hélène Bringer, dirigée par Cyprien Falque",
+      "type": "company",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://s3ns.io",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Thales",
+      "role": "Groupe français d'électronique, défense et cybersécurité, co-fondateur de S3NS avec Google Cloud — présidé par Patrice Caine",
+      "type": "company",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://thalesgroup.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "LightOn",
+      "role": "Startup française d'IA générative cotée sur Euronext Growth, dont le modèle ouvert LightOnOCR-3-4B figure au catalogue Albert API — co-fondée par Igor Carron, Laurent Daudet, Florent Krzakala et Sylvain Gigan",
+      "type": "company",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://lighton.ai",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Digital Realty",
+      "role": "Opérateur américain de centres de données hébergeant le centre de calcul de 10 MW de Mistral AI aux Ulis (Essonne) — présidé et dirigé par Andrew Power",
+      "type": "company",
+      "country": "US",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://digitalrealty.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "DeepSeek",
+      "role": "Laboratoire chinois d'IA open-weight dont le modèle DeepSeek V4 Flash figure au catalogue Albert API de l'État français — fondé par Liang Wenfeng",
+      "type": "company",
+      "country": "CN",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://deepseek.com",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "MGX",
+      "role": "Fonds d'investissement d'Abou Dabi dédié à l'IA, partenaire du projet Campus AI en France avec Bpifrance, Mistral AI et NVIDIA — dirigé par Ahmed Yahia Al Idrissi",
+      "type": "company",
+      "country": "INT",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://mgx.ae",
+      "platform": "Site officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Walter Arnaud",
+      "role": "Directeur interministériel du numérique (DINUM) depuis juin 2026",
+      "type": "person",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://numerique.gouv.fr/directeurs-numerique-etat/",
+      "platform": "Profil officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Amélie Verdier",
+      "role": "Directrice générale des Finances publiques (DGFiP, opérateur du cloud Nubo)",
+      "type": "person",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://fr.linkedin.com/in/amelieverdier",
+      "platform": "LinkedIn · Wikipédia",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://fr.linkedin.com/in/amelieverdier"
+        },
+        {
+          "label": "Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Am%C3%A9lie_Verdier"
+        }
+      ],
+      "lang": "fr"
+    },
+    {
+      "name": "Bertrand Dumont",
+      "role": "Directeur général du Trésor (Direction générale du Trésor)",
+      "type": "person",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://fr.linkedin.com/in/bertrand-dumont-10014917a",
+      "platform": "LinkedIn · Wikipédia",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://fr.linkedin.com/in/bertrand-dumont-10014917a"
+        },
+        {
+          "label": "Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Bertrand_Dumont"
+        }
+      ],
+      "lang": "fr"
+    },
+    {
+      "name": "Laurent Seror",
+      "role": "Fondateur de 3DS Outscale (2010)",
+      "type": "person",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://x.com/lseror",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/lseror"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://fr.linkedin.com/in/lseror/en"
+        }
+      ],
+      "lang": "fr"
+    },
+    {
+      "name": "Philippe Miltin",
+      "role": "Directeur général de 3DS Outscale",
+      "type": "person",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://fr.linkedin.com/in/philippe-miltin",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Pascal Daloz",
+      "role": "Président-directeur général de Dassault Systèmes",
+      "type": "person",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://fr.linkedin.com/in/pascal-daloz-43b39",
+      "platform": "LinkedIn · Profil officiel",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://fr.linkedin.com/in/pascal-daloz-43b39"
+        },
+        {
+          "label": "Profil officiel",
+          "url": "https://www.3ds.com/about/company/leadership/pascal-daloz"
+        }
+      ],
+      "lang": "fr"
+    },
+    {
+      "name": "Charles Edelstenne",
+      "role": "Co-fondateur de Dassault Systèmes (1981)",
+      "type": "person",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://fr.wikipedia.org/wiki/Charles_Edelstenne",
+      "platform": "Wikipédia",
+      "lang": "fr"
+    },
+    {
+      "name": "Francis Bernard",
+      "role": "Co-fondateur de Dassault Systèmes (1981)",
+      "type": "person",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://fr.wikipedia.org/wiki/Francis_Bernard_(ing%C3%A9nieur)",
+      "platform": "Wikipédia",
+      "lang": "fr"
+    },
+    {
+      "name": "Hélène Bringer",
+      "role": "Présidente de S3NS (cloud de confiance Thales / Google Cloud)",
+      "type": "person",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://fr.linkedin.com/in/h%C3%A9l%C3%A8ne-bringer-81614719",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Cyprien Falque",
+      "role": "Directeur général (CEO) de S3NS",
+      "type": "person",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://fr.linkedin.com/in/cyprien-falque-05878131",
+      "platform": "LinkedIn",
+      "lang": "fr"
+    },
+    {
+      "name": "Patrice Caine",
+      "role": "Président-directeur général de Thales",
+      "type": "person",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://fr.linkedin.com/in/patrice-caine",
+      "platform": "LinkedIn · Profil officiel",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://fr.linkedin.com/in/patrice-caine"
+        },
+        {
+          "label": "Profil officiel",
+          "url": "https://www.thalesgroup.com/fr/propos-de-thales/patrice-caine"
+        }
+      ],
+      "lang": "fr"
+    },
+    {
+      "name": "Igor Carron",
+      "role": "Co-fondateur et co-CEO de LightOn",
+      "type": "person",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://x.com/IgorCarron",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/IgorCarron"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://fr.linkedin.com/in/igorcarron"
+        }
+      ],
+      "lang": "fr"
+    },
+    {
+      "name": "Laurent Daudet",
+      "role": "Co-fondateur et co-CEO de LightOn",
+      "type": "person",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://x.com/Laurent_Daudet",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/Laurent_Daudet"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/laurent-daudet-a845b02"
+        }
+      ],
+      "lang": "fr"
+    },
+    {
+      "name": "Florent Krzakala",
+      "role": "Co-fondateur de LightOn, professeur à l'EPFL",
+      "type": "person",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://x.com/KrzakalaF",
+      "platform": "X",
+      "lang": "fr"
+    },
+    {
+      "name": "Sylvain Gigan",
+      "role": "Co-fondateur de LightOn, professeur à Sorbonne Université",
+      "type": "person",
+      "country": "FR",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://x.com/sylvaingigan",
+      "platform": "X · LinkedIn",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/sylvaingigan"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://fr.linkedin.com/in/sylvain-gigan-5036913"
+        }
+      ],
+      "lang": "fr"
+    },
+    {
+      "name": "Andrew Power",
+      "role": "Président et CEO de Digital Realty",
+      "type": "person",
+      "country": "US",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://digitalrealty.com/about/leadership",
+      "platform": "Profil officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Liang Wenfeng",
+      "role": "Fondateur de DeepSeek",
+      "type": "person",
+      "country": "CN",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://en.wikipedia.org/wiki/Liang_Wenfeng",
+      "platform": "Wikipédia",
+      "lang": "fr"
+    },
+    {
+      "name": "Ahmed Yahia Al Idrissi",
+      "role": "Directeur général (CEO) de MGX",
+      "type": "person",
+      "country": "INT",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://moeveglobal.com/en/the-company/corporate-governance/board-directors/ahmed-yahia-ai-idrissi",
+      "platform": "Profil officiel",
+      "lang": "fr"
+    },
+    {
+      "name": "Zhang Hongjiang",
+      "role": "Président fondateur du BAAI (Beijing Academy of Artificial Intelligence)",
+      "type": "person",
+      "country": "CN",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://en.wikipedia.org/wiki/Zhang_Hongjiang",
+      "platform": "Wikipédia",
+      "lang": "fr"
+    },
+    {
+      "name": "Wang Zhongyuan",
+      "role": "Président du BAAI (Beijing Academy of Artificial Intelligence)",
+      "type": "person",
+      "country": "CN",
+      "episodes": [],
+      "episodeLabels": [],
+      "url": "https://baai.ac.cn/en/about-us",
+      "platform": "Profil officiel",
       "lang": "fr"
     }
   ]

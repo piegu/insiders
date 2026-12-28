@@ -9,12 +9,12 @@ alternates:
   fr: https://piegu.github.io/insiders/episodes/3-tech-pouvoir-trump-musk-thiel/
   pt-BR: https://piegu.github.io/insiders/pt-br/episodios/3-tech-poder-trump-musk-thiel/
 datePublished: 2026-12-24
-dateModified: 2026-12-27
+dateModified: 2026-12-28
 ---
 
 # INSIDERS #3 : Trump, Musk, Thiel et pouvoir Tech
 
-Site créé le 24 décembre 2026 · Dernière mise à jour le 27 décembre 2026.
+Site créé le 24 décembre 2026 · Dernière mise à jour le 28 décembre 2026.
 
 INSIDERS #3 · Durée 20:46 · 134K vues
 
@@ -24,7 +24,7 @@ Ce troisième épisode explore la mutation politique historique de la Silicon Va
 
 ## En bref
 
-Site créé le 24 décembre 2026 · Mis à jour le 27 décembre 2026
+Site créé le 24 décembre 2026 · Mis à jour le 28 décembre 2026
 
 - INSIDERS #3 : Trump, Musk, Thiel… la Tech prend le pouvoir ? — 20:46, 134K vues.
 
@@ -173,7 +173,7 @@ Ligne souveraine européenne
 
 Silicon Valley (INSIDERS #3) : Bascule politique de barons de la Silicon Valley vers le camp conservateur et dérégulation fédérale.
 
-En France (repères vérifiés) : En France, le débat politique autour de l'IA est dominé par la souveraineté numérique et industrielle : soutien public via France 2030 (360 M€ pour 9 IA-Clusters), engagement annoncé de 10 Md€ de Bpifrance sur 5 ans et défense d'une autonomie européenne en calcul et modèles.
+En France (repères vérifiés) : En France, le débat politique autour de l'IA est dominé par la souveraineté numérique et industrielle : soutien public via France 2030 (360 M€ pour 9 IA-Clusters), engagement annoncé de 10 Md€ de Bpifrance sur 5 ans et défense d'une autonomie européenne en calcul et modèles. En pratique, l'écart avec le discours est net : le catalogue Albert API de l'État est composé en majorité de modèles ouverts étrangers (américains et chinois) hébergés en France sur clouds qualifiés SecNumCloud, sans aucun modèle de frontière en production ([voir l'enquête complète sur Medium](https://medium.com/@pierre_guillou/lia-dans-l-%C3%A9tat-fran%C3%A7ais-le-grand-%C3%A9cart-entre-le-discours-souverainiste-et-la-r%C3%A9alit%C3%A9-86fcf5284f41)).
 
 -
 

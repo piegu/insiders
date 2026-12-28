@@ -1,7 +1,7 @@
 ---
 lang: fr
-title: "Annuaire INSIDERS : 483 intervenants, startups et labos"
-description: "Index complet A–Z des 483 personnalités, entreprises, fonds et institutions cités dans INSIDERS (Silicon Valley, Brésil, France), filtrable par pays."
+title: "Annuaire INSIDERS : 516 intervenants, startups et labos"
+description: "Index complet A–Z des 516 personnalités, entreprises, fonds et institutions cités dans INSIDERS (Silicon Valley, Brésil, France), filtrable par pays."
 canonical: https://piegu.github.io/insiders/annuaire/
 markdown: https://piegu.github.io/insiders/annuaire/index.md
 json: https://piegu.github.io/insiders/api/fr/annuaire.json
@@ -9,26 +9,35 @@ alternates:
   fr: https://piegu.github.io/insiders/annuaire/
   pt-BR: https://piegu.github.io/insiders/pt-br/diretorio/
 datePublished: 2026-12-24
-dateModified: 2026-12-27
+dateModified: 2026-12-28
 ---
 
-# Annuaire INSIDERS : 483 intervenants, startups et labos
+# Annuaire INSIDERS : 516 intervenants, startups et labos
 
-Site créé le 24 décembre 2026 · Dernière mise à jour le 27 décembre 2026.
+Site créé le 24 décembre 2026 · Dernière mise à jour le 28 décembre 2026.
 
-Index complet A–Z · 483 entités vérifiées
+Index complet A–Z · 516 entités vérifiées
 
-# Annuaire des 483 intervenants, startups et institutions
+# Annuaire des 516 intervenants, startups et institutions
 
 Retrouvez les profils LinkedIn/X et sites officiels des personnalités, entreprises, fonds VC et laboratoires cités dans la série INSIDERS et dans les dossiers Miroir Brésil et Miroir France.
 
-Tous les pays (483)
-Brésil (180)États-Unis (143)France (49)France / États-Unis (24)Royaume-Uni (10)Chine (8)Brésil / États-Unis (7)Uruguay (6)Canada / États-Unis (5)Espagne (4)Allemagne (4)Chine / Singapour (4)France / Brésil (3)Suède / États-Unis (3)États-Unis / Brésil (3)Pays-Bas (2)Taïwan (2)Brésil / Allemagne (2)Pologne (2)Israël / États-Unis (2)Argentine (2)Royaume-Uni / États-Unis (2)Allemagne / États-Unis (2)Singapour (2)Japon (2)Canada (1)Italie (1)Royaume-Uni / Pologne (1)Royaume-Uni / Canada (1)International (1)Italie / Brésil (1)Argentine / Brésil (1)Danemark (1)Pays-Bas / États-Unis (1)Colombie / Brésil (1)
+Tous les pays (516)
+Brésil (180)États-Unis (145)France (73)France / États-Unis (24)Chine (13)Royaume-Uni (10)Brésil / États-Unis (7)Uruguay (6)Canada / États-Unis (5)Espagne (4)Allemagne (4)Chine / Singapour (4)France / Brésil (3)Suède / États-Unis (3)International (3)États-Unis / Brésil (3)Pays-Bas (2)Taïwan (2)Brésil / Allemagne (2)Pologne (2)Israël / États-Unis (2)Argentine (2)Royaume-Uni / États-Unis (2)Allemagne / États-Unis (2)Singapour (2)Japon (2)Canada (1)Italie (1)Royaume-Uni / Pologne (1)Royaume-Uni / Canada (1)Italie / Brésil (1)Argentine / Brésil (1)Danemark (1)Pays-Bas / États-Unis (1)Colombie / Brésil (1)
 
 Tous les épisodes
 INSIDERS #1INSIDERS #2INSIDERS #3INSIDERS #4INSIDERS #5INSIDERS #6
 
 #
+
+Site officiel
+Miroir France
+
+## France 3DS Outscale
+
+Fournisseur français de cloud qualifié SecNumCloud, filiale de Dassault Systèmes, hébergeant les données de L'Assistant et d'Albert API — fondé par Laurent Seror, dirigé par Philippe Miltin
+
+[fr.outscale.com](https://fr.outscale.com)
 
 Portail officiel
 Miroir France
@@ -324,6 +333,15 @@ Co-fondateur et Managing Partner d'Alexia Ventures (São Paulo)
 
 - X[https://x.com/parippol](https://x.com/parippol)
 
+Profil officiel
+Miroir France
+
+## France Walter Arnaud
+
+Directeur interministériel du numérique (DINUM) depuis juin 2026
+
+[numerique.gouv.fr/directeurs-numerique-etat/](https://numerique.gouv.fr/directeurs-numerique-etat/)
+
 Site officiel
 Miroir Brésil
 
@@ -398,6 +416,15 @@ Startup brésilienne de robots mobiles autonomes (AMR) et d'IA logistique — co
 
 B
 
+Portail officiel
+Miroir France
+
+## Chine BAAI
+
+Beijing Academy of Artificial Intelligence : institut de recherche chinois à l'origine des modèles bge-m3 et bge-reranker-v2-m3 du catalogue Albert API — fondé par Zhang Hongjiang, présidé par Wang Zhongyuan
+
+[baai.ac.cn/en/about-us](https://baai.ac.cn/en/about-us)
+
 Site officiel
 Miroir Brésil
 
@@ -459,6 +486,15 @@ Co-fondatrice d'Entrepreneurs First
 - X[https://x.com/Alicebentinck](https://x.com/Alicebentinck)
 
 - Site personnel[https://alicebentinck.com/](https://alicebentinck.com/)
+
+Wikipédia
+Miroir France
+
+## France Francis Bernard
+
+Co-fondateur de Dassault Systèmes (1981)
+
+[fr.wikipedia.org/wiki/Francis_Bernard_(ing%C3%A9nieur)](https://fr.wikipedia.org/wiki/Francis_Bernard_(ing%C3%A9nieur))
 
 X
 INSIDERS #2
@@ -543,7 +579,7 @@ Miroir France
 
 ## France Bpifrance
 
-Banque publique d'investissement : 240 M€ investis en capital développement dans 9 sociétés IA en 2025 (bilan Bpifrance)
+Banque publique d'investissement : 240 M€ investis en capital développement dans l'IA en 2025 (bilan Bpifrance) et Garantie des projets stratégiques de 114,5 M€ pour Mistral AI aux Ulis (déc. 2026)
 
 [bpifrance.fr](https://bpifrance.fr)
 
@@ -573,6 +609,15 @@ INSIDERS #1, #2, #6
 Co-fondateur de Google / Alphabet
 
 - Wikipedia[https://en.wikipedia.org/wiki/Sergey_Brin](https://en.wikipedia.org/wiki/Sergey_Brin)
+
+LinkedIn
+Miroir France
+
+## France Hélène Bringer
+
+Présidente de S3NS (cloud de confiance Thales / Google Cloud)
+
+[fr.linkedin.com/in/h%C3%A9l%C3%A8ne-bringer-81614719](https://fr.linkedin.com/in/h%C3%A9l%C3%A8ne-bringer-81614719)
 
 X · LinkedIn · Site personnel
 INSIDERS #1, #2, #4, #5
@@ -638,6 +683,17 @@ Partner chez Sequoia Capital, auteur de l'analyse sur les 600 Md$
 
 - Blog[https://dcahn.substack.com/](https://dcahn.substack.com/)
 
+LinkedIn · Profil officiel
+Miroir France
+
+## France Patrice Caine
+
+Président-directeur général de Thales
+
+- LinkedIn[https://fr.linkedin.com/in/patrice-caine](https://fr.linkedin.com/in/patrice-caine)
+
+- Profil officiel[https://www.thalesgroup.com/fr/propos-de-thales/patrice-caine](https://www.thalesgroup.com/fr/propos-de-thales/patrice-caine)
+
 Portail officiel
 Miroir France
 
@@ -655,6 +711,15 @@ Miroir Brésil
 Co-fondateur et COO de Winnin (Rio de Janeiro)
 
 - Winnin[https://winnin.com](https://winnin.com)
+
+Communiqué Bpifrance
+Miroir France
+
+## France Campus AI
+
+Projet de campus de calcul IA à Fouju (Seine-et-Marne), porté par MGX, Bpifrance, Mistral AI et NVIDIA, où Mistral a sécurisé jusqu'à 200 MW (distinct du centre des Ulis)
+
+[presse.bpifrance.fr/?p=244586](https://presse.bpifrance.fr/?p=244586)
 
 Site officiel
 Miroir Brésil
@@ -693,6 +758,17 @@ INSIDERS #6
 Groupe de grande distribution (connecteur local Meta Muse au Brésil) — co-fondé par Marcel Fournier, Denis Defforey et Jacques Defforey
 
 [carrefour.com](https://carrefour.com)
+
+X · LinkedIn
+Miroir France
+
+## France Igor Carron
+
+Co-fondateur et co-CEO de LightOn
+
+- X[https://x.com/IgorCarron](https://x.com/IgorCarron)
+
+- LinkedIn[https://fr.linkedin.com/in/igorcarron](https://fr.linkedin.com/in/igorcarron)
 
 Wellhub
 INSIDERS #6
@@ -1003,6 +1079,17 @@ Co-fondateur et CTO d'ElevenLabs (IA vocale)
 
 - X[https://x.com/dabkowski_piotr](https://x.com/dabkowski_piotr)
 
+LinkedIn · Profil officiel
+Miroir France
+
+## France Pascal Daloz
+
+Président-directeur général de Dassault Systèmes
+
+- LinkedIn[https://fr.linkedin.com/in/pascal-daloz-43b39](https://fr.linkedin.com/in/pascal-daloz-43b39)
+
+- Profil officiel[https://www.3ds.com/about/company/leadership/pascal-daloz](https://www.3ds.com/about/company/leadership/pascal-daloz)
+
 X
 Miroir Brésil
 
@@ -1022,6 +1109,15 @@ Agence américaine de recherche de défense à l'origine d'Internet
 [darpa.mil](https://darpa.mil)
 
 Site officiel
+Miroir France
+
+## France Dassault Systèmes
+
+Groupe logiciel industriel français, maison mère de 3DS Outscale — co-fondé par Charles Edelstenne et Francis Bernard, présidé par Pascal Daloz
+
+[3ds.com](https://3ds.com)
+
+Site officiel
 INSIDERS #2
 
 ## États-Unis Databricks
@@ -1038,6 +1134,17 @@ Miroir Brésil
 Startup brésilienne d'IA et d'analytics visuels (Rio de Janeiro) — fondée par Hélio Côrtes Vieira Lopes
 
 [datamint.io](https://datamint.io)
+
+X · LinkedIn
+Miroir France
+
+## France Laurent Daudet
+
+Co-fondateur et co-CEO de LightOn
+
+- X[https://x.com/Laurent_Daudet](https://x.com/Laurent_Daudet)
+
+- LinkedIn[https://www.linkedin.com/in/laurent-daudet-a845b02](https://www.linkedin.com/in/laurent-daudet-a845b02)
 
 X
 Miroir Brésil
@@ -1056,6 +1163,15 @@ Miroir Brésil
 Startup IA brésilienne de gestion de patrimoine personnel (seed record 85 M$) — co-fondée par Vitor Olivier
 
 [br.linkedin.com/company/decade-wealth](https://br.linkedin.com/company/decade-wealth)
+
+Site officiel
+Miroir France
+
+## Chine DeepSeek
+
+Laboratoire chinois d'IA open-weight dont le modèle DeepSeek V4 Flash figure au catalogue Albert API de l'État français — fondé par Liang Wenfeng
+
+[deepseek.com](https://deepseek.com)
 
 X · Site personnel
 INSIDERS #3, #4
@@ -1088,6 +1204,15 @@ Partner chez Y Combinator, co-fondateur d'Algolia
 
 - X[https://x.com/dessaigne](https://x.com/dessaigne)
 
+Portail officiel
+Miroir France
+
+## France DGFiP
+
+Direction générale des Finances publiques : opère Nubo, le cloud interne de l'État cité pour le socle interministériel IA — dirigée par Amélie Verdier
+
+[impots.gouv.fr](https://impots.gouv.fr)
+
 Site officiel
 Miroir Brésil
 
@@ -1109,6 +1234,33 @@ Co-animateur d'INSIDERS, entrepreneur & hôte de Silicon Carne à San Francisco
 - LinkedIn[https://linkedin.com/in/carlosdiazprofile](https://linkedin.com/in/carlosdiazprofile)
 
 - Blog[https://siliconcarne.substack.com/](https://siliconcarne.substack.com/)
+
+Site officiel
+Miroir France
+
+## États-Unis Digital Realty
+
+Opérateur américain de centres de données hébergeant le centre de calcul de 10 MW de Mistral AI aux Ulis (Essonne) — présidé et dirigé par Andrew Power
+
+[digitalrealty.com](https://digitalrealty.com)
+
+Portail officiel
+Miroir France
+
+## France DINUM
+
+Direction interministérielle du numérique : pilote le plan « Notre IA », le socle Albert API, L'Assistant et la doctrine de remplaçabilité — dirigée par Walter Arnaud (depuis juin 2026)
+
+[numerique.gouv.fr](https://numerique.gouv.fr)
+
+Portail officiel
+Miroir France
+
+## France Direction générale du Trésor
+
+Administration économique du ministère de l'Économie (DG Trésor), qui a interrompu un test hors ligne du modèle chinois Qwen en juin 2026 pour réponses orientées — dirigée par Bertrand Dumont
+
+[tresor.economie.gouv.fr](https://tresor.economie.gouv.fr)
 
 X · LinkedIn
 INSIDERS #6
@@ -1139,6 +1291,17 @@ Co-fondateur de Nekt (Florianópolis)
 
 - Nekt[https://nekt.ai](https://nekt.ai)
 
+LinkedIn · Wikipédia
+Miroir France
+
+## France Bertrand Dumont
+
+Directeur général du Trésor (Direction générale du Trésor)
+
+- LinkedIn[https://fr.linkedin.com/in/bertrand-dumont-10014917a](https://fr.linkedin.com/in/bertrand-dumont-10014917a)
+
+- Wikipédia[https://fr.wikipedia.org/wiki/Bertrand_Dumont](https://fr.wikipedia.org/wiki/Bertrand_Dumont)
+
 Site officiel
 Miroir France
 
@@ -1167,6 +1330,15 @@ INSIDERS #2, #3
 Co-fondateur historique et premier CEO de Tesla Motors (2003)
 
 - Wikipedia[https://en.wikipedia.org/wiki/Martin_Eberhard](https://en.wikipedia.org/wiki/Martin_Eberhard)
+
+Wikipédia
+Miroir France
+
+## France Charles Edelstenne
+
+Co-fondateur de Dassault Systèmes (1981)
+
+[fr.wikipedia.org/wiki/Charles_Edelstenne](https://fr.wikipedia.org/wiki/Charles_Edelstenne)
 
 Site officiel
 INSIDERS #2
@@ -1250,6 +1422,15 @@ INSIDERS #1
 Pionnier historique du silicium dans la Silicon Valley (financé par la défense US) — fondé en 1957 par les « Traitorous Eight » (dont Robert Noyce et Gordon Moore)
 
 [web.archive.org/web/2017/https://www.fairchildsemi.com/](https://web.archive.org/web/2017/https://www.fairchildsemi.com/)
+
+LinkedIn
+Miroir France
+
+## France Cyprien Falque
+
+Directeur général (CEO) de S3NS
+
+[fr.linkedin.com/in/cyprien-falque-05878131](https://fr.linkedin.com/in/cyprien-falque-05878131)
 
 Portail officiel
 Miroir Brésil
@@ -1451,6 +1632,17 @@ Co-fondateur et CEO de Databricks
 - X[https://x.com/alighodsi](https://x.com/alighodsi)
 
 - Page personnelle[https://people.eecs.berkeley.edu/~alig/](https://people.eecs.berkeley.edu/~alig/)
+
+X · LinkedIn
+Miroir France
+
+## France Sylvain Gigan
+
+Co-fondateur de LightOn, professeur à Sorbonne Université
+
+- X[https://x.com/sylvaingigan](https://x.com/sylvaingigan)
+
+- LinkedIn[https://fr.linkedin.com/in/sylvain-gigan-5036913](https://fr.linkedin.com/in/sylvain-gigan-5036913)
 
 Site officiel
 INSIDERS #1
@@ -1670,6 +1862,15 @@ Co-fondateur et CEO de Manus (Butterfly Effect)
 
 - Manus[https://manus.im](https://manus.im)
 
+Wikipédia
+Miroir France
+
+## Chine Zhang Hongjiang
+
+Président fondateur du BAAI (Beijing Academy of Artificial Intelligence)
+
+[en.wikipedia.org/wiki/Zhang_Hongjiang](https://en.wikipedia.org/wiki/Zhang_Hongjiang)
+
 X
 INSIDERS #3
 
@@ -1778,6 +1979,15 @@ INSIDERS #2
 Centre national de calcul du CNRS hébergeant le supercalculateur Jean Zay (Paris-Saclay)
 
 [http://www.idris.fr/](http://www.idris.fr/)
+
+Profil officiel
+Miroir France
+
+## International Ahmed Yahia Al Idrissi
+
+Directeur général (CEO) de MGX
+
+[moeveglobal.com/en/the-company/corporate-governance/board-directors/ahmed-yahia-ai-idrissi](https://moeveglobal.com/en/the-company/corporate-governance/board-directors/ahmed-yahia-ai-idrissi)
 
 Site officiel
 INSIDERS #3
@@ -2057,6 +2267,15 @@ Co-fondateur et président d'Helsing (IA de défense européenne)
 
 - Helsing[https://helsing.ai](https://helsing.ai)
 
+X
+Miroir France
+
+## France Florent Krzakala
+
+Co-fondateur de LightOn, professeur à l'EPFL
+
+[x.com/KrzakalaF](https://x.com/KrzakalaF)
+
 Site officiel
 Miroir Brésil
 
@@ -2260,6 +2479,15 @@ INSIDERS #1
 ## France États-Unis Mat Liber
 
 Entrepreneur, podcasteur et producteur Tech (Intervenant INSIDERS #1)
+
+Site officiel
+Miroir France
+
+## France LightOn
+
+Startup française d'IA générative cotée sur Euronext Growth, dont le modèle ouvert LightOnOCR-3-4B figure au catalogue Albert API — co-fondée par Igor Carron, Laurent Daudet, Florent Krzakala et Sylvain Gigan
+
+[lighton.ai](https://lighton.ai)
 
 LinkedIn
 Miroir Brésil
@@ -2633,6 +2861,15 @@ Conglomérat technologique et créateur des modèles open-weight Llama — co-fo
 
 [www.meta.com](https://www.meta.com)
 
+Site officiel
+Miroir France
+
+## International MGX
+
+Fonds d'investissement d'Abou Dabi dédié à l'IA, partenaire du projet Campus AI en France avec Bpifrance, Mistral AI et NVIDIA — dirigé par Ahmed Yahia Al Idrissi
+
+[mgx.ae](https://mgx.ae)
+
 Portail officiel
 Miroir France
 
@@ -2664,6 +2901,15 @@ Historien et auteur de Chip War
 
 - Blog[https://chrismillersnewsletter.substack.com/](https://chrismillersnewsletter.substack.com/)
 
+LinkedIn
+Miroir France
+
+## France Philippe Miltin
+
+Directeur général de 3DS Outscale
+
+[fr.linkedin.com/in/philippe-miltin](https://fr.linkedin.com/in/philippe-miltin)
+
 Wikipedia
 INSIDERS #2
 
@@ -2687,7 +2933,7 @@ Miroir France
 
 ## France Mistral AI
 
-Champion européen des modèles IA frontière et open-weight, valorisé > 21 Md € (Paris) — co-fondé par Arthur Mensch, Guillaume Lample et Timothée Lacroix
+Acteur européen majeur des modèles IA (open-weight et commerciaux), valorisé > 21 Md € (Paris), bénéficiaire d'une garantie publique de 114,5 M€ pour son centre de calcul aux Ulis (déc. 2026) — co-fondé par Arthur Mensch, Guillaume Lample et Timothée Lacroix
 
 [mistral.ai](https://mistral.ai)
 
@@ -3313,6 +3559,15 @@ Parc technologique et hub d'innovation numérique du Nordeste (Recife)
 
 [portodigital.org](https://portodigital.org)
 
+Profil officiel
+Miroir France
+
+## États-Unis Andrew Power
+
+Président et CEO de Digital Realty
+
+[digitalrealty.com/about/leadership](https://digitalrealty.com/about/leadership)
+
 X · LinkedIn
 INSIDERS #4
 
@@ -3520,6 +3775,15 @@ Professeur d'informatique à UC Berkeley, auteur de Human Compatible
 
 S
 
+Site officiel
+Miroir France
+
+## France S3NS
+
+Entreprise française de cloud de confiance qualifié SecNumCloud (coentreprise Thales et Google Cloud), hébergeant les enregistrements de Transcripts — présidée par Hélène Bringer, dirigée par Cyprien Falque
+
+[s3ns.io](https://s3ns.io)
+
 X
 Miroir France
 
@@ -3695,6 +3959,17 @@ INSIDERS #1, #2
 Fonds de capital-risque historique de la Silicon Valley — fondé par Don Valentine (1972)
 
 [sequoiacap.com](https://sequoiacap.com)
+
+X · LinkedIn
+Miroir France
+
+## France Laurent Seror
+
+Fondateur de 3DS Outscale (2010)
+
+- X[https://x.com/lseror](https://x.com/lseror)
+
+- LinkedIn[https://fr.linkedin.com/in/lseror/en](https://fr.linkedin.com/in/lseror/en)
 
 INSIDERS #1
 
@@ -4042,6 +4317,15 @@ Plateforme brésilienne multi-LLM et d'agents IA d'entreprise issue de Pareto (R
 [tess.pareto.io](https://tess.pareto.io)
 
 Site officiel
+Miroir France
+
+## France Thales
+
+Groupe français d'électronique, défense et cybersécurité, co-fondateur de S3NS avec Google Cloud — présidé par Patrice Caine
+
+[thalesgroup.com](https://thalesgroup.com)
+
+Site officiel
 INSIDERS #4
 
 ## France États-Unis The Bridge
@@ -4385,6 +4669,17 @@ Co-fondateur de 99 (mobilité urbaine, Brésil)
 
 - 99[https://99app.com](https://99app.com)
 
+LinkedIn · Wikipédia
+Miroir France
+
+## France Amélie Verdier
+
+Directrice générale des Finances publiques (DGFiP, opérateur du cloud Nubo)
+
+- LinkedIn[https://fr.linkedin.com/in/amelieverdier](https://fr.linkedin.com/in/amelieverdier)
+
+- Wikipédia[https://fr.wikipedia.org/wiki/Am%C3%A9lie_Verdier](https://fr.wikipedia.org/wiki/Am%C3%A9lie_Verdier)
+
 X · LinkedIn
 INSIDERS #1, #3
 
@@ -4506,6 +4801,15 @@ INSIDERS #6
 Plateforme de bien-être d'entreprise (ex-Gympass), connectée à Meta Muse au Brésil — fondée par Cesar Carvalho, João Thayro et Vinicius Ferriani
 
 [wellhub.com](https://wellhub.com)
+
+Wikipédia
+Miroir France
+
+## Chine Liang Wenfeng
+
+Fondateur de DeepSeek
+
+[en.wikipedia.org/wiki/Liang_Wenfeng](https://en.wikipedia.org/wiki/Liang_Wenfeng)
 
 Nubank
 INSIDERS #1, #3
@@ -4639,6 +4943,15 @@ INSIDERS #3
 Fondateur et CEO de Huawei
 
 - Wikipedia[https://en.wikipedia.org/wiki/Ren_Zhengfei](https://en.wikipedia.org/wiki/Ren_Zhengfei)
+
+Profil officiel
+Miroir France
+
+## Chine Wang Zhongyuan
+
+Président du BAAI (Beijing Academy of Artificial Intelligence)
+
+[baai.ac.cn/en/about-us](https://baai.ac.cn/en/about-us)
 
 Wikipedia
 Miroir Brésil

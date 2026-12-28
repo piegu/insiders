@@ -9,12 +9,12 @@ alternates:
   fr: https://piegu.github.io/insiders/glossaire-ia/
   pt-BR: https://piegu.github.io/insiders/pt-br/glossario-ia/
 datePublished: 2026-12-24
-dateModified: 2026-12-27
+dateModified: 2026-12-28
 ---
 
 # Glossaire IA INSIDERS : 17 définitions clés expliquées
 
-Site créé le 24 décembre 2026 · Dernière mise à jour le 27 décembre 2026.
+Site créé le 24 décembre 2026 · Dernière mise à jour le 28 décembre 2026.
 
 Pédagogie & vocabulaire IA · 17 définitions
 

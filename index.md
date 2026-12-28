@@ -9,12 +9,12 @@ alternates:
   fr: https://piegu.github.io/insiders/
   pt-BR: https://piegu.github.io/insiders/pt-br/
 datePublished: 2026-12-24
-dateModified: 2026-12-27
+dateModified: 2026-12-28
 ---
 
 # INSIDERS — IA dans la Silicon Valley, Brésil & France
 
-Site créé le 24 décembre 2026 · Dernière mise à jour le 27 décembre 2026.
+Site créé le 24 décembre 2026 · Dernière mise à jour le 28 décembre 2026.
 
 Dossier d'Investigation & Vérification Scientifique
 
@@ -44,8 +44,8 @@ Requis d'ici 5 ans (INSIDERS #2)
 Chiffre d'affaires récurrent attendu pour rentabiliser le CapEx IA.
 
 Annuaire & Vérifications
-483 + 13
-483 entités sourcées (US, BR, FR & international) et 13 fiches de fact-checking.
+516 + 13
+516 entités sourcées (US, BR, FR & international) et 13 fiches de fact-checking.
 
 Budget Sécurité (INSIDERS #5)
 < 2 %

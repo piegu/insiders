@@ -9,12 +9,12 @@ alternates:
   fr: https://piegu.github.io/insiders/episodes/1-au-coeur-silicon-valley/
   pt-BR: https://piegu.github.io/insiders/pt-br/episodios/1-coracao-do-vale-do-silicio/
 datePublished: 2026-12-24
-dateModified: 2026-12-27
+dateModified: 2026-12-28
 ---
 
 # INSIDERS #1 : Au cœur de la Silicon Valley (2026)
 
-Site créé le 24 décembre 2026 · Dernière mise à jour le 27 décembre 2026.
+Site créé le 24 décembre 2026 · Dernière mise à jour le 28 décembre 2026.
 
 INSIDERS #1 · Durée 24:48 · 197K vues
 
@@ -24,7 +24,7 @@ Ce premier épisode immerge le spectateur au cœur de l'écosystème de San Fran
 
 ## En bref
 
-Site créé le 24 décembre 2026 · Mis à jour le 27 décembre 2026
+Site créé le 24 décembre 2026 · Mis à jour le 28 décembre 2026
 
 - INSIDERS #1 : On a enquêté au cœur de la Silicon Valley ! — 24:48, 197K vues.
 
@@ -190,7 +190,7 @@ Fort levier public
 
 Silicon Valley (INSIDERS #1) : La Silicon Valley s'est construite sur les commandes publiques américaines (DARPA, NASA).
 
-En France (repères vérifiés) : En France, l'État structure la base de calcul et de financement : 4ᵉ extension du supercalculateur Jean Zay (puissance IA multipliée par 4 en mai 2025), projet AI Factory France (EuroHPC) et Bpifrance (240 M€ investis en capital développement dans 9 sociétés IA en 2025 selon son bilan, contre 17 M€ en 2024).
+En France (repères vérifiés) : En France, l'État structure la base de calcul et de financement : 4ᵉ extension du supercalculateur Jean Zay (puissance IA multipliée par 4 en mai 2025), projet AI Factory France (EuroHPC) et Bpifrance (240 M€ investis en capital développement dans l'IA en 2025 selon son bilan, contre 17 M€ en 2024). Dans sa propre administration, il associe ce soutien industriel à un socle multi-modèles pragmatique hébergé en France ([voir L'IA dans l'État](../../miroir-france/#fr-sec-state)).
 
 -
 

@@ -9,12 +9,12 @@ alternates:
   fr: https://piegu.github.io/insiders/demarche-sources/
   pt-BR: https://piegu.github.io/insiders/pt-br/metodologia-fontes/
 datePublished: 2026-12-24
-dateModified: 2026-12-27
+dateModified: 2026-12-28
 ---
 
 # Démarche, sources et crédits — INSIDERS par Pierre Guillou
 
-Site créé le 24 décembre 2026 · Dernière mise à jour le 27 décembre 2026.
+Site créé le 24 décembre 2026 · Dernière mise à jour le 28 décembre 2026.
 
 Méthodologie, auteur & transparence éditoriale
 
@@ -52,7 +52,7 @@ Références croisées
 
 - Brésil : MCTI (Plan PBIA), Sénat fédéral (PL 2338/2023), CGI.br / NIC.br, CEIA-UFG, FAPESP, classements startups 2026.
 
-- France & Europe : INSEE (enquêtes usages IA 2026), Bpifrance, France 2030 (IA-Clusters), CNIL, Règlement européen sur l'IA (EU AI Act).
+- France & Europe : INSEE (enquêtes usages IA 2026), Bpifrance (bilan 2025 et Garantie des projets stratégiques déc. 2026), France 2030 (IA-Clusters), DINUM ([catalogue Albert API](https://guides.ia.numerique.gouv.fr/albert-api/modeles/available-models), [FAQ L'Assistant](https://guides.ia.numerique.gouv.fr/assistant-ia/depannage/faq), [doctrines IA n° 1 et n° 2](https://www.numerique.gouv.fr/offre-accompagnement/doctrine-ia-logiciel/)), mentions légales Transcripts, CNIL, projet de loi n° 192 (25 nov. 2026), Règlement européen sur l'IA (EU AI Act), et enquête [« L'IA dans l'État français : le grand écart entre le discours souverainiste et la réalité »](https://medium.com/@pierre_guillou/lia-dans-l-%C3%A9tat-fran%C3%A7ais-le-grand-%C3%A9cart-entre-le-discours-souverainiste-et-la-r%C3%A9alit%C3%A9-86fcf5284f41) (Pierre Guillou, Medium, 28 déc. 2026).
 
 Crédits documentaires
 

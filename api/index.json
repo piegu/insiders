@@ -2,11 +2,11 @@
   "site": {
     "name": "INSIDERS — IA dans la Silicon Valley, Brésil & France",
     "url": "https://piegu.github.io/insiders/",
-    "description": "Exploração dos 6 episódios de INSIDERS (Silicon Carne): 13 fact-checks científicos, 483 perfis e empresas, Espelho Brasil, Espelho França e glossário de IA.",
+    "description": "Exploration et fact-checking sourcé par Pierre Guillou sur la réalité de l'IA présentée dans les 6 épisodes d'INSIDERS (Silicon Carne, Nov./Déc. 2026) et Miroir Brésil-France: startups, pouvoir et enjeux.",
     "datePublished": "2026-12-24",
-    "dateModified": "2026-12-27",
+    "dateModified": "2026-12-28",
     "createdAt": "2026-12-24",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   "author": {
     "name": "Pierre Guillou",
@@ -152,8 +152,8 @@
         },
         {
           "id": "directory",
-          "title": "Annuaire INSIDERS : 483 intervenants, startups et labos",
-          "description": "Index complet A–Z des 483 personnalités, entreprises, fonds et institutions cités dans INSIDERS (Silicon Valley, Brésil, France), filtrable par pays.",
+          "title": "Annuaire INSIDERS : 516 intervenants, startups et labos",
+          "description": "Index complet A–Z des 516 personnalités, entreprises, fonds et institutions cités dans INSIDERS (Silicon Valley, Brésil, France), filtrable par pays.",
           "html": "https://piegu.github.io/insiders/annuaire/",
           "markdown": "https://piegu.github.io/insiders/annuaire/index.md",
           "alternates": {

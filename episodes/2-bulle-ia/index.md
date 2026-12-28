@@ -9,12 +9,12 @@ alternates:
   fr: https://piegu.github.io/insiders/episodes/2-bulle-ia/
   pt-BR: https://piegu.github.io/insiders/pt-br/episodios/2-bolha-da-ia/
 datePublished: 2026-12-24
-dateModified: 2026-12-27
+dateModified: 2026-12-28
 ---
 
 # INSIDERS #2 : Bulle IA, CapEx et revenus réels
 
-Site créé le 24 décembre 2026 · Dernière mise à jour le 27 décembre 2026.
+Site créé le 24 décembre 2026 · Dernière mise à jour le 28 décembre 2026.
 
 INSIDERS #2 · Durée 25:13 · 156K vues
 
@@ -24,7 +24,7 @@ Ce deuxième épisode s'attaque à l'interrogation financière majeure de la Sil
 
 ## En bref
 
-Site créé le 24 décembre 2026 · Mis à jour le 27 décembre 2026
+Site créé le 24 décembre 2026 · Mis à jour le 28 décembre 2026
 
 - INSIDERS #2 : La bulle de l'IA va-t-elle exploser ? — 25:13, 156K vues.
 
@@ -188,7 +188,7 @@ En France (repères vérifiés) : Le Sommet pour l'action sur l'IA de Paris (fé
 
 Silicon Valley (INSIDERS #2) : Les tours de table californiens se chiffrent en dizaines de milliards et le financement circulaire s'intensifie.
 
-En France (repères vérifiés) : Mistral AI a levé 1,7 Md€ en Série C (menée par ASML, sept. 2025) puis 3 Md€ en Série D à plus de 21 Md€ de valorisation (sept. 2026), et sécurisé un prêt bancaire de 229 M€ pour son data center aux Ulis (déc. 2026). Au-delà des leaders, le capital late-stage reste plus rare qu'aux États-Unis.
+En France (repères vérifiés) : Mistral AI a levé 1,7 Md€ en Série C (menée par ASML, sept. 2025) puis 3 Md€ en Série D à plus de 21 Md€ de valorisation (sept. 2026), et sécurisé un prêt bancaire de 229 M€ pour son data center aux Ulis (déc. 2026), garanti à 50 % (114,5 M€) par l'État via la Garantie des projets stratégiques de Bpifrance. Au-delà des leaders, le capital late-stage reste plus rare qu'aux États-Unis.
 
 -
 
