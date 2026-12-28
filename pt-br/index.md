@@ -1,7 +1,7 @@
 ---
 lang: pt-BR
 title: "INSIDERS — A IA do Vale do Silício vista do Brasil e da França"
-description: "Exploração dos 6 episódios de INSIDERS (Silicon Carne): 13 fact-checks científicos, 483 perfis e empresas, Espelho Brasil, Espelho França e glossário de IA."
+description: "Exploração dos 6 episódios de INSIDERS (Silicon Carne): 13 fact-checks científicos, 516 perfis e empresas, Espelho Brasil, Espelho França e glossário de IA."
 canonical: https://piegu.github.io/insiders/pt-br/
 markdown: https://piegu.github.io/insiders/pt-br/index.md
 json: https://piegu.github.io/insiders/api/index.json
@@ -9,12 +9,12 @@ alternates:
   fr: https://piegu.github.io/insiders/
   pt-BR: https://piegu.github.io/insiders/pt-br/
 datePublished: 2026-12-24
-dateModified: 2026-12-27
+dateModified: 2026-12-28
 ---
 
 # INSIDERS — A IA do Vale do Silício vista do Brasil e da França
 
-Site criado em 24 de dezembro de 2026 · Última atualização em 27 de dezembro de 2026.
+Site criado em 24 de dezembro de 2026 · Última atualização em 28 de dezembro de 2026.
 
 Dossiê de Investigação e Verificação Científica
 
@@ -44,8 +44,8 @@ US$ 2,5 tri
 Receita recorrente esperada para rentabilizar o CapEx em IA.
 
 Diretório e Verificações
-483 + 13
-483 perfis com fontes (EUA, BR, FR e internacional) e 13 fichas de fact-checking.
+516 + 13
+516 perfis com fontes (EUA, BR, FR e internacional) e 13 fichas de fact-checking.
 
 Orçamento de Segurança (INSIDERS #5)
 < 2%

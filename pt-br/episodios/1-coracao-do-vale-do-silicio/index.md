@@ -9,12 +9,12 @@ alternates:
   fr: https://piegu.github.io/insiders/episodes/1-au-coeur-silicon-valley/
   pt-BR: https://piegu.github.io/insiders/pt-br/episodios/1-coracao-do-vale-do-silicio/
 datePublished: 2026-12-24
-dateModified: 2026-12-27
+dateModified: 2026-12-28
 ---
 
 # INSIDERS #1: Investigamos o coração do Vale do Silício!
 
-Site criado em 24 de dezembro de 2026 · Última atualização em 27 de dezembro de 2026.
+Site criado em 24 de dezembro de 2026 · Última atualização em 28 de dezembro de 2026.
 
 INSIDERS #1 · Duração 24:48 · 197 mil visualizações
 
@@ -24,7 +24,7 @@ Este primeiro episódio leva o espectador ao coração do ecossistema de São Fr
 
 ## Em resumo
 
-Site criado em 24 de dezembro de 2026 · Atualizado em 27 de dezembro de 2026
+Site criado em 24 de dezembro de 2026 · Atualizado em 28 de dezembro de 2026
 
 - INSIDERS #1: Investigamos o coração do Vale do Silício! — 24:48, 197 mil visualizações.
 
@@ -190,7 +190,7 @@ Forte alavanca pública
 
 Vale do Silício (INSIDERS #1): O Vale do Silício foi construído sobre encomendas públicas americanas (DARPA, NASA).
 
-Na França (referências verificadas): Na França, o Estado estrutura a base de computação e financiamento: 4ª expansão do supercomputador Jean Zay (potência de IA multiplicada por 4 em maio de 2025), projeto AI Factory France (EuroHPC) e Bpifrance (€ 240 milhões investidos em capital de crescimento em 9 empresas de IA em 2025 segundo seu balanço, contra € 17 milhões em 2024).
+Na França (referências verificadas): Na França, o Estado estrutura a base de computação e financiamento: 4ª expansão do supercomputador Jean Zay (potência de IA multiplicada por 4 em maio de 2025), projeto AI Factory France (EuroHPC) e Bpifrance (€ 240 milhões investidos em capital de crescimento em IA em 2025 segundo seu balanço, contra € 17 milhões em 2024). Na sua própria administração, ele combina esse apoio industrial com uma base multimodelo pragmática hospedada na França ([ver A IA no Estado](../../espelho-franca/#fr-sec-state)).
 
 -
 

@@ -232,7 +232,7 @@
         {
           "id": "home",
           "title": "INSIDERS — A IA do Vale do Silício vista do Brasil e da França",
-          "description": "Exploração dos 6 episódios de INSIDERS (Silicon Carne): 13 fact-checks científicos, 483 perfis e empresas, Espelho Brasil, Espelho França e glossário de IA.",
+          "description": "Exploração dos 6 episódios de INSIDERS (Silicon Carne): 13 fact-checks científicos, 516 perfis e empresas, Espelho Brasil, Espelho França e glossário de IA.",
           "html": "https://piegu.github.io/insiders/pt-br/",
           "markdown": "https://piegu.github.io/insiders/pt-br/index.md",
           "alternates": {
@@ -352,8 +352,8 @@
         },
         {
           "id": "directory",
-          "title": "Diretório INSIDERS: 483 personalidades, startups e labos",
-          "description": "Índice completo A–Z das 483 personalidades, empresas, fundos e instituições citados em INSIDERS (Vale do Silício, Brasil, França), filtrável por país.",
+          "title": "Diretório INSIDERS: 516 personalidades, startups e labos",
+          "description": "Índice completo A–Z das 516 personalidades, empresas, fundos e instituições citados em INSIDERS (Vale do Silício, Brasil, França), filtrável por país.",
           "html": "https://piegu.github.io/insiders/pt-br/diretorio/",
           "markdown": "https://piegu.github.io/insiders/pt-br/diretorio/index.md",
           "alternates": {
@@ -398,7 +398,7 @@
         {
           "id": "diretorio",
           "url": "https://piegu.github.io/insiders/api/pt-br/diretorio.json",
-          "description": "Diretório A–Z dos 483 atores citados."
+          "description": "Diretório A–Z dos 516 atores citados."
         },
         {
           "id": "glossario",

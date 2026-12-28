@@ -1,8 +1,8 @@
 {
   "datePublished": "2026-12-24",
-  "dateModified": "2026-12-27",
+  "dateModified": "2026-12-28",
   "createdAt": "2026-12-24",
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "lang": "pt-BR",
   "alternates": {
     "fr": "https://piegu.github.io/insiders/miroir-france/",
@@ -13,7 +13,7 @@
   "title": "Espelho França IA: usos, investimentos, AI Act e polos",
   "description": "Dossiê completo sobre a IA na França: adoção, rodadas, startups (Mistral AI, Kyutai, Dust), instituições, polos regionais, EU AI Act e 6 tabelas.",
   "kicker": "Bônus editorial · França Olhar de um francês residente em Brasília",
-  "lead": "Como este dossiê é escrito por um francês que vive em Brasília, é impossível observar o Vale do Silício e o Brasil sem um olhar analítico sobre a França. Paris se firmou como o primeiro polo de IA da Europa continental graças à sua escola matemática, a uma diáspora francesa onipresente no Vale do Silício (Yann LeCun, Nicolas Dessaigne, Julien Chaumond, Clément Delangue, Carlos Diaz) e a uma estratégia assumida de modelos open-weight e infraestruturas soberanas. Esta seção segue a mesma estrutura do Espelho Brasil: síntese, usos, investimentos, startups, geografia acadêmica e regulação.",
+  "lead": "Como este dossiê é escrito por um francês que vive em Brasília, é impossível observar o Vale do Silício e o Brasil sem um olhar analítico sobre a França. Paris se firmou como o primeiro polo de IA da Europa continental graças à sua escola matemática, à sua eletricidade de baixo carbono e a uma diáspora onipresente no Vale do Silício (Yann LeCun, Nicolas Dessaigne, Julien Chaumond, Clément Delangue, Carlos Diaz). Mas a posição real da França é mais nuançada do que seu discurso oficial: ela combina uma política industrial de apoio a atores europeus (Mistral AI, Kyutai, LightOn) e, na administração pública, uma base multimodelo pragmática hospedada na França (SecNumCloud) que privilegia o controle dos dados e a substituibilidade em relação à potência de fronteira. Esta seção segue a mesma estrutura do Espelho Brasil — enriquecida com um eixo dedicado à IA no Estado: síntese, usos, investimentos, IA no Estado, startups, geografia acadêmica e regulação.",
   "kpis": [
     {
       "value": "€ 109 bi",
@@ -55,12 +55,12 @@
       ],
       [
         "<strong>Modelos e estratégia</strong>",
-        "Estratégia assumida de modelos abertos (open-weight) liderada pela Mistral AI e por laboratórios de ciência aberta como o Kyutai.",
-        "Diferença de escala financeira: as rodadas americanas chegam às dezenas de bilhões de dólares."
+        "Dupla linha: apoio industrial aos atores open-weight e de ciência aberta (Mistral AI, Kyutai, LightOn) e, no Estado, base multimodelo pragmática (Albert API) que combina modelos abertos americanos, chineses e franceses + Mistral Medium 3.5 sob contrato.",
+        "Diferença de escala frente às rodadas americanas de dezenas de bilhões de dólares; nenhum modelo de fronteira em produção na administração pública corrente."
       ],
       [
         "<strong>Capital</strong>",
-        "A <a href=\"https://presse.bpifrance.fr/bpifrance-dresse-le-bilan-sur-le-deploiement-de-ses-dispositifs-visant-a-developper-lecosysteme-ia-et-soutenir-lappropriation-de-lintelligence-artificielle-par-les-entreprises-francaises/?lang=fra\" target=\"_blank\" rel=\"noopener noreferrer\">Bpifrance</a> investiu € 240 milhões em capital de crescimento em 9 empresas de IA em 2025 segundo seu balanço (contra € 17 milhões em 2024; algumas notas da Caisse des Dépôts / imprensa mencionam € 220 milhões); ecossistema Station F.",
+        "A <a href=\"https://presse.bpifrance.fr/bpifrance-dresse-le-bilan-sur-le-deploiement-de-ses-dispositifs-visant-a-developper-lecosysteme-ia-et-soutenir-lappropriation-de-lintelligence-artificielle-par-les-entreprises-francaises/?lang=fra\" target=\"_blank\" rel=\"noopener noreferrer\">Bpifrance</a> investiu € 240 milhões em capital de crescimento em IA em 2025 segundo seu balanço (contra € 17 milhões em 2024; algumas notas da Caisse des Dépôts / imprensa mencionam € 220 milhões); ecossistema Station F.",
         "Capital late-stage mais escasso que nos Estados Unidos; dependência de fundos americanos para rodadas muito grandes."
       ],
       [
@@ -139,13 +139,13 @@
       ],
       [
         "Bpifrance",
-        "<strong>€ 240 milhões</strong> investidos em capital de crescimento em 9 empresas de IA em 2025 (€ 17 milhões em 2024; <a href=\"https://presse.bpifrance.fr/bpifrance-dresse-le-bilan-sur-le-deploiement-de-ses-dispositifs-visant-a-developper-lecosysteme-ia-et-soutenir-lappropriation-de-lintelligence-artificielle-par-les-entreprises-francaises/?lang=fra\" target=\"_blank\" rel=\"noopener noreferrer\">balanço Bpifrance fev. 2026</a> — algumas notas CDC/imprensa citam € 220 milhões); compromisso anunciado de € 10 bilhões em IA em cinco anos (fev. 2025)",
+        "<strong>€ 240 milhões</strong> investidos em capital de crescimento em IA em 2025 (€ 17 milhões em 2024; <a href=\"https://presse.bpifrance.fr/bpifrance-dresse-le-bilan-sur-le-deploiement-de-ses-dispositifs-visant-a-developper-lecosysteme-ia-et-soutenir-lappropriation-de-lintelligence-artificielle-par-les-entreprises-francaises/?lang=fra\" target=\"_blank\" rel=\"noopener noreferrer\">balanço Bpifrance fev. 2026</a> — algumas notas CDC/imprensa citam € 220 milhões); compromisso anunciado de € 10 bilhões em IA em cinco anos (fev. 2025)",
         "Braço financeiro público da estratégia francesa de IA."
       ],
       [
-        "Infraestrutura privada soberana",
-        "Mistral AI: empréstimo bancário de <strong>€ 229 milhões</strong> para seu data center em Les Ulis (Essonne), dez. 2026",
-        "As campeãs francesas passam a investir em seu próprio compute."
+        "Infraestrutura privada de computação",
+        "Mistral AI: empréstimo bancário de <strong>€ 229 milhões</strong> para seu centro de computação de 10 MW em Les Ulis (Essonne), <strong>garantido em 50% (€ 114,5 milhões) pelo Estado</strong> por meio da Garantia de Projetos Estratégicos da <a href=\"https://presse.bpifrance.fr/souverainete-numerique-letat-mobilise-pour-la-premiere-fois-la-garantie-des-projets-strategiques-pour-accompagner-une-infrastructure-dintelligence-artificielle-portee-par-mistral/?lang=fra\" target=\"_blank\" rel=\"noopener noreferrer\">Bpifrance (15 dez. 2026)</a> — hospedado no campus da americana <strong>Digital Realty</strong>, distinto do projeto <strong>Campus AI</strong> em Fouju (MGX, Bpifrance, Mistral AI, NVIDIA: até 200 MW garantidos, <a href=\"https://presse.bpifrance.fr/?p=244586\" target=\"_blank\" rel=\"noopener noreferrer\">Bpifrance, jun. 2026</a>).",
+        "Política industrial de computação apoiada em uma garantia pública; o termo « soberana » merece ser nuançado, já que o site de Les Ulis está hospedado em uma operadora americana."
       ],
       [
         "IA-Clusters France 2030",
@@ -153,6 +153,55 @@
         "Rede territorial de pesquisa e formação em IA."
       ]
     ]
+  },
+  "stateAi": {
+    "kicker": "Investigação · Plano « Notre IA » e base Albert API (dez. 2026)",
+    "title": "A IA no Estado francês: o discurso e a realidade",
+    "briefLine": "A IA no Estado (plano « Notre IA ») — base multimodelo hospedada na França (SecNumCloud): 10 modelos na Albert API (8 abertos, dos quais 6 estrangeiros, e 2 Mistral proprietários), ~40 000 agentes/mês no L'Assistant, nenhum modelo de fronteira em produção.",
+    "thesisHtml": "<strong>Posição de fundo — além do discurso soberanista:</strong> a França não está nem atrasada nem cegamente chauvinista. Na prática, o Estado construiu uma base multimodelo pragmática, hospedada na França em nuvens qualificadas SecNumCloud, que privilegia a confidencialidade dos dados e a reversibilidade em relação à potência de fronteira. Quatro ideias-chave resumem esse grande descompasso: (1) <strong>o discurso político</strong> destaca uma « IA de fronteira soberana » com a Mistral AI, mas <strong>a prática operacional</strong> combina modelos abertos intermediários (americanos, chineses, franceses) e o Mistral Medium 3.5 sob contrato, sem nenhum modelo de fronteira em produção; (2) <strong>a verdadeira soberania técnica</strong> depende do controle da infraestrutura, da hospedagem, da verificação das licenças e da substituibilidade — não do passaporte do fornecedor; (3) <strong>a política industrial</strong> (apoiar um ator europeu como a Mistral AI) é legítima, mas deve permanecer distinta da escolha cotidiana das ferramentas públicas (doutrina de substituibilidade da DINUM); (4) <strong>soberania jurídica, segurança técnica e desempenho</strong> são três propriedades distintas. <a href=\"https://medium.com/@pierre_guillou/lia-dans-l-%C3%A9tat-fran%C3%A7ais-le-grand-%C3%A9cart-entre-le-discours-souverainiste-et-la-r%C3%A9alit%C3%A9-86fcf5284f41\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Leia a investigação completa no Medium (Pierre Guillou, 28 dez. 2026, em francês) →</strong></a>",
+    "headers": [
+      "Eixo",
+      "Realidade constatada no Estado (dez. 2026)",
+      "Descompasso com o discurso e leitura"
+    ],
+    "rows": [
+      [
+        "<strong>Plano « Notre IA » e rumo anunciado</strong>",
+        "Lançado em 16 de junho de 2026 e avaliado em balanço em dezembro de 2026 (<a href=\\\"https://presse.economie.gouv.fr/plan-notre-ia-six-mois-apres-letat-tient-le-cap-et-accelere/\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">ministério da Economia, 4 dez. 2026</a>) em torno de uma « IA de fronteira soberana » construída com a Mistral AI.",
+        "O discurso oficial insiste em um ambiente exclusivamente francês; a documentação técnica mostra uma caixa de ferramentas internacional instalada em servidores franceses."
+      ],
+      [
+        "<strong>Catálogo Albert API (10 modelos)</strong>",
+        "Desde 1º dez. 2026, a base interministerial conta com <strong>10 modelos</strong> (<a href=\\\"https://guides.ia.numerique.gouv.fr/albert-api/modeles/available-models\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">documentação oficial da Albert API</a>): <strong>8 de pesos abertos</strong> (3 americanos: OpenAI, Google; 3 chineses: <strong>DeepSeek</strong>, <strong>BAAI</strong>; 2 franceses: Mistral AI, <strong>LightOn</strong>) e <strong>2 modelos Mistral classificados como « Proprietário »</strong>, reservados às administrações parceiras.",
+        "6 dos 10 modelos vêm de fornecedores estrangeiros (americanos e chineses). Graças aos aliases técnicos da Albert API, a DINUM pode substituir um modelo (ex.: passagem do Mistral Small 3.2 para o Google Gemma 4) sem reescrever as aplicações ministeriais."
+      ],
+      [
+        "<strong>L'Assistant dos servidores públicos</strong>",
+        "Usado por mais de <strong>80 000 agentes</strong> no total, dos quais cerca de <strong>40 000 usuários ativos por mês</strong>. Motor principal atual: <strong>Mistral Medium 3.5</strong>, modelo comercial usado sob contrato e classificado como « Proprietário » (<a href=\\\"https://guides.ia.numerique.gouv.fr/assistant-ia/depannage/faq\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">FAQ oficial do L'Assistant</a>).",
+        "A ferramenta mais visível do Estado roda em um modelo comercial sob contrato, e não em um modelo aberto livremente reaproveitável como os 8 modelos Apache 2.0 / MIT do catálogo."
+      ],
+      [
+        "<strong>Ausência de modelo de fronteira</strong>",
+        "<strong>Nenhum modelo de fronteira</strong> em produção na administração pública corrente: apenas modelos de porte leve a intermediário reservados aos agentes públicos (exceto defesa/cibernética).",
+        "Escolha inversa à do governo federal americano (GSA OneGov, Pentágono), que compra diretamente o acesso a ChatGPT, Claude, Gemini e Grok: Washington assume a dependência privada em troca da potência bruta, Paris privilegia o controle dos dados."
+      ],
+      [
+        "<strong>Hospedagem e SecNumCloud</strong>",
+        "Dados do L'Assistant hospedados na <strong>3DS Outscale</strong> (subsidiária da <strong>Dassault Systèmes</strong>); Albert API na Outscale, com a <strong>Nubo</strong> (nuvem interna do Estado operada pela <strong>DGFiP</strong>) também citada para a base; gravações do Transcripts armazenadas na <strong>S3NS</strong> (subsidiária da <strong>Thales</strong> em parceria com o Google Cloud; <a href=\\\"https://github.com/suitenumerique/dictaphone/blob/main/src/frontend/src/locales/fr-FR/legals.json\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">avisos legais</a>). Todos na França, em nuvens qualificadas SecNumCloud.",
+        "É preciso distinguir três níveis frequentemente confundidos: « hospedado na França », « hospedado em uma nuvem qualificada SecNumCloud » e « hospedado em uma nuvem que pertence ao Estado »."
+      ],
+      [
+        "<strong>Política industrial vs. escolha de ferramentas</strong>",
+        "Contrato de serviços com a Mistral AI estimado em cerca de <strong>€ 6 milhões</strong> para 2026–2027 segundo a imprensa (<a href=\\\"https://www.lemonde.fr/pixels/article/2026/09/03/intelligence-artificielle-l-etat-renforce-son-partenariat-avec-mistral-et-lance-de-nouvelles-experimentations-dans-des-ministeres_6764672_4408996.html\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">Le Monde / AFP</a>), apresentado como não exclusivo; <a href=\\\"https://www.numerique.gouv.fr/offre-accompagnement/doctrine-ia-logiciel/\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">doutrina de IA nº 2 da DINUM</a> (3 dez. 2026) pedindo para evitar « uma dependência excessiva de um modelo (inclusive aberto) ou de um fornecedor comercial único ».",
+        "O apoio financeiro à Mistral AI (garantia de € 114,5 milhões, Bpifrance, Campus AI) é política industrial; a doutrina da DINUM exige, ao contrário, que as ferramentas dos ministérios continuem substituíveis."
+      ],
+      [
+        "<strong>Dois episódios que nuançam o « Made in France »</strong>",
+        "Em 23 de junho de 2026, a <strong>Direction générale du Trésor</strong> interrompeu um teste offline do modelo chinês Qwen por respostas enviesadas (<a href=\\\"https://www.lemonde.fr/pixels/article/2026/06/25/ia-le-test-d-un-modele-chinois-a-la-direction-generale-du-tresor-interrompu-a-cause-de-reponses-orientees-ou-biaisees_6715445_4408996.html\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">Le Monde / AFP</a>). No início de novembro de 2026, uma intrusão atingiu ambientes de teste do Vibe da Mistral AI, revelada em 27 dez. 2026 (<a href=\\\"https://www.lefigaro.fr/secteur/high-tech/ia-incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme-20261227\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">Le Figaro / AFP</a>), sem ligação estabelecida com dados do Estado.",
+        "A hospedagem na França não elimina os vieses inscritos nos pesos de um modelo, e a nacionalidade francesa de um fornecedor não garante, por si só, a segurança técnica."
+      ]
+    ],
+    "note": "<strong>Síntese e leitura complementar:</strong> a soberania técnica do Estado francês depende menos da origem nacional dos modelos do que do controle da hospedagem, das licenças e da reversibilidade. Confira a análise completa, os rankings LMArena / BenchLeader e a comparação França–Estados Unidos no artigo de Pierre Guillou no Medium: <a href=\"https://medium.com/@pierre_guillou/lia-dans-l-%C3%A9tat-fran%C3%A7ais-le-grand-%C3%A9cart-entre-le-discours-souverainiste-et-la-r%C3%A9alit%C3%A9-86fcf5284f41\" target=\"_blank\" rel=\"noopener noreferrer\"><em>L'IA dans l'État français : le grand écart entre le discours souverainiste et la réalité</em></a> (28 dez. 2026, em francês)."
   },
   "startupsTable": {
     "headers": [
@@ -327,7 +376,7 @@
       ],
       [
         "Autoridades",
-        "AI Office europeu; na França, nenhum texto em vigor designa ainda as autoridades nacionais em 26 dez. 2026 — a <strong>CNIL</strong> (competente no âmbito do GDPR) é cotada no texto aprovado pelo <a href=\"https://www.senat.fr/amendements/2025-2026/348/Amdt_442.html\" target=\"_blank\" rel=\"noopener noreferrer\">Senado em 18 fev. 2026</a> (ainda não promulgado)",
+        "AI Office europeu; na França, nenhum texto em vigor designa ainda as autoridades nacionais em 28 dez. 2026 — a <strong>CNIL</strong> (competente no âmbito do GDPR) é cotada no texto aprovado pelo <a href=\"https://www.senat.fr/amendements/2025-2026/348/Amdt_442.html\" target=\"_blank\" rel=\"noopener noreferrer\">Senado em 18 fev. 2026</a> (ainda não promulgado), e o Governo apresentou em <strong>25 de novembro de 2026 o Projeto de Lei nº 192</strong>, que remete a uma ordonnance (ato normativo do Executivo francês) parte da designação das autoridades do AI Act",
         "Agências federais setoriais",
         "Governança em definição no texto"
       ],
@@ -339,7 +388,7 @@
       ]
     ]
   },
-  "bridgeNote": "<strong>A ponte Vale do Silício ↔ França ↔ Brasil:</strong> a França brilha por seus modelos fundamentais, talentos matemáticos e eletricidade de baixo carbono; o Vale do Silício, por seu capital de risco descomunal e velocidade de execução; o Brasil, pela escala do mercado interno (<strong>214,2 milhões de habitantes</strong>, estimativa <a href=\"https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/47878-populacao-estimada-do-pais-chega-a-214-2-milhoes-de-pessoas-em-2026\" target=\"_blank\" rel=\"noopener noreferrer\">IBGE 2026</a>), pela adoção móvel massiva (WhatsApp, Pix) e por suas campeãs verticais. Três modelos complementares, nenhum deles mera cópia do outro.",
+  "bridgeNote": "<strong>A ponte Vale do Silício ↔ França ↔ Brasil:</strong> a França combina talentos matemáticos, eletricidade de baixo carbono, apoio industrial a atores europeus e uma prática pública pragmática centrada na hospedagem qualificada e na substituibilidade; o Vale do Silício, por seu capital de risco descomunal e velocidade de execução; o Brasil, pela escala do mercado interno (<strong>214,2 milhões de habitantes</strong>, estimativa <a href=\"https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/47878-populacao-estimada-do-pais-chega-a-214-2-milhoes-de-pessoas-em-2026\" target=\"_blank\" rel=\"noopener noreferrer\">IBGE 2026</a>), pela adoção móvel massiva (WhatsApp, Pix) e por suas campeãs verticais. Três modelos complementares, nenhum deles mera cópia do outro.",
   "episodeMirrors": {
     "1": {
       "id": 1,
@@ -359,7 +408,7 @@
           "statusKey": "exists",
           "statusLabel": "Forte alavanca pública",
           "svHtml": "O Vale do Silício foi construído sobre encomendas públicas americanas (DARPA, NASA).",
-          "frHtml": "Na França, o Estado estrutura a base de computação e financiamento: 4ª expansão do supercomputador <strong>Jean Zay</strong> (potência de IA multiplicada por 4 em maio de 2025), projeto <strong>AI Factory France</strong> (EuroHPC) e <strong>Bpifrance</strong> (€ 240 milhões investidos em capital de crescimento em 9 empresas de IA em 2025 segundo seu balanço, contra € 17 milhões em 2024)."
+          "frHtml": "Na França, o Estado estrutura a base de computação e financiamento: 4ª expansão do supercomputador <strong>Jean Zay</strong> (potência de IA multiplicada por 4 em maio de 2025), projeto <strong>AI Factory France</strong> (EuroHPC) e <strong>Bpifrance</strong> (€ 240 milhões investidos em capital de crescimento em IA em 2025 segundo seu balanço, contra € 17 milhões em 2024). Na sua própria administração, ele combina esse apoio industrial com uma base multimodelo pragmática hospedada na França (<a href=\"../../espelho-franca/#fr-sec-state\">ver A IA no Estado</a>)."
         },
         {
           "num": 3,
@@ -398,7 +447,7 @@
           "statusKey": "different",
           "statusLabel": "Diferença de escala frente aos EUA",
           "svHtml": "As rodadas californianas chegam a dezenas de bilhões e o financiamento circular se intensifica.",
-          "frHtml": "A <strong>Mistral AI</strong> captou € 1,7 bilhão na Série C (liderada pela ASML, set. 2025) e depois <strong>€ 3 bilhões na Série D</strong> com avaliação acima de <strong>€ 21 bilhões</strong> (set. 2026), além de garantir um empréstimo bancário de <strong>€ 229 milhões</strong> para seu data center em Les Ulis (dez. 2026). Além dos líderes, o capital late-stage segue mais escasso do que nos Estados Unidos."
+          "frHtml": "A <strong>Mistral AI</strong> captou € 1,7 bilhão na Série C (liderada pela ASML, set. 2025) e depois <strong>€ 3 bilhões na Série D</strong> com avaliação acima de <strong>€ 21 bilhões</strong> (set. 2026), além de garantir um empréstimo bancário de <strong>€ 229 milhões</strong> para seu data center em Les Ulis (dez. 2026), garantido em 50% (<strong>€ 114,5 milhões</strong>) pelo Estado por meio da Garantia de Projetos Estratégicos da Bpifrance. Além dos líderes, o capital late-stage segue mais escasso do que nos Estados Unidos."
         },
         {
           "num": 3,
@@ -429,7 +478,7 @@
           "statusKey": "different",
           "statusLabel": "Linha soberana europeia",
           "svHtml": "Virada política de magnatas do Vale do Silício para o campo conservador e desregulamentação federal.",
-          "frHtml": "Na França, o debate político sobre IA é dominado pela <strong>soberania digital e industrial</strong>: apoio público via France 2030 (€ 360 milhões para 9 IA-Clusters), compromisso anunciado de <strong>€ 10 bilhões da Bpifrance em 5 anos</strong> e defesa da autonomia europeia em computação e modelos."
+          "frHtml": "Na França, o debate político sobre IA é dominado pela <strong>soberania digital e industrial</strong>: apoio público via France 2030 (€ 360 milhões para 9 IA-Clusters), compromisso anunciado de <strong>€ 10 bilhões da Bpifrance em 5 anos</strong> e defesa da autonomia europeia em computação e modelos. Na prática, o descompasso com o discurso é evidente: o catálogo Albert API do Estado é composto majoritariamente por modelos abertos estrangeiros (americanos e chineses) hospedados na França em nuvens qualificadas SecNumCloud, sem nenhum modelo de fronteira em produção (<a href=\"https://medium.com/@pierre_guillou/lia-dans-l-%C3%A9tat-fran%C3%A7ais-le-grand-%C3%A9cart-entre-le-discours-souverainiste-et-la-r%C3%A9alit%C3%A9-86fcf5284f41\" target=\"_blank\" rel=\"noopener noreferrer\">ver a investigação completa no Medium, em francês</a>)."
         },
         {
           "num": 2,

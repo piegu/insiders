@@ -9,12 +9,12 @@ alternates:
   fr: https://piegu.github.io/insiders/episodes/3-tech-pouvoir-trump-musk-thiel/
   pt-BR: https://piegu.github.io/insiders/pt-br/episodios/3-tech-poder-trump-musk-thiel/
 datePublished: 2026-12-24
-dateModified: 2026-12-27
+dateModified: 2026-12-28
 ---
 
 # INSIDERS #3: Trump, Musk, Thiel… a Tech toma o poder?
 
-Site criado em 24 de dezembro de 2026 · Última atualização em 27 de dezembro de 2026.
+Site criado em 24 de dezembro de 2026 · Última atualização em 28 de dezembro de 2026.
 
 INSIDERS #3 · Duração 20:46 · 134 mil visualizações
 
@@ -24,7 +24,7 @@ Este terceiro episódio explora a virada política histórica do Vale do Silíci
 
 ## Em resumo
 
-Site criado em 24 de dezembro de 2026 · Atualizado em 27 de dezembro de 2026
+Site criado em 24 de dezembro de 2026 · Atualizado em 28 de dezembro de 2026
 
 - INSIDERS #3: Trump, Musk, Thiel… a Tech está tomando o poder? — 20:46, 134 mil visualizações.
 
@@ -173,7 +173,7 @@ Linha soberana europeia
 
 Vale do Silício (INSIDERS #3): Virada política de magnatas do Vale do Silício para o campo conservador e desregulamentação federal.
 
-Na França (referências verificadas): Na França, o debate político sobre IA é dominado pela soberania digital e industrial: apoio público via France 2030 (€ 360 milhões para 9 IA-Clusters), compromisso anunciado de € 10 bilhões da Bpifrance em 5 anos e defesa da autonomia europeia em computação e modelos.
+Na França (referências verificadas): Na França, o debate político sobre IA é dominado pela soberania digital e industrial: apoio público via France 2030 (€ 360 milhões para 9 IA-Clusters), compromisso anunciado de € 10 bilhões da Bpifrance em 5 anos e defesa da autonomia europeia em computação e modelos. Na prática, o descompasso com o discurso é evidente: o catálogo Albert API do Estado é composto majoritariamente por modelos abertos estrangeiros (americanos e chineses) hospedados na França em nuvens qualificadas SecNumCloud, sem nenhum modelo de fronteira em produção ([ver a investigação completa no Medium, em francês](https://medium.com/@pierre_guillou/lia-dans-l-%C3%A9tat-fran%C3%A7ais-le-grand-%C3%A9cart-entre-le-discours-souverainiste-et-la-r%C3%A9alit%C3%A9-86fcf5284f41)).
 
 -
 

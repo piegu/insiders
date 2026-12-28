@@ -5,9 +5,9 @@
     "pt-BR": "https://piegu.github.io/insiders/pt-br/episodios/"
   },
   "datePublished": "2026-12-24",
-  "dateModified": "2026-12-27",
+  "dateModified": "2026-12-28",
   "createdAt": "2026-12-24",
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "count": 6,
   "episodes": [
     {
@@ -166,7 +166,7 @@
             "title": "Papel indutor do Estado e da computação pública",
             "status": "Forte alavanca pública",
             "siliconValley": "O Vale do Silício foi construído sobre encomendas públicas americanas (DARPA, NASA).",
-            "france": "Na França, o Estado estrutura a base de computação e financiamento: 4ª expansão do supercomputador Jean Zay (potência de IA multiplicada por 4 em maio de 2025), projeto AI Factory France (EuroHPC) e Bpifrance (€ 240 milhões investidos em capital de crescimento em 9 empresas de IA em 2025 segundo seu balanço, contra € 17 milhões em 2024)."
+            "france": "Na França, o Estado estrutura a base de computação e financiamento: 4ª expansão do supercomputador Jean Zay (potência de IA multiplicada por 4 em maio de 2025), projeto AI Factory France (EuroHPC) e Bpifrance (€ 240 milhões investidos em capital de crescimento em IA em 2025 segundo seu balanço, contra € 17 milhões em 2024). Na sua própria administração, ele combina esse apoio industrial com uma base multimodelo pragmática hospedada na França (ver A IA no Estado)."
           },
           {
             "num": 3,
@@ -339,7 +339,7 @@
             "title": "Escala das rodadas: Mistral AI e o capital late-stage",
             "status": "Diferença de escala frente aos EUA",
             "siliconValley": "As rodadas californianas chegam a dezenas de bilhões e o financiamento circular se intensifica.",
-            "france": "A Mistral AI captou € 1,7 bilhão na Série C (liderada pela ASML, set. 2025) e depois € 3 bilhões na Série D com avaliação acima de € 21 bilhões (set. 2026), além de garantir um empréstimo bancário de € 229 milhões para seu data center em Les Ulis (dez. 2026). Além dos líderes, o capital late-stage segue mais escasso do que nos Estados Unidos."
+            "france": "A Mistral AI captou € 1,7 bilhão na Série C (liderada pela ASML, set. 2025) e depois € 3 bilhões na Série D com avaliação acima de € 21 bilhões (set. 2026), além de garantir um empréstimo bancário de € 229 milhões para seu data center em Les Ulis (dez. 2026), garantido em 50% (€ 114,5 milhões) pelo Estado por meio da Garantia de Projetos Estratégicos da Bpifrance. Além dos líderes, o capital late-stage segue mais escasso do que nos Estados Unidos."
           },
           {
             "num": 3,
@@ -502,7 +502,7 @@
             "title": "Soberania tecnológica em vez de tecnoconservadorismo",
             "status": "Linha soberana europeia",
             "siliconValley": "Virada política de magnatas do Vale do Silício para o campo conservador e desregulamentação federal.",
-            "france": "Na França, o debate político sobre IA é dominado pela soberania digital e industrial: apoio público via France 2030 (€ 360 milhões para 9 IA-Clusters), compromisso anunciado de € 10 bilhões da Bpifrance em 5 anos e defesa da autonomia europeia em computação e modelos."
+            "france": "Na França, o debate político sobre IA é dominado pela soberania digital e industrial: apoio público via France 2030 (€ 360 milhões para 9 IA-Clusters), compromisso anunciado de € 10 bilhões da Bpifrance em 5 anos e defesa da autonomia europeia em computação e modelos. Na prática, o descompasso com o discurso é evidente: o catálogo Albert API do Estado é composto majoritariamente por modelos abertos estrangeiros (americanos e chineses) hospedados na França em nuvens qualificadas SecNumCloud, sem nenhum modelo de fronteira em produção (ver a investigação completa no Medium, em francês)."
           },
           {
             "num": 2,

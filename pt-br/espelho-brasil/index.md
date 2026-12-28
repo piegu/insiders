@@ -9,12 +9,12 @@ alternates:
   fr: https://piegu.github.io/insiders/miroir-bresil/
   pt-BR: https://piegu.github.io/insiders/pt-br/espelho-brasil/
 datePublished: 2026-12-24
-dateModified: 2026-12-27
+dateModified: 2026-12-28
 ---
 
 # Espelho Brasil IA: 8 dossiês, usos, startups e leis
 
-Site criado em 24 de dezembro de 2026 · Última atualização em 27 de dezembro de 2026.
+Site criado em 24 de dezembro de 2026 · Última atualização em 28 de dezembro de 2026.
 
 Espelho Brasil · O olhar de um francês residente em Brasília
 
@@ -24,7 +24,7 @@ Enquanto Carlos Diaz e Chloé Roumengas contam de São Francisco como os america
 
 ## Em resumo
 
-Site criado em 24 de dezembro de 2026 · Atualizado em 27 de dezembro de 2026
+Site criado em 24 de dezembro de 2026 · Atualizado em 28 de dezembro de 2026
 
 - 75,6% — Adoção de IA móvel : Usuários de IA em smartphone (Mobile Time, jun. 2026) · 50,2 mi de usuários (32% dos internautas, TIC Domicílios 2025) · 77% Bain (mar. 2026).
 
@@ -97,7 +97,7 @@ Capital-risque, plans publics & data centers
 | Indicador (2025–2026) | Brasil | Europa (UE + Reino Unido) | Estados Unidos |
 | --- | --- | --- | --- |
 | Capital de risco (VC) startups de IA | 2024: R$ 1,42 bi · 2025: R$ 1,43 bi · 2026: R$ 3,27 bi (~US$ 550–600 mi) — recorde histórico, com 2026 respondendo por 43% dos R$ 7,54 bi captados desde 2022 (Sewe Group / MSW Capital, dez. 2026). Total desde 2022: > R$ 7,5 bi (203 rodadas com valor divulgado por 146 startups, entre 282 inscritas no Mapa IA Brasil; Business Moment, dez. 2026). | US$ 20,9 bi em 2025 (Stanford AI Index 2026). Em 2026, o VC europeu em todos os setores atingiu € 92,8 bi (US$ 99,1 bi) até 23 dez. (PitchBook); em base distinta (1º jan.–12 out. 2026), a IA captou 75% dos € 70,7 bi investidos, ou € 53,2 bi (Compare the Cloud). França: € 12,1 bi captados pela French Tech até meados de dez. 2026, dos quais 32,5% para Mistral AI (€ 3 bi) e AMI Labs (€ 936 mi) (FrenchWeb, 22 dez. 2026). | US$ 285,9 bi em 2025 (13,7× a Europa, Stanford AI Index 2026). Em 2026, OpenAI e Anthropic sozinhas captaram US$ 228 bi até 7 dez. (70% dos US$ 325 bi investidos em laboratórios de fronteira) (Crunchbase, 23 dez. 2026). No 3T 2026, empresas americanas captaram US$ 91 bi de VC em todos os setores (~57% do VC global), enquanto o financiamento global em IA no trimestre chegou a US$ 102 bi (AI Funding Tracker); os Estados Unidos investiram 5× mais em IA em 9 meses do que a Europa em dez anos (State of European Tech 2026). |
-| Planos públicos e soberania | PBIA: R$ 23 bi (~US$ 4 bi) entre 2024 e 2028, dos quais R$ 14,6 bi executados (63,4%) até junho de 2026 segundo balanço do MCTI de 22 dez. 2026, com ~R$ 6 bi reservados pela Finep para projetos de IA (Loup Brasil / MCTI) (54 ações: R$ 13,79 bi em inovação empresarial BNDES/Finep, supercomputador nacional, nuvem soberana, INIA no Recife R$ 120,65 mi) (MCTI; GeekZilla, dez. 2026). | InvestAI: € 200 bi mobilizados (dos quais € 20 bi para as AI Gigafactories europeias, European Economics) + € 109 bi em compromissos privados/públicos anunciados na Cúpula de IA de Paris. | Stargate e contratos federais/defesa (Pentágono, DoE); forte alavanca fiscal e prioridade ao setor privado em vez de um plano centralizado único. |
+| Planos públicos e soberania | PBIA: R$ 23 bi (~US$ 4 bi) entre 2024 e 2028, dos quais R$ 14,6 bi executados (63,4%) até junho de 2026 segundo balanço do MCTI de 22 dez. 2026, com ~R$ 6 bi reservados pela Finep para projetos de IA (Loup Brasil / MCTI) (54 ações: R$ 13,79 bi em inovação empresarial BNDES/Finep, supercomputador nacional, nuvem soberana, INIA no Recife R$ 120,65 mi) (MCTI; GeekZilla, dez. 2026). | InvestAI: € 200 bi mobilizados (dos quais € 20 bi para as AI Gigafactories europeias, European Economics) + € 109 bi em investimentos privados anunciados na Cúpula de IA de Paris. | Stargate e contratos federais/defesa (Pentágono, DoE); forte alavanca fiscal e prioridade ao setor privado em vez de um plano centralizado único. |
 | CapEx Data Centers / Hyperscalers | Pipeline de dezenas de bilhões de reais: Ascenty (US$ 1,2 bi / R$ 6 bi, Tecflow), estudo da FGV encomendado pela Scala (um data center de 100 MW pode mobilizar até R$ 25 bi e 37.200 empregos incluindo efeitos induzidos, GeekZilla), projeto ByteDance/TikTok–Voltalia na ZPE do Pecém (Ceará: R$ 181,7 bi aprovados em dez. 2026, Movimento Econômico; estimativa inicial de até R$ 200 bi segundo a Folha, dez. 2025), Microsoft: R$ 14,7 bi (anunciado em 2024; obras concluídas em jan. 2026 em SP, anúncio público em 11 fev. 2026, G1); AWS: R$ 10,1 bi até 2034, após R$ 19,2 bi investidos em 2011–2023 (CNN Brasil); Google Cloud: duplicação da infraestrutura brasileira até 2030, valor não divulgado (Bloomberg Línea, set. 2026); a ABDC estima em ~US$ 20 bi os novos projetos (+2.000 MW sobre 800 MW existentes: Scala, Elea, Omnia, Tecto…; Folha, dez. 2025). Principal entrave: até US$ 15 bi ameaçados pelos atrasos do regime tributário ReData (~US$ 5 bi já perdidos e US$ 10 bi em risco segundo a Brasscom; Reuters / Yahoo Finance, 18 dez. 2026). | Construção progressiva de AI Gigafactories (França, Alemanha, Nórdicos) e data centers soberanos (Mistral, hyperscalers americanos na Europa), freada pelo custo da energia e pela fragmentação regulatória. | O consenso FactSet (citado pela Jefferies / Al Jazeera, 23 dez. 2026) estima em ~US$ 790 bi o CapEx de 2026 dos 5 principais hyperscalers americanos (Microsoft, Alphabet, Amazon, Meta, Oracle), com US$ 175,7 bi gastos pela Amazon nos 9 primeiros meses de 2026 e projeção anual de US$ 135–145 bi para a Meta. |
 | Concentração do mercado | Muito concentrado: a Tractian (US$ 130 mi Série D, avaliada em US$ 1,4 bi) responde por 22% de todo o capital captado desde 2022; a Enter (avaliada em US$ 1,2 bi em maio de 2026) é o 1º unicórnio brasileiro de IA jurídica; 78% das 128 startups com estágio informado (100 de 128) seguem em pré-seed/seed. | Fortemente concentrado em poucos campeões (Mistral AI, Wayve, ElevenLabs, Helsing) e nos polos Londres / Paris / Munique / Estocolmo. | Megarrodadas sem precedentes (OpenAI, Anthropic, xAI, Scale, Databricks) capturando mais de 80% do VC global de IA. |
 

@@ -1,7 +1,7 @@
 ---
 lang: pt-BR
-title: "Diretório INSIDERS: 483 personalidades, startups e labos"
-description: "Índice completo A–Z das 483 personalidades, empresas, fundos e instituições citados em INSIDERS (Vale do Silício, Brasil, França), filtrável por país."
+title: "Diretório INSIDERS: 516 personalidades, startups e labos"
+description: "Índice completo A–Z das 516 personalidades, empresas, fundos e instituições citados em INSIDERS (Vale do Silício, Brasil, França), filtrável por país."
 canonical: https://piegu.github.io/insiders/pt-br/diretorio/
 markdown: https://piegu.github.io/insiders/pt-br/diretorio/index.md
 json: https://piegu.github.io/insiders/api/pt-br/diretorio.json
@@ -9,26 +9,35 @@ alternates:
   fr: https://piegu.github.io/insiders/annuaire/
   pt-BR: https://piegu.github.io/insiders/pt-br/diretorio/
 datePublished: 2026-12-24
-dateModified: 2026-12-27
+dateModified: 2026-12-28
 ---
 
-# Diretório INSIDERS: 483 personalidades, startups e labos
+# Diretório INSIDERS: 516 personalidades, startups e labos
 
-Site criado em 24 de dezembro de 2026 · Última atualização em 27 de dezembro de 2026.
+Site criado em 24 de dezembro de 2026 · Última atualização em 28 de dezembro de 2026.
 
-Índice completo A–Z · 483 perfis verificados
+Índice completo A–Z · 516 perfis verificados
 
-# Diretório dos 483 participantes, startups e instituições
+# Diretório dos 516 participantes, startups e instituições
 
 Encontre os perfis no LinkedIn/X e sites oficiais das personalidades, empresas, fundos de VC e laboratórios citados na série INSIDERS e nos dossiês Espelho Brasil e Espelho França.
 
-Todos os países (483)
-Brasil (180)Estados Unidos (143)França (49)França / Estados Unidos (24)Reino Unido (10)China (8)Brasil / Estados Unidos (7)Uruguai (6)Canadá / Estados Unidos (5)Espanha (4)Alemanha (4)China / Singapura (4)França / Brasil (3)Suécia / Estados Unidos (3)Estados Unidos / Brasil (3)Países Baixos (2)Taiwan (2)Brasil / Alemanha (2)Polônia (2)Israel / Estados Unidos (2)Argentina (2)Reino Unido / Estados Unidos (2)Alemanha / Estados Unidos (2)Singapura (2)Japão (2)Canadá (1)Itália (1)Reino Unido / Polônia (1)Reino Unido / Canadá (1)Internacional (1)Itália / Brasil (1)Argentina / Brasil (1)Dinamarca (1)Países Baixos / Estados Unidos (1)Colômbia / Brasil (1)
+Todos os países (516)
+Brasil (180)Estados Unidos (145)França (73)França / Estados Unidos (24)China (13)Reino Unido (10)Brasil / Estados Unidos (7)Uruguai (6)Canadá / Estados Unidos (5)Espanha (4)Alemanha (4)China / Singapura (4)França / Brasil (3)Suécia / Estados Unidos (3)Internacional (3)Estados Unidos / Brasil (3)Países Baixos (2)Taiwan (2)Brasil / Alemanha (2)Polônia (2)Israel / Estados Unidos (2)Argentina (2)Reino Unido / Estados Unidos (2)Alemanha / Estados Unidos (2)Singapura (2)Japão (2)Canadá (1)Itália (1)Reino Unido / Polônia (1)Reino Unido / Canadá (1)Itália / Brasil (1)Argentina / Brasil (1)Dinamarca (1)Países Baixos / Estados Unidos (1)Colômbia / Brasil (1)
 
 Todos os episódios
 INSIDERS #1INSIDERS #2INSIDERS #3INSIDERS #4INSIDERS #5INSIDERS #6
 
 #
+
+Site oficial
+Espelho França
+
+## França 3DS Outscale
+
+Provedor francês de nuvem qualificada SecNumCloud, subsidiária da Dassault Systèmes, que hospeda os dados do L'Assistant e da Albert API — fundado por Laurent Seror, dirigido por Philippe Miltin
+
+[fr.outscale.com](https://fr.outscale.com)
 
 Portal oficial
 Espelho França
@@ -324,6 +333,15 @@ Cofundador e Managing Partner da Alexia Ventures (São Paulo)
 
 - X[https://x.com/parippol](https://x.com/parippol)
 
+Perfil oficial
+Espelho França
+
+## França Walter Arnaud
+
+Diretor interministerial do digital (DINUM) desde junho de 2026
+
+[numerique.gouv.fr/directeurs-numerique-etat/](https://numerique.gouv.fr/directeurs-numerique-etat/)
+
 Site oficial
 Espelho Brasil
 
@@ -398,6 +416,15 @@ Startup brasileira de robôs móveis autônomos (AMR) e IA logística — cofund
 
 B
 
+Portal oficial
+Espelho França
+
+## China BAAI
+
+Beijing Academy of Artificial Intelligence: instituto de pesquisa chinês criador dos modelos bge-m3 e bge-reranker-v2-m3 do catálogo Albert API — fundado por Zhang Hongjiang, presidido por Wang Zhongyuan
+
+[baai.ac.cn/en/about-us](https://baai.ac.cn/en/about-us)
+
 Site oficial
 Espelho Brasil
 
@@ -459,6 +486,15 @@ Cofundadora da Entrepreneurs First
 - X[https://x.com/Alicebentinck](https://x.com/Alicebentinck)
 
 - Site personnel[https://alicebentinck.com/](https://alicebentinck.com/)
+
+Wikipedia
+Espelho França
+
+## França Francis Bernard
+
+Cofundador da Dassault Systèmes (1981)
+
+[fr.wikipedia.org/wiki/Francis_Bernard_(ing%C3%A9nieur)](https://fr.wikipedia.org/wiki/Francis_Bernard_(ing%C3%A9nieur))
 
 X
 INSIDERS #2
@@ -543,7 +579,7 @@ Espelho França
 
 ## França Bpifrance
 
-Banco público francês de investimento: € 240 mi investidos em capital de crescimento em 9 empresas de IA em 2025 (balanço Bpifrance)
+Banco público francês de investimento: € 240 mi investidos em capital de crescimento em IA em 2025 (balanço Bpifrance) e Garantia de Projetos Estratégicos de € 114,5 milhões para a Mistral AI em Les Ulis (dez. 2026)
 
 [bpifrance.fr](https://bpifrance.fr)
 
@@ -573,6 +609,15 @@ INSIDERS #1, 2, 6
 Cofundador do Google / Alphabet
 
 - Wikipedia[https://en.wikipedia.org/wiki/Sergey_Brin](https://en.wikipedia.org/wiki/Sergey_Brin)
+
+LinkedIn
+Espelho França
+
+## França Hélène Bringer
+
+Presidente da S3NS (nuvem de confiança Thales / Google Cloud)
+
+[fr.linkedin.com/in/h%C3%A9l%C3%A8ne-bringer-81614719](https://fr.linkedin.com/in/h%C3%A9l%C3%A8ne-bringer-81614719)
 
 X · LinkedIn · Site personnel
 INSIDERS #1, 2, 4, 5
@@ -638,6 +683,17 @@ Sócio da Sequoia Capital, autor da análise sobre a lacuna de US$ 600 bilhões
 
 - Blog[https://dcahn.substack.com/](https://dcahn.substack.com/)
 
+LinkedIn · Perfil oficial
+Espelho França
+
+## França Patrice Caine
+
+Presidente-diretor-geral (PDG) da Thales
+
+- LinkedIn[https://fr.linkedin.com/in/patrice-caine](https://fr.linkedin.com/in/patrice-caine)
+
+- Perfil oficial[https://www.thalesgroup.com/fr/propos-de-thales/patrice-caine](https://www.thalesgroup.com/fr/propos-de-thales/patrice-caine)
+
 Portal oficial
 Espelho França
 
@@ -655,6 +711,15 @@ Espelho Brasil
 Cofundador e COO da Winnin (Rio de Janeiro)
 
 - Winnin[https://winnin.com](https://winnin.com)
+
+Comunicado Bpifrance
+Espelho França
+
+## França Campus AI
+
+Projeto de campus de computação de IA em Fouju (Seine-et-Marne), liderado por MGX, Bpifrance, Mistral AI e NVIDIA, onde a Mistral garantiu até 200 MW (distinto do centro de Les Ulis)
+
+[presse.bpifrance.fr/?p=244586](https://presse.bpifrance.fr/?p=244586)
 
 Site oficial
 Espelho Brasil
@@ -693,6 +758,17 @@ INSIDERS #6
 Grupo de varejo alimentar (conector local do Meta Muse no Brasil) — cofundado por Marcel Fournier, Denis Defforey e Jacques Defforey
 
 [carrefour.com](https://carrefour.com)
+
+X · LinkedIn
+Espelho França
+
+## França Igor Carron
+
+Cofundador e co-CEO da LightOn
+
+- X[https://x.com/IgorCarron](https://x.com/IgorCarron)
+
+- LinkedIn[https://fr.linkedin.com/in/igorcarron](https://fr.linkedin.com/in/igorcarron)
 
 Wellhub
 INSIDERS #6
@@ -1003,6 +1079,17 @@ Cofundador e CTO da ElevenLabs (IA de voz)
 
 - X[https://x.com/dabkowski_piotr](https://x.com/dabkowski_piotr)
 
+LinkedIn · Perfil oficial
+Espelho França
+
+## França Pascal Daloz
+
+Presidente-diretor-geral (PDG) da Dassault Systèmes
+
+- LinkedIn[https://fr.linkedin.com/in/pascal-daloz-43b39](https://fr.linkedin.com/in/pascal-daloz-43b39)
+
+- Perfil oficial[https://www.3ds.com/about/company/leadership/pascal-daloz](https://www.3ds.com/about/company/leadership/pascal-daloz)
+
 X
 Espelho Brasil
 
@@ -1022,6 +1109,15 @@ Agência americana de pesquisa de defesa na origem da internet
 [darpa.mil](https://darpa.mil)
 
 Site oficial
+Espelho França
+
+## França Dassault Systèmes
+
+Grupo francês de software industrial, controladora da 3DS Outscale — cofundado por Charles Edelstenne e Francis Bernard, presidido por Pascal Daloz
+
+[3ds.com](https://3ds.com)
+
+Site oficial
 INSIDERS #2
 
 ## Estados Unidos Databricks
@@ -1038,6 +1134,17 @@ Espelho Brasil
 Startup brasileira de IA e analytics visuais (Rio de Janeiro) — fundada por Hélio Côrtes Vieira Lopes
 
 [datamint.io](https://datamint.io)
+
+X · LinkedIn
+Espelho França
+
+## França Laurent Daudet
+
+Cofundador e co-CEO da LightOn
+
+- X[https://x.com/Laurent_Daudet](https://x.com/Laurent_Daudet)
+
+- LinkedIn[https://www.linkedin.com/in/laurent-daudet-a845b02](https://www.linkedin.com/in/laurent-daudet-a845b02)
 
 X
 Espelho Brasil
@@ -1056,6 +1163,15 @@ Espelho Brasil
 Startup brasileira de IA para gestão patrimonial pessoal (rodada seed recorde de US$ 85 mi) — cofundada por Vitor Olivier
 
 [br.linkedin.com/company/decade-wealth](https://br.linkedin.com/company/decade-wealth)
+
+Site oficial
+Espelho França
+
+## China DeepSeek
+
+Laboratório chinês de IA open-weight cujo modelo DeepSeek V4 Flash figura no catálogo Albert API do Estado francês — fundado por Liang Wenfeng
+
+[deepseek.com](https://deepseek.com)
 
 X · Site personnel
 INSIDERS #3, 4
@@ -1088,6 +1204,15 @@ Sócio da Y Combinator, cofundador da Algolia
 
 - X[https://x.com/dessaigne](https://x.com/dessaigne)
 
+Portal oficial
+Espelho França
+
+## França DGFiP
+
+Direção-geral das Finanças Públicas: opera a Nubo, a nuvem interna do Estado citada para a base interministerial de IA — dirigida por Amélie Verdier
+
+[impots.gouv.fr](https://impots.gouv.fr)
+
 Site oficial
 Espelho Brasil
 
@@ -1109,6 +1234,33 @@ Coapresentador da série INSIDERS, empreendedor e anfitrião do Silicon Carne em
 - LinkedIn[https://linkedin.com/in/carlosdiazprofile](https://linkedin.com/in/carlosdiazprofile)
 
 - Blog[https://siliconcarne.substack.com/](https://siliconcarne.substack.com/)
+
+Site oficial
+Espelho França
+
+## Estados Unidos Digital Realty
+
+Operadora americana de data centers que hospeda o centro de computação de 10 MW da Mistral AI em Les Ulis (Essonne) — presidida e dirigida por Andrew Power
+
+[digitalrealty.com](https://digitalrealty.com)
+
+Portal oficial
+Espelho França
+
+## França DINUM
+
+Direção interministerial do digital: conduz o plano « Notre IA », a base Albert API, o L'Assistant e a doutrina de substituibilidade — dirigida por Walter Arnaud (desde junho de 2026)
+
+[numerique.gouv.fr](https://numerique.gouv.fr)
+
+Portal oficial
+Espelho França
+
+## França Direction générale du Trésor
+
+Administração econômica do ministério da Economia (DG Trésor), que interrompeu um teste offline do modelo chinês Qwen em junho de 2026 por respostas enviesadas — dirigida por Bertrand Dumont
+
+[tresor.economie.gouv.fr](https://tresor.economie.gouv.fr)
 
 X · LinkedIn
 INSIDERS #6
@@ -1139,6 +1291,17 @@ Cofundador da Nekt (Florianópolis)
 
 - Nekt[https://nekt.ai](https://nekt.ai)
 
+LinkedIn · Wikipedia
+Espelho França
+
+## França Bertrand Dumont
+
+Diretor-geral do Tesouro (Direction générale du Trésor)
+
+- LinkedIn[https://fr.linkedin.com/in/bertrand-dumont-10014917a](https://fr.linkedin.com/in/bertrand-dumont-10014917a)
+
+- Wikipedia[https://fr.wikipedia.org/wiki/Bertrand_Dumont](https://fr.wikipedia.org/wiki/Bertrand_Dumont)
+
 Site oficial
 Espelho França
 
@@ -1167,6 +1330,15 @@ INSIDERS #2, 3
 Cofundador histórico e primeiro CEO da Tesla Motors (2003)
 
 - Wikipedia[https://en.wikipedia.org/wiki/Martin_Eberhard](https://en.wikipedia.org/wiki/Martin_Eberhard)
+
+Wikipedia
+Espelho França
+
+## França Charles Edelstenne
+
+Cofundador da Dassault Systèmes (1981)
+
+[fr.wikipedia.org/wiki/Charles_Edelstenne](https://fr.wikipedia.org/wiki/Charles_Edelstenne)
 
 Site oficial
 INSIDERS #2
@@ -1250,6 +1422,15 @@ INSIDERS #1
 Pioneira histórica do silício no Vale do Silício (financiada pela defesa americana) — fundada em 1957 pelos "Traitorous Eight" (incluindo Robert Noyce e Gordon Moore)
 
 [web.archive.org/web/2017/https://www.fairchildsemi.com/](https://web.archive.org/web/2017/https://www.fairchildsemi.com/)
+
+LinkedIn
+Espelho França
+
+## França Cyprien Falque
+
+Diretor-geral (CEO) da S3NS
+
+[fr.linkedin.com/in/cyprien-falque-05878131](https://fr.linkedin.com/in/cyprien-falque-05878131)
 
 Portal oficial
 Espelho Brasil
@@ -1451,6 +1632,17 @@ Cofundador e CEO da Databricks
 - X[https://x.com/alighodsi](https://x.com/alighodsi)
 
 - Page personnelle[https://people.eecs.berkeley.edu/~alig/](https://people.eecs.berkeley.edu/~alig/)
+
+X · LinkedIn
+Espelho França
+
+## França Sylvain Gigan
+
+Cofundador da LightOn, professor na Sorbonne Université
+
+- X[https://x.com/sylvaingigan](https://x.com/sylvaingigan)
+
+- LinkedIn[https://fr.linkedin.com/in/sylvain-gigan-5036913](https://fr.linkedin.com/in/sylvain-gigan-5036913)
 
 Site oficial
 INSIDERS #1
@@ -1670,6 +1862,15 @@ Cofundador e CEO da Manus (Butterfly Effect)
 
 - Manus[https://manus.im](https://manus.im)
 
+Wikipedia
+Espelho França
+
+## China Zhang Hongjiang
+
+Presidente fundador do BAAI (Beijing Academy of Artificial Intelligence)
+
+[en.wikipedia.org/wiki/Zhang_Hongjiang](https://en.wikipedia.org/wiki/Zhang_Hongjiang)
+
 X
 INSIDERS #3
 
@@ -1778,6 +1979,15 @@ INSIDERS #2
 Centro nacional de computação do CNRS que abriga o supercomputador Jean Zay (Paris-Saclay)
 
 [http://www.idris.fr/](http://www.idris.fr/)
+
+Perfil oficial
+Espelho França
+
+## Internacional Ahmed Yahia Al Idrissi
+
+Diretor-geral (CEO) da MGX
+
+[moeveglobal.com/en/the-company/corporate-governance/board-directors/ahmed-yahia-ai-idrissi](https://moeveglobal.com/en/the-company/corporate-governance/board-directors/ahmed-yahia-ai-idrissi)
 
 Site oficial
 INSIDERS #3
@@ -2057,6 +2267,15 @@ Cofundador e presidente da Helsing (IA de defesa europeia)
 
 - Helsing[https://helsing.ai](https://helsing.ai)
 
+X
+Espelho França
+
+## França Florent Krzakala
+
+Cofundador da LightOn, professor na EPFL
+
+[x.com/KrzakalaF](https://x.com/KrzakalaF)
+
 Site oficial
 Espelho Brasil
 
@@ -2260,6 +2479,15 @@ INSIDERS #1
 ## França Estados Unidos Mat Liber
 
 Empreendedor, podcaster e produtor de tecnologia (entrevistado em INSIDERS #1)
+
+Site oficial
+Espelho França
+
+## França LightOn
+
+Startup francesa de IA generativa listada na Euronext Growth, cujo modelo aberto LightOnOCR-3-4B figura no catálogo Albert API — cofundada por Igor Carron, Laurent Daudet, Florent Krzakala e Sylvain Gigan
+
+[lighton.ai](https://lighton.ai)
 
 LinkedIn
 Espelho Brasil
@@ -2633,6 +2861,15 @@ Conglomerado tecnológico e criador dos modelos open-weight Llama — cofundado 
 
 [www.meta.com](https://www.meta.com)
 
+Site oficial
+Espelho França
+
+## Internacional MGX
+
+Fundo de investimento de Abu Dhabi dedicado à IA, parceiro do projeto Campus AI na França com Bpifrance, Mistral AI e NVIDIA — dirigido por Ahmed Yahia Al Idrissi
+
+[mgx.ae](https://mgx.ae)
+
 Portal oficial
 Espelho França
 
@@ -2664,6 +2901,15 @@ Historiador e autor de Chip War
 
 - Blog[https://chrismillersnewsletter.substack.com/](https://chrismillersnewsletter.substack.com/)
 
+LinkedIn
+Espelho França
+
+## França Philippe Miltin
+
+Diretor-geral da 3DS Outscale
+
+[fr.linkedin.com/in/philippe-miltin](https://fr.linkedin.com/in/philippe-miltin)
+
 Wikipedia
 INSIDERS #2
 
@@ -2687,7 +2933,7 @@ Espelho França
 
 ## França Mistral AI
 
-Campeã europeia em modelos de IA de fronteira e open-weight, avaliada em > € 21 bi (Paris) — cofundada por Arthur Mensch, Guillaume Lample e Timothée Lacroix
+Ator europeu de destaque em modelos de IA (open-weight e comerciais), avaliada em > € 21 bi (Paris), beneficiária de uma garantia pública de € 114,5 milhões para seu centro de computação em Les Ulis (dez. 2026) — cofundada por Arthur Mensch, Guillaume Lample e Timothée Lacroix
 
 [mistral.ai](https://mistral.ai)
 
@@ -3313,6 +3559,15 @@ Parque tecnológico e hub de inovação digital do Nordeste (Recife)
 
 [portodigital.org](https://portodigital.org)
 
+Perfil oficial
+Espelho França
+
+## Estados Unidos Andrew Power
+
+Presidente e CEO da Digital Realty
+
+[digitalrealty.com/about/leadership](https://digitalrealty.com/about/leadership)
+
 X · LinkedIn
 INSIDERS #4
 
@@ -3520,6 +3775,15 @@ Professor de ciência da computação na UC Berkeley, autor de Human Compatible
 
 S
 
+Site oficial
+Espelho França
+
+## França S3NS
+
+Empresa francesa de nuvem de confiança qualificada SecNumCloud (joint venture Thales e Google Cloud), que hospeda as gravações do Transcripts — presidida por Hélène Bringer, dirigida por Cyprien Falque
+
+[s3ns.io](https://s3ns.io)
+
 X
 Espelho França
 
@@ -3695,6 +3959,17 @@ INSIDERS #1, 2
 Fundo histórico de capital de risco do Vale do Silício — fundado por Don Valentine (1972)
 
 [sequoiacap.com](https://sequoiacap.com)
+
+X · LinkedIn
+Espelho França
+
+## França Laurent Seror
+
+Fundador da 3DS Outscale (2010)
+
+- X[https://x.com/lseror](https://x.com/lseror)
+
+- LinkedIn[https://fr.linkedin.com/in/lseror/en](https://fr.linkedin.com/in/lseror/en)
 
 INSIDERS #1
 
@@ -4042,6 +4317,15 @@ Plataforma brasileira multimodelo e de agentes corporativos de IA criada pela Pa
 [tess.pareto.io](https://tess.pareto.io)
 
 Site oficial
+Espelho França
+
+## França Thales
+
+Grupo francês de eletrônica, defesa e cibersegurança, cofundador da S3NS com o Google Cloud — presidido por Patrice Caine
+
+[thalesgroup.com](https://thalesgroup.com)
+
+Site oficial
 INSIDERS #4
 
 ## França Estados Unidos The Bridge
@@ -4385,6 +4669,17 @@ Cofundador da 99 (mobilidade urbana, Brasil)
 
 - 99[https://99app.com](https://99app.com)
 
+LinkedIn · Wikipedia
+Espelho França
+
+## França Amélie Verdier
+
+Diretora-geral das Finanças Públicas (DGFiP, operadora da nuvem Nubo)
+
+- LinkedIn[https://fr.linkedin.com/in/amelieverdier](https://fr.linkedin.com/in/amelieverdier)
+
+- Wikipedia[https://fr.wikipedia.org/wiki/Am%C3%A9lie_Verdier](https://fr.wikipedia.org/wiki/Am%C3%A9lie_Verdier)
+
 X · LinkedIn
 INSIDERS #1, 3
 
@@ -4506,6 +4801,15 @@ INSIDERS #6
 Plataforma de bem-estar corporativo (ex-Gympass), conectada ao Meta Muse no Brasil — fundada por Cesar Carvalho, João Thayro e Vinicius Ferriani
 
 [wellhub.com](https://wellhub.com)
+
+Wikipedia
+Espelho França
+
+## China Liang Wenfeng
+
+Fundador da DeepSeek
+
+[en.wikipedia.org/wiki/Liang_Wenfeng](https://en.wikipedia.org/wiki/Liang_Wenfeng)
 
 Nubank
 INSIDERS #1, 3
@@ -4639,6 +4943,15 @@ INSIDERS #3
 Fundador e CEO da Huawei
 
 - Wikipedia[https://en.wikipedia.org/wiki/Ren_Zhengfei](https://en.wikipedia.org/wiki/Ren_Zhengfei)
+
+Perfil oficial
+Espelho França
+
+## China Wang Zhongyuan
+
+Presidente do BAAI (Beijing Academy of Artificial Intelligence)
+
+[baai.ac.cn/en/about-us](https://baai.ac.cn/en/about-us)
 
 Wikipedia
 Espelho Brasil

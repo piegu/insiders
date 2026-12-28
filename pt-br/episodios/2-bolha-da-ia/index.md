@@ -9,12 +9,12 @@ alternates:
   fr: https://piegu.github.io/insiders/episodes/2-bulle-ia/
   pt-BR: https://piegu.github.io/insiders/pt-br/episodios/2-bolha-da-ia/
 datePublished: 2026-12-24
-dateModified: 2026-12-27
+dateModified: 2026-12-28
 ---
 
 # INSIDERS #2: A bolha da IA vai estourar? CapEx e ROI
 
-Site criado em 24 de dezembro de 2026 · Última atualização em 27 de dezembro de 2026.
+Site criado em 24 de dezembro de 2026 · Última atualização em 28 de dezembro de 2026.
 
 INSIDERS #2 · Duração 25:13 · 156 mil visualizações
 
@@ -24,7 +24,7 @@ Este segundo episódio enfrenta a principal questão financeira do Vale do Silí
 
 ## Em resumo
 
-Site criado em 24 de dezembro de 2026 · Atualizado em 27 de dezembro de 2026
+Site criado em 24 de dezembro de 2026 · Atualizado em 28 de dezembro de 2026
 
 - INSIDERS #2: A bolha da IA vai estourar? — 25:13, 156 mil visualizações.
 
@@ -188,7 +188,7 @@ Diferença de escala frente aos EUA
 
 Vale do Silício (INSIDERS #2): As rodadas californianas chegam a dezenas de bilhões e o financiamento circular se intensifica.
 
-Na França (referências verificadas): A Mistral AI captou € 1,7 bilhão na Série C (liderada pela ASML, set. 2025) e depois € 3 bilhões na Série D com avaliação acima de € 21 bilhões (set. 2026), além de garantir um empréstimo bancário de € 229 milhões para seu data center em Les Ulis (dez. 2026). Além dos líderes, o capital late-stage segue mais escasso do que nos Estados Unidos.
+Na França (referências verificadas): A Mistral AI captou € 1,7 bilhão na Série C (liderada pela ASML, set. 2025) e depois € 3 bilhões na Série D com avaliação acima de € 21 bilhões (set. 2026), além de garantir um empréstimo bancário de € 229 milhões para seu data center em Les Ulis (dez. 2026), garantido em 50% (€ 114,5 milhões) pelo Estado por meio da Garantia de Projetos Estratégicos da Bpifrance. Além dos líderes, o capital late-stage segue mais escasso do que nos Estados Unidos.
 
 -
 

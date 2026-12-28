@@ -4,11 +4,11 @@
 
 Cada página é pré-renderizada em HTML estático e acompanhada de um espelho Markdown (index.md) e de uma API JSON estática (/api/pt-br/). A versão integral do conteúdo editorial em português do Brasil está disponível em llms-full.txt.
 
-Site criado em: 2026-12-24 (24 de dezembro de 2026). Última atualização: 2026-12-27 (27 de dezembro de 2026).
+Site criado em: 2026-12-24 (24 de dezembro de 2026). Última atualização: 2026-12-28 (28 de dezembro de 2026).
 
 ## Páginas (pt-BR)
 
-- [INSIDERS — A IA do Vale do Silício vista do Brasil e da França](https://piegu.github.io/insiders/pt-br/): Exploração dos 6 episódios de INSIDERS (Silicon Carne): 13 fact-checks científicos, 483 perfis e empresas, Espelho Brasil, Espelho França e glossário de IA.
+- [INSIDERS — A IA do Vale do Silício vista do Brasil e da França](https://piegu.github.io/insiders/pt-br/): Exploração dos 6 episódios de INSIDERS (Silicon Carne): 13 fact-checks científicos, 516 perfis e empresas, Espelho Brasil, Espelho França e glossário de IA.
 - [Os 6 episódios de INSIDERS — Vale do Silício e IA analisados](https://piegu.github.io/insiders/pt-br/episodios/): Resumo estruturado dos 6 episódios da série INSIDERS (Silicon Carne): teses, negócios, geopolítica, citações, Espelho Brasil e Espelho França.
 - [INSIDERS #1: Investigamos o coração do Vale do Silício!](https://piegu.github.io/insiders/pt-br/episodios/1-coracao-do-vale-do-silicio/): Análise de INSIDERS #1 (Silicon Carne): agentes autônomos, cultura builder, p(doom), startups de 1 clique, citações, Espelho Brasil e Espelho França.
 - [INSIDERS #2: A bolha da IA vai estourar? CapEx e ROI](https://piegu.github.io/insiders/pt-br/episodios/2-bolha-da-ia/): Análise de INSIDERS #2: CapEx das Big Tech, ROI empresarial (MIT), guerra dos chips Nvidia vs. China, avaliação financeira, Espelho Brasil e França.
@@ -19,7 +19,7 @@ Site criado em: 2026-12-24 (24 de dezembro de 2026). Última atualização: 2026
 - [Espelho Brasil IA: 8 dossiês, usos, startups e leis](https://piegu.github.io/insiders/pt-br/espelho-brasil/): Dossiê completo sobre a IA no Brasil por Pierre Guillou (Brasília): usos, PBIA, PL 2338, startups, data centers, universidades, 9 tabelas e gráfico.
 - [Espelho França IA: usos, investimentos, AI Act e polos](https://piegu.github.io/insiders/pt-br/espelho-franca/): Dossiê completo sobre a IA na França: adoção, rodadas, startups (Mistral AI, Kyutai, Dust), instituições, polos regionais, EU AI Act e 6 tabelas.
 - [Fact-Checking INSIDERS: 13 análises com fontes sobre IA](https://piegu.github.io/insiders/pt-br/fact-checking/): Verificação científica das 13 afirmações-chave da série INSIDERS: MIT, Stanford HAI, NBER, PitchBook, CSIS, Gartner e Goldman Sachs por tema.
-- [Diretório INSIDERS: 483 personalidades, startups e labos](https://piegu.github.io/insiders/pt-br/diretorio/): Índice completo A–Z das 483 personalidades, empresas, fundos e instituições citados em INSIDERS (Vale do Silício, Brasil, França), filtrável por país.
+- [Diretório INSIDERS: 516 personalidades, startups e labos](https://piegu.github.io/insiders/pt-br/diretorio/): Índice completo A–Z das 516 personalidades, empresas, fundos e instituições citados em INSIDERS (Vale do Silício, Brasil, França), filtrável por país.
 - [Glossário de IA INSIDERS: 17 definições-chave explicadas](https://piegu.github.io/insiders/pt-br/glossario-ia/): 17 definições claras e ilustradas dos conceitos-chave de INSIDERS: AGI, p(doom), paradoxo de Moravec, agentes de IA, CapEx, alinhamento e soberania.
 - [Metodologia, fontes e créditos — INSIDERS por Pierre Guillou](https://piegu.github.io/insiders/pt-br/metodologia-fontes/): Metodologia de verificação, perfil de Pierre Guillou (francês residente em Brasília), fontes institucionais, créditos Silicon Carne e formulário.
 
@@ -44,7 +44,7 @@ Idiomas publicados: francês (fr, versão principal em https://piegu.github.io/i
 
 - [episodios.json](https://piegu.github.io/insiders/api/pt-br/episodios.json): INSIDERS #1 a #6, teses, citações, espelhos Brasil e França.
 - [factcheck.json](https://piegu.github.io/insiders/api/pt-br/factcheck.json): 13 fichas de fact-checking.
-- [diretorio.json](https://piegu.github.io/insiders/api/pt-br/diretorio.json): diretório A–Z dos 483 atores.
+- [diretorio.json](https://piegu.github.io/insiders/api/pt-br/diretorio.json): diretório A–Z dos 516 atores.
 - [glossario.json](https://piegu.github.io/insiders/api/pt-br/glossario.json): definições do glossário de IA.
 - [espelho-brasil.json](https://piegu.github.io/insiders/api/pt-br/espelho-brasil.json): dossiê Espelho Brasil.
 - [espelho-franca.json](https://piegu.github.io/insiders/api/pt-br/espelho-franca.json): dossiê Espelho França.
@@ -62,7 +62,7 @@ Idiomas publicados: francês (fr, versão principal em https://piegu.github.io/i
 - [Espelho Brasil IA: 8 dossiês, usos, startups e leis](https://piegu.github.io/insiders/pt-br/espelho-brasil/index.md): versão Markdown de https://piegu.github.io/insiders/pt-br/espelho-brasil/
 - [Espelho França IA: usos, investimentos, AI Act e polos](https://piegu.github.io/insiders/pt-br/espelho-franca/index.md): versão Markdown de https://piegu.github.io/insiders/pt-br/espelho-franca/
 - [Fact-Checking INSIDERS: 13 análises com fontes sobre IA](https://piegu.github.io/insiders/pt-br/fact-checking/index.md): versão Markdown de https://piegu.github.io/insiders/pt-br/fact-checking/
-- [Diretório INSIDERS: 483 personalidades, startups e labos](https://piegu.github.io/insiders/pt-br/diretorio/index.md): versão Markdown de https://piegu.github.io/insiders/pt-br/diretorio/
+- [Diretório INSIDERS: 516 personalidades, startups e labos](https://piegu.github.io/insiders/pt-br/diretorio/index.md): versão Markdown de https://piegu.github.io/insiders/pt-br/diretorio/
 - [Glossário de IA INSIDERS: 17 definições-chave explicadas](https://piegu.github.io/insiders/pt-br/glossario-ia/index.md): versão Markdown de https://piegu.github.io/insiders/pt-br/glossario-ia/
 - [Metodologia, fontes e créditos — INSIDERS por Pierre Guillou](https://piegu.github.io/insiders/pt-br/metodologia-fontes/index.md): versão Markdown de https://piegu.github.io/insiders/pt-br/metodologia-fontes/
 

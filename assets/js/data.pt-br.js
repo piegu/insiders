@@ -1,5 +1,5 @@
 // INSIDERS — Dados em Português do Brasil (pt-BR)
-// Criado em 24/12/2026 · Última atualização: 27/12/2026
+// Criado em 24/12/2026 · Última atualização: 28/12/2026
 
 const EPISODES = [
   {
@@ -1482,7 +1482,7 @@ const ENTITIES = [
     "name": "Bpifrance",
     "type": "org",
     "country": "FR",
-    "role": "Banco público francês de investimento: € 240 mi investidos em capital de crescimento em 9 empresas de IA em 2025 (balanço Bpifrance)",
+    "role": "Banco público francês de investimento: € 240 mi investidos em capital de crescimento em IA em 2025 (balanço Bpifrance) e Garantia de Projetos Estratégicos de € 114,5 milhões para a Mistral AI em Les Ulis (dez. 2026)",
     "episodes": [],
     "section": "Espelho França",
     "url": "bpifrance.fr",
@@ -5034,7 +5034,7 @@ const ENTITIES = [
     "name": "Mistral AI",
     "type": "company",
     "country": "FR",
-    "role": "Campeã europeia em modelos de IA de fronteira e open-weight, avaliada em > € 21 bi (Paris) — cofundada por Arthur Mensch, Guillaume Lample e Timothée Lacroix",
+    "role": "Ator europeu de destaque em modelos de IA (open-weight e comerciais), avaliada em > € 21 bi (Paris), beneficiária de uma garantia pública de € 114,5 milhões para seu centro de computação em Les Ulis (dez. 2026) — cofundada por Arthur Mensch, Guillaume Lample e Timothée Lacroix",
     "episodes": [],
     "section": "Espelho França",
     "url": "mistral.ai",
@@ -8373,6 +8373,436 @@ const ENTITIES = [
     "url": "",
     "platform": "",
     "country": "US"
+  },
+  {
+    "name": "DINUM",
+    "type": "org",
+    "country": "FR",
+    "role": "Direção interministerial do digital: conduz o plano « Notre IA », a base Albert API, o L'Assistant e a doutrina de substituibilidade — dirigida por Walter Arnaud (desde junho de 2026)",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "numerique.gouv.fr",
+    "platform": "Portal oficial"
+  },
+  {
+    "name": "DGFiP",
+    "type": "org",
+    "country": "FR",
+    "role": "Direção-geral das Finanças Públicas: opera a Nubo, a nuvem interna do Estado citada para a base interministerial de IA — dirigida por Amélie Verdier",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "impots.gouv.fr",
+    "platform": "Portal oficial"
+  },
+  {
+    "name": "Direction générale du Trésor",
+    "type": "org",
+    "country": "FR",
+    "role": "Administração econômica do ministério da Economia (DG Trésor), que interrompeu um teste offline do modelo chinês Qwen em junho de 2026 por respostas enviesadas — dirigida por Bertrand Dumont",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "tresor.economie.gouv.fr",
+    "platform": "Portal oficial"
+  },
+  {
+    "name": "BAAI",
+    "type": "org",
+    "country": "CN",
+    "role": "Beijing Academy of Artificial Intelligence: instituto de pesquisa chinês criador dos modelos bge-m3 e bge-reranker-v2-m3 do catálogo Albert API — fundado por Zhang Hongjiang, presidido por Wang Zhongyuan",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "baai.ac.cn/en/about-us",
+    "platform": "Portal oficial"
+  },
+  {
+    "name": "Campus AI",
+    "type": "org",
+    "country": "FR",
+    "role": "Projeto de campus de computação de IA em Fouju (Seine-et-Marne), liderado por MGX, Bpifrance, Mistral AI e NVIDIA, onde a Mistral garantiu até 200 MW (distinto do centro de Les Ulis)",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "presse.bpifrance.fr/?p=244586",
+    "platform": "Comunicado Bpifrance"
+  },
+  {
+    "name": "3DS Outscale",
+    "type": "company",
+    "country": "FR",
+    "role": "Provedor francês de nuvem qualificada SecNumCloud, subsidiária da Dassault Systèmes, que hospeda os dados do L'Assistant e da Albert API — fundado por Laurent Seror, dirigido por Philippe Miltin",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "fr.outscale.com",
+    "platform": "Site oficial"
+  },
+  {
+    "name": "Dassault Systèmes",
+    "type": "company",
+    "country": "FR",
+    "role": "Grupo francês de software industrial, controladora da 3DS Outscale — cofundado por Charles Edelstenne e Francis Bernard, presidido por Pascal Daloz",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "3ds.com",
+    "platform": "Site oficial"
+  },
+  {
+    "name": "S3NS",
+    "type": "company",
+    "country": "FR",
+    "role": "Empresa francesa de nuvem de confiança qualificada SecNumCloud (joint venture Thales e Google Cloud), que hospeda as gravações do Transcripts — presidida por Hélène Bringer, dirigida por Cyprien Falque",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "s3ns.io",
+    "platform": "Site oficial"
+  },
+  {
+    "name": "Thales",
+    "type": "company",
+    "country": "FR",
+    "role": "Grupo francês de eletrônica, defesa e cibersegurança, cofundador da S3NS com o Google Cloud — presidido por Patrice Caine",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "thalesgroup.com",
+    "platform": "Site oficial"
+  },
+  {
+    "name": "LightOn",
+    "type": "company",
+    "country": "FR",
+    "role": "Startup francesa de IA generativa listada na Euronext Growth, cujo modelo aberto LightOnOCR-3-4B figura no catálogo Albert API — cofundada por Igor Carron, Laurent Daudet, Florent Krzakala e Sylvain Gigan",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "lighton.ai",
+    "platform": "Site oficial"
+  },
+  {
+    "name": "Digital Realty",
+    "type": "company",
+    "country": "US",
+    "role": "Operadora americana de data centers que hospeda o centro de computação de 10 MW da Mistral AI em Les Ulis (Essonne) — presidida e dirigida por Andrew Power",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "digitalrealty.com",
+    "platform": "Site oficial"
+  },
+  {
+    "name": "DeepSeek",
+    "type": "company",
+    "country": "CN",
+    "role": "Laboratório chinês de IA open-weight cujo modelo DeepSeek V4 Flash figura no catálogo Albert API do Estado francês — fundado por Liang Wenfeng",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "deepseek.com",
+    "platform": "Site oficial"
+  },
+  {
+    "name": "MGX",
+    "type": "company",
+    "country": "INT",
+    "role": "Fundo de investimento de Abu Dhabi dedicado à IA, parceiro do projeto Campus AI na França com Bpifrance, Mistral AI e NVIDIA — dirigido por Ahmed Yahia Al Idrissi",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "mgx.ae",
+    "platform": "Site oficial"
+  },
+  {
+    "name": "Walter Arnaud",
+    "sortKey": "Arnaud",
+    "type": "person",
+    "country": "FR",
+    "role": "Diretor interministerial do digital (DINUM) desde junho de 2026",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "numerique.gouv.fr/directeurs-numerique-etat/",
+    "platform": "Perfil oficial"
+  },
+  {
+    "name": "Amélie Verdier",
+    "sortKey": "Verdier",
+    "type": "person",
+    "country": "FR",
+    "role": "Diretora-geral das Finanças Públicas (DGFiP, operadora da nuvem Nubo)",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "fr.linkedin.com/in/amelieverdier",
+    "platform": "LinkedIn · Wikipedia",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://fr.linkedin.com/in/amelieverdier"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://fr.wikipedia.org/wiki/Am%C3%A9lie_Verdier"
+      }
+    ]
+  },
+  {
+    "name": "Bertrand Dumont",
+    "sortKey": "Dumont",
+    "type": "person",
+    "country": "FR",
+    "role": "Diretor-geral do Tesouro (Direction générale du Trésor)",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "fr.linkedin.com/in/bertrand-dumont-10014917a",
+    "platform": "LinkedIn · Wikipedia",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://fr.linkedin.com/in/bertrand-dumont-10014917a"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://fr.wikipedia.org/wiki/Bertrand_Dumont"
+      }
+    ]
+  },
+  {
+    "name": "Laurent Seror",
+    "sortKey": "Seror",
+    "type": "person",
+    "country": "FR",
+    "role": "Fundador da 3DS Outscale (2010)",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "x.com/lseror",
+    "platform": "X · LinkedIn",
+    "links": [
+      {
+        "label": "X",
+        "url": "https://x.com/lseror"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://fr.linkedin.com/in/lseror/en"
+      }
+    ]
+  },
+  {
+    "name": "Philippe Miltin",
+    "sortKey": "Miltin",
+    "type": "person",
+    "country": "FR",
+    "role": "Diretor-geral da 3DS Outscale",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "fr.linkedin.com/in/philippe-miltin",
+    "platform": "LinkedIn"
+  },
+  {
+    "name": "Pascal Daloz",
+    "sortKey": "Daloz",
+    "type": "person",
+    "country": "FR",
+    "role": "Presidente-diretor-geral (PDG) da Dassault Systèmes",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "fr.linkedin.com/in/pascal-daloz-43b39",
+    "platform": "LinkedIn · Perfil oficial",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://fr.linkedin.com/in/pascal-daloz-43b39"
+      },
+      {
+        "label": "Perfil oficial",
+        "url": "https://www.3ds.com/about/company/leadership/pascal-daloz"
+      }
+    ]
+  },
+  {
+    "name": "Charles Edelstenne",
+    "sortKey": "Edelstenne",
+    "type": "person",
+    "country": "FR",
+    "role": "Cofundador da Dassault Systèmes (1981)",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "fr.wikipedia.org/wiki/Charles_Edelstenne",
+    "platform": "Wikipedia"
+  },
+  {
+    "name": "Francis Bernard",
+    "sortKey": "Bernard",
+    "type": "person",
+    "country": "FR",
+    "role": "Cofundador da Dassault Systèmes (1981)",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "fr.wikipedia.org/wiki/Francis_Bernard_(ing%C3%A9nieur)",
+    "platform": "Wikipedia"
+  },
+  {
+    "name": "Hélène Bringer",
+    "sortKey": "Bringer",
+    "type": "person",
+    "country": "FR",
+    "role": "Presidente da S3NS (nuvem de confiança Thales / Google Cloud)",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "fr.linkedin.com/in/h%C3%A9l%C3%A8ne-bringer-81614719",
+    "platform": "LinkedIn"
+  },
+  {
+    "name": "Cyprien Falque",
+    "sortKey": "Falque",
+    "type": "person",
+    "country": "FR",
+    "role": "Diretor-geral (CEO) da S3NS",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "fr.linkedin.com/in/cyprien-falque-05878131",
+    "platform": "LinkedIn"
+  },
+  {
+    "name": "Patrice Caine",
+    "sortKey": "Caine",
+    "type": "person",
+    "country": "FR",
+    "role": "Presidente-diretor-geral (PDG) da Thales",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "fr.linkedin.com/in/patrice-caine",
+    "platform": "LinkedIn · Perfil oficial",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://fr.linkedin.com/in/patrice-caine"
+      },
+      {
+        "label": "Perfil oficial",
+        "url": "https://www.thalesgroup.com/fr/propos-de-thales/patrice-caine"
+      }
+    ]
+  },
+  {
+    "name": "Igor Carron",
+    "sortKey": "Carron",
+    "type": "person",
+    "country": "FR",
+    "role": "Cofundador e co-CEO da LightOn",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "x.com/IgorCarron",
+    "platform": "X · LinkedIn",
+    "links": [
+      {
+        "label": "X",
+        "url": "https://x.com/IgorCarron"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://fr.linkedin.com/in/igorcarron"
+      }
+    ]
+  },
+  {
+    "name": "Laurent Daudet",
+    "sortKey": "Daudet",
+    "type": "person",
+    "country": "FR",
+    "role": "Cofundador e co-CEO da LightOn",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "x.com/Laurent_Daudet",
+    "platform": "X · LinkedIn",
+    "links": [
+      {
+        "label": "X",
+        "url": "https://x.com/Laurent_Daudet"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/laurent-daudet-a845b02"
+      }
+    ]
+  },
+  {
+    "name": "Florent Krzakala",
+    "sortKey": "Krzakala",
+    "type": "person",
+    "country": "FR",
+    "role": "Cofundador da LightOn, professor na EPFL",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "x.com/KrzakalaF",
+    "platform": "X"
+  },
+  {
+    "name": "Sylvain Gigan",
+    "sortKey": "Gigan",
+    "type": "person",
+    "country": "FR",
+    "role": "Cofundador da LightOn, professor na Sorbonne Université",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "x.com/sylvaingigan",
+    "platform": "X · LinkedIn",
+    "links": [
+      {
+        "label": "X",
+        "url": "https://x.com/sylvaingigan"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://fr.linkedin.com/in/sylvain-gigan-5036913"
+      }
+    ]
+  },
+  {
+    "name": "Andrew Power",
+    "sortKey": "Power",
+    "type": "person",
+    "country": "US",
+    "role": "Presidente e CEO da Digital Realty",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "digitalrealty.com/about/leadership",
+    "platform": "Perfil oficial"
+  },
+  {
+    "name": "Liang Wenfeng",
+    "sortKey": "Liang",
+    "type": "person",
+    "country": "CN",
+    "role": "Fundador da DeepSeek",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "en.wikipedia.org/wiki/Liang_Wenfeng",
+    "platform": "Wikipedia"
+  },
+  {
+    "name": "Ahmed Yahia Al Idrissi",
+    "sortKey": "Al Idrissi",
+    "type": "person",
+    "country": "INT",
+    "role": "Diretor-geral (CEO) da MGX",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "moeveglobal.com/en/the-company/corporate-governance/board-directors/ahmed-yahia-ai-idrissi",
+    "platform": "Perfil oficial"
+  },
+  {
+    "name": "Zhang Hongjiang",
+    "sortKey": "Zhang",
+    "type": "person",
+    "country": "CN",
+    "role": "Presidente fundador do BAAI (Beijing Academy of Artificial Intelligence)",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "en.wikipedia.org/wiki/Zhang_Hongjiang",
+    "platform": "Wikipedia"
+  },
+  {
+    "name": "Wang Zhongyuan",
+    "sortKey": "Wang",
+    "type": "person",
+    "country": "CN",
+    "role": "Presidente do BAAI (Beijing Academy of Artificial Intelligence)",
+    "episodes": [],
+    "section": "Espelho França",
+    "url": "baai.ac.cn/en/about-us",
+    "platform": "Perfil oficial"
   }
 ];
 
@@ -8653,7 +9083,7 @@ const BRAZIL_MIRROR = {
         [
           "<strong>Planos públicos e soberania</strong>",
           "<strong>PBIA: R$ 23 bi</strong> (~US$ 4 bi) entre 2024 e 2028, dos quais <strong>R$ 14,6 bi executados (63,4%) até junho de 2026</strong> segundo balanço do MCTI de 22 dez. 2026, com ~<strong>R$ 6 bi</strong> reservados pela Finep para projetos de IA (<a href=\"https://loupbr.com/plano-brasileiro-de-ia-balanco-14-6-bilhoes/\" target=\"_blank\" rel=\"noopener noreferrer\">Loup Brasil / MCTI</a>) (54 ações: R$ 13,79 bi em inovação empresarial BNDES/Finep, supercomputador nacional, nuvem soberana, INIA no Recife R$ 120,65 mi) (<a href=\"https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/pbia-inteligencia-artificial-verde-amarela-para-um-brasil-soberano\" target=\"_blank\" rel=\"noopener noreferrer\">MCTI</a>; <a href=\"https://www.geekzilla.com.br/brasil-ia-23-bilhoes-data-centers-fgv/\" target=\"_blank\" rel=\"noopener noreferrer\">GeekZilla, dez. 2026</a>).",
-          "<strong>InvestAI: € 200 bi</strong> mobilizados (dos quais € 20 bi para as <em>AI Gigafactories</em> europeias, <a href=\"https://www.europeaneconomics.com/en/investai-initiative-ai-gigafactories/\" target=\"_blank\" rel=\"noopener noreferrer\">European Economics</a>) + <strong>€ 109 bi</strong> em compromissos privados/públicos anunciados na Cúpula de IA de Paris.",
+          "<strong>InvestAI: € 200 bi</strong> mobilizados (dos quais € 20 bi para as <em>AI Gigafactories</em> europeias, <a href=\"https://www.europeaneconomics.com/en/investai-initiative-ai-gigafactories/\" target=\"_blank\" rel=\"noopener noreferrer\">European Economics</a>) + <strong>€ 109 bi</strong> em investimentos privados anunciados na Cúpula de IA de Paris.",
           "<strong>Stargate</strong> e contratos federais/defesa (Pentágono, DoE); forte alavanca fiscal e prioridade ao setor privado em vez de um plano centralizado único."
         ],
         [
@@ -9442,7 +9872,7 @@ const BRAZIL_MIRROR = {
 const FRANCE_MIRROR = {
   "kicker": "Bônus editorial · França Olhar de um francês residente em Brasília",
   "title": "Bônus: Espelho França — o polo europeu de IA entre o Vale do Silício e o Brasil",
-  "lead": "Como este dossiê é escrito por um francês que vive em Brasília, é impossível observar o Vale do Silício e o Brasil sem um olhar analítico sobre a França. Paris se firmou como o primeiro polo de IA da Europa continental graças à sua escola matemática, a uma diáspora francesa onipresente no Vale do Silício (Yann LeCun, Nicolas Dessaigne, Julien Chaumond, Clément Delangue, Carlos Diaz) e a uma estratégia assumida de modelos open-weight e infraestruturas soberanas. Esta seção segue a mesma estrutura do Espelho Brasil: síntese, usos, investimentos, startups, geografia acadêmica e regulação.",
+  "lead": "Como este dossiê é escrito por um francês que vive em Brasília, é impossível observar o Vale do Silício e o Brasil sem um olhar analítico sobre a França. Paris se firmou como o primeiro polo de IA da Europa continental graças à sua escola matemática, à sua eletricidade de baixo carbono e a uma diáspora onipresente no Vale do Silício (Yann LeCun, Nicolas Dessaigne, Julien Chaumond, Clément Delangue, Carlos Diaz). Mas a posição real da França é mais nuançada do que seu discurso oficial: ela combina uma política industrial de apoio a atores europeus (Mistral AI, Kyutai, LightOn) e, na administração pública, uma base multimodelo pragmática hospedada na França (SecNumCloud) que privilegia o controle dos dados e a substituibilidade em relação à potência de fronteira. Esta seção segue a mesma estrutura do Espelho Brasil — enriquecida com um eixo dedicado à IA no Estado: síntese, usos, investimentos, IA no Estado, startups, geografia acadêmica e regulação.",
   "kpis": [
     {
       "value": "€ 109 bi",
@@ -9484,12 +9914,12 @@ const FRANCE_MIRROR = {
       ],
       [
         "<strong>Modelos e estratégia</strong>",
-        "Estratégia assumida de modelos abertos (open-weight) liderada pela Mistral AI e por laboratórios de ciência aberta como o Kyutai.",
-        "Diferença de escala financeira: as rodadas americanas chegam às dezenas de bilhões de dólares."
+        "Dupla linha: apoio industrial aos atores open-weight e de ciência aberta (Mistral AI, Kyutai, LightOn) e, no Estado, base multimodelo pragmática (Albert API) que combina modelos abertos americanos, chineses e franceses + Mistral Medium 3.5 sob contrato.",
+        "Diferença de escala frente às rodadas americanas de dezenas de bilhões de dólares; nenhum modelo de fronteira em produção na administração pública corrente."
       ],
       [
         "<strong>Capital</strong>",
-        "A <a href=\"https://presse.bpifrance.fr/bpifrance-dresse-le-bilan-sur-le-deploiement-de-ses-dispositifs-visant-a-developper-lecosysteme-ia-et-soutenir-lappropriation-de-lintelligence-artificielle-par-les-entreprises-francaises/?lang=fra\" target=\"_blank\" rel=\"noopener noreferrer\">Bpifrance</a> investiu € 240 milhões em capital de crescimento em 9 empresas de IA em 2025 segundo seu balanço (contra € 17 milhões em 2024; algumas notas da Caisse des Dépôts / imprensa mencionam € 220 milhões); ecossistema Station F.",
+        "A <a href=\"https://presse.bpifrance.fr/bpifrance-dresse-le-bilan-sur-le-deploiement-de-ses-dispositifs-visant-a-developper-lecosysteme-ia-et-soutenir-lappropriation-de-lintelligence-artificielle-par-les-entreprises-francaises/?lang=fra\" target=\"_blank\" rel=\"noopener noreferrer\">Bpifrance</a> investiu € 240 milhões em capital de crescimento em IA em 2025 segundo seu balanço (contra € 17 milhões em 2024; algumas notas da Caisse des Dépôts / imprensa mencionam € 220 milhões); ecossistema Station F.",
         "Capital late-stage mais escasso que nos Estados Unidos; dependência de fundos americanos para rodadas muito grandes."
       ],
       [
@@ -9568,13 +9998,13 @@ const FRANCE_MIRROR = {
       ],
       [
         "Bpifrance",
-        "<strong>€ 240 milhões</strong> investidos em capital de crescimento em 9 empresas de IA em 2025 (€ 17 milhões em 2024; <a href=\"https://presse.bpifrance.fr/bpifrance-dresse-le-bilan-sur-le-deploiement-de-ses-dispositifs-visant-a-developper-lecosysteme-ia-et-soutenir-lappropriation-de-lintelligence-artificielle-par-les-entreprises-francaises/?lang=fra\" target=\"_blank\" rel=\"noopener noreferrer\">balanço Bpifrance fev. 2026</a> — algumas notas CDC/imprensa citam € 220 milhões); compromisso anunciado de € 10 bilhões em IA em cinco anos (fev. 2025)",
+        "<strong>€ 240 milhões</strong> investidos em capital de crescimento em IA em 2025 (€ 17 milhões em 2024; <a href=\"https://presse.bpifrance.fr/bpifrance-dresse-le-bilan-sur-le-deploiement-de-ses-dispositifs-visant-a-developper-lecosysteme-ia-et-soutenir-lappropriation-de-lintelligence-artificielle-par-les-entreprises-francaises/?lang=fra\" target=\"_blank\" rel=\"noopener noreferrer\">balanço Bpifrance fev. 2026</a> — algumas notas CDC/imprensa citam € 220 milhões); compromisso anunciado de € 10 bilhões em IA em cinco anos (fev. 2025)",
         "Braço financeiro público da estratégia francesa de IA."
       ],
       [
-        "Infraestrutura privada soberana",
-        "Mistral AI: empréstimo bancário de <strong>€ 229 milhões</strong> para seu data center em Les Ulis (Essonne), dez. 2026",
-        "As campeãs francesas passam a investir em seu próprio compute."
+        "Infraestrutura privada de computação",
+        "Mistral AI: empréstimo bancário de <strong>€ 229 milhões</strong> para seu centro de computação de 10 MW em Les Ulis (Essonne), <strong>garantido em 50% (€ 114,5 milhões) pelo Estado</strong> por meio da Garantia de Projetos Estratégicos da <a href=\"https://presse.bpifrance.fr/souverainete-numerique-letat-mobilise-pour-la-premiere-fois-la-garantie-des-projets-strategiques-pour-accompagner-une-infrastructure-dintelligence-artificielle-portee-par-mistral/?lang=fra\" target=\"_blank\" rel=\"noopener noreferrer\">Bpifrance (15 dez. 2026)</a> — hospedado no campus da americana <strong>Digital Realty</strong>, distinto do projeto <strong>Campus AI</strong> em Fouju (MGX, Bpifrance, Mistral AI, NVIDIA: até 200 MW garantidos, <a href=\"https://presse.bpifrance.fr/?p=244586\" target=\"_blank\" rel=\"noopener noreferrer\">Bpifrance, jun. 2026</a>).",
+        "Política industrial de computação apoiada em uma garantia pública; o termo « soberana » merece ser nuançado, já que o site de Les Ulis está hospedado em uma operadora americana."
       ],
       [
         "IA-Clusters France 2030",
@@ -9582,6 +10012,55 @@ const FRANCE_MIRROR = {
         "Rede territorial de pesquisa e formação em IA."
       ]
     ]
+  },
+  "stateAi": {
+    "kicker": "Investigação · Plano « Notre IA » e base Albert API (dez. 2026)",
+    "title": "A IA no Estado francês: o discurso e a realidade",
+    "briefLine": "A IA no Estado (plano « Notre IA ») — base multimodelo hospedada na França (SecNumCloud): 10 modelos na Albert API (8 abertos, dos quais 6 estrangeiros, e 2 Mistral proprietários), ~40 000 agentes/mês no L'Assistant, nenhum modelo de fronteira em produção.",
+    "thesisHtml": "<strong>Posição de fundo — além do discurso soberanista:</strong> a França não está nem atrasada nem cegamente chauvinista. Na prática, o Estado construiu uma base multimodelo pragmática, hospedada na França em nuvens qualificadas SecNumCloud, que privilegia a confidencialidade dos dados e a reversibilidade em relação à potência de fronteira. Quatro ideias-chave resumem esse grande descompasso: (1) <strong>o discurso político</strong> destaca uma « IA de fronteira soberana » com a Mistral AI, mas <strong>a prática operacional</strong> combina modelos abertos intermediários (americanos, chineses, franceses) e o Mistral Medium 3.5 sob contrato, sem nenhum modelo de fronteira em produção; (2) <strong>a verdadeira soberania técnica</strong> depende do controle da infraestrutura, da hospedagem, da verificação das licenças e da substituibilidade — não do passaporte do fornecedor; (3) <strong>a política industrial</strong> (apoiar um ator europeu como a Mistral AI) é legítima, mas deve permanecer distinta da escolha cotidiana das ferramentas públicas (doutrina de substituibilidade da DINUM); (4) <strong>soberania jurídica, segurança técnica e desempenho</strong> são três propriedades distintas. <a href=\"https://medium.com/@pierre_guillou/lia-dans-l-%C3%A9tat-fran%C3%A7ais-le-grand-%C3%A9cart-entre-le-discours-souverainiste-et-la-r%C3%A9alit%C3%A9-86fcf5284f41\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Leia a investigação completa no Medium (Pierre Guillou, 28 dez. 2026, em francês) →</strong></a>",
+    "headers": [
+      "Eixo",
+      "Realidade constatada no Estado (dez. 2026)",
+      "Descompasso com o discurso e leitura"
+    ],
+    "rows": [
+      [
+        "<strong>Plano « Notre IA » e rumo anunciado</strong>",
+        "Lançado em 16 de junho de 2026 e avaliado em balanço em dezembro de 2026 (<a href=\\\"https://presse.economie.gouv.fr/plan-notre-ia-six-mois-apres-letat-tient-le-cap-et-accelere/\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">ministério da Economia, 4 dez. 2026</a>) em torno de uma « IA de fronteira soberana » construída com a Mistral AI.",
+        "O discurso oficial insiste em um ambiente exclusivamente francês; a documentação técnica mostra uma caixa de ferramentas internacional instalada em servidores franceses."
+      ],
+      [
+        "<strong>Catálogo Albert API (10 modelos)</strong>",
+        "Desde 1º dez. 2026, a base interministerial conta com <strong>10 modelos</strong> (<a href=\\\"https://guides.ia.numerique.gouv.fr/albert-api/modeles/available-models\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">documentação oficial da Albert API</a>): <strong>8 de pesos abertos</strong> (3 americanos: OpenAI, Google; 3 chineses: <strong>DeepSeek</strong>, <strong>BAAI</strong>; 2 franceses: Mistral AI, <strong>LightOn</strong>) e <strong>2 modelos Mistral classificados como « Proprietário »</strong>, reservados às administrações parceiras.",
+        "6 dos 10 modelos vêm de fornecedores estrangeiros (americanos e chineses). Graças aos aliases técnicos da Albert API, a DINUM pode substituir um modelo (ex.: passagem do Mistral Small 3.2 para o Google Gemma 4) sem reescrever as aplicações ministeriais."
+      ],
+      [
+        "<strong>L'Assistant dos servidores públicos</strong>",
+        "Usado por mais de <strong>80 000 agentes</strong> no total, dos quais cerca de <strong>40 000 usuários ativos por mês</strong>. Motor principal atual: <strong>Mistral Medium 3.5</strong>, modelo comercial usado sob contrato e classificado como « Proprietário » (<a href=\\\"https://guides.ia.numerique.gouv.fr/assistant-ia/depannage/faq\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">FAQ oficial do L'Assistant</a>).",
+        "A ferramenta mais visível do Estado roda em um modelo comercial sob contrato, e não em um modelo aberto livremente reaproveitável como os 8 modelos Apache 2.0 / MIT do catálogo."
+      ],
+      [
+        "<strong>Ausência de modelo de fronteira</strong>",
+        "<strong>Nenhum modelo de fronteira</strong> em produção na administração pública corrente: apenas modelos de porte leve a intermediário reservados aos agentes públicos (exceto defesa/cibernética).",
+        "Escolha inversa à do governo federal americano (GSA OneGov, Pentágono), que compra diretamente o acesso a ChatGPT, Claude, Gemini e Grok: Washington assume a dependência privada em troca da potência bruta, Paris privilegia o controle dos dados."
+      ],
+      [
+        "<strong>Hospedagem e SecNumCloud</strong>",
+        "Dados do L'Assistant hospedados na <strong>3DS Outscale</strong> (subsidiária da <strong>Dassault Systèmes</strong>); Albert API na Outscale, com a <strong>Nubo</strong> (nuvem interna do Estado operada pela <strong>DGFiP</strong>) também citada para a base; gravações do Transcripts armazenadas na <strong>S3NS</strong> (subsidiária da <strong>Thales</strong> em parceria com o Google Cloud; <a href=\\\"https://github.com/suitenumerique/dictaphone/blob/main/src/frontend/src/locales/fr-FR/legals.json\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">avisos legais</a>). Todos na França, em nuvens qualificadas SecNumCloud.",
+        "É preciso distinguir três níveis frequentemente confundidos: « hospedado na França », « hospedado em uma nuvem qualificada SecNumCloud » e « hospedado em uma nuvem que pertence ao Estado »."
+      ],
+      [
+        "<strong>Política industrial vs. escolha de ferramentas</strong>",
+        "Contrato de serviços com a Mistral AI estimado em cerca de <strong>€ 6 milhões</strong> para 2026–2027 segundo a imprensa (<a href=\\\"https://www.lemonde.fr/pixels/article/2026/09/03/intelligence-artificielle-l-etat-renforce-son-partenariat-avec-mistral-et-lance-de-nouvelles-experimentations-dans-des-ministeres_6764672_4408996.html\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">Le Monde / AFP</a>), apresentado como não exclusivo; <a href=\\\"https://www.numerique.gouv.fr/offre-accompagnement/doctrine-ia-logiciel/\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">doutrina de IA nº 2 da DINUM</a> (3 dez. 2026) pedindo para evitar « uma dependência excessiva de um modelo (inclusive aberto) ou de um fornecedor comercial único ».",
+        "O apoio financeiro à Mistral AI (garantia de € 114,5 milhões, Bpifrance, Campus AI) é política industrial; a doutrina da DINUM exige, ao contrário, que as ferramentas dos ministérios continuem substituíveis."
+      ],
+      [
+        "<strong>Dois episódios que nuançam o « Made in France »</strong>",
+        "Em 23 de junho de 2026, a <strong>Direction générale du Trésor</strong> interrompeu um teste offline do modelo chinês Qwen por respostas enviesadas (<a href=\\\"https://www.lemonde.fr/pixels/article/2026/06/25/ia-le-test-d-un-modele-chinois-a-la-direction-generale-du-tresor-interrompu-a-cause-de-reponses-orientees-ou-biaisees_6715445_4408996.html\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">Le Monde / AFP</a>). No início de novembro de 2026, uma intrusão atingiu ambientes de teste do Vibe da Mistral AI, revelada em 27 dez. 2026 (<a href=\\\"https://www.lefigaro.fr/secteur/high-tech/ia-incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme-20261227\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">Le Figaro / AFP</a>), sem ligação estabelecida com dados do Estado.",
+        "A hospedagem na França não elimina os vieses inscritos nos pesos de um modelo, e a nacionalidade francesa de um fornecedor não garante, por si só, a segurança técnica."
+      ]
+    ],
+    "note": "<strong>Síntese e leitura complementar:</strong> a soberania técnica do Estado francês depende menos da origem nacional dos modelos do que do controle da hospedagem, das licenças e da reversibilidade. Confira a análise completa, os rankings LMArena / BenchLeader e a comparação França–Estados Unidos no artigo de Pierre Guillou no Medium: <a href=\"https://medium.com/@pierre_guillou/lia-dans-l-%C3%A9tat-fran%C3%A7ais-le-grand-%C3%A9cart-entre-le-discours-souverainiste-et-la-r%C3%A9alit%C3%A9-86fcf5284f41\" target=\"_blank\" rel=\"noopener noreferrer\"><em>L'IA dans l'État français : le grand écart entre le discours souverainiste et la réalité</em></a> (28 dez. 2026, em francês)."
   },
   "startupsTable": {
     "headers": [
@@ -9756,7 +10235,7 @@ const FRANCE_MIRROR = {
       ],
       [
         "Autoridades",
-        "AI Office europeu; na França, nenhum texto em vigor designa ainda as autoridades nacionais em 26 dez. 2026 — a <strong>CNIL</strong> (competente no âmbito do GDPR) é cotada no texto aprovado pelo <a href=\"https://www.senat.fr/amendements/2025-2026/348/Amdt_442.html\" target=\"_blank\" rel=\"noopener noreferrer\">Senado em 18 fev. 2026</a> (ainda não promulgado)",
+        "AI Office europeu; na França, nenhum texto em vigor designa ainda as autoridades nacionais em 28 dez. 2026 — a <strong>CNIL</strong> (competente no âmbito do GDPR) é cotada no texto aprovado pelo <a href=\"https://www.senat.fr/amendements/2025-2026/348/Amdt_442.html\" target=\"_blank\" rel=\"noopener noreferrer\">Senado em 18 fev. 2026</a> (ainda não promulgado), e o Governo apresentou em <strong>25 de novembro de 2026 o Projeto de Lei nº 192</strong>, que remete a uma ordonnance (ato normativo do Executivo francês) parte da designação das autoridades do AI Act",
         "Agências federais setoriais",
         "Governança em definição no texto"
       ],
@@ -9768,5 +10247,5 @@ const FRANCE_MIRROR = {
       ]
     ]
   },
-  "bridgeNote": "<strong>A ponte Vale do Silício ↔ França ↔ Brasil:</strong> a França brilha por seus modelos fundamentais, talentos matemáticos e eletricidade de baixo carbono; o Vale do Silício, por seu capital de risco descomunal e velocidade de execução; o Brasil, pela escala do mercado interno (<strong>214,2 milhões de habitantes</strong>, estimativa <a href=\"https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/47878-populacao-estimada-do-pais-chega-a-214-2-milhoes-de-pessoas-em-2026\" target=\"_blank\" rel=\"noopener noreferrer\">IBGE 2026</a>), pela adoção móvel massiva (WhatsApp, Pix) e por suas campeãs verticais. Três modelos complementares, nenhum deles mera cópia do outro."
+  "bridgeNote": "<strong>A ponte Vale do Silício ↔ França ↔ Brasil:</strong> a França combina talentos matemáticos, eletricidade de baixo carbono, apoio industrial a atores europeus e uma prática pública pragmática centrada na hospedagem qualificada e na substituibilidade; o Vale do Silício, por seu capital de risco descomunal e velocidade de execução; o Brasil, pela escala do mercado interno (<strong>214,2 milhões de habitantes</strong>, estimativa <a href=\"https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/47878-populacao-estimada-do-pais-chega-a-214-2-milhoes-de-pessoas-em-2026\" target=\"_blank\" rel=\"noopener noreferrer\">IBGE 2026</a>), pela adoção móvel massiva (WhatsApp, Pix) e por suas campeãs verticais. Três modelos complementares, nenhum deles mera cópia do outro."
 };
