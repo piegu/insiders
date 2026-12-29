@@ -10,11 +10,12 @@ alternates:
   pt-BR: https://piegu.github.io/insiders/pt-br/episodios/4-fabrica-gigantes-do-amanha/
 datePublished: 2026-12-24
 dateModified: 2026-12-29
+informationsAJourAu: 2026-12-29
 ---
 
 # INSIDERS #4 : La fabrique des géants de demain
 
-Site créé le 24 décembre 2026 · Dernière mise à jour le 29 décembre 2026.
+Créé le 24 décembre 2026 · Dernière mise à jour le 29 décembre 2026 · Informations exactes à cette date (informations à jour au 29/12/2026).
 
 INSIDERS #4 · Durée 20:47 · 129K vues
 
@@ -260,3 +261,8 @@ Contraste souligné par Chloé Roumengas dans INSIDERS #4 : Anthropic atteint 1 
 Une source vérifiable, un chiffre récent ou un complément utile sur cette page ? Toutes les propositions sont relues et vérifiées par Pierre Guillou avant publication.
 
 [Proposer une source ou un complément→](../../demarche-sources/?sujet=complement&page=INSIDERS%20%234%20%E2%80%94%20La%20fabrique%20des%20g%C3%A9ants%20de%20demain&url=https%3A%2F%2Fpiegu.github.io%2Finsiders%2Fepisodes%2F4-fabrique-geants-demain%2F#contact)
+
+
+---
+
+Menu de navigation : [Vue d'ensemble](https://piegu.github.io/insiders/) · [Épisodes](https://piegu.github.io/insiders/episodes/) · [Miroir Brésil](https://piegu.github.io/insiders/miroir-bresil/) · [Miroir France](https://piegu.github.io/insiders/miroir-france/) · [Fact-Checking](https://piegu.github.io/insiders/fact-checking/) · [Explorer INSIDERS](https://piegu.github.io/insiders/explorer/) · [Annuaire](https://piegu.github.io/insiders/annuaire/) · [Glossaire IA](https://piegu.github.io/insiders/glossaire-ia/) · [Démarche & Sources](https://piegu.github.io/insiders/demarche-sources/)

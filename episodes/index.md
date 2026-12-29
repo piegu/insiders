@@ -10,11 +10,12 @@ alternates:
   pt-BR: https://piegu.github.io/insiders/pt-br/episodios/
 datePublished: 2026-12-24
 dateModified: 2026-12-29
+informationsAJourAu: 2026-12-29
 ---
 
 # Les 6 épisodes d'INSIDERS Silicon Valley — Guide complet
 
-Site créé le 24 décembre 2026 · Dernière mise à jour le 29 décembre 2026.
+Créé le 24 décembre 2026 · Dernière mise à jour le 29 décembre 2026 · Informations exactes à cette date (informations à jour au 29/12/2026).
 
 Série documentaire · 6 volets intégraux
 
@@ -45,3 +46,8 @@ INSIDERS #5 26:30 84K vues ## INSIDERS #5 : L'intelligence artificielle représe
 INSIDERS #6 · FINAL 23:45 Épisode final ## INSIDERS #6 : La Silicon Valley nous veut-elle vraiment du bien ? Ce sixième et dernier épisode de la série d'investigation INSIDERS conclut l'enquête au cœur de la Silicon Valley en examinant les impacts sociétaux et individuels de l'intelligence artificielle sur l'humain. Guidé par Chloé Roumengas et Carlos Diaz, le reportage explore l'émergence des agents conversationnels vocaux (ChatGPT, GPT-4o), le développement d'interfaces d'assistance personnelle, l'adoption du rythme de travail 996 venu de Chine, et la transformation des interactions pédagogiques à l'Université Stanford documentée par le professeur Emmanuel Candès. L'épisode apporte la conclusion générale de la série : l'écosystème de la Silicon Valley agit comme un moteur technologique neutre guidé par la dynamique industrielle, plaçant les citoyens et les décideurs devant la responsabilité d'accompagner activement cette transition. **Contenu de la page :** vidéo 16:9 · 5 thèses · 3 verbatims · 3 fact-checks · Miroir Brésil Lire la fiche INSIDERS #6 →
 
 [Lire la page](./6-silicon-valley-bien/)
+
+
+---
+
+Menu de navigation : [Vue d'ensemble](https://piegu.github.io/insiders/) · [Épisodes](https://piegu.github.io/insiders/episodes/) · [Miroir Brésil](https://piegu.github.io/insiders/miroir-bresil/) · [Miroir France](https://piegu.github.io/insiders/miroir-france/) · [Fact-Checking](https://piegu.github.io/insiders/fact-checking/) · [Explorer INSIDERS](https://piegu.github.io/insiders/explorer/) · [Annuaire](https://piegu.github.io/insiders/annuaire/) · [Glossaire IA](https://piegu.github.io/insiders/glossaire-ia/) · [Démarche & Sources](https://piegu.github.io/insiders/demarche-sources/)

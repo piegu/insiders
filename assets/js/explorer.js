@@ -24,8 +24,8 @@
     if (!root) return;
     initTabs(root);
     initVideos(root);
-    initLightbox(root);
-    initReaders(root);
+    var viewer = initLightbox(root);
+    initReaders(root, viewer);
     initFlashcards(root);
     initQuiz(root);
   });
@@ -35,8 +35,23 @@
     var tabs = Array.prototype.slice.call(root.querySelectorAll('[role="tab"]'));
     if (!tabs.length) return;
     var defaultId = root.getAttribute('data-default') || tabs[0].getAttribute('data-format');
+    var wrap = root.querySelector('.explorer-tabs-wrap');
 
     function panelOf(tab) { return document.getElementById(tab.getAttribute('aria-controls')); }
+
+    // Position naturelle (non collée) de la barre d'onglets : on se cale sur le
+    // conteneur, jamais sur la barre collante elle-même ni sur l'onglet.
+    function anchorY() {
+      var stickyTop = parseFloat(getComputedStyle(wrap).top) || 64;
+      var sentinel = root.querySelector(':scope > .page-subnav-sentinel');
+      var natural = root.getBoundingClientRect().top + window.scrollY;
+      if (sentinel) natural = sentinel.getBoundingClientRect().bottom + window.scrollY + (parseFloat(getComputedStyle(root).rowGap) || 0);
+      return Math.max(0, Math.round(natural - stickyTop));
+    }
+    function alignToTabs() {
+      var y = anchorY();
+      if (Math.abs(window.scrollY - y) > 2) window.scrollTo({ top: y, behavior: 'instant' });
+    }
 
     function activate(id, opts) {
       opts = opts || {};
@@ -50,7 +65,6 @@
         if (panel) panel.hidden = !on;
         if (on && opts.focus) tab.focus({ preventScroll: true });
         if (on) {
-          // Garder l'onglet actif visible dans la bande défilante (mobile).
           var list = tab.parentNode;
           if (list && list.scrollWidth > list.clientWidth + 1) {
             var rel = tab.getBoundingClientRect().left - list.getBoundingClientRect().left + list.scrollLeft;
@@ -59,6 +73,7 @@
           }
         }
       });
+      if (found) root.dispatchEvent(new CustomEvent('explorer:format', { detail: id }));
       return found;
     }
 
@@ -67,6 +82,7 @@
       try { h = decodeURIComponent(h); } catch (e) {}
       return h;
     }
+    function isKnown(id) { return tabs.some(function (t) { return t.getAttribute('data-format') === id; }); }
 
     function setHash(id) {
       if (location.hash === '#' + id) return;
@@ -76,25 +92,28 @@
 
     function fromUrl(instant) {
       var id = idFromHash();
-      var known = tabs.some(function (t) { return t.getAttribute('data-format') === id; });
+      var known = isKnown(id);
       activate(known ? id : defaultId, { instant: instant });
       if (known) {
-        var tab = tabs.filter(function (t) { return t.getAttribute('data-format') === id; })[0];
-        var top = root.querySelector('.explorer-tabs-wrap');
-        if (top && !instant) top.scrollIntoView({ block: 'start', behavior: 'smooth' });
-        else if (top && instant) {
-          var y = top.getBoundingClientRect().top + window.scrollY - 80;
-          window.scrollTo({ top: Math.max(0, y), behavior: 'instant' });
-        }
-        void tab;
+        alignToTabs();
+        window.requestAnimationFrame(alignToTabs);
       }
     }
 
     tabs.forEach(function (tab, i) {
-      tab.addEventListener('click', function () {
+      tab.addEventListener('click', function (e) {
         var id = tab.getAttribute('data-format');
         activate(id, {});
         setHash(id);
+        alignToTabs();
+        window.requestAnimationFrame(alignToTabs);
+        // Après un clic souris ou tactile, les flèches du clavier pilotent le
+        // contenu affiché (BD, fiches) au lieu de changer d'onglet.
+        if (e.detail > 0) {
+          var panel = panelOf(tab);
+          var target = panel && (panel.querySelector('[data-reader]') || panel);
+          if (target) target.focus({ preventScroll: true });
+        }
       });
       tab.addEventListener('keydown', function (e) {
         var next = null;
@@ -107,24 +126,27 @@
         var id = tabs[next].getAttribute('data-format');
         activate(id, { focus: true });
         setHash(id);
+        alignToTabs();
       });
     });
 
     root.querySelectorAll('[data-goto-format]').forEach(function (btn) {
       btn.addEventListener('click', function () {
         var id = btn.getAttribute('data-goto-format');
-        activate(id, {});
+        activate(id, { focus: true });
         setHash(id);
-        var tab = tabs.filter(function (t) { return t.getAttribute('data-format') === id; })[0];
-        if (tab) tab.focus({ preventScroll: true });
-        var wrap = root.querySelector('.explorer-tabs-wrap');
-        if (wrap) wrap.scrollIntoView({ block: 'start', behavior: 'smooth' });
+        alignToTabs();
       });
     });
 
+    if (history && 'scrollRestoration' in history && isKnown(idFromHash())) history.scrollRestoration = 'manual';
     fromUrl(true);
+    if (isKnown(idFromHash())) {
+      window.addEventListener('load', function () { if (isKnown(idFromHash())) alignToTabs(); });
+    }
     window.addEventListener('hashchange', function () { fromUrl(false); });
     window.addEventListener('popstate', function () { fromUrl(false); });
+    void wrap;
   }
 
   // ------------------------------------------------------- Lecteur YouTube léger
@@ -155,7 +177,12 @@
   // bouton Fermer, balayage vers le bas à 100 %), focus piégé puis rendu.
   function initLightbox(root) {
     var dialog = document.getElementById('explorer-lightbox');
-    if (!dialog) return;
+    if (!dialog) return null;
+    var nav = dialog.querySelector('[data-viewer-nav]');
+    var navPrev = dialog.querySelector('[data-viewer-prev]');
+    var navNext = dialog.querySelector('[data-viewer-next]');
+    var navCount = dialog.querySelector('[data-viewer-count]');
+    var pager = null;
     var stage = dialog.querySelector('[data-viewer-stage]');
     var img = stage.querySelector('img');
     var caption = dialog.querySelector('.explorer-viewer-caption');
@@ -210,8 +237,36 @@
     }
     function reset() { scale = 1; tx = 0; ty = 0; fit(); apply(); }
 
-    function open(btn) {
-      opener = btn;
+    function setImage(btn) {
+      img.setAttribute('data-w', btn.getAttribute('data-zoom-width') || '');
+      img.setAttribute('data-h', btn.getAttribute('data-zoom-height') || '');
+      img.alt = btn.getAttribute('data-alt') || '';
+      caption.textContent = btn.getAttribute('data-caption') || '';
+      caption.hidden = !caption.textContent;
+      img.src = btn.getAttribute('data-full');
+    }
+    function syncPager() {
+      if (!nav) return;
+      nav.hidden = !pager;
+      if (!pager) return;
+      var i = pager.index(), n = pager.count;
+      navCount.textContent = (i + 1) + ' / ' + n;
+      navPrev.disabled = i === 0;
+      navNext.disabled = i === n - 1;
+    }
+    function turn(delta) {
+      if (!pager) return;
+      var next = pager.index() + delta;
+      if (next < 0 || next >= pager.count) return;
+      pager.go(next);
+      setImage(pager.button());
+      syncPager();
+      reset();
+    }
+    function open(btn, from, pg) {
+      opener = from || btn;
+      pager = pg || null;
+      syncPager();
       img.setAttribute('data-w', btn.getAttribute('data-zoom-width') || '');
       img.setAttribute('data-h', btn.getAttribute('data-zoom-height') || '');
       img.alt = btn.getAttribute('data-alt') || '';
@@ -237,9 +292,18 @@
     }
 
     root.querySelectorAll('.explorer-zoom').forEach(function (btn) {
+      if (btn.closest('[data-reader]')) return;
       btn.addEventListener('click', function () { open(btn); });
     });
+    if (navPrev) navPrev.addEventListener('click', function () { turn(-1); });
+    if (navNext) navNext.addEventListener('click', function () { turn(1); });
     closeBtn.addEventListener('click', close);
+    var widthBtn = dialog.querySelector('[data-viewer-width]');
+    if (widthBtn) widthBtn.addEventListener('click', function () {
+      var k = stage.clientWidth / fitW;
+      if (k <= 1.05 || Math.abs(scale - k) < 0.05) { reset(); return; }
+      scale = Math.min(maxScale(), k); tx = 0; ty = (fitH * scale - stage.clientHeight) / 2; apply();
+    });
     dialog.querySelector('[data-viewer-in]').addEventListener('click', function () { zoomAt(scale * 1.4, 0, 0); });
     dialog.querySelector('[data-viewer-out]').addEventListener('click', function () { zoomAt(scale / 1.4, 0, 0); });
     dialog.addEventListener('close', onClosed);
@@ -253,6 +317,7 @@
       if (e.key === 'ArrowLeft' || e.key === 'ArrowRight' || e.key === 'ArrowUp' || e.key === 'ArrowDown') {
         e.preventDefault();
         e.stopPropagation();
+        if (pager && scale <= 1.01 && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) { turn(e.key === 'ArrowRight' ? 1 : -1); return; }
         if (scale > 1.01) {
           var step = 60;
           if (e.key === 'ArrowLeft') tx += step;
@@ -264,7 +329,7 @@
         return;
       }
       if (e.key !== 'Tab') return;
-      var f = Array.prototype.slice.call(dialog.querySelectorAll('button')).filter(function (b) { return !b.disabled; });
+      var f = Array.prototype.slice.call(dialog.querySelectorAll('button')).filter(function (b) { return !b.disabled && !b.closest('[hidden]'); });
       if (!f.length) return;
       var first = f[0], last = f[f.length - 1];
       if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
@@ -328,6 +393,7 @@
       if (!wasPinch && swipe && p.length === 0) {
         var dx = e.clientX - swipe.x, dy = e.clientY - swipe.y;
         if (scale <= 1.01 && dy > 90 && Math.abs(dy) > Math.abs(dx) * 1.5) { swipe = null; drag = null; close(); return; }
+        if (pager && scale <= 1.01 && Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.3) { swipe = null; drag = null; turn(dx < 0 ? 1 : -1); return; }
         // Double-toucher : zoome ou revient à 100 %.
         if (e.pointerType === 'touch' && drag && !drag.moved) {
           var now = Date.now();
@@ -344,82 +410,122 @@
     stage.addEventListener('pointercancel', function (e) { delete pointers[e.pointerId]; pinch = null; drag = null; swipe = null; stage.style.transform = ''; });
 
     window.addEventListener('resize', function () { if (dialog.open) { var s = scale; fit(); scale = s; apply(); } });
+    return { open: open };
   }
 
   // ---------------------------------------------------------------- Liseuse BD
-  function initReaders(root) {
+  function initReaders(root, viewer) {
     root.querySelectorAll('[data-reader]').forEach(function (reader) {
       var pages = Array.prototype.slice.call(reader.querySelectorAll('.explorer-reader-page'));
       var n = pages.length;
       if (!n) return;
-      var controls = reader.querySelector('[data-reader-controls]');
-      var help = reader.querySelector('[data-reader-help]');
+      var all = function (sel) { return Array.prototype.slice.call(reader.querySelectorAll(sel)); };
       var counter = reader.querySelector('[data-reader-counter]');
-      var prev = reader.querySelector('[data-reader-prev]');
-      var next = reader.querySelector('[data-reader-next]');
+      var prevs = all('[data-reader-prev]');
+      var nexts = all('[data-reader-next]');
+      var thumbs = all('[data-reader-goto]');
+      var strip = reader.querySelector('[data-reader-thumbs]');
       var stage = reader.querySelector('[data-reader-stage]');
+      var frame = reader.querySelector('.explorer-reader-frame');
+      var full = reader.querySelector('[data-reader-full]');
+      var sideNum = reader.querySelector('[data-reader-side-num]');
+      var sideText = reader.querySelector('[data-reader-side-text]');
       var panel = reader.closest('[role="tabpanel"]');
       var current = 0;
 
-      function load(i) {
+      function buttonOf(i) { return pages[i].querySelector('.explorer-zoom'); }
+      function preload(i) {
         if (i < 0 || i >= n) return;
         var img = pages[i].querySelector('img');
-        if (!img || img.getAttribute('src')) return;
-        if (img.getAttribute('data-srcset')) {
-          img.setAttribute('sizes', img.getAttribute('data-sizes') || '');
-          img.setAttribute('srcset', img.getAttribute('data-srcset'));
-        }
-        img.setAttribute('src', img.getAttribute('data-src'));
+        if (img && img.loading === 'lazy') img.loading = 'eager';
       }
-
-      function show(i, focusBtn) {
+      // Hauteur disponible sous la barre du site et la barre d'onglets.
+      function fitHeight() {
+        if (panel && panel.hidden) return;
+        var topbar = document.querySelector('.site-topbar');
+        var tabsWrap = root.querySelector('.explorer-tabs-wrap');
+        var used = (topbar ? topbar.offsetHeight : 58) + 6 + (tabsWrap ? tabsWrap.offsetHeight : 66);
+        used += frame.getBoundingClientRect().top - root.querySelector('.explorer-panels').getBoundingClientRect().top;
+        used += parseFloat(getComputedStyle(root).rowGap) || 0;
+        var h = Math.max(340, Math.floor(window.innerHeight - used - 10));
+        frame.style.setProperty('--reader-h', h + 'px');
+      }
+      function show(i) {
         current = Math.max(0, Math.min(n - 1, i));
         pages.forEach(function (p, k) { p.hidden = k !== current; });
-        load(current);
-        load(current + 1);
+        preload(current); preload(current + 1); preload(current - 1);
         counter.textContent = (current + 1) + ' / ' + n;
-        prev.disabled = current === 0;
-        next.disabled = current === n - 1;
-        if (focusBtn) focusBtn.focus({ preventScroll: true });
+        prevs.forEach(function (b) { b.disabled = current === 0; });
+        nexts.forEach(function (b) { b.disabled = current === n - 1; });
+        thumbs.forEach(function (t, k) {
+          if (k === current) t.setAttribute('aria-current', 'true'); else t.removeAttribute('aria-current');
+        });
+        var t = thumbs[current];
+        if (t && strip && strip.scrollWidth > strip.clientWidth + 1) {
+          var rel = t.getBoundingClientRect().left - strip.getBoundingClientRect().left + strip.scrollLeft;
+          strip.scrollTo({ left: Math.max(0, rel - (strip.clientWidth - t.offsetWidth) / 2), behavior: 'smooth' });
+        }
+        if (sideNum) sideNum.textContent = String(current + 1);
+        if (sideText) sideText.textContent = (buttonOf(current).getAttribute('data-alt') || '').replace(/^Planche \d+\s*[:,]?\s*/, '');
       }
+      function step(d) { show(current + d); }
+      var pager = { count: n, index: function () { return current; }, go: show, button: function () { return buttonOf(current); } };
 
       reader.classList.add('is-enhanced');
-      controls.hidden = false;
-      if (help) help.hidden = false;
-      prev.addEventListener('click', function () { show(current - 1); });
-      next.addEventListener('click', function () { show(current + 1); });
+      all('[data-reader-controls],[data-reader-arrow],[data-reader-thumbs],[data-reader-side]').forEach(function (el) { el.hidden = false; });
+      prevs.forEach(function (b) { b.addEventListener('click', function () { step(-1); if (b.disabled) reader.focus({ preventScroll: true }); }); });
+      nexts.forEach(function (b) { b.addEventListener('click', function () { step(1); if (b.disabled) reader.focus({ preventScroll: true }); }); });
+      thumbs.forEach(function (t, k) { t.addEventListener('click', function () { show(k); }); });
+
+      var swiped = 0;
+      pages.forEach(function (p, k) {
+        var b = buttonOf(k);
+        b.addEventListener('click', function () {
+          if (Date.now() - swiped < 400) return;
+          if (viewer) viewer.open(b, b, pager);
+        });
+      });
+      if (full) full.addEventListener('click', function () { if (viewer) viewer.open(buttonOf(current), full, pager); });
 
       document.addEventListener('keydown', function (e) {
         if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
         if (!panel || panel.hidden) return;
         if (e.altKey || e.ctrlKey || e.metaKey) return;
         var t = e.target;
-        if (t && t.closest && (t.closest('[role="tablist"]') || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
+        if (t && t.closest && (t.closest('[role="tablist"]') || t.closest('#nav-drawer') || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
         var dialog = document.getElementById('explorer-lightbox');
         if (dialog && dialog.open) return;
         e.preventDefault();
-        show(current + (e.key === 'ArrowRight' ? 1 : -1));
+        step(e.key === 'ArrowRight' ? 1 : -1);
       });
 
-      var startX = null, startY = null;
+      var sx = null, sy = null;
       stage.addEventListener('touchstart', function (e) {
-        if (e.touches.length !== 1) { startX = null; return; }
-        startX = e.touches[0].clientX;
-        startY = e.touches[0].clientY;
+        if (e.touches.length !== 1) { sx = null; return; }
+        sx = e.touches[0].clientX; sy = e.touches[0].clientY;
       }, { passive: true });
+      stage.addEventListener('touchmove', function (e) {
+        if (sx === null || e.touches.length !== 1) return;
+        var mx = e.touches[0].clientX - sx, my = e.touches[0].clientY - sy;
+        if (Math.abs(mx) > 10 && Math.abs(mx) > Math.abs(my) && e.cancelable) e.preventDefault();
+      }, { passive: false });
       stage.addEventListener('touchend', function (e) {
-        if (startX === null) return;
+        if (sx === null) return;
         var t = e.changedTouches[0];
-        var dx = t.clientX - startX, dy = t.clientY - startY;
-        startX = null;
-        if (Math.abs(dx) < 45 || Math.abs(dx) < Math.abs(dy) * 1.3) return;
-        show(current + (dx < 0 ? 1 : -1));
+        var dx = t.clientX - sx, dy = t.clientY - sy;
+        sx = null;
+        if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy) * 1.3) return;
+        swiped = Date.now();
+        step(dx < 0 ? 1 : -1);
       }, { passive: true });
+      stage.addEventListener('touchcancel', function () { sx = null; }, { passive: true });
 
+      root.addEventListener('explorer:format', function () { fitHeight(); });
+      window.addEventListener('resize', fitHeight);
       show(0);
+      fitHeight();
     });
   }
-
 
   // ------------------------------------------------------- Cartes mémoire
   function initFlashcards(root) {

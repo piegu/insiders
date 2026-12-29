@@ -9,11 +9,21 @@ alternates:
   fr: https://piegu.github.io/insiders/explorer/
 datePublished: 2026-12-24
 dateModified: 2026-12-29
+informationsAJourAu: 2026-12-29
 ---
 
 # Explorer INSIDERS : infographie, podcast, BD, fiches et quiz
 
-Site créé le 24 décembre 2026 · Dernière mise à jour le 29 décembre 2026.
+Créé le 24 décembre 2026 · Dernière mise à jour le 29 décembre 2026 · Informations exactes à cette date (informations à jour au 29/12/2026).
+
+## Téléchargements PDF
+
+Informations à jour au 29/12/2026.
+
+- [Télécharger l’infographie (PDF)](https://piegu.github.io/insiders/assets/explorer/pdf/insiders-infographie.pdf) : 953 Ko, 1 page
+- [Télécharger la BD (PDF)](https://piegu.github.io/insiders/assets/explorer/pdf/insiders-bande-dessinee.pdf) : 9,4 Mo, 13 pages
+- [Télécharger les fiches (PDF)](https://piegu.github.io/insiders/assets/explorer/pdf/insiders-fiches.pdf) : 263 Ko, 6 pages
+- [Télécharger le quiz (PDF)](https://piegu.github.io/insiders/assets/explorer/pdf/insiders-quiz.pdf) : 422 Ko, 20 pages
 
 INSIDERS en images, en vidéo et en jeu
 
@@ -23,11 +33,15 @@ La série INSIDERS autrement : une infographie, deux vidéos, une bande dessiné
 
 IA Les documents de cette page ont été générés par intelligence artificielle (studio Gemini) à partir des contenus du site INSIDERS, puis relus par l'équipe. En cas d'écart, les pages du site font foi.
 
+Site créé le 24 décembre 2026 · Dernière mise à jour le 29 décembre 2026 · Informations exactes à cette date
+
 ## L’infographie
 
 Une vue d'ensemble de la série en une seule image : les idées clés des épisodes, à parcourir en quelques minutes. Touchez l'image pour l'ouvrir en plein écran et zoomer.
 
 Image
+
+[Télécharger l’infographie (PDF) 953 Ko](https://piegu.github.io/insiders/assets/explorer/pdf/insiders-infographie.pdf)
 
 Géopolitique et réalités de l’IA — Silicon Valley, Brésil et France : trois écosystèmes, trois modèles d’adoption et de souveraineté.
 
@@ -76,11 +90,9 @@ La vidéo est hébergée sur YouTube (lecture sans cookie de suivi avant le lanc
 
 ## La bande dessinée
 
-La série en bande dessinée, planche après planche. Touchez une planche pour l'ouvrir en plein écran et zoomer, afin de lire confortablement.
+La série en bande dessinée, 12 planches. Tournez les pages avec les flèches, ou ouvrez le plein écran pour zoomer sur les bulles.
 
-Images
-
-1 / 12
+[Télécharger la BD (PDF) 9,4 Mo](https://piegu.github.io/insiders/assets/explorer/pdf/insiders-bande-dessinee.pdf)
 
 Planche 1 / 12 Planche 1, « Trois pays, trois IA » : Sam, ingénieur de la Silicon Valley, Lucas, chercheur à Paris, et Mateus, entrepreneur à São Paulo, à une terrasse, décident de tester le même commerce dans trois pays.
 
@@ -106,13 +118,13 @@ Planche 11 / 12 Planche 11 : les trois amis marchent dans une rue et discutent d
 
 Planche 12 / 12 Planche 12 : de retour à la terrasse, Sam, Lucas et Mateus trinquent avec un robot serveur et concluent : « À une intelligence vraiment au service de l’humain ! »
 
-Flèches du clavier ou glissement du doigt pour changer de planche. Touchez la planche pour l’agrandir.
-
 ## Les fiches
 
 Vingt cartes mémoire pour réviser : lisez la question au recto, touchez la carte pour découvrir la réponse, l’idée à retenir et le passage du site d’où elle vient. Filtrez par catégorie ou par région.
 
 Cartes mémoirePour les curieux, les enseignants et les formateurs
+
+[Télécharger les fiches (PDF) 263 Ko](https://piegu.github.io/insiders/assets/explorer/pdf/insiders-fiches.pdf)
 
 Catégorie
 
@@ -349,6 +361,8 @@ Perspectives & trajectoires · Comparatif Global · [Voir sur le site](../miroir
 Testez ce que vous avez retenu, une question à la fois, avec un indice si besoin et une correction expliquée. Votre score reste dans votre navigateur.
 
 InteractifPour les curieux, les enseignants et les formateurs
+
+[Télécharger le quiz (PDF) 422 Ko](https://piegu.github.io/insiders/assets/explorer/pdf/insiders-quiz.pdf)
 
 39 questions
 
@@ -631,6 +645,7 @@ Réponse : Aucun : uniquement des modèles de taille légère à intermédiaire,
 
 Le Miroir France constate zéro modèle de frontière en production dans l'administration courante : uniquement des modèles de taille légère à intermédiaire, réservés aux agents publics, hors défense et cyber. C'est le choix inverse de l'État fédéral américain (GSA OneGov, Pentagone), qui achète directement l'accès à ChatGPT, Claude, Gemini et Grok. L'Assistant des agents publics, utilisé par plus de 80 000 agents, tourne sur Mistral Medium 3.5, un modèle commercial utilisé sous contrat.
 
-100 %
 
-Molette, boutons + et − ou pincement pour zoomer · glisser pour se déplacer · Échap ou balayage vers le bas pour fermer
+---
+
+Menu de navigation : [Vue d'ensemble](https://piegu.github.io/insiders/) · [Épisodes](https://piegu.github.io/insiders/episodes/) · [Miroir Brésil](https://piegu.github.io/insiders/miroir-bresil/) · [Miroir France](https://piegu.github.io/insiders/miroir-france/) · [Fact-Checking](https://piegu.github.io/insiders/fact-checking/) · [Explorer INSIDERS](https://piegu.github.io/insiders/explorer/) · [Annuaire](https://piegu.github.io/insiders/annuaire/) · [Glossaire IA](https://piegu.github.io/insiders/glossaire-ia/) · [Démarche & Sources](https://piegu.github.io/insiders/demarche-sources/)

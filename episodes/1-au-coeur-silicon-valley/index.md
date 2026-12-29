@@ -10,11 +10,12 @@ alternates:
   pt-BR: https://piegu.github.io/insiders/pt-br/episodios/1-coracao-do-vale-do-silicio/
 datePublished: 2026-12-24
 dateModified: 2026-12-29
+informationsAJourAu: 2026-12-29
 ---
 
 # INSIDERS #1 : Au cœur de la Silicon Valley (2026)
 
-Site créé le 24 décembre 2026 · Dernière mise à jour le 29 décembre 2026.
+Créé le 24 décembre 2026 · Dernière mise à jour le 29 décembre 2026 · Informations exactes à cette date (informations à jour au 29/12/2026).
 
 INSIDERS #1 · Durée 24:48 · 197K vues
 
@@ -281,3 +282,8 @@ Sources : [Rapport Mario Draghi (sept. 2024)](https://commission.europa.eu/topic
 Une source vérifiable, un chiffre récent ou un complément utile sur cette page ? Toutes les propositions sont relues et vérifiées par Pierre Guillou avant publication.
 
 [Proposer une source ou un complément→](../../demarche-sources/?sujet=complement&page=INSIDERS%20%231%20%E2%80%94%20Au%20c%C5%93ur%20de%20la%20Silicon%20Valley&url=https%3A%2F%2Fpiegu.github.io%2Finsiders%2Fepisodes%2F1-au-coeur-silicon-valley%2F#contact)
+
+
+---
+
+Menu de navigation : [Vue d'ensemble](https://piegu.github.io/insiders/) · [Épisodes](https://piegu.github.io/insiders/episodes/) · [Miroir Brésil](https://piegu.github.io/insiders/miroir-bresil/) · [Miroir France](https://piegu.github.io/insiders/miroir-france/) · [Fact-Checking](https://piegu.github.io/insiders/fact-checking/) · [Explorer INSIDERS](https://piegu.github.io/insiders/explorer/) · [Annuaire](https://piegu.github.io/insiders/annuaire/) · [Glossaire IA](https://piegu.github.io/insiders/glossaire-ia/) · [Démarche & Sources](https://piegu.github.io/insiders/demarche-sources/)

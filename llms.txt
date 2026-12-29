@@ -4,7 +4,9 @@
 
 Les 15 pages sont pré-rendues en HTML statique. La version intégrale du contenu éditorial (y compris les miroirs Brésil et France de chaque épisode) est disponible dans llms-full.txt.
 
-Site créé le : 2026-12-24 (24 décembre 2026). Dernière mise à jour : 2026-12-29 (29 décembre 2026).
+Site créé le : 2026-12-24 (24 décembre 2026). Dernière mise à jour : 2026-12-29 (29 décembre 2026). Informations exactes à cette date (informations à jour au 29/12/2026).
+
+Ordre du menu de navigation principal : Vue d'ensemble, Épisodes, Miroir Brésil, Miroir France, Fact-Checking, Explorer INSIDERS, Annuaire, Glossaire IA, Démarche & Sources.
 
 ## Pages
 
@@ -19,10 +21,10 @@ Site créé le : 2026-12-24 (24 décembre 2026). Dernière mise à jour : 2026-1
 - [Miroir Brésil IA : 8 dossiers, usages, startups et lois](https://piegu.github.io/insiders/miroir-bresil/): Dossier complet sur l'IA au Brésil par Pierre Guillou (Brasília) : usages, PBIA, PL 2338, startups, data centers, universités, 9 tableaux et graphique.
 - [Miroir France IA : usages, investissements, AI Act & Hub](https://piegu.github.io/insiders/miroir-france/): Dossier complet sur l'IA en France : adoption, levées, startups (Mistral AI, Kyutai, Dust), institutions, pôles régionaux, AI Act et 6 tableaux.
 - [Fact-Checking INSIDERS : 13 fiches sourcées sur l'IA](https://piegu.github.io/insiders/fact-checking/): Vérification scientifique des 13 affirmations clés de la série INSIDERS : MIT, Stanford HAI, NBER, PitchBook, CSIS, Gartner et Goldman Sachs par thème.
+- [Explorer INSIDERS : infographie, podcast, BD, fiches et quiz](https://piegu.github.io/insiders/explorer/): Découvrez INSIDERS autrement : infographie, podcast vidéo, présentation, BD, fiches et quiz sur la série et l’IA au Brésil et en France.
 - [Annuaire INSIDERS : 516 intervenants, startups et labos](https://piegu.github.io/insiders/annuaire/): Index complet A–Z des 516 personnalités, entreprises, fonds et institutions cités dans INSIDERS (Silicon Valley, Brésil, France), filtrable par pays.
 - [Glossaire IA INSIDERS : 17 définitions clés expliquées](https://piegu.github.io/insiders/glossaire-ia/): 17 définitions claires et illustrées des concepts clés d'INSIDERS : AGI, p(doom), paradoxe de Moravec, agents IA, CapEx, alignement et souveraineté.
 - [Démarche, sources et crédits — INSIDERS par Pierre Guillou](https://piegu.github.io/insiders/demarche-sources/): Méthodologie de vérification, profil de Pierre Guillou (Français vivant à Brasília), sources institutionnelles, crédits Silicon Carne et formulaire.
-- [Explorer INSIDERS : infographie, podcast, BD, fiches et quiz](https://piegu.github.io/insiders/explorer/): Découvrez INSIDERS autrement : infographie, podcast vidéo, présentation, BD, fiches et quiz sur la série et l’IA au Brésil et en France.
 
 ## Optional
 
@@ -40,7 +42,7 @@ Langue principale : français (fr, à la racine https://piegu.github.io/insiders
 ### Manifeste
 
 - [Manifeste JSON](https://piegu.github.io/insiders/api/index.json): langues disponibles (fr, pt-BR) et prévues (en), 15 pages en français et 14 en portugais du Brésil (HTML + Markdown) et endpoints de chaque langue.
-- [explorer.json](https://piegu.github.io/insiders/api/fr/explorer.json): les formats d’Explorer INSIDERS (infographie, vidéos, BD, fiches, quiz) et les questions du quiz.
+- [explorer.json](https://piegu.github.io/insiders/api/fr/explorer.json): les formats d’Explorer INSIDERS (infographie, vidéos, BD, fiches, quiz), les questions du quiz et les PDF à télécharger.
 
 ### Endpoints JSON (fr)
 
@@ -64,10 +66,17 @@ Langue principale : français (fr, à la racine https://piegu.github.io/insiders
 - [Miroir Brésil IA : 8 dossiers, usages, startups et lois](https://piegu.github.io/insiders/miroir-bresil/index.md): version Markdown de https://piegu.github.io/insiders/miroir-bresil/
 - [Miroir France IA : usages, investissements, AI Act & Hub](https://piegu.github.io/insiders/miroir-france/index.md): version Markdown de https://piegu.github.io/insiders/miroir-france/
 - [Fact-Checking INSIDERS : 13 fiches sourcées sur l'IA](https://piegu.github.io/insiders/fact-checking/index.md): version Markdown de https://piegu.github.io/insiders/fact-checking/
+- [Explorer INSIDERS : infographie, podcast, BD, fiches et quiz](https://piegu.github.io/insiders/explorer/index.md): version Markdown de https://piegu.github.io/insiders/explorer/
 - [Annuaire INSIDERS : 516 intervenants, startups et labos](https://piegu.github.io/insiders/annuaire/index.md): version Markdown de https://piegu.github.io/insiders/annuaire/
 - [Glossaire IA INSIDERS : 17 définitions clés expliquées](https://piegu.github.io/insiders/glossaire-ia/index.md): version Markdown de https://piegu.github.io/insiders/glossaire-ia/
 - [Démarche, sources et crédits — INSIDERS par Pierre Guillou](https://piegu.github.io/insiders/demarche-sources/index.md): version Markdown de https://piegu.github.io/insiders/demarche-sources/
-- [Explorer INSIDERS : infographie, podcast, BD, fiches et quiz](https://piegu.github.io/insiders/explorer/index.md): version Markdown de https://piegu.github.io/insiders/explorer/
+
+### Téléchargements PDF d’Explorer INSIDERS
+
+- [Télécharger l’infographie (PDF)](https://piegu.github.io/insiders/assets/explorer/pdf/insiders-infographie.pdf): 953 Ko, 1 page, informations à jour au 29/12/2026.
+- [Télécharger la BD (PDF)](https://piegu.github.io/insiders/assets/explorer/pdf/insiders-bande-dessinee.pdf): 9,4 Mo, 13 pages, informations à jour au 29/12/2026.
+- [Télécharger les fiches (PDF)](https://piegu.github.io/insiders/assets/explorer/pdf/insiders-fiches.pdf): 263 Ko, 6 pages, informations à jour au 29/12/2026.
+- [Télécharger le quiz (PDF)](https://piegu.github.io/insiders/assets/explorer/pdf/insiders-quiz.pdf): 422 Ko, 20 pages, informations à jour au 29/12/2026.
 
 ### Paramètres d’URL
 

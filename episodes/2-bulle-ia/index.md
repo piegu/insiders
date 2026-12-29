@@ -10,11 +10,12 @@ alternates:
   pt-BR: https://piegu.github.io/insiders/pt-br/episodios/2-bolha-da-ia/
 datePublished: 2026-12-24
 dateModified: 2026-12-29
+informationsAJourAu: 2026-12-29
 ---
 
 # INSIDERS #2 : Bulle IA, CapEx et revenus réels
 
-Site créé le 24 décembre 2026 · Dernière mise à jour le 29 décembre 2026.
+Créé le 24 décembre 2026 · Dernière mise à jour le 29 décembre 2026 · Informations exactes à cette date (informations à jour au 29/12/2026).
 
 INSIDERS #2 · Durée 25:13 · 156K vues
 
@@ -273,3 +274,8 @@ Données citées dans INSIDERS #2 (Frédéric Rombaut & Carlos Diaz) : l'écart 
 Une source vérifiable, un chiffre récent ou un complément utile sur cette page ? Toutes les propositions sont relues et vérifiées par Pierre Guillou avant publication.
 
 [Proposer une source ou un complément→](../../demarche-sources/?sujet=complement&page=INSIDERS%20%232%20%E2%80%94%20Bulle%20IA%2C%20CapEx%20et%20revenus%20r%C3%A9els&url=https%3A%2F%2Fpiegu.github.io%2Finsiders%2Fepisodes%2F2-bulle-ia%2F#contact)
+
+
+---
+
+Menu de navigation : [Vue d'ensemble](https://piegu.github.io/insiders/) · [Épisodes](https://piegu.github.io/insiders/episodes/) · [Miroir Brésil](https://piegu.github.io/insiders/miroir-bresil/) · [Miroir France](https://piegu.github.io/insiders/miroir-france/) · [Fact-Checking](https://piegu.github.io/insiders/fact-checking/) · [Explorer INSIDERS](https://piegu.github.io/insiders/explorer/) · [Annuaire](https://piegu.github.io/insiders/annuaire/) · [Glossaire IA](https://piegu.github.io/insiders/glossaire-ia/) · [Démarche & Sources](https://piegu.github.io/insiders/demarche-sources/)

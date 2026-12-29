@@ -7,6 +7,53 @@
   "markdown": "https://piegu.github.io/insiders/explorer/index.md",
   "datePublished": "2026-12-24",
   "dateModified": "2026-12-29",
+  "createdAt": "2026-12-24",
+  "updatedAt": "2026-12-29",
+  "informationsAJourAu": "2026-12-29",
+  "mentionDates": "Créé le 24 décembre 2026 · Dernière mise à jour le 29 décembre 2026 · Informations exactes à cette date (informations à jour au 29/12/2026).",
+  "menu": {
+    "apres": "factcheck",
+    "avant": "directory",
+    "position": "Le lien Explorer INSIDERS suit Fact-Checking dans le menu de navigation principal."
+  },
+  "telechargements": [
+    {
+      "format": "infographie",
+      "label": "Télécharger l’infographie (PDF)",
+      "url": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-infographie.pdf",
+      "type": "application/pdf",
+      "octets": 953026,
+      "pages": 1,
+      "informationsAJourAu": "2026-12-29"
+    },
+    {
+      "format": "bd",
+      "label": "Télécharger la BD (PDF)",
+      "url": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-bande-dessinee.pdf",
+      "type": "application/pdf",
+      "octets": 9446495,
+      "pages": 13,
+      "informationsAJourAu": "2026-12-29"
+    },
+    {
+      "format": "fiches",
+      "label": "Télécharger les fiches (PDF)",
+      "url": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-fiches.pdf",
+      "type": "application/pdf",
+      "octets": 262788,
+      "pages": 6,
+      "informationsAJourAu": "2026-12-29"
+    },
+    {
+      "format": "quiz",
+      "label": "Télécharger le quiz (PDF)",
+      "url": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-quiz.pdf",
+      "type": "application/pdf",
+      "octets": 422407,
+      "pages": 20,
+      "informationsAJourAu": "2026-12-29"
+    }
+  ],
   "aiNotice": "Les documents de cette page ont été générés par intelligence artificielle (studio Gemini) à partir des contenus du site INSIDERS, puis relus par l'équipe. En cas d'écart, les pages du site font foi.",
   "defaultFormat": "infographie",
   "formats": [
@@ -20,7 +67,10 @@
       "status": "disponible",
       "image": "https://piegu.github.io/insiders/assets/explorer/infographie/infographie-1600.webp",
       "alt": "Infographie « Géopolitique et réalités de l’IA » : trois colonnes, Silicon Valley, Brésil, France et Europe, puis un tableau comparatif d’ici 2027. Description complète sous l’image.",
-      "imageZoom": "https://piegu.github.io/insiders/assets/explorer/infographie/infographie-zoom.webp"
+      "imageZoom": "https://piegu.github.io/insiders/assets/explorer/infographie/infographie-zoom.webp",
+      "pdf": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-infographie.pdf",
+      "pdfLabel": "Télécharger l’infographie (PDF)",
+      "pdfOctets": 953026
     },
     {
       "id": "podcast",
@@ -47,7 +97,7 @@
       "label": "BD",
       "title": "La bande dessinée",
       "type": "gallery",
-      "explanation": "La série en bande dessinée, planche après planche. Touchez une planche pour l'ouvrir en plein écran et zoomer, afin de lire confortablement.",
+      "explanation": "La série en bande dessinée, 12 planches. Tournez les pages avec les flèches, ou ouvrez le plein écran pour zoomer sur les bulles.",
       "anchor": "https://piegu.github.io/insiders/explorer/#bd",
       "status": "disponible",
       "images": [
@@ -111,7 +161,10 @@
           "alt": "Planche 12 : de retour à la terrasse, Sam, Lucas et Mateus trinquent avec un robot serveur et concluent : « À une intelligence vraiment au service de l’humain ! »",
           "caption": null
         }
-      ]
+      ],
+      "pdf": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-bande-dessinee.pdf",
+      "pdfLabel": "Télécharger la BD (PDF)",
+      "pdfOctets": 9446495
     },
     {
       "id": "fiches",
@@ -121,6 +174,9 @@
       "explanation": "Vingt cartes mémoire pour réviser : lisez la question au recto, touchez la carte pour découvrir la réponse, l’idée à retenir et le passage du site d’où elle vient. Filtrez par catégorie ou par région.",
       "anchor": "https://piegu.github.io/insiders/explorer/#fiches",
       "status": "disponible",
+      "pdf": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-fiches.pdf",
+      "pdfLabel": "Télécharger les fiches (PDF)",
+      "pdfOctets": 262788,
       "categories": [
         "Capital & Financement",
         "Choix Technologiques & Architecture",
@@ -326,6 +382,9 @@
       "explanation": "Testez ce que vous avez retenu, une question à la fois, avec un indice si besoin et une correction expliquée. Votre score reste dans votre navigateur.",
       "anchor": "https://piegu.github.io/insiders/explorer/#quiz",
       "status": "disponible",
+      "pdf": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-quiz.pdf",
+      "pdfLabel": "Télécharger le quiz (PDF)",
+      "pdfOctets": 422407,
       "questionCount": 39
     }
   ],

@@ -101,6 +101,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://piegu.github.io/insiders/fact-checking/"/>
   </url>
   <url>
+    <loc>https://piegu.github.io/insiders/explorer/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://piegu.github.io/insiders/explorer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://piegu.github.io/insiders/explorer/"/>
+  </url>
+  <url>
     <loc>https://piegu.github.io/insiders/annuaire/</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -126,14 +134,6 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://piegu.github.io/insiders/demarche-sources/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://piegu.github.io/insiders/pt-br/metodologia-fontes/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://piegu.github.io/insiders/demarche-sources/"/>
-  </url>
-  <url>
-    <loc>https://piegu.github.io/insiders/explorer/</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://piegu.github.io/insiders/explorer/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://piegu.github.io/insiders/explorer/"/>
   </url>
   <url>
     <loc>https://piegu.github.io/insiders/pt-br/</loc>

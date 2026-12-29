@@ -10,11 +10,12 @@ alternates:
   pt-BR: https://piegu.github.io/insiders/pt-br/
 datePublished: 2026-12-24
 dateModified: 2026-12-29
+informationsAJourAu: 2026-12-29
 ---
 
 # INSIDERS — IA dans la Silicon Valley, Brésil & France
 
-Site créé le 24 décembre 2026 · Dernière mise à jour le 29 décembre 2026.
+Créé le 24 décembre 2026 · Dernière mise à jour le 29 décembre 2026 · Informations exactes à cette date (informations à jour au 29/12/2026).
 
 Dossier d'Investigation & Vérification Scientifique
 
@@ -80,3 +81,8 @@ Pierre Guillou (Français vivant à Brasília) a analysé l'ensemble des 6 épis
 Remerciements chaleureux à Carlos Diaz et Chloé Roumengas (Silicon Carne) pour cette série d'enquêtes de terrain à San Francisco.
 
 [Lire la démarche complète, les sources & contacter Pierre→](./demarche-sources/)
+
+
+---
+
+Menu de navigation : [Vue d'ensemble](https://piegu.github.io/insiders/) · [Épisodes](https://piegu.github.io/insiders/episodes/) · [Miroir Brésil](https://piegu.github.io/insiders/miroir-bresil/) · [Miroir France](https://piegu.github.io/insiders/miroir-france/) · [Fact-Checking](https://piegu.github.io/insiders/fact-checking/) · [Explorer INSIDERS](https://piegu.github.io/insiders/explorer/) · [Annuaire](https://piegu.github.io/insiders/annuaire/) · [Glossaire IA](https://piegu.github.io/insiders/glossaire-ia/) · [Démarche & Sources](https://piegu.github.io/insiders/demarche-sources/)

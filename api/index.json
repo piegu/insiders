@@ -6,7 +6,9 @@
     "datePublished": "2026-12-24",
     "dateModified": "2026-12-29",
     "createdAt": "2026-12-24",
-    "updatedAt": "2026-12-29"
+    "updatedAt": "2026-12-29",
+    "informationsAJourAu": "2026-12-29",
+    "mentionDates": "Créé le 24 décembre 2026 · Dernière mise à jour le 29 décembre 2026 · Informations exactes à cette date (informations à jour au 29/12/2026)."
   },
   "author": {
     "name": "Pierre Guillou",
@@ -28,6 +30,112 @@
       "lang": "fr",
       "llms": "https://piegu.github.io/insiders/llms.txt",
       "llmsFull": "https://piegu.github.io/insiders/llms-full.txt",
+      "dates": {
+        "datePublished": "2026-12-24",
+        "dateModified": "2026-12-29",
+        "createdAt": "2026-12-24",
+        "updatedAt": "2026-12-29",
+        "informationsAJourAu": "2026-12-29",
+        "mentionDates": "Créé le 24 décembre 2026 · Dernière mise à jour le 29 décembre 2026 · Informations exactes à cette date (informations à jour au 29/12/2026)."
+      },
+      "menu": [
+        {
+          "position": 1,
+          "id": "home",
+          "label": "Vue d'ensemble",
+          "url": "https://piegu.github.io/insiders/"
+        },
+        {
+          "position": 2,
+          "id": "episodes",
+          "label": "Épisodes",
+          "url": "https://piegu.github.io/insiders/episodes/"
+        },
+        {
+          "position": 3,
+          "id": "brazil",
+          "label": "Miroir Brésil",
+          "url": "https://piegu.github.io/insiders/miroir-bresil/"
+        },
+        {
+          "position": 4,
+          "id": "france",
+          "label": "Miroir France",
+          "url": "https://piegu.github.io/insiders/miroir-france/"
+        },
+        {
+          "position": 5,
+          "id": "factcheck",
+          "label": "Fact-Checking",
+          "url": "https://piegu.github.io/insiders/fact-checking/"
+        },
+        {
+          "position": 6,
+          "id": "explorer",
+          "label": "Explorer INSIDERS",
+          "url": "https://piegu.github.io/insiders/explorer/"
+        },
+        {
+          "position": 7,
+          "id": "directory",
+          "label": "Annuaire",
+          "url": "https://piegu.github.io/insiders/annuaire/"
+        },
+        {
+          "position": 8,
+          "id": "glossary",
+          "label": "Glossaire IA",
+          "url": "https://piegu.github.io/insiders/glossaire-ia/"
+        },
+        {
+          "position": 9,
+          "id": "demarche",
+          "label": "Démarche & Sources",
+          "url": "https://piegu.github.io/insiders/demarche-sources/"
+        }
+      ],
+      "telechargements": [
+        {
+          "format": "infographie",
+          "label": "Télécharger l’infographie (PDF)",
+          "url": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-infographie.pdf",
+          "type": "application/pdf",
+          "octets": 953026,
+          "taille": "953 Ko",
+          "pages": 1,
+          "informationsAJourAu": "2026-12-29"
+        },
+        {
+          "format": "bd",
+          "label": "Télécharger la BD (PDF)",
+          "url": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-bande-dessinee.pdf",
+          "type": "application/pdf",
+          "octets": 9446495,
+          "taille": "9,4 Mo",
+          "pages": 13,
+          "informationsAJourAu": "2026-12-29"
+        },
+        {
+          "format": "fiches",
+          "label": "Télécharger les fiches (PDF)",
+          "url": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-fiches.pdf",
+          "type": "application/pdf",
+          "octets": 262788,
+          "taille": "263 Ko",
+          "pages": 6,
+          "informationsAJourAu": "2026-12-29"
+        },
+        {
+          "format": "quiz",
+          "label": "Télécharger le quiz (PDF)",
+          "url": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-quiz.pdf",
+          "type": "application/pdf",
+          "octets": 422407,
+          "taille": "422 Ko",
+          "pages": 20,
+          "informationsAJourAu": "2026-12-29"
+        }
+      ],
       "pages": [
         {
           "id": "home",
@@ -151,6 +259,16 @@
           }
         },
         {
+          "id": "explorer",
+          "title": "Explorer INSIDERS : infographie, podcast, BD, fiches et quiz",
+          "description": "Découvrez INSIDERS autrement : infographie, podcast vidéo, présentation, BD, fiches et quiz sur la série et l’IA au Brésil et en France.",
+          "html": "https://piegu.github.io/insiders/explorer/",
+          "markdown": "https://piegu.github.io/insiders/explorer/index.md",
+          "alternates": {
+            "fr": "https://piegu.github.io/insiders/explorer/"
+          }
+        },
+        {
           "id": "directory",
           "title": "Annuaire INSIDERS : 516 intervenants, startups et labos",
           "description": "Index complet A–Z des 516 personnalités, entreprises, fonds et institutions cités dans INSIDERS (Silicon Valley, Brésil, France), filtrable par pays.",
@@ -181,16 +299,6 @@
           "alternates": {
             "fr": "https://piegu.github.io/insiders/demarche-sources/",
             "pt-BR": "https://piegu.github.io/insiders/pt-br/metodologia-fontes/"
-          }
-        },
-        {
-          "id": "explorer",
-          "title": "Explorer INSIDERS : infographie, podcast, BD, fiches et quiz",
-          "description": "Découvrez INSIDERS autrement : infographie, podcast vidéo, présentation, BD, fiches et quiz sur la série et l’IA au Brésil et en France.",
-          "html": "https://piegu.github.io/insiders/explorer/",
-          "markdown": "https://piegu.github.io/insiders/explorer/index.md",
-          "alternates": {
-            "fr": "https://piegu.github.io/insiders/explorer/"
           }
         }
       ],
@@ -228,7 +336,7 @@
         {
           "id": "explorer",
           "url": "https://piegu.github.io/insiders/api/fr/explorer.json",
-          "description": "Explorer INSIDERS : infographie, vidéos, BD, fiches et quiz, avec les questions du quiz."
+          "description": "Explorer INSIDERS : infographie, vidéos, BD, fiches et quiz, avec les questions du quiz et les PDF à télécharger."
         }
       ],
       "queryParams": {

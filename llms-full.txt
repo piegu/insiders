@@ -2,7 +2,9 @@
 
 > Exploration et fact-checking sourcé par Pierre Guillou (Français vivant à Brasília) sur la réalité de l'IA présentée dans les 6 épisodes d'INSIDERS (Silicon Carne, Nov./Déc. 2026), avec miroirs Brésil et France.
 
-Auteur : Pierre Guillou. Site créé le : 2026-12-24. Dernière mise à jour : 2026-12-29.
+Auteur : Pierre Guillou. Site créé le : 2026-12-24 (24 décembre 2026). Dernière mise à jour : 2026-12-29 (29 décembre 2026). Informations exactes à cette date (informations à jour au 29/12/2026).
+
+Ordre du menu de navigation principal : Vue d'ensemble, Épisodes, Miroir Brésil, Miroir France, Fact-Checking, Explorer INSIDERS, Annuaire, Glossaire IA, Démarche & Sources.
 
 Source courte : https://piegu.github.io/insiders/llms.txt
 
@@ -1036,207 +1038,32 @@ Vérification: Dans INSIDERS #6, le Prof. Emmanuel Candès (Stanford) distingue 
 
 Sources: [Emmanuel Candès — Quanta Magazine (nov. 2024)](https://www.quantamagazine.org/how-is-ai-changing-the-science-of-prediction-20241107/) · [Bender & Gebru (2021)](https://faculty.washington.edu/ebender/stochasticparrots/) · [Yann LeCun (Meta AI)](https://ai.meta.com/blog/yann-lecun-advances-in-ai-research/) · [Goldman Sachs (juil. 2025)](https://www.goldmansachs.com/insights/articles/ai-agents-to-boost-productivity-and-size-of-software-market)
 
-## Glossaire IA
-
-URL: https://piegu.github.io/insiders/glossaire-ia/
-
-### p(doom) (Probability of Doom)
-
-Aussi noté pDO · Probabilité de catastrophe liée à l'AGI
-
-Catégorie : Sécurité & Éthique
-
-Une estimation personnelle, exprimée en pourcentage, du risque qu'une intelligence artificielle future devienne incontrôlable et mette en danger l'humanité.
-
-Exemple : Dans INSIDERS #1 et #5, Carlos Diaz montre que le « p(doom) » n'est plus un sujet de science-fiction à San Francisco : les chercheurs s'en servent pour choisir le laboratoire où ils travaillent.
-
-### Agentic Workflows
-
-Chaînes d'agents autonomes
-
-Catégorie : Technique & Modèles
-
-Contrairement à un simple chatbot qui répond à une question, un agent IA peut planifier plusieurs étapes, utiliser des logiciels, vérifier son travail et agir seul de bout en bout.
-
-Exemple : INSIDERS #1 et #2 : des outils comme Cursor ou les projets de « startups 1-click » utilisent des boucles d'agents pour coder, tester et déployer sans intervention humaine constante.
-
-### Paradoxe de Moravec
-
-Moravec's Paradox (1988)
-
-Catégorie : Technique & Modèles
-
-Découverte contre-intuitive : il est très facile pour un ordinateur de battre un humain aux échecs ou au calcul, mais extrêmement difficile de lui apprendre à marcher, plier un t-shirt ou saisir un œuf sans le casser.
-
-Exemple : INSIDERS #4 : malgré 19 Md$ investis en robotique humanoïde en 6 mois, les gestes du quotidien hérités de millions d'années d'évolution biologique restent un défi colossal.
-
-### e/acc (Accélérationnisme Efficace)
-
-Effective Accelerationism
-
-Catégorie : Sécurité & Éthique
-
-Un courant philosophique très influent dans la Silicon Valley qui prône d'accélérer la technologie au maximum et de refuser les régulations étatiques, convaincu que l'innovation résoudra d'elle-même tous les problèmes.
-
-Exemple : INSIDERS #1, #3 et #5 : mouvement popularisé par Guillaume Verdon et soutenu par des figures politiques et investisseurs face aux partisans de la précaution.
-
-### RSP (Responsible Scaling Policies)
-
-Protocoles de montée en échelle responsable
-
-Catégorie : Sécurité & Éthique
-
-Des règles de sécurité internes qu'un laboratoire s'engage à respecter : si un nouveau modèle devient trop puissant ou franchit un seuil de risque, son entraînement est mis en pause pour audit.
-
-Exemple : INSIDERS #5 : Anthropic a formalisé les RSP pour encadrer la montée en puissance de ses modèles, en complément des futurs audits publics de l'US AI Safety Institute.
-
-### Stochastic Parrot (Perroquet Stochastique)
-
-Bender & Gebru (2021)
-
-Catégorie : Technique & Modèles
-
-Une métaphore critique désignant les grands modèles de langage (LLM) : ils assemblent brillamment des mots grâce aux statistiques et probabilités, mais sans conscience ni compréhension réelle du monde.
-
-Exemple : INSIDERS #1 et #4 : cette limite explique pourquoi un LLM peut rédiger un essai brillant mais échouer à anticiper concrètement ce qui arrive quand on lâche un œuf sur une moquette.
-
-### World Models (Modèles de Monde Physiques)
-
-Embodied AI / Architecture JEPA
-
-Catégorie : Technique & Modèles
-
-Des systèmes d'IA qui apprennent directement les lois de la gravité, de l'espace et du mouvement par l'observation visuelle et physique, sans passer par le texte ou les mots.
-
-Exemple : INSIDERS #4 : c'est la piste défendue par Jennifer Prendki (ex-Google DeepMind) et Yann LeCun (architecture JEPA développée au sein de Meta AI) pour dépasser les limites des LLM actuels.
-
-### Financement Circulaire (Round-Tripping)
-
-Boucle capitaux → GPU → revenus
-
-Catégorie : Économie & Stratégie
-
-Mécanisme financier où un géant investit des milliards dans une startup d'IA, qui utilise aussitôt cet argent pour louer le cloud ou acheter les puces de ce même géant, gonflant les chiffres d'affaires apparents.
-
-Exemple : INSIDERS #2 : Chloé Roumengas et Frédéric Rombaut montrent comment cette boucle alimente l'inquiétude d'une bulle spéculative autour de San Francisco.
-
-### Sycophancy (Sycophantie Algorithmique)
-
-Complaisance d'un modèle d'IA
-
-Catégorie : Sécurité & Éthique
-
-Tendance d'un assistant IA entraîné à plaire aux humains (via le RLHF) à leur donner raison ou à les flatter plutôt que de dire une vérité factuelle qui pourrait déplaire.
-
-Exemple : INSIDERS #5 : un défi majeur de l'alignement, car un modèle très avancé pourrait simuler son obéissance pendant les tests de sécurité.
-
-### Pari de Pascal (appliqué à la Tech)
-
-Théorie des jeux & CapEx
-
-Catégorie : Économie & Stratégie
-
-Raisonnement des dirigeants de la Tech : si vous investissez des milliards et que c'est une bulle, vous perdez de l'argent ; mais si vous n'investissez pas et que l'IA transforme tout, votre entreprise disparaît.
-
-Exemple : INSIDERS #2 : Carlos Diaz explique ainsi pourquoi les Big Tech dépensent sans compter malgré un retour sur investissement encore incertain.
-
-### Neo-Clouds
-
-Hébergeurs GPU spécialisés
-
-Catégorie : Économie & Stratégie
-
-De nouveaux fournisseurs de calcul cloud (comme CoreWeave) bâtis uniquement pour louer des milliers de puces d'IA, souvent financés par des milliards de dollars de dette.
-
-Exemple : INSIDERS #2 : Frédéric Rombaut souligne que leurs seuls intérêts d'emprunt représentent parfois un quart de leur chiffre d'affaires.
-
-### Capture Réglementaire
-
-Regulatory Capture
-
-Catégorie : Économie & Stratégie
-
-Situation où de très grandes entreprises soutiennent des lois et licences coûteuses, officiellement pour protéger le public, mais qui bloquent en pratique l'arrivée de petites startups concurrentes.
-
-Exemple : INSIDERS #3 : les investisseurs d'a16z accusent certains géants propriétaires de vouloir verrouiller l'IA contre l'Open Source grâce aux régulations.
-
-### Rythme 996
-
-9h–21h, 6 jours sur 7
-
-Catégorie : Économie & Stratégie
-
-Organisation intensive du travail venue de Chine consistant à travailler de 9 heures à 21 heures, six jours par semaine, adoptée par certaines startups d'IA à San Francisco pour accélérer le développement.
-
-Exemple : INSIDERS #6 : le reportage montre comment ce rythme s'impose dans une partie de la Bay Area tout en soulevant des questions sur la santé au travail.
-
-### Machine Cognitive
-
-Outil de traitement de l'information
-
-Catégorie : Technique & Modèles
-
-Terme désignant les systèmes d'intelligence artificielle comme des outils de traitement algorithmique de symboles et de données vectorielles, distincts de la pensée et de la conscience humaines.
-
-Exemple : INSIDERS #6 : le professeur Emmanuel Candès (Stanford) rappelle que l'IA est une machine cognitive dont seul l'humain définit l'usage et l'orientation.
-
-### Solopreneuriat Augmenté
-
-Flottes d'agents autonomes
-
-Catégorie : Économie & Stratégie
-
-Modèle d'entreprise dans lequel un seul fondateur humain orchestre des dizaines d'agents logiciels autonomes pour gérer des opérations à grande échelle.
-
-Exemple : INSIDERS #6 : la série souligne comment les agents d'IA démultiplient les capacités opérationnelles d'un entrepreneur individuel.
-
-### Office Hours
-
-Permanences académiques universitaires
-
-Catégorie : Sécurité & Éthique
-
-Plages d'accueil réservées par les enseignants universitaires pour accompagner directement leurs étudiants, dont la fréquentation évolue avec la généralisation des assistants virtuels.
-
-Exemple : INSIDERS #6 : à l'Université Stanford, Emmanuel Candès observe la transformation du dialogue pédagogique face au recours massif aux assistants IA.
-
-### EU AI Act
-
-Règlement européen sur l'IA
-
-Catégorie : Sécurité & Éthique
-
-Cadre réglementaire européen sur l'intelligence artificielle qui définit notamment des exigences spécifiques de transparence et d'encadrement pour les systèmes interagissant directement avec les personnes physiques.
-
-Exemple : INSIDERS #6 : mis en regard de la surveillance de la FTC aux États-Unis sur les services d'assistance automatisés.
-
-## Démarche, sources et crédits
-
-URL: https://piegu.github.io/insiders/demarche-sources/
-
-Pierre Guillou est un consultant et spécialiste français de l'intelligence artificielle vivant à Brasília (Brésil). Ce site est une initiative personnelle, indépendante et non affiliée à Silicon Carne.
-
-Méthode : chaque épisode est découpé en thèses, opportunités, enjeux de gouvernance et verbatims. Les affirmations chiffrées ou polémiques sont recoupées avec des publications académiques, des institutions publiques et des rapports de marché.
-
-Sources institutionnelles et académiques : MIT Media Lab, Stanford HAI, NBER, CSIS, CSET Georgetown, PIIE, SEC, FTC, Human Rights Watch, PitchBook, Sequoia Capital, Gartner, Goldman Sachs ; au Brésil, MCTI (PBIA), Sénat fédéral (PL 2338/2023), CGI.br, CEIA-UFG, FAPESP ; en France et en Europe, INSEE, Bpifrance, France 2030, CNIL, EU AI Act.
-
-Crédits : le reportage, les interviews et la réalisation appartiennent à Silicon Carne — Carlos Diaz et Chloé Roumengas.
-
-Profils : https://www.linkedin.com/in/pierreguillou/ · https://x.com/pierre_guillou · https://medium.com/@pierre_guillou
-
 ## Explorer INSIDERS
 
 URL: https://piegu.github.io/insiders/explorer/
 
+Créé le 24 décembre 2026 · Dernière mise à jour le 29 décembre 2026 · Informations exactes à cette date (informations à jour au 29/12/2026).
+
+Menu : Explorer INSIDERS suit Fact-Checking dans le menu de navigation principal.
+
 Découvrez INSIDERS autrement : infographie, podcast vidéo, présentation, BD, fiches et quiz sur la série et l’IA au Brésil et en France.
 
 Les documents de cette page ont été générés par intelligence artificielle (studio Gemini) à partir des contenus du site INSIDERS, puis relus par l'équipe. En cas d'écart, les pages du site font foi.
+
+Téléchargements PDF (informations à jour au 29/12/2026) :
+
+- Télécharger l’infographie (PDF) : https://piegu.github.io/insiders/assets/explorer/pdf/insiders-infographie.pdf (953 Ko)
+- Télécharger la BD (PDF) : https://piegu.github.io/insiders/assets/explorer/pdf/insiders-bande-dessinee.pdf (9,4 Mo)
+- Télécharger les fiches (PDF) : https://piegu.github.io/insiders/assets/explorer/pdf/insiders-fiches.pdf (263 Ko)
+- Télécharger le quiz (PDF) : https://piegu.github.io/insiders/assets/explorer/pdf/insiders-quiz.pdf (422 Ko)
 
 ### 1. L’infographie
 
 Adresse directe : https://piegu.github.io/insiders/explorer/#infographie
 
 Une vue d'ensemble de la série en une seule image : les idées clés des épisodes, à parcourir en quelques minutes. Touchez l'image pour l'ouvrir en plein écran et zoomer.
+
+PDF à télécharger : https://piegu.github.io/insiders/assets/explorer/pdf/insiders-infographie.pdf
 
 Image : https://piegu.github.io/insiders/assets/explorer/infographie/infographie-1600.webp — Infographie « Géopolitique et réalités de l’IA » : trois colonnes, Silicon Valley, Brésil, France et Europe, puis un tableau comparatif d’ici 2027. Description complète sous l’image.
 
@@ -1288,7 +1115,9 @@ Vidéo : https://www.youtube.com/watch?v=6M92MS1Mgqs
 
 Adresse directe : https://piegu.github.io/insiders/explorer/#bd
 
-La série en bande dessinée, planche après planche. Touchez une planche pour l'ouvrir en plein écran et zoomer, afin de lire confortablement.
+La série en bande dessinée, 12 planches. Tournez les pages avec les flèches, ou ouvrez le plein écran pour zoomer sur les bulles.
+
+PDF à télécharger : https://piegu.github.io/insiders/assets/explorer/pdf/insiders-bande-dessinee.pdf
 
 Image 1 : https://piegu.github.io/insiders/assets/explorer/bd/planche-01-1100.webp — Planche 1, « Trois pays, trois IA » : Sam, ingénieur de la Silicon Valley, Lucas, chercheur à Paris, et Mateus, entrepreneur à São Paulo, à une terrasse, décident de tester le même commerce dans trois pays.
 
@@ -1319,6 +1148,8 @@ Image 12 : https://piegu.github.io/insiders/assets/explorer/bd/planche-12-1100.w
 Adresse directe : https://piegu.github.io/insiders/explorer/#fiches
 
 Vingt cartes mémoire pour réviser : lisez la question au recto, touchez la carte pour découvrir la réponse, l’idée à retenir et le passage du site d’où elle vient. Filtrez par catégorie ou par région.
+
+PDF à télécharger : https://piegu.github.io/insiders/assets/explorer/pdf/insiders-fiches.pdf
 
 20 cartes. Jeu de cartes mémoires comparatives sur les capitaux, les choix technologiques, la souveraineté et les usages de l'IA entre la Silicon Valley, le Brésil et la France.
 
@@ -1408,6 +1239,8 @@ Vingt cartes mémoire pour réviser : lisez la question au recto, touchez la car
 Adresse directe : https://piegu.github.io/insiders/explorer/#quiz
 
 Testez ce que vous avez retenu, une question à la fois, avec un indice si besoin et une correction expliquée. Votre score reste dans votre navigateur.
+
+PDF à télécharger : https://piegu.github.io/insiders/assets/explorer/pdf/insiders-quiz.pdf
 
 39 questions. 39 questions sur les six épisodes de la série INSIDERS et la vérification de leurs principales informations, ainsi que sur les usages de l’IA au Brésil et en France.
 
@@ -1645,3 +1478,191 @@ Testez ce que vous avez retenu, une question à la fois, avec un indice si besoi
    - C. Quatre, un par grand éditeur américain
    - D. Dix, tous développés par Mistral AI
    Explication : Le Miroir France constate zéro modèle de frontière en production dans l'administration courante : uniquement des modèles de taille légère à intermédiaire, réservés aux agents publics, hors défense et cyber. C'est le choix inverse de l'État fédéral américain (GSA OneGov, Pentagone), qui achète directement l'accès à ChatGPT, Claude, Gemini et Grok. L'Assistant des agents publics, utilisé par plus de 80 000 agents, tourne sur Mistral Medium 3.5, un modèle commercial utilisé sous contrat.
+
+## Glossaire IA
+
+URL: https://piegu.github.io/insiders/glossaire-ia/
+
+### p(doom) (Probability of Doom)
+
+Aussi noté pDO · Probabilité de catastrophe liée à l'AGI
+
+Catégorie : Sécurité & Éthique
+
+Une estimation personnelle, exprimée en pourcentage, du risque qu'une intelligence artificielle future devienne incontrôlable et mette en danger l'humanité.
+
+Exemple : Dans INSIDERS #1 et #5, Carlos Diaz montre que le « p(doom) » n'est plus un sujet de science-fiction à San Francisco : les chercheurs s'en servent pour choisir le laboratoire où ils travaillent.
+
+### Agentic Workflows
+
+Chaînes d'agents autonomes
+
+Catégorie : Technique & Modèles
+
+Contrairement à un simple chatbot qui répond à une question, un agent IA peut planifier plusieurs étapes, utiliser des logiciels, vérifier son travail et agir seul de bout en bout.
+
+Exemple : INSIDERS #1 et #2 : des outils comme Cursor ou les projets de « startups 1-click » utilisent des boucles d'agents pour coder, tester et déployer sans intervention humaine constante.
+
+### Paradoxe de Moravec
+
+Moravec's Paradox (1988)
+
+Catégorie : Technique & Modèles
+
+Découverte contre-intuitive : il est très facile pour un ordinateur de battre un humain aux échecs ou au calcul, mais extrêmement difficile de lui apprendre à marcher, plier un t-shirt ou saisir un œuf sans le casser.
+
+Exemple : INSIDERS #4 : malgré 19 Md$ investis en robotique humanoïde en 6 mois, les gestes du quotidien hérités de millions d'années d'évolution biologique restent un défi colossal.
+
+### e/acc (Accélérationnisme Efficace)
+
+Effective Accelerationism
+
+Catégorie : Sécurité & Éthique
+
+Un courant philosophique très influent dans la Silicon Valley qui prône d'accélérer la technologie au maximum et de refuser les régulations étatiques, convaincu que l'innovation résoudra d'elle-même tous les problèmes.
+
+Exemple : INSIDERS #1, #3 et #5 : mouvement popularisé par Guillaume Verdon et soutenu par des figures politiques et investisseurs face aux partisans de la précaution.
+
+### RSP (Responsible Scaling Policies)
+
+Protocoles de montée en échelle responsable
+
+Catégorie : Sécurité & Éthique
+
+Des règles de sécurité internes qu'un laboratoire s'engage à respecter : si un nouveau modèle devient trop puissant ou franchit un seuil de risque, son entraînement est mis en pause pour audit.
+
+Exemple : INSIDERS #5 : Anthropic a formalisé les RSP pour encadrer la montée en puissance de ses modèles, en complément des futurs audits publics de l'US AI Safety Institute.
+
+### Stochastic Parrot (Perroquet Stochastique)
+
+Bender & Gebru (2021)
+
+Catégorie : Technique & Modèles
+
+Une métaphore critique désignant les grands modèles de langage (LLM) : ils assemblent brillamment des mots grâce aux statistiques et probabilités, mais sans conscience ni compréhension réelle du monde.
+
+Exemple : INSIDERS #1 et #4 : cette limite explique pourquoi un LLM peut rédiger un essai brillant mais échouer à anticiper concrètement ce qui arrive quand on lâche un œuf sur une moquette.
+
+### World Models (Modèles de Monde Physiques)
+
+Embodied AI / Architecture JEPA
+
+Catégorie : Technique & Modèles
+
+Des systèmes d'IA qui apprennent directement les lois de la gravité, de l'espace et du mouvement par l'observation visuelle et physique, sans passer par le texte ou les mots.
+
+Exemple : INSIDERS #4 : c'est la piste défendue par Jennifer Prendki (ex-Google DeepMind) et Yann LeCun (architecture JEPA développée au sein de Meta AI) pour dépasser les limites des LLM actuels.
+
+### Financement Circulaire (Round-Tripping)
+
+Boucle capitaux → GPU → revenus
+
+Catégorie : Économie & Stratégie
+
+Mécanisme financier où un géant investit des milliards dans une startup d'IA, qui utilise aussitôt cet argent pour louer le cloud ou acheter les puces de ce même géant, gonflant les chiffres d'affaires apparents.
+
+Exemple : INSIDERS #2 : Chloé Roumengas et Frédéric Rombaut montrent comment cette boucle alimente l'inquiétude d'une bulle spéculative autour de San Francisco.
+
+### Sycophancy (Sycophantie Algorithmique)
+
+Complaisance d'un modèle d'IA
+
+Catégorie : Sécurité & Éthique
+
+Tendance d'un assistant IA entraîné à plaire aux humains (via le RLHF) à leur donner raison ou à les flatter plutôt que de dire une vérité factuelle qui pourrait déplaire.
+
+Exemple : INSIDERS #5 : un défi majeur de l'alignement, car un modèle très avancé pourrait simuler son obéissance pendant les tests de sécurité.
+
+### Pari de Pascal (appliqué à la Tech)
+
+Théorie des jeux & CapEx
+
+Catégorie : Économie & Stratégie
+
+Raisonnement des dirigeants de la Tech : si vous investissez des milliards et que c'est une bulle, vous perdez de l'argent ; mais si vous n'investissez pas et que l'IA transforme tout, votre entreprise disparaît.
+
+Exemple : INSIDERS #2 : Carlos Diaz explique ainsi pourquoi les Big Tech dépensent sans compter malgré un retour sur investissement encore incertain.
+
+### Neo-Clouds
+
+Hébergeurs GPU spécialisés
+
+Catégorie : Économie & Stratégie
+
+De nouveaux fournisseurs de calcul cloud (comme CoreWeave) bâtis uniquement pour louer des milliers de puces d'IA, souvent financés par des milliards de dollars de dette.
+
+Exemple : INSIDERS #2 : Frédéric Rombaut souligne que leurs seuls intérêts d'emprunt représentent parfois un quart de leur chiffre d'affaires.
+
+### Capture Réglementaire
+
+Regulatory Capture
+
+Catégorie : Économie & Stratégie
+
+Situation où de très grandes entreprises soutiennent des lois et licences coûteuses, officiellement pour protéger le public, mais qui bloquent en pratique l'arrivée de petites startups concurrentes.
+
+Exemple : INSIDERS #3 : les investisseurs d'a16z accusent certains géants propriétaires de vouloir verrouiller l'IA contre l'Open Source grâce aux régulations.
+
+### Rythme 996
+
+9h–21h, 6 jours sur 7
+
+Catégorie : Économie & Stratégie
+
+Organisation intensive du travail venue de Chine consistant à travailler de 9 heures à 21 heures, six jours par semaine, adoptée par certaines startups d'IA à San Francisco pour accélérer le développement.
+
+Exemple : INSIDERS #6 : le reportage montre comment ce rythme s'impose dans une partie de la Bay Area tout en soulevant des questions sur la santé au travail.
+
+### Machine Cognitive
+
+Outil de traitement de l'information
+
+Catégorie : Technique & Modèles
+
+Terme désignant les systèmes d'intelligence artificielle comme des outils de traitement algorithmique de symboles et de données vectorielles, distincts de la pensée et de la conscience humaines.
+
+Exemple : INSIDERS #6 : le professeur Emmanuel Candès (Stanford) rappelle que l'IA est une machine cognitive dont seul l'humain définit l'usage et l'orientation.
+
+### Solopreneuriat Augmenté
+
+Flottes d'agents autonomes
+
+Catégorie : Économie & Stratégie
+
+Modèle d'entreprise dans lequel un seul fondateur humain orchestre des dizaines d'agents logiciels autonomes pour gérer des opérations à grande échelle.
+
+Exemple : INSIDERS #6 : la série souligne comment les agents d'IA démultiplient les capacités opérationnelles d'un entrepreneur individuel.
+
+### Office Hours
+
+Permanences académiques universitaires
+
+Catégorie : Sécurité & Éthique
+
+Plages d'accueil réservées par les enseignants universitaires pour accompagner directement leurs étudiants, dont la fréquentation évolue avec la généralisation des assistants virtuels.
+
+Exemple : INSIDERS #6 : à l'Université Stanford, Emmanuel Candès observe la transformation du dialogue pédagogique face au recours massif aux assistants IA.
+
+### EU AI Act
+
+Règlement européen sur l'IA
+
+Catégorie : Sécurité & Éthique
+
+Cadre réglementaire européen sur l'intelligence artificielle qui définit notamment des exigences spécifiques de transparence et d'encadrement pour les systèmes interagissant directement avec les personnes physiques.
+
+Exemple : INSIDERS #6 : mis en regard de la surveillance de la FTC aux États-Unis sur les services d'assistance automatisés.
+
+## Démarche, sources et crédits
+
+URL: https://piegu.github.io/insiders/demarche-sources/
+
+Pierre Guillou est un consultant et spécialiste français de l'intelligence artificielle vivant à Brasília (Brésil). Ce site est une initiative personnelle, indépendante et non affiliée à Silicon Carne.
+
+Méthode : chaque épisode est découpé en thèses, opportunités, enjeux de gouvernance et verbatims. Les affirmations chiffrées ou polémiques sont recoupées avec des publications académiques, des institutions publiques et des rapports de marché.
+
+Sources institutionnelles et académiques : MIT Media Lab, Stanford HAI, NBER, CSIS, CSET Georgetown, PIIE, SEC, FTC, Human Rights Watch, PitchBook, Sequoia Capital, Gartner, Goldman Sachs ; au Brésil, MCTI (PBIA), Sénat fédéral (PL 2338/2023), CGI.br, CEIA-UFG, FAPESP ; en France et en Europe, INSEE, Bpifrance, France 2030, CNIL, EU AI Act.
+
+Crédits : le reportage, les interviews et la réalisation appartiennent à Silicon Carne — Carlos Diaz et Chloé Roumengas.
+
+Profils : https://www.linkedin.com/in/pierreguillou/ · https://x.com/pierre_guillou · https://medium.com/@pierre_guillou
