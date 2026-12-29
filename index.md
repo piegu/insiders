@@ -9,12 +9,12 @@ alternates:
   fr: https://piegu.github.io/insiders/
   pt-BR: https://piegu.github.io/insiders/pt-br/
 datePublished: 2026-12-24
-dateModified: 2026-12-28
+dateModified: 2026-12-29
 ---
 
 # INSIDERS — IA dans la Silicon Valley, Brésil & France
 
-Site créé le 24 décembre 2026 · Dernière mise à jour le 28 décembre 2026.
+Site créé le 24 décembre 2026 · Dernière mise à jour le 29 décembre 2026.
 
 Dossier d'Investigation & Vérification Scientifique
 

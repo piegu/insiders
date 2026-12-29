@@ -1,0 +1,201 @@
+{
+  "title": "Flashcards — Comparatif IA : Silicon Valley, Brésil & France",
+  "description": "Jeu de cartes mémoires comparatives sur les capitaux, les choix technologiques, la souveraineté et les usages de l'IA entre la Silicon Valley, le Brésil et la France.",
+  "total_cards": 20,
+  "regions": [
+    "Silicon Valley",
+    "France / Europe",
+    "Brésil",
+    "France",
+    "Comparatif Global"
+  ],
+  "categories": [
+    "Capital & Financement",
+    "Choix Technologiques & Architecture",
+    "Souveraineté Nationale & Régulation",
+    "Usages & Vectorisation",
+    "Perspectives & trajectoires"
+  ],
+  "flashcards": [
+    {
+      "id": 1,
+      "category_index": 0,
+      "region_index": 0,
+      "front": "Quel est l'ordre de grandeur du capital-risque et des investissements d'infrastructure IA aux États-Unis ?",
+      "back": "Le capital-risque IA des États-Unis atteint 285,9 Md$ en 2025, soit 13,7 fois celui de l'Europe (Stanford AI Index 2026). Côté infrastructure, le CapEx 2026 des 5 principaux hyperscalers US est estimé à ~790 Md$, alors que l'IA génère ~150 Md$ d'ARR contre 2 500 Md$ nécessaires dans 5 ans pour rentabiliser les investissements.",
+      "key_takeaway": "Hyper-capitalisation, course au compute et écart massif entre revenus actuels et investissements.",
+      "source": "https://piegu.github.io/insiders/miroir-bresil/#br-sec-invest"
+    },
+    {
+      "id": 2,
+      "category_index": 0,
+      "region_index": 1,
+      "front": "Comment se compare le capital-risque IA en Europe face aux États-Unis ?",
+      "back": "L'Europe (UE + Royaume-Uni) accuse un déficit financier massif : 20,9 Md$ de capital-risque IA en 2025, contre 285,9 Md$ aux États-Unis (Stanford AI Index 2026). La France s'appuie sur ses champions, comme Mistral AI (Série D de 3 Md€, sept. 2026), et sur l'investissement public (Bpifrance : 240 M€ investis en capital développement dans l'IA en 2025).",
+      "key_takeaway": "Sous-capitalisation relative de l'Europe face aux tours de table américains en dizaines de milliards.",
+      "source": "https://piegu.github.io/insiders/miroir-bresil/#br-sec-invest"
+    },
+    {
+      "id": 3,
+      "category_index": 0,
+      "region_index": 2,
+      "front": "Quelle est la logique de financement et de création de valeur de l'IA au Brésil ?",
+      "back": "Le Brésil ne finance pas de modèles géants : face aux 790 Md$ de CapEx des 5 hyperscalers US en 2026, il attire des data centers en énergie renouvelable. Faute de milliards à brûler, 94 % du capital IA brésilien va à des entreprises AI-native applicatives, et ses startups misent sur l'adoption mobile (WhatsApp, Pix).",
+      "key_takeaway": "Optimisation des capitaux axée sur l'usage mobile plutôt que sur l'infrastructure lourde.",
+      "source": "https://piegu.github.io/insiders/miroir-bresil/#br-sec-invest"
+    },
+    {
+      "id": 4,
+      "category_index": 1,
+      "region_index": 0,
+      "front": "Quels sont les choix technologiques dominants dans la Silicon Valley en 2026 ?",
+      "back": "La Silicon Valley mise sur les agents autonomes (Agentic Workflows), qui ouvrent une économie Agent-to-Agent (A2A) où les agents d'entreprises distinctes négocient entre eux, et sur les assistants conversationnels vocaux (ChatGPT, GPT-4o). Ses grands labos (OpenAI, Anthropic) captent l'essentiel des capitaux : en 2026, ils ont à eux seuls levé 228 Md$ jusqu'au 7 décembre.",
+      "key_takeaway": "Agents autonomes, économie A2A et assistants vocaux, portés par des capitaux concentrés.",
+      "source": "https://piegu.github.io/insiders/episodes/1-au-coeur-silicon-valley/#ep-theses"
+    },
+    {
+      "id": 5,
+      "category_index": 1,
+      "region_index": 3,
+      "front": "Quelle est la position réelle de la France concernant l'Open Source et la technologie des modèles ?",
+      "back": "La France soutient des acteurs open-weight et open-science (Mistral AI, Kyutai, LightOn). Dans l'État, la pratique est un socle multi-modèles pragmatique : le catalogue Albert API compte 10 modèles, dont 8 à poids ouverts (américains, chinois et français) et 2 modèles Mistral classés « Propriétaire » ; L'Assistant tourne principalement sur Mistral Medium 3.5, sous contrat.",
+      "key_takeaway": "Soutien industriel à l'open-weight, et dans l'État un socle multi-modèles hébergé en France.",
+      "source": "https://piegu.github.io/insiders/miroir-france/#fr-sec-state"
+    },
+    {
+      "id": 6,
+      "category_index": 1,
+      "region_index": 2,
+      "front": "Comment le Brésil aborde-t-il la technologie des grands modèles de langage (LLM) ?",
+      "back": "Le Brésil développe des modèles souverains ciblés, à l'image de Maritaca AI et de la gamme Sabiá-4. Ces modèles sont spécifiquement entraînés et ajustés pour la langue portugaise, le droit et les institutions brésiliennes avec inférence locale.",
+      "key_takeaway": "Souveraineté ciblée par la spécialisation linguistique et sectorielle.",
+      "source": "https://piegu.github.io/insiders/miroir-bresil/#br-sec-startups"
+    },
+    {
+      "id": 7,
+      "category_index": 2,
+      "region_index": 0,
+      "front": "Quelle est la doctrine de souveraineté et de régulation prônée par la Tech californienne ?",
+      "back": "Les accélérationnistes (e/acc) prônent d'accélérer la technologie et de refuser les régulations étatiques. La Tech s'est rapprochée de la Maison-Blanche sur fond de techno-conservatisme et de révolte contre la FTC, et les États-Unis mènent une course à la dérégulation pour garder l'avance technologique face à la Chine.",
+      "key_takeaway": "Dérégulation stratégique au service de la dominance industrielle des Big Tech.",
+      "source": "https://piegu.github.io/insiders/glossaire-ia/#gl-e-acc-accelerationnisme-efficace"
+    },
+    {
+      "id": 8,
+      "category_index": 2,
+      "region_index": 3,
+      "front": "Quel est l'atout stratégique majeur de la France pour héberger le Compute souverain en Europe ?",
+      "back": "La France dispose d'un mix électrique à 95,2 % bas carbone (dont 68,1 % d'origine nucléaire). Cela offre un avantage concurrentiel déterminant pour alimenter les centres de données gourmands en énergie sans compromettre les objectifs climatiques.",
+      "key_takeaway": "Puissance énergétique nucléaire décarbonée comme pilier du Compute souverain.",
+      "source": "https://piegu.github.io/insiders/miroir-france/#fr-sec-summary"
+    },
+    {
+      "id": 9,
+      "category_index": 2,
+      "region_index": 2,
+      "front": "Comment le Brésil défend-il sa souveraineté numérique face aux Big Tech ?",
+      "back": "Vu de Brasília, la souveraineté se joue dans un bras de fer concret avec les Big Tech : le CADE a ordonné de rétablir l'accès des agents IA rivaux sur WhatsApp face à Meta. Le débat porte aussi sur la souveraineté des données nationales, et le PL 2338 tente une troisième voie entre l'EU AI Act et la dérégulation américaine.",
+      "key_takeaway": "Souveraineté des données, régulation des plateformes et troisième voie réglementaire.",
+      "source": "https://piegu.github.io/insiders/miroir-bresil/#br-sec-law"
+    },
+    {
+      "id": 10,
+      "category_index": 3,
+      "region_index": 2,
+      "front": "Par quel canal l'IA s'est-elle largement diffusée au Brésil ?",
+      "back": "WhatsApp, véritable système d'exploitation du pays, est le canal d'entrée des agents IA : le Brésil a été choisi parmi les tout premiers marchés mondiaux pour le lancement de Meta Muse le 3 décembre 2026, aux côtés d'agents comme Zapia, Luzia et Magie. Des agents branchés sur WhatsApp + Pix couvrent le commerce, la santé, l'immobilier et la finance.",
+      "key_takeaway": "Adoption populaire massive des agents IA intégrés à WhatsApp.",
+      "source": "https://piegu.github.io/insiders/episodes/1-au-coeur-silicon-valley/#ep-miroir-bresil"
+    },
+    {
+      "id": 11,
+      "category_index": 3,
+      "region_index": 0,
+      "front": "Quels nouveaux modes de vie et d'organisation du travail l'IA engendre-t-elle à San Francisco ?",
+      "back": "L'IA favorise le solopreneuriat augmenté : un seul fondateur humain orchestre des dizaines d'agents logiciels autonomes. Une minorité visible de startups IA de San Francisco adopte le rythme 996 venu de Chine (9h-21h, 6j/7). L'essor des compagnons vocaux grand public soulève aussi une interrogation sur la dépendance relationnelle.",
+      "key_takeaway": "Solopreneuriat assisté par agents, rythme 996 minoritaire et dépendance relationnelle.",
+      "source": "https://piegu.github.io/insiders/episodes/6-silicon-valley-bien/#ep-miroir-france"
+    },
+    {
+      "id": 12,
+      "category_index": 3,
+      "region_index": 3,
+      "front": "Quel est le constat sur le déploiement de l'IA au sein des administrations d'État en France ?",
+      "back": "Il existe un grand écart entre le discours souverainiste et la réalité : l'État a bâti un socle multi-modèles pragmatique, hébergé en France sur des clouds qualifiés SecNumCloud. Sur les 10 modèles du catalogue Albert API, 6 proviennent d'éditeurs étrangers (américains et chinois), et aucun modèle de frontière n'est en production dans l'administration courante.",
+      "key_takeaway": "Souveraineté par l'hébergement et la réversibilité plutôt que par la nationalité des modèles.",
+      "source": "https://piegu.github.io/insiders/miroir-france/#fr-sec-state"
+    },
+    {
+      "id": 13,
+      "category_index": 4,
+      "region_index": 3,
+      "front": "Quel est l'enjeu du compute pour la France ?",
+      "back": "La France s'appuie sur le supercalculateur public Jean Zay (puissance IA multipliée par 4 en mai 2025) et sur AI Factory France (EuroHPC). Ses capacités de calcul restent modestes face aux méga-clusters américains, et les projets de data centers dépendent des délais de raccordement. Mistral AI a obtenu un prêt de 229 M€ pour son centre de calcul aux Ulis, garanti à 50 % (114,5 M€) par l'État.",
+      "key_takeaway": "Le calcul public et les délais de raccordement conditionnent l'échelle française.",
+      "source": "https://piegu.github.io/insiders/episodes/2-bulle-ia/#ep-miroir-france"
+    },
+    {
+      "id": 14,
+      "category_index": 4,
+      "region_index": 3,
+      "front": "Quel enjeu de responsabilité juridique posent les agents autonomes ?",
+      "back": "Dès INSIDERS #1, la question est posée : quand des startups promettent la création d'entreprise en un clic, « qui aura la responsabilité quand l'IA se trompera ? ». Face à des machines cognitives guidées par les incitations économiques, conserver l'arbitrage humain final reste essentiel.",
+      "key_takeaway": "Responsabilité juridique des agents et maintien de l'arbitrage humain.",
+      "source": "https://piegu.github.io/insiders/episodes/1-au-coeur-silicon-valley/#ep-verbatims"
+    },
+    {
+      "id": 15,
+      "category_index": 4,
+      "region_index": 2,
+      "front": "Quelle place le Brésil occupe-t-il dans les agents IA du quotidien ?",
+      "back": "Le Brésil est un laboratoire mondial des agents du quotidien : sur WhatsApp, Meta Muse, Zapia, Luzia et Magie illustrent une adoption massive, y compris pour les paiements Pix. Il doit encore transformer cette adoption fulgurante en valeur locale, formation de talents et cadre juridique équilibré ; le vote final du PL 2338 est reporté à février 2027.",
+      "key_takeaway": "Laboratoire mondial des agents du quotidien, ancrés dans WhatsApp et Pix.",
+      "source": "https://piegu.github.io/insiders/episodes/1-au-coeur-silicon-valley/#ep-miroir-bresil"
+    },
+    {
+      "id": 16,
+      "category_index": 4,
+      "region_index": 0,
+      "front": "Quel risque économique pèse sur la Silicon Valley ?",
+      "back": "L'IA génère ~150 Md$ d'ARR contre 2 500 Md$ nécessaires dans 5 ans pour rentabiliser les investissements (×16). Ce découplage, le financement circulaire et les Neo-Clouds très endettés comme CoreWeave nourrissent le débat sur une bulle, même si une surcapacité en GPU laisserait une infrastructure durable.",
+      "key_takeaway": "Écart de rentabilité entre revenus actuels et CapEx, et débat sur la bulle.",
+      "source": "https://piegu.github.io/insiders/episodes/2-bulle-ia/#ep-theses"
+    },
+    {
+      "id": 17,
+      "category_index": 1,
+      "region_index": 3,
+      "front": "Quelle place la France donne-t-elle aux modèles ouverts dans sa stratégie IA ?",
+      "back": "La France a fait des modèles ouverts un axe stratégique : Mistral AI sur l'open-weight, le laboratoire à but non lucratif Kyutai (~300 M€) sur l'open-science, et Hugging Face comme plateforme mondiale. Dans l'État, le catalogue Albert API compte 10 modèles : 8 à poids ouverts et 2 modèles Mistral classés « Propriétaire ».",
+      "key_takeaway": "Open-weight et open-science comme levier stratégique français.",
+      "source": "https://piegu.github.io/insiders/episodes/3-tech-pouvoir-trump-musk-thiel/#ep-miroir-france"
+    },
+    {
+      "id": 18,
+      "category_index": 2,
+      "region_index": 4,
+      "front": "Quelle est la différence fondamentale d'approche réglementaire entre l'UE et les USA ?",
+      "back": "L'Union Européenne mise sur la régulation par les risques avec l'EU AI Act pour protéger la vie privée et la sécurité, tandis que les États-Unis favorisent l'expérimentation marché et l'empilement de capital pour accélérer la domination.",
+      "key_takeaway": "Principe de précaution européen contre accélérationnisme industriel américain.",
+      "source": "https://piegu.github.io/insiders/miroir-bresil/#br-sec-law"
+    },
+    {
+      "id": 19,
+      "category_index": 3,
+      "region_index": 4,
+      "front": "Comment l'interface utilisateur de l'IA varie-t-elle entre la Silicon Valley, le Brésil et la France ?",
+      "back": "Silicon Valley : assistants vocaux et personnels comme interface du quotidien (ChatGPT, GPT-4o). Brésil : messagerie mobile, WhatsApp servant de canal aux agents personnels. France : déploiements surtout professionnels, comme Nabla, assistant clinique des médecins, et Dust, agents connectés aux connaissances d'entreprise.",
+      "key_takeaway": "Vocal aux USA, messagerie mobile au Brésil, usages professionnels en France.",
+      "source": "https://piegu.github.io/insiders/episodes/6-silicon-valley-bien/#ep-miroir-france"
+    },
+    {
+      "id": 20,
+      "category_index": 4,
+      "region_index": 4,
+      "front": "Quelle est la synthèse des trajectoires IA des trois régions ?",
+      "back": "USA : course au compute et aux agents A2A, avec un écart entre revenus actuels et CapEx. Brésil : laboratoire mondial des agents du quotidien, portés par WhatsApp et Pix. France : socle multi-modèles pragmatique hébergé en France, qui privilégie la maîtrise des données et la réversibilité, face à des capacités de calcul modestes.",
+      "key_takeaway": "Trois modèles complémentaires : capital et compute (USA), agilité d'usage (Brésil), maîtrise des données et règles (France).",
+      "source": "https://piegu.github.io/insiders/miroir-france/#fr-sec-summary"
+    }
+  ]
+}

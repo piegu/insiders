@@ -2,9 +2,9 @@
 
 > Exploration et fact-checking sourcé par Pierre Guillou (Français vivant à Brasília) sur la réalité de l'IA présentée dans les 6 épisodes d'INSIDERS (Silicon Carne, Nov./Déc. 2026), avec miroirs Brésil et France.
 
-Les 14 pages sont pré-rendues en HTML statique. La version intégrale du contenu éditorial (y compris les miroirs Brésil et France de chaque épisode) est disponible dans llms-full.txt.
+Les 15 pages sont pré-rendues en HTML statique. La version intégrale du contenu éditorial (y compris les miroirs Brésil et France de chaque épisode) est disponible dans llms-full.txt.
 
-Site créé le : 2026-12-24 (24 décembre 2026). Dernière mise à jour : 2026-12-28 (28 décembre 2026).
+Site créé le : 2026-12-24 (24 décembre 2026). Dernière mise à jour : 2026-12-29 (29 décembre 2026).
 
 ## Pages
 
@@ -22,6 +22,7 @@ Site créé le : 2026-12-24 (24 décembre 2026). Dernière mise à jour : 2026-1
 - [Annuaire INSIDERS : 516 intervenants, startups et labos](https://piegu.github.io/insiders/annuaire/): Index complet A–Z des 516 personnalités, entreprises, fonds et institutions cités dans INSIDERS (Silicon Valley, Brésil, France), filtrable par pays.
 - [Glossaire IA INSIDERS : 17 définitions clés expliquées](https://piegu.github.io/insiders/glossaire-ia/): 17 définitions claires et illustrées des concepts clés d'INSIDERS : AGI, p(doom), paradoxe de Moravec, agents IA, CapEx, alignement et souveraineté.
 - [Démarche, sources et crédits — INSIDERS par Pierre Guillou](https://piegu.github.io/insiders/demarche-sources/): Méthodologie de vérification, profil de Pierre Guillou (Français vivant à Brasília), sources institutionnelles, crédits Silicon Carne et formulaire.
+- [Explorer INSIDERS : infographie, podcast, BD, fiches et quiz](https://piegu.github.io/insiders/explorer/): Découvrez INSIDERS autrement : infographie, podcast vidéo, présentation, BD, fiches et quiz sur la série et l’IA au Brésil et en France.
 
 ## Optional
 
@@ -38,7 +39,8 @@ Langue principale : français (fr, à la racine https://piegu.github.io/insiders
 
 ### Manifeste
 
-- [Manifeste JSON](https://piegu.github.io/insiders/api/index.json): langues disponibles (fr, pt-BR) et prévues (en), 14 pages (HTML + Markdown) et endpoints de chaque langue.
+- [Manifeste JSON](https://piegu.github.io/insiders/api/index.json): langues disponibles (fr, pt-BR) et prévues (en), 15 pages en français et 14 en portugais du Brésil (HTML + Markdown) et endpoints de chaque langue.
+- [explorer.json](https://piegu.github.io/insiders/api/fr/explorer.json): les formats d’Explorer INSIDERS (infographie, vidéos, BD, fiches, quiz) et les questions du quiz.
 
 ### Endpoints JSON (fr)
 
@@ -65,6 +67,7 @@ Langue principale : français (fr, à la racine https://piegu.github.io/insiders
 - [Annuaire INSIDERS : 516 intervenants, startups et labos](https://piegu.github.io/insiders/annuaire/index.md): version Markdown de https://piegu.github.io/insiders/annuaire/
 - [Glossaire IA INSIDERS : 17 définitions clés expliquées](https://piegu.github.io/insiders/glossaire-ia/index.md): version Markdown de https://piegu.github.io/insiders/glossaire-ia/
 - [Démarche, sources et crédits — INSIDERS par Pierre Guillou](https://piegu.github.io/insiders/demarche-sources/index.md): version Markdown de https://piegu.github.io/insiders/demarche-sources/
+- [Explorer INSIDERS : infographie, podcast, BD, fiches et quiz](https://piegu.github.io/insiders/explorer/index.md): version Markdown de https://piegu.github.io/insiders/explorer/
 
 ### Paramètres d’URL
 

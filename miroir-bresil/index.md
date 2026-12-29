@@ -9,12 +9,12 @@ alternates:
   fr: https://piegu.github.io/insiders/miroir-bresil/
   pt-BR: https://piegu.github.io/insiders/pt-br/espelho-brasil/
 datePublished: 2026-12-24
-dateModified: 2026-12-28
+dateModified: 2026-12-29
 ---
 
 # Miroir Brésil IA : 8 dossiers, usages, startups et lois
 
-Site créé le 24 décembre 2026 · Dernière mise à jour le 28 décembre 2026.
+Site créé le 24 décembre 2026 · Dernière mise à jour le 29 décembre 2026.
 
 Miroir Brésil · Le regard d'un Français vivant à Brasília
 
@@ -24,7 +24,7 @@ Face à Carlos Diaz et Chloé Roumengas qui racontent depuis San Francisco comme
 
 ## En bref
 
-Site créé le 24 décembre 2026 · Mis à jour le 28 décembre 2026
+Site créé le 24 décembre 2026 · Mis à jour le 29 décembre 2026
 
 - 75,6 % — Adoption IA mobile : Utilisateurs smartphone IA (Mobile Time, juin 2026) · 50,2 M d'usagers (32 % internautes, TIC Domicílios 2025) · 77 % Bain (mars 2026).
 

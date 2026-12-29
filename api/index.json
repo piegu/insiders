@@ -4,9 +4,9 @@
     "url": "https://piegu.github.io/insiders/",
     "description": "Exploration et fact-checking sourcé par Pierre Guillou sur la réalité de l'IA présentée dans les 6 épisodes d'INSIDERS (Silicon Carne, Nov./Déc. 2026) et Miroir Brésil-France: startups, pouvoir et enjeux.",
     "datePublished": "2026-12-24",
-    "dateModified": "2026-12-28",
+    "dateModified": "2026-12-29",
     "createdAt": "2026-12-24",
-    "updatedAt": "2026-12-28"
+    "updatedAt": "2026-12-29"
   },
   "author": {
     "name": "Pierre Guillou",
@@ -182,6 +182,16 @@
             "fr": "https://piegu.github.io/insiders/demarche-sources/",
             "pt-BR": "https://piegu.github.io/insiders/pt-br/metodologia-fontes/"
           }
+        },
+        {
+          "id": "explorer",
+          "title": "Explorer INSIDERS : infographie, podcast, BD, fiches et quiz",
+          "description": "Découvrez INSIDERS autrement : infographie, podcast vidéo, présentation, BD, fiches et quiz sur la série et l’IA au Brésil et en France.",
+          "html": "https://piegu.github.io/insiders/explorer/",
+          "markdown": "https://piegu.github.io/insiders/explorer/index.md",
+          "alternates": {
+            "fr": "https://piegu.github.io/insiders/explorer/"
+          }
         }
       ],
       "endpoints": [
@@ -214,6 +224,11 @@
           "id": "miroir-france",
           "url": "https://piegu.github.io/insiders/api/fr/miroir-france.json",
           "description": "Dossier Miroir France."
+        },
+        {
+          "id": "explorer",
+          "url": "https://piegu.github.io/insiders/api/fr/explorer.json",
+          "description": "Explorer INSIDERS : infographie, vidéos, BD, fiches et quiz, avec les questions du quiz."
         }
       ],
       "queryParams": {
