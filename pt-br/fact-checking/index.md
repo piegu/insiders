@@ -9,12 +9,12 @@ alternates:
   fr: https://piegu.github.io/insiders/fact-checking/
   pt-BR: https://piegu.github.io/insiders/pt-br/fact-checking/
 datePublished: 2026-12-24
-dateModified: 2026-12-28
+dateModified: 2026-12-30
 ---
 
 # Fact-Checking INSIDERS: 13 análises com fontes sobre IA
 
-Site criado em 24 de dezembro de 2026 · Última atualização em 28 de dezembro de 2026.
+Site criado em 24 de dezembro de 2026 · Última atualização em 30 de dezembro de 2026.
 
 Verificação científica e espírito crítico · 13 fichas
 

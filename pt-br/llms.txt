@@ -4,7 +4,7 @@
 
 Cada página é pré-renderizada em HTML estático e acompanhada de um espelho Markdown (index.md) e de uma API JSON estática (/api/pt-br/). A versão integral do conteúdo editorial em português do Brasil está disponível em llms-full.txt.
 
-Site criado em: 2026-12-24 (24 de dezembro de 2026). Última atualização: 2026-12-28 (28 de dezembro de 2026).
+Site criado em: 2026-12-24 (24 de dezembro de 2026). Última atualização: 2026-12-30 (30 de dezembro de 2026).
 
 ## Páginas (pt-BR)
 
@@ -19,6 +19,7 @@ Site criado em: 2026-12-24 (24 de dezembro de 2026). Última atualização: 2026
 - [Espelho Brasil IA: 8 dossiês, usos, startups e leis](https://piegu.github.io/insiders/pt-br/espelho-brasil/): Dossiê completo sobre a IA no Brasil por Pierre Guillou (Brasília): usos, PBIA, PL 2338, startups, data centers, universidades, 9 tabelas e gráfico.
 - [Espelho França IA: usos, investimentos, AI Act e polos](https://piegu.github.io/insiders/pt-br/espelho-franca/): Dossiê completo sobre a IA na França: adoção, rodadas, startups (Mistral AI, Kyutai, Dust), instituições, polos regionais, EU AI Act e 6 tabelas.
 - [Fact-Checking INSIDERS: 13 análises com fontes sobre IA](https://piegu.github.io/insiders/pt-br/fact-checking/): Verificação científica das 13 afirmações-chave da série INSIDERS: MIT, Stanford HAI, NBER, PitchBook, CSIS, Gartner e Goldman Sachs por tema.
+- [Explorer INSIDERS: infográfico, podcast, HQ, flashcards e quiz](https://piegu.github.io/insiders/pt-br/explorer/): Conheça INSIDERS de outro jeito: infográfico, podcast em vídeo, apresentação, história em quadrinhos, flashcards e quiz sobre a série e a IA no Brasil e na França.
 - [Diretório INSIDERS: 516 personalidades, startups e labos](https://piegu.github.io/insiders/pt-br/diretorio/): Índice completo A–Z das 516 personalidades, empresas, fundos e instituições citados em INSIDERS (Vale do Silício, Brasil, França), filtrável por país.
 - [Glossário de IA INSIDERS: 17 definições-chave explicadas](https://piegu.github.io/insiders/pt-br/glossario-ia/): 17 definições claras e ilustradas dos conceitos-chave de INSIDERS: AGI, p(doom), paradoxo de Moravec, agentes de IA, CapEx, alinhamento e soberania.
 - [Metodologia, fontes e créditos — INSIDERS por Pierre Guillou](https://piegu.github.io/insiders/pt-br/metodologia-fontes/): Metodologia de verificação, perfil de Pierre Guillou (francês residente em Brasília), fontes institucionais, créditos Silicon Carne e formulário.
@@ -62,9 +63,16 @@ Idiomas publicados: francês (fr, versão principal em https://piegu.github.io/i
 - [Espelho Brasil IA: 8 dossiês, usos, startups e leis](https://piegu.github.io/insiders/pt-br/espelho-brasil/index.md): versão Markdown de https://piegu.github.io/insiders/pt-br/espelho-brasil/
 - [Espelho França IA: usos, investimentos, AI Act e polos](https://piegu.github.io/insiders/pt-br/espelho-franca/index.md): versão Markdown de https://piegu.github.io/insiders/pt-br/espelho-franca/
 - [Fact-Checking INSIDERS: 13 análises com fontes sobre IA](https://piegu.github.io/insiders/pt-br/fact-checking/index.md): versão Markdown de https://piegu.github.io/insiders/pt-br/fact-checking/
+- [Explorer INSIDERS: infográfico, podcast, HQ, flashcards e quiz](https://piegu.github.io/insiders/pt-br/explorer/index.md): versão Markdown de https://piegu.github.io/insiders/pt-br/explorer/
 - [Diretório INSIDERS: 516 personalidades, startups e labos](https://piegu.github.io/insiders/pt-br/diretorio/index.md): versão Markdown de https://piegu.github.io/insiders/pt-br/diretorio/
 - [Glossário de IA INSIDERS: 17 definições-chave explicadas](https://piegu.github.io/insiders/pt-br/glossario-ia/index.md): versão Markdown de https://piegu.github.io/insiders/pt-br/glossario-ia/
 - [Metodologia, fontes e créditos — INSIDERS por Pierre Guillou](https://piegu.github.io/insiders/pt-br/metodologia-fontes/index.md): versão Markdown de https://piegu.github.io/insiders/pt-br/metodologia-fontes/
+
+### Downloads em PDF do Explorer INSIDERS
+
+- [Baixar o infográfico (PDF)](https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-infografico.pdf): 749 KB, 1 página, informações atualizadas em 30/12/2026.
+- [Baixar os flashcards (PDF)](https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-flashcards.pdf): 272 KB, 6 páginas, informações atualizadas em 30/12/2026.
+- [Baixar o quiz (PDF)](https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-quiz.pdf): 364 KB, 14 páginas, informações atualizadas em 30/12/2026.
 
 ### Parâmetros de URL
 

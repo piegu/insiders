@@ -7,6 +7,7 @@ markdown: https://piegu.github.io/insiders/explorer/index.md
 json: https://piegu.github.io/insiders/api/fr/explorer.json
 alternates:
   fr: https://piegu.github.io/insiders/explorer/
+  pt-BR: https://piegu.github.io/insiders/pt-br/explorer/
 datePublished: 2026-12-24
 dateModified: 2026-12-30
 informationsAJourAu: 2026-12-30

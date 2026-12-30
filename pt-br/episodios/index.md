@@ -9,12 +9,12 @@ alternates:
   fr: https://piegu.github.io/insiders/episodes/
   pt-BR: https://piegu.github.io/insiders/pt-br/episodios/
 datePublished: 2026-12-24
-dateModified: 2026-12-28
+dateModified: 2026-12-30
 ---
 
 # Os 6 episódios de INSIDERS — Vale do Silício e IA analisados
 
-Site criado em 24 de dezembro de 2026 · Última atualização em 28 de dezembro de 2026.
+Site criado em 24 de dezembro de 2026 · Última atualização em 30 de dezembro de 2026.
 
 Série documental · 6 episódios completos
 

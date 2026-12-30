@@ -9,12 +9,12 @@ alternates:
   fr: https://piegu.github.io/insiders/episodes/1-au-coeur-silicon-valley/
   pt-BR: https://piegu.github.io/insiders/pt-br/episodios/1-coracao-do-vale-do-silicio/
 datePublished: 2026-12-24
-dateModified: 2026-12-28
+dateModified: 2026-12-30
 ---
 
 # INSIDERS #1: Investigamos o coração do Vale do Silício!
 
-Site criado em 24 de dezembro de 2026 · Última atualização em 28 de dezembro de 2026.
+Site criado em 24 de dezembro de 2026 · Última atualização em 30 de dezembro de 2026.
 
 INSIDERS #1 · Duração 24:48 · 197 mil visualizações
 
@@ -24,7 +24,7 @@ Este primeiro episódio leva o espectador ao coração do ecossistema de São Fr
 
 ## Em resumo
 
-Site criado em 24 de dezembro de 2026 · Atualizado em 28 de dezembro de 2026
+Site criado em 24 de dezembro de 2026 · Atualizado em 30 de dezembro de 2026
 
 - INSIDERS #1: Investigamos o coração do Vale do Silício! — 24:48, 197 mil visualizações.
 

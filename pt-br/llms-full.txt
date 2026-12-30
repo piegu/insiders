@@ -2,7 +2,7 @@
 
 > Dossiê interativo de exploração, fact-checking e análise comparativa (Brasil e França) dos 6 episódios da série documental INSIDERS da Silicon Carne (Carlos Diaz e Chloé Roumengas), elaborado por Pierre Guillou, consultor francês em IA residente em Brasília.
 
-Autor: Pierre Guillou. Site criado em: 2026-12-24. Última atualização: 2026-12-28.
+Autor: Pierre Guillou. Site criado em: 2026-12-24. Última atualização: 2026-12-30.
 
 Fonte resumida: https://piegu.github.io/insiders/pt-br/llms.txt
 
@@ -1035,6 +1035,347 @@ No vídeo: Frotas de agentes autônomos permitem que um único fundador gerencie
 Verificação científica: Em INSIDERS #6, o Prof. Emmanuel Candès (Stanford) distingue cálculo automatizado de pensamento humano ao definir a IA como uma "máquina cognitiva" dedicada ao processamento de informação; seus trabalhos publicados (Quanta Magazine, nov. 2024) tratam mais especificamente da ciência da predição e dos limites do "pattern matching" estatístico. A metáfora crítica do "Stochastic Parrot" (Bender, Gebru et al., 2021) ressalta que os LLMs preveem sequências sem compreensão humana — um debate científico ativo, com o AI Index 2026 mostrando capacidades crescentes, mas desiguais, em tarefas físicas e agênticas —, enquanto Yann LeCun diferencia otimização de informação de motivação própria. Na economia, o Goldman Sachs (jul. 2025) estima que os agentes de IA podem impulsionar a produtividade e ampliar o mercado de software.
 
 Fontes: [Emmanuel Candès — Quanta Magazine (nov. 2024)](https://www.quantamagazine.org/how-is-ai-changing-the-science-of-prediction-20241107/) · [Bender & Gebru (2021)](https://faculty.washington.edu/ebender/stochasticparrots/) · [Yann LeCun (Meta AI)](https://ai.meta.com/blog/yann-lecun-advances-in-ai-research/) · [Goldman Sachs (jul. 2025)](https://www.goldmansachs.com/insights/articles/ai-agents-to-boost-productivity-and-size-of-software-market)
+
+## Explorer INSIDERS
+
+URL: https://piegu.github.io/insiders/pt-br/explorer/
+
+Site criado em 24 de dezembro de 2026 · Última atualização em 30 de dezembro de 2026 · Informações corretas nesta data (informações atualizadas em 30/12/2026).
+
+Menu: Explorer INSIDERS vem logo depois de Fact-Checking no menu de navegação principal.
+
+Conheça INSIDERS de outro jeito: infográfico, podcast em vídeo, apresentação, história em quadrinhos, flashcards e quiz sobre a série e a IA no Brasil e na França.
+
+Os documentos desta página foram gerados por inteligência artificial (estúdio Gemini) a partir dos conteúdos do site INSIDERS e depois revisados pela equipe. Em caso de divergência, valem as páginas do site.
+
+Downloads em PDF (informações atualizadas em 30/12/2026) :
+
+- Baixar o infográfico (PDF) : https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-infografico.pdf (749 KB)
+- Baixar os flashcards (PDF) : https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-flashcards.pdf (272 KB)
+- Baixar o quiz (PDF) : https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-quiz.pdf (364 KB)
+
+### 1. O infográfico
+
+Endereço direto: https://piegu.github.io/insiders/pt-br/explorer/#infographie
+
+Uma visão geral da série em uma única imagem: as ideias-chave dos episódios, para percorrer em poucos minutos. Toque na imagem para abri-la em tela cheia e ampliar.
+
+PDF para baixar: https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-infografico.pdf
+
+Imagem: https://piegu.github.io/insiders/assets/explorer-pt-br/infographie/infographie-1600.webp — Infográfico « Geopolítica e realidades da IA: EUA, Brasil e Europa (2026–2027) »: três colunas, Silicon Valley (EUA), Brasil, França e Europa, e uma tabela comparativa de soberania tecnológica. Descrição completa abaixo da imagem.
+
+Descrição da imagem: Geopolítica e realidades da IA: EUA, Brasil e Europa (2026–2027) — Uma análise comparativa sobre a evolução global da inteligência artificial, estratégias regionais e soberania tecnológica
+
+Silicon Valley (EUA): capital massivo e fronteira
+- Investimento em compute massivo : US$ 790 bilhões: cinco grandes nuvens investem US$ 790 bilhões em infraestrutura de supercomputadores.
+- Dominância de modelos proprietários : Liderança global impulsionada pela hiperconcentração de capital.
+- Desafio de retorno financeiro : US$ 2,5 trilhões: exigência de receitas operacionais para cobrir o custo de capital investido.
+
+Brasil: adoção pragmática e ROI
+- Mensageria como porta principal : WhatsApp populariza IA com Zapia, Luzia e Muse diretamente no cotidiano.
+- Disciplina rígida de ROI : 94 %: 94 % do capital financia aplicações operacionais diretamente rentáveis.
+- Soberania linguística local : Família Sabiá-4 focada no contexto cultural, linguístico e institucional brasileiro.
+
+França e Europa: soberania e modelos abertos
+- Aposta em modelos abertos : Liderança global em modelos open-weights liderada pela Mistral AI.
+- Matriz energética limpa : Datacenters impulsionados por energia nuclear e fontes renováveis europeias.
+- Soberania tecnológica em 2027 : Construção de infraestrutura pública e forte regulamentação soberana.
+
+Tabela comparativa de soberania tecnológica (2026–2027)
+
+| Ecossistema | Estratégia chave | Canal de adoção |
+| --- | --- | --- |
+| Silicon Valley (EUA) | Modelos proprietários e compute massivo | Plataformas nativas de IA e SaaS |
+| Brasil | Soluções aplicadas e foco em ROI | WhatsApp e mensagens móveis |
+| França / Europa | Modelos abertos e soberania de dados | Nuvem governamental e APIs abertas |
+
+### 2. IA – INSIDERS: nos bastidores do Vale do Silício, com o Brasil e a França como espelhos
+
+Endereço direto: https://piegu.github.io/insiders/pt-br/explorer/#podcast
+
+A série contada em forma de podcast em vídeo, para ouvir ou assistir. O player só carrega quando você clica.
+
+Vídeo: https://www.youtube.com/watch?v=rmIqxF4oBFg
+
+### 3. IA - Slides "INSIDERS nos bastidores do Vale do Silício com Brasil / França em espelhos"
+
+Endereço direto: https://piegu.github.io/insiders/pt-br/explorer/#presentation
+
+Uma apresentação em vídeo que resume o dossiê INSIDERS, útil para uma primeira descoberta ou para uma projeção em grupo.
+
+Vídeo: https://www.youtube.com/watch?v=0qwBr0logV0
+
+### 4. A história em quadrinhos
+
+Endereço direto: https://piegu.github.io/insiders/pt-br/explorer/#bd
+
+A série em história em quadrinhos, em português do Brasil.
+
+Status: em breve.
+
+### 5. Os flashcards
+
+Endereço direto: https://piegu.github.io/insiders/pt-br/explorer/#fiches
+
+Vinte cartões de memória para revisar: leia a pergunta na frente, toque no cartão para descobrir a resposta, a ideia principal e o trecho do site de onde ela vem. Filtre por categoria ou por região.
+
+PDF para baixar: https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-flashcards.pdf
+
+20 flashcards. Conjunto de flashcards comparativos sobre o capital, as escolhas tecnológicas, a soberania e os usos da IA no Vale do Silício, no Brasil e na França.
+
+1. Qual é a ordem de grandeza do capital de risco e dos investimentos em infraestrutura de IA nos Estados Unidos?
+   Resposta: O capital de risco em IA nos Estados Unidos chega a US$ 285,9 bilhões em 2025, ou seja, 13,7 vezes o da Europa (Stanford AI Index 2026). Na infraestrutura, o CapEx de 2026 dos 5 principais hyperscalers dos EUA é estimado em ~US$ 790 bilhões, enquanto a IA gera ~US$ 150 bilhões de ARR, contra os US$ 2,5 trilhões necessários em 5 anos para rentabilizar os investimentos.
+   Para guardar: Hipercapitalização, corrida por compute e enorme distância entre as receitas atuais e os investimentos.
+   Capital e Financiamento · Vale do Silício · Fonte: https://piegu.github.io/insiders/pt-br/espelho-brasil/#br-sec-invest
+2. Como o capital de risco em IA na Europa se compara ao dos Estados Unidos?
+   Resposta: A Europa (UE + Reino Unido) sofre um déficit financeiro enorme: US$ 20,9 bilhões de capital de risco em IA em 2025, contra US$ 285,9 bilhões nos Estados Unidos (Stanford AI Index 2026). A França se apoia em seus campeões, como a Mistral AI (Série D de € 3 bilhões, set. 2026), e no investimento público (Bpifrance: € 240 milhões investidos em capital de crescimento em IA em 2025).
+   Para guardar: Subcapitalização relativa da Europa diante das rodadas americanas de dezenas de bilhões.
+   Capital e Financiamento · França / Europa · Fonte: https://piegu.github.io/insiders/pt-br/espelho-brasil/#br-sec-invest
+3. Qual é a lógica de financiamento e de criação de valor da IA no Brasil?
+   Resposta: O Brasil não financia modelos gigantes: diante dos US$ 790 bilhões de CapEx dos 5 hyperscalers dos EUA em 2026, o país atrai data centers movidos a energia renovável. Sem bilhões para queimar, 94% do capital de IA brasileiro vai para empresas AI-native voltadas a aplicações, e suas startups apostam na adoção mobile (WhatsApp, Pix).
+   Para guardar: Otimização do capital centrada no uso mobile, e não na infraestrutura pesada.
+   Capital e Financiamento · Brasil · Fonte: https://piegu.github.io/insiders/pt-br/espelho-brasil/#br-sec-invest
+4. Quais são as escolhas tecnológicas dominantes no Vale do Silício em 2026?
+   Resposta: O Vale do Silício aposta nos agentes autônomos (Agentic Workflows), que abrem uma economia Agent-to-Agent (A2A), na qual agentes de empresas distintas negociam entre si, e nos assistentes conversacionais de voz (ChatGPT, GPT-4o). Seus grandes laboratórios (OpenAI, Anthropic) captam a maior parte do capital: em 2026, só os dois levantaram US$ 228 bilhões até 7 de dezembro.
+   Para guardar: Agentes autônomos, economia A2A e assistentes de voz, impulsionados por capital concentrado.
+   Escolhas Tecnológicas e Arquitetura · Vale do Silício · Fonte: https://piegu.github.io/insiders/pt-br/episodios/1-coracao-do-vale-do-silicio/#ep-theses
+5. Qual é a posição real da França em relação ao Open Source e à tecnologia dos modelos?
+   Resposta: A França apoia atores de open-weight e open-science (Mistral AI, Kyutai, LightOn). No Estado, a prática é uma base multimodelos pragmática: o catálogo da Albert API tem 10 modelos, dos quais 8 de pesos abertos (americanos, chineses e francês) e 2 modelos da Mistral classificados como “Proprietário”; o L'Assistant roda principalmente com o Mistral Medium 3.5, sob contrato.
+   Para guardar: Apoio industrial ao open-weight e, no Estado, uma base multimodelos hospedada na França.
+   Escolhas Tecnológicas e Arquitetura · França · Fonte: https://piegu.github.io/insiders/pt-br/espelho-franca/#fr-sec-state
+6. Como o Brasil aborda a tecnologia dos grandes modelos de linguagem (LLMs)?
+   Resposta: O Brasil desenvolve modelos soberanos direcionados, a exemplo da Maritaca AI e da linha Sabiá-4. Esses modelos são treinados e ajustados especificamente para a língua portuguesa, o direito e as instituições brasileiras, com inferência local.
+   Para guardar: Soberania direcionada por meio da especialização linguística e setorial.
+   Escolhas Tecnológicas e Arquitetura · Brasil · Fonte: https://piegu.github.io/insiders/pt-br/espelho-brasil/#br-sec-startups
+7. Qual é a doutrina de soberania e regulação defendida pelo setor de tecnologia da Califórnia?
+   Resposta: Os aceleracionistas (e/acc) defendem acelerar a tecnologia e rejeitar as regulações estatais. O setor de tecnologia se aproximou da Casa Branca em um contexto de tecnoconservadorismo e de revolta contra a FTC, e os Estados Unidos travam uma corrida pela desregulamentação para manter a vantagem tecnológica sobre a China.
+   Para guardar: Desregulamentação estratégica a serviço do domínio industrial das Big Techs.
+   Soberania Nacional e Regulação · Vale do Silício · Fonte: https://piegu.github.io/insiders/pt-br/glossario-ia/#gl-e-acc-aceleracionismo-eficaz
+8. Qual é o principal trunfo estratégico da França para hospedar o compute soberano na Europa?
+   Resposta: A França dispõe de uma matriz elétrica 95,2% de baixo carbono (sendo 68,1% de origem nuclear). Isso oferece uma vantagem competitiva decisiva para alimentar data centers intensivos em energia sem comprometer as metas climáticas.
+   Para guardar: Potência energética nuclear descarbonizada como pilar do compute soberano.
+   Soberania Nacional e Regulação · França · Fonte: https://piegu.github.io/insiders/pt-br/espelho-franca/#fr-sec-summary
+9. Como o Brasil defende sua soberania digital diante das Big Techs?
+   Resposta: Vista de Brasília, a soberania se decide em uma queda de braço concreta com as Big Techs: o CADE ordenou que a Meta restabelecesse o acesso de agentes de IA rivais ao WhatsApp. O debate envolve também a soberania sobre os dados nacionais, e o PL 2338 tenta uma terceira via entre o EU AI Act e a desregulamentação americana.
+   Para guardar: Soberania de dados, regulação das plataformas e terceira via regulatória.
+   Soberania Nacional e Regulação · Brasil · Fonte: https://piegu.github.io/insiders/pt-br/espelho-brasil/#br-sec-law
+10. Por qual canal a IA se difundiu amplamente no Brasil?
+   Resposta: O WhatsApp, verdadeiro sistema operacional do país, é a porta de entrada dos agentes de IA: o Brasil foi escolhido como um dos primeiríssimos mercados do mundo para o lançamento do Meta Muse em 3 de dezembro de 2026, ao lado de agentes como Zapia, Luzia e Magie. Agentes conectados ao WhatsApp + Pix atendem o comércio, a saúde, o mercado imobiliário e as finanças.
+   Para guardar: Adoção popular em massa de agentes de IA integrados ao WhatsApp.
+   Usos e Vetorização · Brasil · Fonte: https://piegu.github.io/insiders/pt-br/episodios/1-coracao-do-vale-do-silicio/#ep-miroir-bresil
+11. Que novos modos de vida e de organização do trabalho a IA está gerando em São Francisco?
+   Resposta: A IA favorece o solopreneurismo ampliado: um único fundador humano orquestra dezenas de agentes de software autônomos. Uma minoria visível de startups de IA de São Francisco adota o ritmo 996 vindo da China (das 9h às 21h, 6 dias por semana). A expansão dos companheiros de voz voltados ao grande público também levanta questões sobre a dependência relacional.
+   Para guardar: Solopreneurismo assistido por agentes, ritmo 996 minoritário e dependência relacional.
+   Usos e Vetorização · Vale do Silício · Fonte: https://piegu.github.io/insiders/pt-br/episodios/6-vale-do-silicio-quer-nosso-bem/#ep-miroir-france
+12. O que se constata sobre a implantação da IA na administração do Estado francês?
+   Resposta: Há uma grande distância entre o discurso soberanista e a realidade: o Estado construiu uma base multimodelos pragmática, hospedada na França em nuvens com a qualificação SecNumCloud. Dos 10 modelos do catálogo da Albert API, 6 vêm de desenvolvedores estrangeiros (americanos e chineses), e nenhum modelo de fronteira está em produção na administração cotidiana.
+   Para guardar: Soberania pela hospedagem e pela reversibilidade, e não pela nacionalidade dos modelos.
+   Usos e Vetorização · França · Fonte: https://piegu.github.io/insiders/pt-br/espelho-franca/#fr-sec-state
+13. Qual é o desafio do compute para a França?
+   Resposta: A França se apoia no supercomputador público Jean Zay (potência de IA multiplicada por 4 em maio de 2025) e na AI Factory France (EuroHPC). Sua capacidade de computação ainda é modesta diante dos megaclusters americanos, e os projetos de data centers dependem dos prazos de conexão à rede elétrica. A Mistral AI obteve um empréstimo de € 229 milhões para seu centro de computação em Les Ulis, com garantia do Estado para 50% (€ 114,5 milhões).
+   Para guardar: A computação pública e os prazos de conexão condicionam a escala francesa.
+   Perspectivas e trajetórias · França · Fonte: https://piegu.github.io/insiders/pt-br/episodios/2-bolha-da-ia/#ep-miroir-france
+14. Que questão de responsabilidade jurídica os agentes autônomos levantam?
+   Resposta: Já no INSIDERS #1 a pergunta é feita: quando startups prometem abrir uma empresa com um clique, “quem terá a responsabilidade quando a IA errar?”. Diante de máquinas cognitivas guiadas por incentivos econômicos, continua sendo essencial manter a decisão final nas mãos de um ser humano.
+   Para guardar: Responsabilidade jurídica dos agentes e manutenção da decisão final humana.
+   Perspectivas e trajetórias · França · Fonte: https://piegu.github.io/insiders/pt-br/episodios/1-coracao-do-vale-do-silicio/#ep-verbatims
+15. Que lugar o Brasil ocupa nos agentes de IA do dia a dia?
+   Resposta: O Brasil é um laboratório mundial de agentes do dia a dia: no WhatsApp, Meta Muse, Zapia, Luzia e Magie ilustram uma adoção em massa, inclusive para pagamentos via Pix. O país ainda precisa transformar essa adoção fulgurante em valor local, formação de talentos e um marco legal equilibrado; a votação final do PL 2338 foi adiada para fevereiro de 2027.
+   Para guardar: Laboratório mundial de agentes do dia a dia, ancorados no WhatsApp e no Pix.
+   Perspectivas e trajetórias · Brasil · Fonte: https://piegu.github.io/insiders/pt-br/episodios/1-coracao-do-vale-do-silicio/#ep-miroir-bresil
+16. Que risco econômico pesa sobre o Vale do Silício?
+   Resposta: A IA gera ~US$ 150 bilhões de ARR, contra os US$ 2,5 trilhões necessários em 5 anos para rentabilizar os investimentos (×16). Esse descolamento, o financiamento circular e as Neo-Clouds muito endividadas, como a CoreWeave, alimentam o debate sobre uma bolha, embora um excesso de capacidade em GPUs deixasse como legado uma infraestrutura duradoura.
+   Para guardar: Descompasso de rentabilidade entre receitas atuais e CapEx, e debate sobre a bolha.
+   Perspectivas e trajetórias · Vale do Silício · Fonte: https://piegu.github.io/insiders/pt-br/episodios/2-bolha-da-ia/#ep-theses
+17. Que lugar a França dá aos modelos abertos em sua estratégia de IA?
+   Resposta: A França fez dos modelos abertos um eixo estratégico: a Mistral AI no open-weight, o laboratório sem fins lucrativos Kyutai (~€ 300 milhões) no open-science e a Hugging Face como plataforma mundial. No Estado, o catálogo da Albert API tem 10 modelos: 8 de pesos abertos e 2 modelos da Mistral classificados como “Proprietário”.
+   Para guardar: Open-weight e open-science como alavanca estratégica francesa.
+   Escolhas Tecnológicas e Arquitetura · França · Fonte: https://piegu.github.io/insiders/pt-br/episodios/3-tech-poder-trump-musk-thiel/#ep-miroir-france
+18. Qual é a diferença fundamental entre as abordagens regulatórias da UE e dos EUA?
+   Resposta: A União Europeia aposta na regulação baseada em riscos, com o EU AI Act, para proteger a privacidade e a segurança, enquanto os Estados Unidos favorecem a experimentação de mercado e o acúmulo de capital para acelerar o domínio.
+   Para guardar: Princípio da precaução europeu contra o aceleracionismo industrial americano.
+   Soberania Nacional e Regulação · Comparativo Global · Fonte: https://piegu.github.io/insiders/pt-br/espelho-brasil/#br-sec-law
+19. Como a interface de usuário da IA varia entre o Vale do Silício, o Brasil e a França?
+   Resposta: Vale do Silício: assistentes de voz e pessoais como interface do dia a dia (ChatGPT, GPT-4o). Brasil: mensagens no celular, com o WhatsApp servindo de canal para os agentes pessoais. França: implantações sobretudo profissionais, como a Nabla, assistente clínico dos médicos, e a Dust, com agentes conectados ao conhecimento das empresas.
+   Para guardar: Voz nos EUA, mensagens no celular no Brasil, usos profissionais na França.
+   Usos e Vetorização · Comparativo Global · Fonte: https://piegu.github.io/insiders/pt-br/episodios/6-vale-do-silicio-quer-nosso-bem/#ep-miroir-france
+20. Qual é a síntese das trajetórias de IA das três regiões?
+   Resposta: EUA: corrida por compute e por agentes A2A, com um descompasso entre receitas atuais e CapEx. Brasil: laboratório mundial de agentes do dia a dia, impulsionados pelo WhatsApp e pelo Pix. França: base multimodelos pragmática hospedada na França, que privilegia o controle dos dados e a reversibilidade, diante de uma capacidade de computação modesta.
+   Para guardar: Três modelos complementares: capital e compute (EUA), agilidade de uso (Brasil), controle dos dados e regras (França).
+   Perspectivas e trajetórias · Comparativo Global · Fonte: https://piegu.github.io/insiders/pt-br/espelho-franca/#fr-sec-summary
+
+### 6. O quiz
+
+Endereço direto: https://piegu.github.io/insiders/pt-br/explorer/#quiz
+
+Teste o que você aprendeu, uma pergunta de cada vez, com uma dica se precisar e uma correção explicada. Sua pontuação fica salva no seu navegador.
+
+PDF para baixar: https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-quiz.pdf
+
+27 questions. Quiz de 27 perguntas sobre a série INSIDERS (INSIDERS #1 a 6), a verificação das principais informações da série e os usos da IA no Brasil e na França no horizonte de 2027.
+
+1. No INSIDERS #1 de INSIDERS, qual é a grande mudança tecnológica descrita como sucessora dos simples chatbots conversacionais?
+   - A. O surgimento de geradores de imagens 3D em tempo real
+   - B. A passagem dos chatbots para agentes autônomos que executam workflows complexos (Agent-to-Agent) (resposta correta)
+   - C. A substituição da nuvem por processadores embarcados nos smartphones
+   - D. O abandono dos grandes modelos de linguagem em favor de algoritmos estatísticos tradicionais
+   Explicação: O INSIDERS #1 descreve a passagem dos chatbots para os agentes autônomos: a IA vai além da simples geração de texto e passa a executar ações complexas. Essa evolução abre uma economia Agent-to-Agent (A2A), em que agentes de software de empresas distintas negociam e compram serviços entre si. No Brasil, essa virada já aparece no uso pelo grande público, especialmente no WhatsApp.
+2. Segundo o INSIDERS #1, sobre o que o Vale do Silício foi construído, ao contrário do mito libertário da garagem?
+   - A. Sobre os investimentos do Federal Reserve, o banco central americano
+   - B. Sobre o capital privado dos grandes bancos de Wall Street
+   - C. Sobre as encomendas da defesa americana, especialmente da DARPA e da NASA, desde a Guerra Fria (resposta correta)
+   - D. Sobre os subsídios europeus à pesquisa
+   Explicação: O INSIDERS #1 lembra que, ao contrário do mito libertário da garagem, o Vale do Silício nasceu das encomendas da defesa americana, especialmente da DARPA e da NASA, desde a Guerra Fria. Os primeiros chips de silício foram financiados pelo Pentágono para guiar mísseis intercontinentais. O diretório do site apresenta a DARPA como a agência americana de pesquisa de defesa que está na origem da Internet.
+3. Como se confrontam as duas principais correntes ideológicas do Vale do Silício descritas no INSIDERS #1?
+   - A. Os Republicanos contra os Democratas tradicionais
+   - B. Os “Doomers”, que estimam um risco de extinção de 10% a 20%, contra os aceleracionistas (e/acc), defensores de uma inovação sem freios (resposta correta)
+   - C. Os defensores do open source contra os partidários do software proprietário
+   - D. Os adeptos do trabalho presencial contra os entusiastas do trabalho remoto
+   Explicação: No INSIDERS #1, a comunidade de tecnologia se divide entre os “Doomers”, que estimam um risco de extinção de 10% a 20%, e os aceleracionistas (e/acc), defensores de uma inovação sem freios. A corrente e/acc prega acelerar a tecnologia ao máximo e rejeitar as regulações estatais. No Brasil, o debate é mais pragmático e gira em torno de custos, automação do atendimento ao cliente e capacitação, mais do que de uma extinção existencial.
+4. Segundo o INSIDERS #2, quanta receita anual a IA precisa gerar em 5 anos para rentabilizar os investimentos, considerando que hoje gera cerca de US$ 150 bilhões?
+   - A. US$ 150 bilhões por ano
+   - B. US$ 500 bilhões por ano
+   - C. US$ 2,5 trilhões por ano (ou seja, 16 vezes o nível atual) (resposta correta)
+   - D. US$ 10 trilhões por ano
+   Explicação: Segundo o INSIDERS #2, a IA gera cerca de US$ 150 bilhões de receita anual recorrente (ARR), contra os US$ 2,5 trilhões necessários em 5 anos para rentabilizar os investimentos, ou seja, 16 vezes mais. Essa distância entre as receitas atuais e os gastos com infraestrutura (CapEx) está no centro da tese do descolamento. David Cahn, da Sequoia Capital, já estimava em junho de 2024 uma lacuna de receita de US$ 600 bilhões por ano a ser preenchida.
+5. A que próspero segmento da saúde o INSIDERS #2 compara as receitas reais dos laboratórios de IA generativa para ilustrar a lacuna de rentabilidade?
+   - A. O mercado de vacinas de mRNA
+   - B. O mercado de medicamentos contra a obesidade (GLP-1 / Ozempic) (resposta correta)
+   - C. O setor de próteses médicas impressas em 3D
+   - D. A indústria de dispositivos de monitoramento do sono
+   Explicação: O INSIDERS #2 confronta as receitas da IA com as dos medicamentos contra a obesidade GLP-1, muito rentáveis. Segundo a ficha de checagem de fatos, os balanços publicados confirmam a enorme rentabilidade dos GLP-1: na Eli Lilly, o Mounjaro faturou US$ 22,97 bilhões e o Zepbound US$ 13,54 bilhões em 2025, ordens de grandeza comparáveis às receitas trimestrais estimadas dos grandes laboratórios de IA. As contas privadas da OpenAI, porém, não permitem uma comparação líquida consolidada.
+6. Que empresa o INSIDERS #2 cita como exemplo de joia europeia que se instala nos Estados Unidos para captar a liquidez americana?
+   - A. Mistral AI
+   - B. Doctolib
+   - C. Criteo
+   - D. Hugging Face (resposta correta)
+   Explicação: O INSIDERS #2 cita a Hugging Face entre as joias europeias que se instalam nos Estados Unidos para captar a liquidez americana, com o apoio da OVNI Capital. Fundada por três franceses, Clément Delangue, Julien Chaumond e Thomas Wolf, a Hugging Face é a plataforma colaborativa mundial de modelos de IA open source, instalada em Paris e em Nova York. A Nvidia anunciou sua aquisição por US$ 12,93 bilhões em setembro de 2026, uma operação ainda não concluída e sujeita à análise da Comissão Europeia.
+7. Que grande fenômeno político no Vale do Silício é analisado no INSIDERS #3 de INSIDERS?
+   - A. A guinada de parte dos grandes barões da tecnologia (Elon Musk, Peter Thiel, Marc Andreessen, David Sacks) rumo a uma aliança com o campo conservador (resposta correta)
+   - B. A compra de todos os meios de comunicação californianos por sindicatos de trabalhadores
+   - C. O apoio unânime e exclusivo de todos os fundadores de tecnologia ao Partido Verde americano
+   - D. A criação de um partido político formado apenas por robôs inteligentes
+   Explicação: O INSIDERS #3 descreve um Vale do Silício, antigo reduto democrata, que se tornou palco de uma aliança entre grandes barões da tecnologia (Elon Musk, Peter Thiel, Marc Andreessen, David Sacks) e o campo conservador. Essa guinada para o tecnoconservadorismo se explica pela saturação com a regulação e pelas tensões urbanas em São Francisco. Peter Thiel apadrinhou politicamente JD Vance, e Elon Musk comandou o departamento DOGE.
+8. Segundo o INSIDERS #3, que posição os investidores da a16z defendem diante da regulação?
+   - A. Opõem-se ao bloqueio de aquisições pela FTC e defendem o Open Source contra o licenciamento estatal (resposta correta)
+   - B. Pedem a proibição total da comercialização de chips eletrônicos
+   - C. Exigem a estatização completa dos data centers pelo governo americano
+   - D. Propõem substituir as leis trabalhistas por regras ditadas por algoritmos
+   Explicação: O INSIDERS #3 inclui entre suas teses a revolta contra o antitruste e a defesa do Open Source: os investidores da a16z se opõem ao bloqueio de aquisições pela FTC e defendem o Open Source contra o licenciamento estatal. O bloqueio das fusões e aquisições e das aberturas de capital empurrou os investidores de capital de risco para a desregulamentação. Uma citação resume essa queixa: a hostilidade regulatória da FTC e da SEC paralisou as fusões e aquisições e as aberturas de capital.
+9. Que lendária incubadora do Vale do Silício está no centro da narrativa do INSIDERS #4 como catalisadora de empresas bilionárias?
+   - A. Techstars
+   - B. Y Combinator (YC) (resposta correta)
+   - C. Station F
+   - D. Plug and Play
+   Explicação: O INSIDERS #4 apresenta a Y Combinator como a matriz da IA mundial: com 250 startups por turma, 90% delas de IA, e cheques de US$ 500 mil, a YC viu nascer a OpenAI e depois a Anthropic. Na Y Combinator, vender a empresa por US$ 50 milhões é visto como um fracasso, pois o capital é reinvestido para mirar o bilhão. No Brasil, 47 startups passaram pela Y Combinator, e a Latitud atua como ponte local.
+10. Que constatação o INSIDERS #5 faz sobre os laboratórios de IA fundados originalmente com missões de interesse público?
+   - A. Tornaram-se laboratórios acadêmicos financiados exclusivamente pelo Estado
+   - B. Fecharam as portas para se tornar associações de voluntários
+   - C. Passam por uma mutação comercial, fonte de tensões entre organizações sem fins lucrativos e empresas com fins lucrativos (resposta correta)
+   - D. Cederam seus direitos à indústria do cinema
+   Explicação: Entre as questões de legislação, geopolítica e ética levantadas pelo INSIDERS #5 estão as tensões entre organizações sem fins lucrativos e empresas com fins lucrativos. O site as descreve como a mutação comercial dos laboratórios fundados originalmente com missões de interesse público. O INSIDERS #5 cita também as saídas da OpenAI ligadas ao espaço reduzido dado à segurança, menos de 2% do compute.
+11. Que tendência ligada aos fundadores o INSIDERS #6 destaca com o solopreneurismo ampliado por agentes de IA?
+   - A. Frotas de agentes autônomos permitem que um único fundador gerencie operações empresariais em grande escala (resposta correta)
+   - B. A obrigação de contratar ao menos 10 mil funcionários para ser avaliado em US$ 1 bilhão
+   - C. O retorno em massa às fábricas de produção manual sem nenhuma ferramenta de informática
+   - D. A proibição de usar softwares de automação em empresas iniciantes
+   Explicação: O INSIDERS #6 descreve o surgimento do solopreneurismo ampliado por agentes de IA: o uso de frotas de agentes autônomos permite que um único fundador gerencie operações empresariais em grande escala. Um só fundador humano pode, assim, orquestrar dezenas de agentes de software autônomos. O Goldman Sachs estimava em julho de 2025 que os agentes de IA podem impulsionar a produtividade e ampliar o mercado de software.
+12. Segundo o INSIDERS #5, que saídas de pesquisadores foram desencadeadas pelo desequilíbrio dos recursos dedicados à segurança, menos de 2% do compute?
+   - A. As de Yann LeCun e Demis Hassabis
+   - B. As de Geoffrey Hinton e Yoshua Bengio
+   - C. As de Dario Amodei e Daniela Amodei
+   - D. As de Jan Leike e Ilya Sutskever (resposta correta)
+   Explicação: Segundo o INSIDERS #5, os recursos dedicados à segurança representavam menos de 2% do compute nos grandes laboratórios, um desequilíbrio que desencadeou as saídas de Jan Leike e de Ilya Sutskever (Safe Superintelligence). Jan Leike codirigia a equipe Superalignment na OpenAI e hoje é VP de AI Safety na Anthropic. Uma citação do episódio diz assim: os recursos dedicados à segurança representavam menos de 2% do compute.
+13. Segundo o diretório do site INSIDERS, que empresa de pesquisa e segurança em IA está associada aos modelos Claude e às RSP (Responsible Scaling Policies)?
+   - A. Meta AI
+   - B. Mistral AI
+   - C. Anthropic (resposta correta)
+   - D. DeepMind
+   Explicação: O diretório do site apresenta a Anthropic como uma empresa de pesquisa e segurança em IA, criadora dos modelos Claude e das RSP, cofundada por Dario Amodei e Daniela Amodei. As RSP (Responsible Scaling Policies) são regras internas de segurança que um laboratório se compromete a cumprir: se um novo modelo se tornar poderoso demais ou ultrapassar um limiar de risco, seu treinamento é pausado para auditoria. O INSIDERS #5 cita os limiares de interrupção responsável (RSP) entre as respostas aos riscos da IA, ao lado de organismos de avaliação independentes.
+14. Que laboratório dedicado à superinteligência segura Ilya Sutskever cofundou após sair da OpenAI?
+   - A. Safe Superintelligence (SSI) (resposta correta)
+   - B. Neuralink
+   - C. Palantir
+   - D. xAI
+   Explicação: O INSIDERS #5 inclui a saída de Ilya Sutskever entre as desencadeadas pelo desequilíbrio dos recursos dedicados à segurança, menos de 2% do compute, e a associa à Safe Superintelligence. Segundo o diretório do site, a Safe Superintelligence (SSI) é um laboratório dedicado à superinteligência segura, cofundado por Ilya Sutskever, Daniel Gross e Daniel Levy. Ilya Sutskever é também um dos cofundadores da OpenAI.
+15. Segundo a ficha de checagem de fatos sobre assistentes de voz, o que destaca o estudo conjunto do MIT Media Lab e da OpenAI publicado em março de 2025?
+   - A. A importância de equilibrar o uso de assistentes conversacionais com relações interpessoais regulares (resposta correta)
+   - B. A necessidade de eliminar o modo de voz dos assistentes para proteger os usuários
+   - C. A proibição dos assistentes de voz para estudantes
+   - D. A ausência de qualquer efeito dos assistentes de voz sobre os hábitos de comunicação
+   Explicação: O INSIDERS #6 explora o surgimento dos agentes conversacionais de voz, com ChatGPT e GPT-4o, e das interfaces de assistência pessoal. Segundo a ficha de checagem de fatos, o estudo conjunto do MIT Media Lab e da OpenAI de março de 2025, “Early methods for studying affective use and emotional wellbeing in ChatGPT”, destaca a importância de equilibrar o uso de assistentes conversacionais com relações interpessoais regulares. A ficha classifica o tema com o veredito “Uso a equilibrar”.
+16. O que designa o ritmo de trabalho “996” mencionado no INSIDERS #6?
+   - A. Uma jornada das 9h às 21h, 6 dias por semana, vinda da China (resposta correta)
+   - B. Um método de programação que usa 9 computadores e 9 servidores durante 6 meses
+   - C. Um programa de férias escolares de 9 semanas distribuídas 6 vezes por ano
+   - D. A receita média de 996 dólares por usuário dos aplicativos de IA
+   Explicação: O ritmo 996 é uma organização intensiva do trabalho vinda da China, que consiste em trabalhar das 9h às 21h, seis dias por semana. Uma minoria visível de startups de IA de São Francisco o adotou para acelerar o desenvolvimento. Ele continua, porém, marginal: uma análise de novembro de 2026 encontrou apenas 67 vagas que exigiam explicitamente esse ritmo em cerca de 5.960 anúncios, ou seja, aproximadamente 1 em cada 90.
+17. O que se constata no campus de Stanford sobre os plantões de dúvidas (Office Hours), segundo a ficha de checagem de fatos do INSIDERS #6?
+   - A. Os estudantes fazem fila durante horas para participar
+   - B. A frequência dobrou desde a chegada dos assistentes de IA
+   - C. Eles foram substituídos por aulas presenciais obrigatórias
+   - D. A frequência está caindo: 24% dos estudantes do primeiro ano iam regularmente, contra quase a metade dois anos antes (resposta correta)
+   Explicação: O INSIDERS #6 mostra que o acesso a assistentes virtuais muda a procura pelos plantões de dúvidas (Office Hours) dos professores, como Emmanuel Candès em Stanford. Segundo a AP / ABC News (dezembro de 2026), 24% dos estudantes do primeiro ano frequentavam regularmente os Office Hours, contra quase a metade dois anos antes. Os docentes citados atribuem essa queda aos assistentes de IA em geral, em especial o Claude, e não apenas ao ChatGPT.
+18. No INSIDERS #6, como o professor Emmanuel Candès qualifica a IA?
+   - A. Como um novo ser vivo dotado de uma alma sintética
+   - B. Como uma arma militar perigosa que deve ser destruída imediatamente
+   - C. Como uma “máquina cognitiva”, uma ferramenta de processamento de informação cujo uso e direção são definidos pelo ser humano (resposta correta)
+   - D. Como um software mágico totalmente inexplicável
+   Explicação: No INSIDERS #6, o professor Emmanuel Candès qualifica a IA como uma “máquina cognitiva”, uma ferramenta de processamento de informação: é o ser humano que define o uso e a direção dada à tecnologia. O glossário do site define a máquina cognitiva como um sistema de processamento algorítmico, distinto do pensamento e da consciência humanos. A conclusão da série vai no mesmo sentido: o Vale do Silício age como um motor tecnológico neutro, e cabe aos cidadãos e aos tomadores de decisão conduzir essa transição.
+19. Segundo a análise de Daron Acemoglu (Nobel de Economia 2024) retomada na checagem de fatos, qual seria o efeito da IA sobre o PIB em 10 anos, no cenário de referência?
+   - A. Uma explosão imediata de 40% do PIB mundial já no primeiro ano
+   - B. Um aumento do PIB de 0,93% a 1,16%, um efeito macroeconômico gradual (resposta correta)
+   - C. Uma queda do produto interno bruto de todos os países industrializados
+   - D. Um impacto nulo, porque ninguém usa IA nas empresas
+   Explicação: Em seu texto para discussão “The Simple Macroeconomics of AI” (NBER, maio de 2024), Daron Acemoglu, Nobel de Economia 2024, estima que em 10 anos, no cenário de referência, a produtividade total dos fatores aumentaria no máximo 0,66% e o PIB de 0,93% a 1,16%, chegando a cerca de 1,4% a 1,56% com uma resposta mais forte do investimento. Trata-se de um efeito macroeconômico gradual, pois muitas tarefas exigem responsabilidade legal e julgamento humano contextual. A ficha, ligada ao INSIDERS #1, traz o veredito “Impacto mais gradual do que o anunciado”.
+20. Segundo o relatório Draghi e o Centre for European Reform, citados na checagem de fatos, quais são as causas do atraso europeu em IA?
+   - A. Um déficit enorme de capital privado (VC) e de infraestrutura de computação (GPUs), mas também sobreposições regulatórias (RGPD / AI Act) (resposta correta)
+   - B. A falta total de engenheiros qualificados em informática
+   - C. A proibição da Internet nas empresas europeias
+   - D. A recusa em usar a língua inglesa nos laboratórios de pesquisa
+   Explicação: A ficha de checagem de fatos considera incompleto o diagnóstico de que o EU AI Act seria o principal freio à inovação europeia. Segundo o relatório Draghi (setembro de 2024) e o Centre for European Reform (setembro de 2023), o atraso europeu soma dois grupos de causas: um déficit enorme de capital privado (VC) e de infraestrutura de computação (GPUs), mas também sobreposições regulatórias (RGPD / AI Act) quando as regras pesam sobre usos de baixo risco. Em 2025, o capital de risco investido em startups de IA chegava a US$ 20,9 bilhões na Europa, contra US$ 285,9 bilhões nos Estados Unidos (Stanford AI Index 2026).
+21. Segundo o professor Emmanuel Candès, citado no INSIDERS #2, o que é preciso para testar uma ideia científica com seus alunos?
+   - A. Um notebook por uma hora, ao custo de 100 dólares
+   - B. Um acesso gratuito à computação, reservado a pesquisadores acadêmicos
+   - C. Rodar 10 mil GPUs durante 4 dias, ou seja, US$ 15 milhões em computação (resposta correta)
+   - D. Um supercomputador financiado pelas universidades europeias
+   Explicação: O professor Emmanuel Candès explica que, para testar uma ideia científica com seus alunos, é preciso rodar 10 mil GPUs durante 4 dias, ou seja, US$ 15 milhões em computação. Segundo o INSIDERS #2, as universidades perdem seus pesquisadores para os salários das Big Techs e já não têm os meios necessários, enquanto o Google e a OpenAI estão definindo a agenda científica mundial. Na França, o supercomputador público Jean Zay, cuja potência de IA foi multiplicada por 4 em maio de 2025, serve de base de computação para a pesquisa.
+22. Em que aplicativo de mensagens, descrito como o verdadeiro sistema operacional do país, os agentes de IA estão se desenvolvendo no Brasil (Meta Muse, Zapia, Luzia)?
+   - A. LinkedIn
+   - B. WhatsApp (resposta correta)
+   - C. TikTok
+   - D. X (antigo Twitter)
+   Explicação: No Brasil, o WhatsApp é descrito como o verdadeiro sistema operacional do país, e o Brasil foi escolhido como um dos primeiríssimos mercados do mundo para o lançamento do Meta Muse em 3 de dezembro de 2026. Agentes independentes muito usados, como Zapia e Luzia, também funcionam ali, ao lado da Magie, um agente financeiro de Pix no WhatsApp. Os brasileiros já estão entre os maiores usuários mundiais de áudios no WhatsApp, o que faz do país um terreno ideal para os agentes de voz.
+23. O que caracteriza a Maritaca AI, apresentada pelo site como a referência em LLMs brasileiros?
+   - A. Treina seus modelos apenas com dados astronômicos da NASA
+   - B. Dedica-se apenas à geração de animações para videogames
+   - C. Depende de inferência realizada exclusivamente nos Estados Unidos
+   - D. Seus modelos Sabiá-4 são LLMs soberanos, com inferência 100% no Brasil e uma ferramenta conectada a dados públicos brasileiros (resposta correta)
+   Explicação: A Maritaca AI, sediada em Campinas, é apresentada como a referência em LLMs brasileiros com o Sabiá-4 e o Sabiá-4 Thinking (junho de 2026). Sua inferência é feita 100% no Brasil, e sua ferramenta Data Ocean é conectada ao IBGE, ao Banco Central e ao TSE. O Espelho Brasil do INSIDERS #5 apresenta esses modelos soberanos como uma resposta à necessidade de alinhamento ao contexto local (direito brasileiro, cultura, dados públicos), diante de modelos americanos treinados majoritariamente em inglês.
+24. Segundo a conclusão do Espelho Brasil do INSIDERS #6, do que depende o futuro da IA no Brasil?
+   - A. Da capacidade do país de fabricar seus próprios chips
+   - B. Da proibição de todas as tecnologias americanas no território nacional
+   - C. Da capacidade do país de transformar sua adoção fulgurante em valor local, formação de talentos e um marco legal equilibrado (resposta correta)
+   - D. Da cópia fiel do modelo de São Francisco
+   Explicação: O Brasil está longe do capital de São Francisco, mas é um dos países mais rápidos na adoção cotidiana da IA. Visto de Brasília, a IA no Brasil não se resume a copiar São Francisco: o que está em jogo é a capacidade do país de transformar sua adoção fulgurante em valor local, formação de talentos e um marco legal equilibrado. As startups brasileiras também apostam em usos concretos: 94% do capital de IA brasileiro vai para empresas de aplicações.
+25. Segundo o Espelho França do INSIDERS #2, qual é a vantagem decisiva da França para os data centers?
+   - A. Sua eletricidade 95,2% de baixo carbono em 2025, sendo 68,1% nuclear (resposta correta)
+   - B. Um clima frio o ano inteiro que reduz a necessidade de refrigeração
+   - C. Data centers que não consomem nenhuma eletricidade
+   - D. A ausência total de impostos sobre empresas de software
+   Explicação: Segundo o Espelho França do INSIDERS #2, a eletricidade francesa 95,2% de baixo carbono, sendo 68,1% nuclear em 2025 segundo o balanço da RTE, é uma vantagem decisiva para os data centers, ainda que os prazos de conexão à rede continuem sendo um desafio. Os hyperscalers americanos aplicam centenas de bilhões em CapEx e estão em busca de eletricidade. A Cúpula para Ação sobre IA de Paris (fevereiro de 2025) anunciou € 109 bilhões em compromissos privados plurianuais na França, em grande parte para data centers.
+26. Segundo o site, do que se compõe o catálogo Albert API do Estado francês desde 1º de dezembro de 2026?
+   - A. Apenas de modelos desenvolvidos por empresas francesas
+   - B. De 10 modelos: 8 de pesos abertos (3 americanos, 3 chineses e 2 franceses) e 2 modelos da Mistral classificados como “Proprietário” (resposta correta)
+   - C. De um único modelo de fronteira americano usado por todos os ministérios
+   - D. De modelos open source estrangeiros com uso proibido na administração
+   Explicação: Desde 1º de dezembro de 2026, a base interministerial Albert API conta com 10 modelos: 8 de pesos abertos (3 americanos, da OpenAI e do Google; 3 chineses, da DeepSeek e da BAAI; 2 franceses, da Mistral AI e da LightOn) e 2 modelos da Mistral classificados como “Proprietário”, reservados às administrações parceiras. O site observa que nenhum modelo de fronteira está em produção na administração cotidiana, fora as áreas de defesa e ciber. Graças aos aliases técnicos da Albert API, a DINUM pode substituir um modelo sem reescrever os aplicativos ministeriais.
+27. Segundo o INSIDERS #6, o que é preciso preservar diante de máquinas cognitivas neutras guiadas por incentivos econômicos?
+   - A. A substituição de todos os juízes e ministros por algoritmos autônomos
+   - B. A proibição de que agentes de IA se comuniquem entre si
+   - C. A obrigação de que agentes de IA paguem contribuições previdenciárias
+   - D. A decisão final humana, equilibrando as trocas diretas e os assistentes de IA (resposta correta)
+   Explicação: O INSIDERS #6 inclui entre suas questões éticas o engajamento cívico e o controle humano das decisões: diante de máquinas cognitivas neutras guiadas por incentivos econômicos, é preciso manter a decisão final humana e equilibrar as trocas diretas e os assistentes de IA. Já no INSIDERS #1, o site levanta também a questão da responsabilidade jurídica em caso de erro de um agente. A conclusão da série atribui aos cidadãos e aos tomadores de decisão a responsabilidade de conduzir essa transição.
 
 ## Glossário de IA
 

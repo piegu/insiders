@@ -9,12 +9,12 @@ alternates:
   fr: https://piegu.github.io/insiders/demarche-sources/
   pt-BR: https://piegu.github.io/insiders/pt-br/metodologia-fontes/
 datePublished: 2026-12-24
-dateModified: 2026-12-28
+dateModified: 2026-12-30
 ---
 
 # Metodologia, fontes e créditos — INSIDERS por Pierre Guillou
 
-Site criado em 24 de dezembro de 2026 · Última atualização em 28 de dezembro de 2026.
+Site criado em 24 de dezembro de 2026 · Última atualização em 30 de dezembro de 2026.
 
 Metodologia, autor e transparência editorial
 

@@ -1,0 +1,1030 @@
+{
+  "lang": "fr",
+  "id": "explorer",
+  "title": "Explorer INSIDERS: infográfico, podcast, HQ, flashcards e quiz",
+  "description": "Conheça INSIDERS de outro jeito: infográfico, podcast em vídeo, apresentação, história em quadrinhos, flashcards e quiz sobre a série e a IA no Brasil e na França.",
+  "html": "https://piegu.github.io/insiders/pt-br/explorer/",
+  "markdown": "https://piegu.github.io/insiders/pt-br/explorer/index.md",
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-30",
+  "createdAt": "2026-12-24",
+  "updatedAt": "2026-12-30",
+  "informationsAJourAu": "2026-12-30",
+  "mentionDates": "Site criado em 24 de dezembro de 2026 · Última atualização em 30 de dezembro de 2026 · Informações corretas nesta data (informações atualizadas em 30/12/2026).",
+  "menu": {
+    "apres": "factcheck",
+    "avant": "directory",
+    "position": "Le lien Explorer INSIDERS suit Fact-Checking dans le menu de navigation principal."
+  },
+  "telechargements": [
+    {
+      "format": "infographie",
+      "label": "Baixar o infográfico (PDF)",
+      "url": "https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-infografico.pdf",
+      "type": "application/pdf",
+      "octets": 749315,
+      "pages": 1,
+      "informationsAJourAu": "2026-12-30"
+    },
+    {
+      "format": "fiches",
+      "label": "Baixar os flashcards (PDF)",
+      "url": "https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-flashcards.pdf",
+      "type": "application/pdf",
+      "octets": 272249,
+      "pages": 6,
+      "informationsAJourAu": "2026-12-30"
+    },
+    {
+      "format": "quiz",
+      "label": "Baixar o quiz (PDF)",
+      "url": "https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-quiz.pdf",
+      "type": "application/pdf",
+      "octets": 363917,
+      "pages": 14,
+      "informationsAJourAu": "2026-12-30"
+    }
+  ],
+  "aiNotice": "Os documentos desta página foram gerados por inteligência artificial (estúdio Gemini) a partir dos conteúdos do site INSIDERS e depois revisados pela equipe. Em caso de divergência, valem as páginas do site.",
+  "defaultFormat": "infographie",
+  "formats": [
+    {
+      "id": "infographie",
+      "label": "Infográfico",
+      "title": "O infográfico",
+      "type": "image",
+      "explanation": "Uma visão geral da série em uma única imagem: as ideias-chave dos episódios, para percorrer em poucos minutos. Toque na imagem para abri-la em tela cheia e ampliar.",
+      "anchor": "https://piegu.github.io/insiders/pt-br/explorer/#infographie",
+      "status": "disponible",
+      "image": "https://piegu.github.io/insiders/assets/explorer-pt-br/infographie/infographie-1600.webp",
+      "alt": "Infográfico « Geopolítica e realidades da IA: EUA, Brasil e Europa (2026–2027) »: três colunas, Silicon Valley (EUA), Brasil, França e Europa, e uma tabela comparativa de soberania tecnológica. Descrição completa abaixo da imagem.",
+      "imageZoom": "https://piegu.github.io/insiders/assets/explorer-pt-br/infographie/infographie-zoom.webp",
+      "pdf": "https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-infografico.pdf",
+      "pdfLabel": "Baixar o infográfico (PDF)",
+      "pdfOctets": 749315
+    },
+    {
+      "id": "podcast",
+      "label": "Vídeo do podcast",
+      "title": "IA – INSIDERS: nos bastidores do Vale do Silício, com o Brasil e a França como espelhos",
+      "type": "youtube",
+      "explanation": "A série contada em forma de podcast em vídeo, para ouvir ou assistir. O player só carrega quando você clica.",
+      "anchor": "https://piegu.github.io/insiders/pt-br/explorer/#podcast",
+      "status": "disponible",
+      "youtube": "https://www.youtube.com/watch?v=rmIqxF4oBFg"
+    },
+    {
+      "id": "presentation",
+      "label": "Apresentação em vídeo",
+      "title": "IA - Slides \"INSIDERS nos bastidores do Vale do Silício com Brasil / França em espelhos\"",
+      "type": "youtube",
+      "explanation": "Uma apresentação em vídeo que resume o dossiê INSIDERS, útil para uma primeira descoberta ou para uma projeção em grupo.",
+      "anchor": "https://piegu.github.io/insiders/pt-br/explorer/#presentation",
+      "status": "disponible",
+      "youtube": "https://www.youtube.com/watch?v=0qwBr0logV0"
+    },
+    {
+      "id": "bd",
+      "label": "HQ",
+      "title": "A história em quadrinhos",
+      "type": "gallery",
+      "explanation": "A série em história em quadrinhos, em português do Brasil.",
+      "anchor": "https://piegu.github.io/insiders/pt-br/explorer/#bd",
+      "status": "bientot-disponible",
+      "images": []
+    },
+    {
+      "id": "fiches",
+      "label": "Flashcards",
+      "title": "Os flashcards",
+      "type": "flashcards",
+      "explanation": "Vinte cartões de memória para revisar: leia a pergunta na frente, toque no cartão para descobrir a resposta, a ideia principal e o trecho do site de onde ela vem. Filtre por categoria ou por região.",
+      "anchor": "https://piegu.github.io/insiders/pt-br/explorer/#fiches",
+      "status": "disponible",
+      "pdf": "https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-flashcards.pdf",
+      "pdfLabel": "Baixar os flashcards (PDF)",
+      "pdfOctets": 272249,
+      "categories": [
+        "Capital e Financiamento",
+        "Escolhas Tecnológicas e Arquitetura",
+        "Soberania Nacional e Regulação",
+        "Usos e Vetorização",
+        "Perspectivas e trajetórias"
+      ],
+      "regions": [
+        "Vale do Silício",
+        "França / Europa",
+        "Brasil",
+        "França",
+        "Comparativo Global"
+      ],
+      "cards": [
+        {
+          "id": 1,
+          "category": "Capital e Financiamento",
+          "region": "Vale do Silício",
+          "front": "Qual é a ordem de grandeza do capital de risco e dos investimentos em infraestrutura de IA nos Estados Unidos?",
+          "back": "O capital de risco em IA nos Estados Unidos chega a US$ 285,9 bilhões em 2025, ou seja, 13,7 vezes o da Europa (Stanford AI Index 2026). Na infraestrutura, o CapEx de 2026 dos 5 principais hyperscalers dos EUA é estimado em ~US$ 790 bilhões, enquanto a IA gera ~US$ 150 bilhões de ARR, contra os US$ 2,5 trilhões necessários em 5 anos para rentabilizar os investimentos.",
+          "keyTakeaway": "Hipercapitalização, corrida por compute e enorme distância entre as receitas atuais e os investimentos.",
+          "source": "https://piegu.github.io/insiders/pt-br/espelho-brasil/#br-sec-invest"
+        },
+        {
+          "id": 2,
+          "category": "Capital e Financiamento",
+          "region": "França / Europa",
+          "front": "Como o capital de risco em IA na Europa se compara ao dos Estados Unidos?",
+          "back": "A Europa (UE + Reino Unido) sofre um déficit financeiro enorme: US$ 20,9 bilhões de capital de risco em IA em 2025, contra US$ 285,9 bilhões nos Estados Unidos (Stanford AI Index 2026). A França se apoia em seus campeões, como a Mistral AI (Série D de € 3 bilhões, set. 2026), e no investimento público (Bpifrance: € 240 milhões investidos em capital de crescimento em IA em 2025).",
+          "keyTakeaway": "Subcapitalização relativa da Europa diante das rodadas americanas de dezenas de bilhões.",
+          "source": "https://piegu.github.io/insiders/pt-br/espelho-brasil/#br-sec-invest"
+        },
+        {
+          "id": 3,
+          "category": "Capital e Financiamento",
+          "region": "Brasil",
+          "front": "Qual é a lógica de financiamento e de criação de valor da IA no Brasil?",
+          "back": "O Brasil não financia modelos gigantes: diante dos US$ 790 bilhões de CapEx dos 5 hyperscalers dos EUA em 2026, o país atrai data centers movidos a energia renovável. Sem bilhões para queimar, 94% do capital de IA brasileiro vai para empresas AI-native voltadas a aplicações, e suas startups apostam na adoção mobile (WhatsApp, Pix).",
+          "keyTakeaway": "Otimização do capital centrada no uso mobile, e não na infraestrutura pesada.",
+          "source": "https://piegu.github.io/insiders/pt-br/espelho-brasil/#br-sec-invest"
+        },
+        {
+          "id": 4,
+          "category": "Escolhas Tecnológicas e Arquitetura",
+          "region": "Vale do Silício",
+          "front": "Quais são as escolhas tecnológicas dominantes no Vale do Silício em 2026?",
+          "back": "O Vale do Silício aposta nos agentes autônomos (Agentic Workflows), que abrem uma economia Agent-to-Agent (A2A), na qual agentes de empresas distintas negociam entre si, e nos assistentes conversacionais de voz (ChatGPT, GPT-4o). Seus grandes laboratórios (OpenAI, Anthropic) captam a maior parte do capital: em 2026, só os dois levantaram US$ 228 bilhões até 7 de dezembro.",
+          "keyTakeaway": "Agentes autônomos, economia A2A e assistentes de voz, impulsionados por capital concentrado.",
+          "source": "https://piegu.github.io/insiders/pt-br/episodios/1-coracao-do-vale-do-silicio/#ep-theses"
+        },
+        {
+          "id": 5,
+          "category": "Escolhas Tecnológicas e Arquitetura",
+          "region": "França",
+          "front": "Qual é a posição real da França em relação ao Open Source e à tecnologia dos modelos?",
+          "back": "A França apoia atores de open-weight e open-science (Mistral AI, Kyutai, LightOn). No Estado, a prática é uma base multimodelos pragmática: o catálogo da Albert API tem 10 modelos, dos quais 8 de pesos abertos (americanos, chineses e francês) e 2 modelos da Mistral classificados como “Proprietário”; o L'Assistant roda principalmente com o Mistral Medium 3.5, sob contrato.",
+          "keyTakeaway": "Apoio industrial ao open-weight e, no Estado, uma base multimodelos hospedada na França.",
+          "source": "https://piegu.github.io/insiders/pt-br/espelho-franca/#fr-sec-state"
+        },
+        {
+          "id": 6,
+          "category": "Escolhas Tecnológicas e Arquitetura",
+          "region": "Brasil",
+          "front": "Como o Brasil aborda a tecnologia dos grandes modelos de linguagem (LLMs)?",
+          "back": "O Brasil desenvolve modelos soberanos direcionados, a exemplo da Maritaca AI e da linha Sabiá-4. Esses modelos são treinados e ajustados especificamente para a língua portuguesa, o direito e as instituições brasileiras, com inferência local.",
+          "keyTakeaway": "Soberania direcionada por meio da especialização linguística e setorial.",
+          "source": "https://piegu.github.io/insiders/pt-br/espelho-brasil/#br-sec-startups"
+        },
+        {
+          "id": 7,
+          "category": "Soberania Nacional e Regulação",
+          "region": "Vale do Silício",
+          "front": "Qual é a doutrina de soberania e regulação defendida pelo setor de tecnologia da Califórnia?",
+          "back": "Os aceleracionistas (e/acc) defendem acelerar a tecnologia e rejeitar as regulações estatais. O setor de tecnologia se aproximou da Casa Branca em um contexto de tecnoconservadorismo e de revolta contra a FTC, e os Estados Unidos travam uma corrida pela desregulamentação para manter a vantagem tecnológica sobre a China.",
+          "keyTakeaway": "Desregulamentação estratégica a serviço do domínio industrial das Big Techs.",
+          "source": "https://piegu.github.io/insiders/pt-br/glossario-ia/#gl-e-acc-aceleracionismo-eficaz"
+        },
+        {
+          "id": 8,
+          "category": "Soberania Nacional e Regulação",
+          "region": "França",
+          "front": "Qual é o principal trunfo estratégico da França para hospedar o compute soberano na Europa?",
+          "back": "A França dispõe de uma matriz elétrica 95,2% de baixo carbono (sendo 68,1% de origem nuclear). Isso oferece uma vantagem competitiva decisiva para alimentar data centers intensivos em energia sem comprometer as metas climáticas.",
+          "keyTakeaway": "Potência energética nuclear descarbonizada como pilar do compute soberano.",
+          "source": "https://piegu.github.io/insiders/pt-br/espelho-franca/#fr-sec-summary"
+        },
+        {
+          "id": 9,
+          "category": "Soberania Nacional e Regulação",
+          "region": "Brasil",
+          "front": "Como o Brasil defende sua soberania digital diante das Big Techs?",
+          "back": "Vista de Brasília, a soberania se decide em uma queda de braço concreta com as Big Techs: o CADE ordenou que a Meta restabelecesse o acesso de agentes de IA rivais ao WhatsApp. O debate envolve também a soberania sobre os dados nacionais, e o PL 2338 tenta uma terceira via entre o EU AI Act e a desregulamentação americana.",
+          "keyTakeaway": "Soberania de dados, regulação das plataformas e terceira via regulatória.",
+          "source": "https://piegu.github.io/insiders/pt-br/espelho-brasil/#br-sec-law"
+        },
+        {
+          "id": 10,
+          "category": "Usos e Vetorização",
+          "region": "Brasil",
+          "front": "Por qual canal a IA se difundiu amplamente no Brasil?",
+          "back": "O WhatsApp, verdadeiro sistema operacional do país, é a porta de entrada dos agentes de IA: o Brasil foi escolhido como um dos primeiríssimos mercados do mundo para o lançamento do Meta Muse em 3 de dezembro de 2026, ao lado de agentes como Zapia, Luzia e Magie. Agentes conectados ao WhatsApp + Pix atendem o comércio, a saúde, o mercado imobiliário e as finanças.",
+          "keyTakeaway": "Adoção popular em massa de agentes de IA integrados ao WhatsApp.",
+          "source": "https://piegu.github.io/insiders/pt-br/episodios/1-coracao-do-vale-do-silicio/#ep-miroir-bresil"
+        },
+        {
+          "id": 11,
+          "category": "Usos e Vetorização",
+          "region": "Vale do Silício",
+          "front": "Que novos modos de vida e de organização do trabalho a IA está gerando em São Francisco?",
+          "back": "A IA favorece o solopreneurismo ampliado: um único fundador humano orquestra dezenas de agentes de software autônomos. Uma minoria visível de startups de IA de São Francisco adota o ritmo 996 vindo da China (das 9h às 21h, 6 dias por semana). A expansão dos companheiros de voz voltados ao grande público também levanta questões sobre a dependência relacional.",
+          "keyTakeaway": "Solopreneurismo assistido por agentes, ritmo 996 minoritário e dependência relacional.",
+          "source": "https://piegu.github.io/insiders/pt-br/episodios/6-vale-do-silicio-quer-nosso-bem/#ep-miroir-france"
+        },
+        {
+          "id": 12,
+          "category": "Usos e Vetorização",
+          "region": "França",
+          "front": "O que se constata sobre a implantação da IA na administração do Estado francês?",
+          "back": "Há uma grande distância entre o discurso soberanista e a realidade: o Estado construiu uma base multimodelos pragmática, hospedada na França em nuvens com a qualificação SecNumCloud. Dos 10 modelos do catálogo da Albert API, 6 vêm de desenvolvedores estrangeiros (americanos e chineses), e nenhum modelo de fronteira está em produção na administração cotidiana.",
+          "keyTakeaway": "Soberania pela hospedagem e pela reversibilidade, e não pela nacionalidade dos modelos.",
+          "source": "https://piegu.github.io/insiders/pt-br/espelho-franca/#fr-sec-state"
+        },
+        {
+          "id": 13,
+          "category": "Perspectivas e trajetórias",
+          "region": "França",
+          "front": "Qual é o desafio do compute para a França?",
+          "back": "A França se apoia no supercomputador público Jean Zay (potência de IA multiplicada por 4 em maio de 2025) e na AI Factory France (EuroHPC). Sua capacidade de computação ainda é modesta diante dos megaclusters americanos, e os projetos de data centers dependem dos prazos de conexão à rede elétrica. A Mistral AI obteve um empréstimo de € 229 milhões para seu centro de computação em Les Ulis, com garantia do Estado para 50% (€ 114,5 milhões).",
+          "keyTakeaway": "A computação pública e os prazos de conexão condicionam a escala francesa.",
+          "source": "https://piegu.github.io/insiders/pt-br/episodios/2-bolha-da-ia/#ep-miroir-france"
+        },
+        {
+          "id": 14,
+          "category": "Perspectivas e trajetórias",
+          "region": "França",
+          "front": "Que questão de responsabilidade jurídica os agentes autônomos levantam?",
+          "back": "Já no INSIDERS #1 a pergunta é feita: quando startups prometem abrir uma empresa com um clique, “quem terá a responsabilidade quando a IA errar?”. Diante de máquinas cognitivas guiadas por incentivos econômicos, continua sendo essencial manter a decisão final nas mãos de um ser humano.",
+          "keyTakeaway": "Responsabilidade jurídica dos agentes e manutenção da decisão final humana.",
+          "source": "https://piegu.github.io/insiders/pt-br/episodios/1-coracao-do-vale-do-silicio/#ep-verbatims"
+        },
+        {
+          "id": 15,
+          "category": "Perspectivas e trajetórias",
+          "region": "Brasil",
+          "front": "Que lugar o Brasil ocupa nos agentes de IA do dia a dia?",
+          "back": "O Brasil é um laboratório mundial de agentes do dia a dia: no WhatsApp, Meta Muse, Zapia, Luzia e Magie ilustram uma adoção em massa, inclusive para pagamentos via Pix. O país ainda precisa transformar essa adoção fulgurante em valor local, formação de talentos e um marco legal equilibrado; a votação final do PL 2338 foi adiada para fevereiro de 2027.",
+          "keyTakeaway": "Laboratório mundial de agentes do dia a dia, ancorados no WhatsApp e no Pix.",
+          "source": "https://piegu.github.io/insiders/pt-br/episodios/1-coracao-do-vale-do-silicio/#ep-miroir-bresil"
+        },
+        {
+          "id": 16,
+          "category": "Perspectivas e trajetórias",
+          "region": "Vale do Silício",
+          "front": "Que risco econômico pesa sobre o Vale do Silício?",
+          "back": "A IA gera ~US$ 150 bilhões de ARR, contra os US$ 2,5 trilhões necessários em 5 anos para rentabilizar os investimentos (×16). Esse descolamento, o financiamento circular e as Neo-Clouds muito endividadas, como a CoreWeave, alimentam o debate sobre uma bolha, embora um excesso de capacidade em GPUs deixasse como legado uma infraestrutura duradoura.",
+          "keyTakeaway": "Descompasso de rentabilidade entre receitas atuais e CapEx, e debate sobre a bolha.",
+          "source": "https://piegu.github.io/insiders/pt-br/episodios/2-bolha-da-ia/#ep-theses"
+        },
+        {
+          "id": 17,
+          "category": "Escolhas Tecnológicas e Arquitetura",
+          "region": "França",
+          "front": "Que lugar a França dá aos modelos abertos em sua estratégia de IA?",
+          "back": "A França fez dos modelos abertos um eixo estratégico: a Mistral AI no open-weight, o laboratório sem fins lucrativos Kyutai (~€ 300 milhões) no open-science e a Hugging Face como plataforma mundial. No Estado, o catálogo da Albert API tem 10 modelos: 8 de pesos abertos e 2 modelos da Mistral classificados como “Proprietário”.",
+          "keyTakeaway": "Open-weight e open-science como alavanca estratégica francesa.",
+          "source": "https://piegu.github.io/insiders/pt-br/episodios/3-tech-poder-trump-musk-thiel/#ep-miroir-france"
+        },
+        {
+          "id": 18,
+          "category": "Soberania Nacional e Regulação",
+          "region": "Comparativo Global",
+          "front": "Qual é a diferença fundamental entre as abordagens regulatórias da UE e dos EUA?",
+          "back": "A União Europeia aposta na regulação baseada em riscos, com o EU AI Act, para proteger a privacidade e a segurança, enquanto os Estados Unidos favorecem a experimentação de mercado e o acúmulo de capital para acelerar o domínio.",
+          "keyTakeaway": "Princípio da precaução europeu contra o aceleracionismo industrial americano.",
+          "source": "https://piegu.github.io/insiders/pt-br/espelho-brasil/#br-sec-law"
+        },
+        {
+          "id": 19,
+          "category": "Usos e Vetorização",
+          "region": "Comparativo Global",
+          "front": "Como a interface de usuário da IA varia entre o Vale do Silício, o Brasil e a França?",
+          "back": "Vale do Silício: assistentes de voz e pessoais como interface do dia a dia (ChatGPT, GPT-4o). Brasil: mensagens no celular, com o WhatsApp servindo de canal para os agentes pessoais. França: implantações sobretudo profissionais, como a Nabla, assistente clínico dos médicos, e a Dust, com agentes conectados ao conhecimento das empresas.",
+          "keyTakeaway": "Voz nos EUA, mensagens no celular no Brasil, usos profissionais na França.",
+          "source": "https://piegu.github.io/insiders/pt-br/episodios/6-vale-do-silicio-quer-nosso-bem/#ep-miroir-france"
+        },
+        {
+          "id": 20,
+          "category": "Perspectivas e trajetórias",
+          "region": "Comparativo Global",
+          "front": "Qual é a síntese das trajetórias de IA das três regiões?",
+          "back": "EUA: corrida por compute e por agentes A2A, com um descompasso entre receitas atuais e CapEx. Brasil: laboratório mundial de agentes do dia a dia, impulsionados pelo WhatsApp e pelo Pix. França: base multimodelos pragmática hospedada na França, que privilegia o controle dos dados e a reversibilidade, diante de uma capacidade de computação modesta.",
+          "keyTakeaway": "Três modelos complementares: capital e compute (EUA), agilidade de uso (Brasil), controle dos dados e regras (França).",
+          "source": "https://piegu.github.io/insiders/pt-br/espelho-franca/#fr-sec-summary"
+        }
+      ]
+    },
+    {
+      "id": "quiz",
+      "label": "Quiz",
+      "title": "O quiz",
+      "type": "quiz",
+      "explanation": "Teste o que você aprendeu, uma pergunta de cada vez, com uma dica se precisar e uma correção explicada. Sua pontuação fica salva no seu navegador.",
+      "anchor": "https://piegu.github.io/insiders/pt-br/explorer/#quiz",
+      "status": "disponible",
+      "pdf": "https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-quiz.pdf",
+      "pdfLabel": "Baixar o quiz (PDF)",
+      "pdfOctets": 363917,
+      "questionCount": 27
+    }
+  ],
+  "quiz": {
+    "title": "Quiz INSIDERS - Vale do Silício, Checagem de Fatos e Espelhos Brasil/França 2027",
+    "description": "Quiz de 27 perguntas sobre a série INSIDERS (INSIDERS #1 a 6), a verificação das principais informações da série e os usos da IA no Brasil e na França no horizonte de 2027.",
+    "topics": [
+      "Vale do Silício: origens, ideologias e poder",
+      "Economia da IA: bolha, financiamentos e computação",
+      "Segurança, alinhamento e riscos da IA",
+      "Trabalho, usos e sociedade",
+      "Startups e ecossistemas de inovação",
+      "Brasil, França e Europa: espelhos e soberania"
+    ],
+    "totalQuestions": 27,
+    "privacy": "Le score reste dans le navigateur du visiteur ; aucune donnée n’est collectée.",
+    "questions": [
+      {
+        "id": 1,
+        "episode": 1,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/1-coracao-do-vale-do-silicio/",
+        "topic": "Trabalho, usos e sociedade",
+        "question": "No INSIDERS #1 de INSIDERS, qual é a grande mudança tecnológica descrita como sucessora dos simples chatbots conversacionais?",
+        "options": [
+          "O surgimento de geradores de imagens 3D em tempo real",
+          "A passagem dos chatbots para agentes autônomos que executam workflows complexos (Agent-to-Agent)",
+          "A substituição da nuvem por processadores embarcados nos smartphones",
+          "O abandono dos grandes modelos de linguagem em favor de algoritmos estatísticos tradicionais"
+        ],
+        "answerIndex": 1,
+        "answer": "A passagem dos chatbots para agentes autônomos que executam workflows complexos (Agent-to-Agent)",
+        "hint": "Pense na transição do simples diálogo para a execução direta de tarefas de negócio.",
+        "explanation": "O INSIDERS #1 descreve a passagem dos chatbots para os agentes autônomos: a IA vai além da simples geração de texto e passa a executar ações complexas. Essa evolução abre uma economia Agent-to-Agent (A2A), em que agentes de software de empresas distintas negociam e compram serviços entre si. No Brasil, essa virada já aparece no uso pelo grande público, especialmente no WhatsApp.",
+        "source": "https://piegu.github.io/insiders/pt-br/episodios/1-coracao-do-vale-do-silicio/#ep-theses",
+        "tags": [
+          "agentes autônomos",
+          "chatbots",
+          "agentic workflows",
+          "agent-to-agent",
+          "INSIDERS #1"
+        ]
+      },
+      {
+        "id": 2,
+        "episode": 1,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/1-coracao-do-vale-do-silicio/",
+        "topic": "Vale do Silício: origens, ideologias e poder",
+        "question": "Segundo o INSIDERS #1, sobre o que o Vale do Silício foi construído, ao contrário do mito libertário da garagem?",
+        "options": [
+          "Sobre os investimentos do Federal Reserve, o banco central americano",
+          "Sobre o capital privado dos grandes bancos de Wall Street",
+          "Sobre as encomendas da defesa americana, especialmente da DARPA e da NASA, desde a Guerra Fria",
+          "Sobre os subsídios europeus à pesquisa"
+        ],
+        "answerIndex": 2,
+        "answer": "Sobre as encomendas da defesa americana, especialmente da DARPA e da NASA, desde a Guerra Fria",
+        "hint": "Pense nas origens militares do vale e nas agências públicas que financiaram seus primórdios.",
+        "explanation": "O INSIDERS #1 lembra que, ao contrário do mito libertário da garagem, o Vale do Silício nasceu das encomendas da defesa americana, especialmente da DARPA e da NASA, desde a Guerra Fria. Os primeiros chips de silício foram financiados pelo Pentágono para guiar mísseis intercontinentais. O diretório do site apresenta a DARPA como a agência americana de pesquisa de defesa que está na origem da Internet.",
+        "source": "https://piegu.github.io/insiders/pt-br/episodios/1-coracao-do-vale-do-silicio/#ep-theses",
+        "tags": [
+          "darpa",
+          "nasa",
+          "pentágono",
+          "mito libertário",
+          "encomendas públicas",
+          "INSIDERS #1"
+        ]
+      },
+      {
+        "id": 3,
+        "episode": 1,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/1-coracao-do-vale-do-silicio/",
+        "topic": "Vale do Silício: origens, ideologias e poder",
+        "question": "Como se confrontam as duas principais correntes ideológicas do Vale do Silício descritas no INSIDERS #1?",
+        "options": [
+          "Os Republicanos contra os Democratas tradicionais",
+          "Os “Doomers”, que estimam um risco de extinção de 10% a 20%, contra os aceleracionistas (e/acc), defensores de uma inovação sem freios",
+          "Os defensores do open source contra os partidários do software proprietário",
+          "Os adeptos do trabalho presencial contra os entusiastas do trabalho remoto"
+        ],
+        "answerIndex": 1,
+        "answer": "Os “Doomers”, que estimam um risco de extinção de 10% a 20%, contra os aceleracionistas (e/acc), defensores de uma inovação sem freios",
+        "hint": "Uma das facções prega prudência diante da extinção; a outra, velocidade máxima de inovação.",
+        "explanation": "No INSIDERS #1, a comunidade de tecnologia se divide entre os “Doomers”, que estimam um risco de extinção de 10% a 20%, e os aceleracionistas (e/acc), defensores de uma inovação sem freios. A corrente e/acc prega acelerar a tecnologia ao máximo e rejeitar as regulações estatais. No Brasil, o debate é mais pragmático e gira em torno de custos, automação do atendimento ao cliente e capacitação, mais do que de uma extinção existencial.",
+        "source": "https://piegu.github.io/insiders/pt-br/episodios/1-coracao-do-vale-do-silicio/#ep-theses",
+        "tags": [
+          "doomers",
+          "e/acc",
+          "p(doom)",
+          "aceleracionismo",
+          "risco de extinção",
+          "INSIDERS #1"
+        ]
+      },
+      {
+        "id": 4,
+        "episode": 2,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/2-bolha-da-ia/",
+        "topic": "Economia da IA: bolha, financiamentos e computação",
+        "question": "Segundo o INSIDERS #2, quanta receita anual a IA precisa gerar em 5 anos para rentabilizar os investimentos, considerando que hoje gera cerca de US$ 150 bilhões?",
+        "options": [
+          "US$ 150 bilhões por ano",
+          "US$ 500 bilhões por ano",
+          "US$ 2,5 trilhões por ano (ou seja, 16 vezes o nível atual)",
+          "US$ 10 trilhões por ano"
+        ],
+        "answerIndex": 2,
+        "answer": "US$ 2,5 trilhões por ano (ou seja, 16 vezes o nível atual)",
+        "hint": "Esse valor corresponde a multiplicar por 16 as receitas mundiais atuais da IA generativa.",
+        "explanation": "Segundo o INSIDERS #2, a IA gera cerca de US$ 150 bilhões de receita anual recorrente (ARR), contra os US$ 2,5 trilhões necessários em 5 anos para rentabilizar os investimentos, ou seja, 16 vezes mais. Essa distância entre as receitas atuais e os gastos com infraestrutura (CapEx) está no centro da tese do descolamento. David Cahn, da Sequoia Capital, já estimava em junho de 2024 uma lacuna de receita de US$ 600 bilhões por ano a ser preenchida.",
+        "source": "https://piegu.github.io/insiders/pt-br/episodios/2-bolha-da-ia/#ep-theses",
+        "tags": [
+          "us$ 2,5 trilhões",
+          "receitas",
+          "capex",
+          "rentabilidade",
+          "sequoia",
+          "INSIDERS #2"
+        ]
+      },
+      {
+        "id": 5,
+        "episode": 2,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/2-bolha-da-ia/",
+        "topic": "Economia da IA: bolha, financiamentos e computação",
+        "question": "A que próspero segmento da saúde o INSIDERS #2 compara as receitas reais dos laboratórios de IA generativa para ilustrar a lacuna de rentabilidade?",
+        "options": [
+          "O mercado de vacinas de mRNA",
+          "O mercado de medicamentos contra a obesidade (GLP-1 / Ozempic)",
+          "O setor de próteses médicas impressas em 3D",
+          "A indústria de dispositivos de monitoramento do sono"
+        ],
+        "answerIndex": 1,
+        "answer": "O mercado de medicamentos contra a obesidade (GLP-1 / Ozempic)",
+        "hint": "Esse segmento farmacêutico tem rentabilidade enorme, em ordem de grandeza comparável às receitas dos grandes laboratórios de IA.",
+        "explanation": "O INSIDERS #2 confronta as receitas da IA com as dos medicamentos contra a obesidade GLP-1, muito rentáveis. Segundo a ficha de checagem de fatos, os balanços publicados confirmam a enorme rentabilidade dos GLP-1: na Eli Lilly, o Mounjaro faturou US$ 22,97 bilhões e o Zepbound US$ 13,54 bilhões em 2025, ordens de grandeza comparáveis às receitas trimestrais estimadas dos grandes laboratórios de IA. As contas privadas da OpenAI, porém, não permitem uma comparação líquida consolidada.",
+        "source": "https://piegu.github.io/insiders/pt-br/fact-checking/#fc-5",
+        "tags": [
+          "glp-1",
+          "ozempic",
+          "mounjaro",
+          "eli lilly",
+          "receitas",
+          "rentabilidade"
+        ]
+      },
+      {
+        "id": 6,
+        "episode": 2,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/2-bolha-da-ia/",
+        "topic": "Startups e ecossistemas de inovação",
+        "question": "Que empresa o INSIDERS #2 cita como exemplo de joia europeia que se instala nos Estados Unidos para captar a liquidez americana?",
+        "options": [
+          "Mistral AI",
+          "Doctolib",
+          "Criteo",
+          "Hugging Face"
+        ],
+        "answerIndex": 3,
+        "answer": "Hugging Face",
+        "hint": "Essa plataforma colaborativa de modelos de IA open source foi fundada por três franceses e está instalada em Paris e em Nova York.",
+        "explanation": "O INSIDERS #2 cita a Hugging Face entre as joias europeias que se instalam nos Estados Unidos para captar a liquidez americana, com o apoio da OVNI Capital. Fundada por três franceses, Clément Delangue, Julien Chaumond e Thomas Wolf, a Hugging Face é a plataforma colaborativa mundial de modelos de IA open source, instalada em Paris e em Nova York. A Nvidia anunciou sua aquisição por US$ 12,93 bilhões em setembro de 2026, uma operação ainda não concluída e sujeita à análise da Comissão Europeia.",
+        "source": "https://piegu.github.io/insiders/pt-br/episodios/2-bolha-da-ia/#ep-video",
+        "tags": [
+          "hugging face",
+          "nova york",
+          "joias europeias",
+          "capital americano",
+          "nvidia",
+          "open source"
+        ]
+      },
+      {
+        "id": 7,
+        "episode": 3,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/3-tech-poder-trump-musk-thiel/",
+        "topic": "Vale do Silício: origens, ideologias e poder",
+        "question": "Que grande fenômeno político no Vale do Silício é analisado no INSIDERS #3 de INSIDERS?",
+        "options": [
+          "A guinada de parte dos grandes barões da tecnologia (Elon Musk, Peter Thiel, Marc Andreessen, David Sacks) rumo a uma aliança com o campo conservador",
+          "A compra de todos os meios de comunicação californianos por sindicatos de trabalhadores",
+          "O apoio unânime e exclusivo de todos os fundadores de tecnologia ao Partido Verde americano",
+          "A criação de um partido político formado apenas por robôs inteligentes"
+        ],
+        "answerIndex": 0,
+        "answer": "A guinada de parte dos grandes barões da tecnologia (Elon Musk, Peter Thiel, Marc Andreessen, David Sacks) rumo a uma aliança com o campo conservador",
+        "hint": "O Vale do Silício, antigo reduto democrata, vê figuras da tecnologia se aproximarem do Poder Executivo.",
+        "explanation": "O INSIDERS #3 descreve um Vale do Silício, antigo reduto democrata, que se tornou palco de uma aliança entre grandes barões da tecnologia (Elon Musk, Peter Thiel, Marc Andreessen, David Sacks) e o campo conservador. Essa guinada para o tecnoconservadorismo se explica pela saturação com a regulação e pelas tensões urbanas em São Francisco. Peter Thiel apadrinhou politicamente JD Vance, e Elon Musk comandou o departamento DOGE.",
+        "source": "https://piegu.github.io/insiders/pt-br/episodios/#ep-hub-3",
+        "tags": [
+          "tecnoconservadorismo",
+          "trump",
+          "musk",
+          "thiel",
+          "andreessen",
+          "INSIDERS #3"
+        ]
+      },
+      {
+        "id": 8,
+        "episode": 3,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/3-tech-poder-trump-musk-thiel/",
+        "topic": "Vale do Silício: origens, ideologias e poder",
+        "question": "Segundo o INSIDERS #3, que posição os investidores da a16z defendem diante da regulação?",
+        "options": [
+          "Opõem-se ao bloqueio de aquisições pela FTC e defendem o Open Source contra o licenciamento estatal",
+          "Pedem a proibição total da comercialização de chips eletrônicos",
+          "Exigem a estatização completa dos data centers pelo governo americano",
+          "Propõem substituir as leis trabalhistas por regras ditadas por algoritmos"
+        ],
+        "answerIndex": 0,
+        "answer": "Opõem-se ao bloqueio de aquisições pela FTC e defendem o Open Source contra o licenciamento estatal",
+        "hint": "Pense na revolta do Vale do Silício contra o antitruste e nos obstáculos às fusões e aquisições.",
+        "explanation": "O INSIDERS #3 inclui entre suas teses a revolta contra o antitruste e a defesa do Open Source: os investidores da a16z se opõem ao bloqueio de aquisições pela FTC e defendem o Open Source contra o licenciamento estatal. O bloqueio das fusões e aquisições e das aberturas de capital empurrou os investidores de capital de risco para a desregulamentação. Uma citação resume essa queixa: a hostilidade regulatória da FTC e da SEC paralisou as fusões e aquisições e as aberturas de capital.",
+        "source": "https://piegu.github.io/insiders/pt-br/episodios/3-tech-poder-trump-musk-thiel/#ep-theses",
+        "tags": [
+          "a16z",
+          "ftc",
+          "antitruste",
+          "open source",
+          "desregulamentação",
+          "INSIDERS #3"
+        ]
+      },
+      {
+        "id": 9,
+        "episode": 4,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/4-fabrica-gigantes-do-amanha/",
+        "topic": "Startups e ecossistemas de inovação",
+        "question": "Que lendária incubadora do Vale do Silício está no centro da narrativa do INSIDERS #4 como catalisadora de empresas bilionárias?",
+        "options": [
+          "Techstars",
+          "Y Combinator (YC)",
+          "Station F",
+          "Plug and Play"
+        ],
+        "answerIndex": 1,
+        "answer": "Y Combinator (YC)",
+        "hint": "Essa aceleradora de São Francisco seleciona 250 startups por turma, 90% delas de IA, e viu nascer a OpenAI e depois a Anthropic.",
+        "explanation": "O INSIDERS #4 apresenta a Y Combinator como a matriz da IA mundial: com 250 startups por turma, 90% delas de IA, e cheques de US$ 500 mil, a YC viu nascer a OpenAI e depois a Anthropic. Na Y Combinator, vender a empresa por US$ 50 milhões é visto como um fracasso, pois o capital é reinvestido para mirar o bilhão. No Brasil, 47 startups passaram pela Y Combinator, e a Latitud atua como ponte local.",
+        "source": "https://piegu.github.io/insiders/pt-br/episodios/4-fabrica-gigantes-do-amanha/#ep-theses",
+        "tags": [
+          "y combinator",
+          "aceleradora",
+          "startups",
+          "openai",
+          "anthropic",
+          "INSIDERS #4"
+        ]
+      },
+      {
+        "id": 10,
+        "episode": 5,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/5-ia-perigo-para-humanidade/",
+        "topic": "Segurança, alinhamento e riscos da IA",
+        "question": "Que constatação o INSIDERS #5 faz sobre os laboratórios de IA fundados originalmente com missões de interesse público?",
+        "options": [
+          "Tornaram-se laboratórios acadêmicos financiados exclusivamente pelo Estado",
+          "Fecharam as portas para se tornar associações de voluntários",
+          "Passam por uma mutação comercial, fonte de tensões entre organizações sem fins lucrativos e empresas com fins lucrativos",
+          "Cederam seus direitos à indústria do cinema"
+        ],
+        "answerIndex": 2,
+        "answer": "Passam por uma mutação comercial, fonte de tensões entre organizações sem fins lucrativos e empresas com fins lucrativos",
+        "hint": "Pense nas tensões entre a missão de interesse público e a lógica comercial nos grandes laboratórios.",
+        "explanation": "Entre as questões de legislação, geopolítica e ética levantadas pelo INSIDERS #5 estão as tensões entre organizações sem fins lucrativos e empresas com fins lucrativos. O site as descreve como a mutação comercial dos laboratórios fundados originalmente com missões de interesse público. O INSIDERS #5 cita também as saídas da OpenAI ligadas ao espaço reduzido dado à segurança, menos de 2% do compute.",
+        "source": "https://piegu.github.io/insiders/pt-br/episodios/5-ia-perigo-para-humanidade/#ep-video",
+        "tags": [
+          "sem fins lucrativos",
+          "com fins lucrativos",
+          "mutação comercial",
+          "laboratórios de ia",
+          "interesse público",
+          "INSIDERS #5"
+        ]
+      },
+      {
+        "id": 11,
+        "episode": 6,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/6-vale-do-silicio-quer-nosso-bem/",
+        "topic": "Trabalho, usos e sociedade",
+        "question": "Que tendência ligada aos fundadores o INSIDERS #6 destaca com o solopreneurismo ampliado por agentes de IA?",
+        "options": [
+          "Frotas de agentes autônomos permitem que um único fundador gerencie operações empresariais em grande escala",
+          "A obrigação de contratar ao menos 10 mil funcionários para ser avaliado em US$ 1 bilhão",
+          "O retorno em massa às fábricas de produção manual sem nenhuma ferramenta de informática",
+          "A proibição de usar softwares de automação em empresas iniciantes"
+        ],
+        "answerIndex": 0,
+        "answer": "Frotas de agentes autônomos permitem que um único fundador gerencie operações empresariais em grande escala",
+        "hint": "Pense em um fundador sozinho que orquestra dezenas de agentes de software.",
+        "explanation": "O INSIDERS #6 descreve o surgimento do solopreneurismo ampliado por agentes de IA: o uso de frotas de agentes autônomos permite que um único fundador gerencie operações empresariais em grande escala. Um só fundador humano pode, assim, orquestrar dezenas de agentes de software autônomos. O Goldman Sachs estimava em julho de 2025 que os agentes de IA podem impulsionar a produtividade e ampliar o mercado de software.",
+        "source": "https://piegu.github.io/insiders/pt-br/episodios/6-vale-do-silicio-quer-nosso-bem/#ep-theses",
+        "tags": [
+          "solopreneurismo ampliado",
+          "agentes autônomos",
+          "fundador único",
+          "produtividade",
+          "INSIDERS #6"
+        ]
+      },
+      {
+        "id": 12,
+        "episode": 5,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/5-ia-perigo-para-humanidade/",
+        "topic": "Segurança, alinhamento e riscos da IA",
+        "question": "Segundo o INSIDERS #5, que saídas de pesquisadores foram desencadeadas pelo desequilíbrio dos recursos dedicados à segurança, menos de 2% do compute?",
+        "options": [
+          "As de Yann LeCun e Demis Hassabis",
+          "As de Geoffrey Hinton e Yoshua Bengio",
+          "As de Dario Amodei e Daniela Amodei",
+          "As de Jan Leike e Ilya Sutskever"
+        ],
+        "answerIndex": 3,
+        "answer": "As de Jan Leike e Ilya Sutskever",
+        "hint": "Um deles codirigia a equipe Superalignment na OpenAI; o outro depois cofundou a Safe Superintelligence.",
+        "explanation": "Segundo o INSIDERS #5, os recursos dedicados à segurança representavam menos de 2% do compute nos grandes laboratórios, um desequilíbrio que desencadeou as saídas de Jan Leike e de Ilya Sutskever (Safe Superintelligence). Jan Leike codirigia a equipe Superalignment na OpenAI e hoje é VP de AI Safety na Anthropic. Uma citação do episódio diz assim: os recursos dedicados à segurança representavam menos de 2% do compute.",
+        "source": "https://piegu.github.io/insiders/pt-br/episodios/5-ia-perigo-para-humanidade/#ep-theses",
+        "tags": [
+          "jan leike",
+          "ilya sutskever",
+          "segurança",
+          "compute",
+          "openai",
+          "INSIDERS #5"
+        ]
+      },
+      {
+        "id": 13,
+        "episode": 5,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/5-ia-perigo-para-humanidade/",
+        "topic": "Segurança, alinhamento e riscos da IA",
+        "question": "Segundo o diretório do site INSIDERS, que empresa de pesquisa e segurança em IA está associada aos modelos Claude e às RSP (Responsible Scaling Policies)?",
+        "options": [
+          "Meta AI",
+          "Mistral AI",
+          "Anthropic",
+          "DeepMind"
+        ],
+        "answerIndex": 2,
+        "answer": "Anthropic",
+        "hint": "Essa empresa foi cofundada por Dario Amodei e Daniela Amodei.",
+        "explanation": "O diretório do site apresenta a Anthropic como uma empresa de pesquisa e segurança em IA, criadora dos modelos Claude e das RSP, cofundada por Dario Amodei e Daniela Amodei. As RSP (Responsible Scaling Policies) são regras internas de segurança que um laboratório se compromete a cumprir: se um novo modelo se tornar poderoso demais ou ultrapassar um limiar de risco, seu treinamento é pausado para auditoria. O INSIDERS #5 cita os limiares de interrupção responsável (RSP) entre as respostas aos riscos da IA, ao lado de organismos de avaliação independentes.",
+        "source": "https://piegu.github.io/insiders/pt-br/diretorio/#ent-anthropic",
+        "tags": [
+          "anthropic",
+          "rsp",
+          "responsible scaling policies",
+          "claude",
+          "segurança",
+          "amodei"
+        ]
+      },
+      {
+        "id": 14,
+        "episode": 5,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/5-ia-perigo-para-humanidade/",
+        "topic": "Segurança, alinhamento e riscos da IA",
+        "question": "Que laboratório dedicado à superinteligência segura Ilya Sutskever cofundou após sair da OpenAI?",
+        "options": [
+          "Safe Superintelligence (SSI)",
+          "Neuralink",
+          "Palantir",
+          "xAI"
+        ],
+        "answerIndex": 0,
+        "answer": "Safe Superintelligence (SSI)",
+        "hint": "Esse laboratório foi cofundado por Ilya Sutskever, Daniel Gross e Daniel Levy.",
+        "explanation": "O INSIDERS #5 inclui a saída de Ilya Sutskever entre as desencadeadas pelo desequilíbrio dos recursos dedicados à segurança, menos de 2% do compute, e a associa à Safe Superintelligence. Segundo o diretório do site, a Safe Superintelligence (SSI) é um laboratório dedicado à superinteligência segura, cofundado por Ilya Sutskever, Daniel Gross e Daniel Levy. Ilya Sutskever é também um dos cofundadores da OpenAI.",
+        "source": "https://piegu.github.io/insiders/pt-br/episodios/5-ia-perigo-para-humanidade/#ep-theses",
+        "tags": [
+          "ilya sutskever",
+          "safe superintelligence",
+          "ssi",
+          "openai",
+          "segurança"
+        ]
+      },
+      {
+        "id": 15,
+        "episode": 6,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/6-vale-do-silicio-quer-nosso-bem/",
+        "topic": "Trabalho, usos e sociedade",
+        "question": "Segundo a ficha de checagem de fatos sobre assistentes de voz, o que destaca o estudo conjunto do MIT Media Lab e da OpenAI publicado em março de 2025?",
+        "options": [
+          "A importância de equilibrar o uso de assistentes conversacionais com relações interpessoais regulares",
+          "A necessidade de eliminar o modo de voz dos assistentes para proteger os usuários",
+          "A proibição dos assistentes de voz para estudantes",
+          "A ausência de qualquer efeito dos assistentes de voz sobre os hábitos de comunicação"
+        ],
+        "answerIndex": 0,
+        "answer": "A importância de equilibrar o uso de assistentes conversacionais com relações interpessoais regulares",
+        "hint": "Pense no equilíbrio entre o uso de assistentes conversacionais e as relações humanas.",
+        "explanation": "O INSIDERS #6 explora o surgimento dos agentes conversacionais de voz, com ChatGPT e GPT-4o, e das interfaces de assistência pessoal. Segundo a ficha de checagem de fatos, o estudo conjunto do MIT Media Lab e da OpenAI de março de 2025, “Early methods for studying affective use and emotional wellbeing in ChatGPT”, destaca a importância de equilibrar o uso de assistentes conversacionais com relações interpessoais regulares. A ficha classifica o tema com o veredito “Uso a equilibrar”.",
+        "source": "https://piegu.github.io/insiders/pt-br/fact-checking/#fc-11",
+        "tags": [
+          "assistentes de voz",
+          "gpt-4o",
+          "mit media lab",
+          "relações interpessoais",
+          "equilíbrio",
+          "INSIDERS #6"
+        ]
+      },
+      {
+        "id": 16,
+        "episode": 6,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/6-vale-do-silicio-quer-nosso-bem/",
+        "topic": "Trabalho, usos e sociedade",
+        "question": "O que designa o ritmo de trabalho “996” mencionado no INSIDERS #6?",
+        "options": [
+          "Uma jornada das 9h às 21h, 6 dias por semana, vinda da China",
+          "Um método de programação que usa 9 computadores e 9 servidores durante 6 meses",
+          "Um programa de férias escolares de 9 semanas distribuídas 6 vezes por ano",
+          "A receita média de 996 dólares por usuário dos aplicativos de IA"
+        ],
+        "answerIndex": 0,
+        "answer": "Uma jornada das 9h às 21h, 6 dias por semana, vinda da China",
+        "hint": "Esse ritmo vindo da China é adotado por uma minoria visível de startups de IA de São Francisco.",
+        "explanation": "O ritmo 996 é uma organização intensiva do trabalho vinda da China, que consiste em trabalhar das 9h às 21h, seis dias por semana. Uma minoria visível de startups de IA de São Francisco o adotou para acelerar o desenvolvimento. Ele continua, porém, marginal: uma análise de novembro de 2026 encontrou apenas 67 vagas que exigiam explicitamente esse ritmo em cerca de 5.960 anúncios, ou seja, aproximadamente 1 em cada 90.",
+        "source": "https://piegu.github.io/insiders/pt-br/episodios/6-vale-do-silicio-quer-nosso-bem/#ep-theses",
+        "tags": [
+          "996",
+          "ritmo de trabalho",
+          "china",
+          "startups de ia",
+          "são francisco"
+        ]
+      },
+      {
+        "id": 17,
+        "episode": 6,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/6-vale-do-silicio-quer-nosso-bem/",
+        "topic": "Trabalho, usos e sociedade",
+        "question": "O que se constata no campus de Stanford sobre os plantões de dúvidas (Office Hours), segundo a ficha de checagem de fatos do INSIDERS #6?",
+        "options": [
+          "Os estudantes fazem fila durante horas para participar",
+          "A frequência dobrou desde a chegada dos assistentes de IA",
+          "Eles foram substituídos por aulas presenciais obrigatórias",
+          "A frequência está caindo: 24% dos estudantes do primeiro ano iam regularmente, contra quase a metade dois anos antes"
+        ],
+        "answerIndex": 3,
+        "answer": "A frequência está caindo: 24% dos estudantes do primeiro ano iam regularmente, contra quase a metade dois anos antes",
+        "hint": "Pense no efeito dos assistentes de IA sobre as trocas diretas entre professores e estudantes.",
+        "explanation": "O INSIDERS #6 mostra que o acesso a assistentes virtuais muda a procura pelos plantões de dúvidas (Office Hours) dos professores, como Emmanuel Candès em Stanford. Segundo a AP / ABC News (dezembro de 2026), 24% dos estudantes do primeiro ano frequentavam regularmente os Office Hours, contra quase a metade dois anos antes. Os docentes citados atribuem essa queda aos assistentes de IA em geral, em especial o Claude, e não apenas ao ChatGPT.",
+        "source": "https://piegu.github.io/insiders/pt-br/fact-checking/#fc-11",
+        "tags": [
+          "office hours",
+          "stanford",
+          "estudantes",
+          "assistentes de ia",
+          "emmanuel candès",
+          "claude"
+        ]
+      },
+      {
+        "id": 18,
+        "episode": 6,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/6-vale-do-silicio-quer-nosso-bem/",
+        "topic": "Trabalho, usos e sociedade",
+        "question": "No INSIDERS #6, como o professor Emmanuel Candès qualifica a IA?",
+        "options": [
+          "Como um novo ser vivo dotado de uma alma sintética",
+          "Como uma arma militar perigosa que deve ser destruída imediatamente",
+          "Como uma “máquina cognitiva”, uma ferramenta de processamento de informação cujo uso e direção são definidos pelo ser humano",
+          "Como um software mágico totalmente inexplicável"
+        ],
+        "answerIndex": 2,
+        "answer": "Como uma “máquina cognitiva”, uma ferramenta de processamento de informação cujo uso e direção são definidos pelo ser humano",
+        "hint": "A ferramenta não tem vontade própria: a responsabilidade está na intenção do usuário e da sociedade.",
+        "explanation": "No INSIDERS #6, o professor Emmanuel Candès qualifica a IA como uma “máquina cognitiva”, uma ferramenta de processamento de informação: é o ser humano que define o uso e a direção dada à tecnologia. O glossário do site define a máquina cognitiva como um sistema de processamento algorítmico, distinto do pensamento e da consciência humanos. A conclusão da série vai no mesmo sentido: o Vale do Silício age como um motor tecnológico neutro, e cabe aos cidadãos e aos tomadores de decisão conduzir essa transição.",
+        "source": "https://piegu.github.io/insiders/pt-br/episodios/6-vale-do-silicio-quer-nosso-bem/#ep-verbatims",
+        "tags": [
+          "máquina cognitiva",
+          "emmanuel candès",
+          "neutralidade",
+          "ferramenta",
+          "responsabilidade humana"
+        ]
+      },
+      {
+        "id": 19,
+        "episode": 1,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/1-coracao-do-vale-do-silicio/",
+        "topic": "Economia da IA: bolha, financiamentos e computação",
+        "question": "Segundo a análise de Daron Acemoglu (Nobel de Economia 2024) retomada na checagem de fatos, qual seria o efeito da IA sobre o PIB em 10 anos, no cenário de referência?",
+        "options": [
+          "Uma explosão imediata de 40% do PIB mundial já no primeiro ano",
+          "Um aumento do PIB de 0,93% a 1,16%, um efeito macroeconômico gradual",
+          "Uma queda do produto interno bruto de todos os países industrializados",
+          "Um impacto nulo, porque ninguém usa IA nas empresas"
+        ],
+        "answerIndex": 1,
+        "answer": "Um aumento do PIB de 0,93% a 1,16%, um efeito macroeconômico gradual",
+        "hint": "Pense em um efeito macroeconômico gradual, longe de uma transformação imediata.",
+        "explanation": "Em seu texto para discussão “The Simple Macroeconomics of AI” (NBER, maio de 2024), Daron Acemoglu, Nobel de Economia 2024, estima que em 10 anos, no cenário de referência, a produtividade total dos fatores aumentaria no máximo 0,66% e o PIB de 0,93% a 1,16%, chegando a cerca de 1,4% a 1,56% com uma resposta mais forte do investimento. Trata-se de um efeito macroeconômico gradual, pois muitas tarefas exigem responsabilidade legal e julgamento humano contextual. A ficha, ligada ao INSIDERS #1, traz o veredito “Impacto mais gradual do que o anunciado”.",
+        "source": "https://piegu.github.io/insiders/pt-br/fact-checking/#fc-2",
+        "tags": [
+          "daron acemoglu",
+          "pib",
+          "produtividade",
+          "trabalhadores de escritório",
+          "checagem de fatos",
+          "INSIDERS #1"
+        ]
+      },
+      {
+        "id": 20,
+        "episode": 1,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/1-coracao-do-vale-do-silicio/",
+        "topic": "Brasil, França e Europa: espelhos e soberania",
+        "question": "Segundo o relatório Draghi e o Centre for European Reform, citados na checagem de fatos, quais são as causas do atraso europeu em IA?",
+        "options": [
+          "Um déficit enorme de capital privado (VC) e de infraestrutura de computação (GPUs), mas também sobreposições regulatórias (RGPD / AI Act)",
+          "A falta total de engenheiros qualificados em informática",
+          "A proibição da Internet nas empresas europeias",
+          "A recusa em usar a língua inglesa nos laboratórios de pesquisa"
+        ],
+        "answerIndex": 0,
+        "answer": "Um déficit enorme de capital privado (VC) e de infraestrutura de computação (GPUs), mas também sobreposições regulatórias (RGPD / AI Act)",
+        "hint": "A diferença não se deve só à regulação: pense no capital e na infraestrutura de computação.",
+        "explanation": "A ficha de checagem de fatos considera incompleto o diagnóstico de que o EU AI Act seria o principal freio à inovação europeia. Segundo o relatório Draghi (setembro de 2024) e o Centre for European Reform (setembro de 2023), o atraso europeu soma dois grupos de causas: um déficit enorme de capital privado (VC) e de infraestrutura de computação (GPUs), mas também sobreposições regulatórias (RGPD / AI Act) quando as regras pesam sobre usos de baixo risco. Em 2025, o capital de risco investido em startups de IA chegava a US$ 20,9 bilhões na Europa, contra US$ 285,9 bilhões nos Estados Unidos (Stanford AI Index 2026).",
+        "source": "https://piegu.github.io/insiders/pt-br/fact-checking/#fc-3",
+        "tags": [
+          "relatório draghi",
+          "europa",
+          "capital de risco",
+          "gpu",
+          "eu ai act",
+          "checagem de fatos"
+        ]
+      },
+      {
+        "id": 21,
+        "episode": 2,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/2-bolha-da-ia/",
+        "topic": "Economia da IA: bolha, financiamentos e computação",
+        "question": "Segundo o professor Emmanuel Candès, citado no INSIDERS #2, o que é preciso para testar uma ideia científica com seus alunos?",
+        "options": [
+          "Um notebook por uma hora, ao custo de 100 dólares",
+          "Um acesso gratuito à computação, reservado a pesquisadores acadêmicos",
+          "Rodar 10 mil GPUs durante 4 dias, ou seja, US$ 15 milhões em computação",
+          "Um supercomputador financiado pelas universidades europeias"
+        ],
+        "answerIndex": 2,
+        "answer": "Rodar 10 mil GPUs durante 4 dias, ou seja, US$ 15 milhões em computação",
+        "hint": "Uma conta de 15 milhões de dólares por um experimento de 4 dias em um grande cluster.",
+        "explanation": "O professor Emmanuel Candès explica que, para testar uma ideia científica com seus alunos, é preciso rodar 10 mil GPUs durante 4 dias, ou seja, US$ 15 milhões em computação. Segundo o INSIDERS #2, as universidades perdem seus pesquisadores para os salários das Big Techs e já não têm os meios necessários, enquanto o Google e a OpenAI estão definindo a agenda científica mundial. Na França, o supercomputador público Jean Zay, cuja potência de IA foi multiplicada por 4 em maio de 2025, serve de base de computação para a pesquisa.",
+        "source": "https://piegu.github.io/insiders/pt-br/episodios/2-bolha-da-ia/#ep-verbatims",
+        "tags": [
+          "emmanuel candès",
+          "compute",
+          "gpu",
+          "us$ 15 milhões",
+          "stanford",
+          "pesquisa acadêmica"
+        ]
+      },
+      {
+        "id": 22,
+        "episode": 1,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/1-coracao-do-vale-do-silicio/",
+        "topic": "Brasil, França e Europa: espelhos e soberania",
+        "question": "Em que aplicativo de mensagens, descrito como o verdadeiro sistema operacional do país, os agentes de IA estão se desenvolvendo no Brasil (Meta Muse, Zapia, Luzia)?",
+        "options": [
+          "LinkedIn",
+          "WhatsApp",
+          "TikTok",
+          "X (antigo Twitter)"
+        ],
+        "answerIndex": 1,
+        "answer": "WhatsApp",
+        "hint": "No Brasil, esse aplicativo de mensagens instantâneas é o principal canal para interagir com agentes de IA no dia a dia.",
+        "explanation": "No Brasil, o WhatsApp é descrito como o verdadeiro sistema operacional do país, e o Brasil foi escolhido como um dos primeiríssimos mercados do mundo para o lançamento do Meta Muse em 3 de dezembro de 2026. Agentes independentes muito usados, como Zapia e Luzia, também funcionam ali, ao lado da Magie, um agente financeiro de Pix no WhatsApp. Os brasileiros já estão entre os maiores usuários mundiais de áudios no WhatsApp, o que faz do país um terreno ideal para os agentes de voz.",
+        "source": "https://piegu.github.io/insiders/pt-br/episodios/1-coracao-do-vale-do-silicio/#ep-miroir-bresil",
+        "tags": [
+          "whatsapp",
+          "meta muse",
+          "zapia",
+          "luzia",
+          "brasil",
+          "agentes de ia"
+        ]
+      },
+      {
+        "id": 23,
+        "episode": 6,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/6-vale-do-silicio-quer-nosso-bem/",
+        "topic": "Brasil, França e Europa: espelhos e soberania",
+        "question": "O que caracteriza a Maritaca AI, apresentada pelo site como a referência em LLMs brasileiros?",
+        "options": [
+          "Treina seus modelos apenas com dados astronômicos da NASA",
+          "Dedica-se apenas à geração de animações para videogames",
+          "Depende de inferência realizada exclusivamente nos Estados Unidos",
+          "Seus modelos Sabiá-4 são LLMs soberanos, com inferência 100% no Brasil e uma ferramenta conectada a dados públicos brasileiros"
+        ],
+        "answerIndex": 3,
+        "answer": "Seus modelos Sabiá-4 são LLMs soberanos, com inferência 100% no Brasil e uma ferramenta conectada a dados públicos brasileiros",
+        "hint": "Pense na soberania linguística e no lugar onde os modelos são executados.",
+        "explanation": "A Maritaca AI, sediada em Campinas, é apresentada como a referência em LLMs brasileiros com o Sabiá-4 e o Sabiá-4 Thinking (junho de 2026). Sua inferência é feita 100% no Brasil, e sua ferramenta Data Ocean é conectada ao IBGE, ao Banco Central e ao TSE. O Espelho Brasil do INSIDERS #5 apresenta esses modelos soberanos como uma resposta à necessidade de alinhamento ao contexto local (direito brasileiro, cultura, dados públicos), diante de modelos americanos treinados majoritariamente em inglês.",
+        "source": "https://piegu.github.io/insiders/pt-br/espelho-brasil/#br-sec-startups",
+        "tags": [
+          "maritaca ai",
+          "sabiá-4",
+          "llm soberano",
+          "português",
+          "inferência local",
+          "brasil"
+        ]
+      },
+      {
+        "id": 24,
+        "episode": 6,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/6-vale-do-silicio-quer-nosso-bem/",
+        "topic": "Brasil, França e Europa: espelhos e soberania",
+        "question": "Segundo a conclusão do Espelho Brasil do INSIDERS #6, do que depende o futuro da IA no Brasil?",
+        "options": [
+          "Da capacidade do país de fabricar seus próprios chips",
+          "Da proibição de todas as tecnologias americanas no território nacional",
+          "Da capacidade do país de transformar sua adoção fulgurante em valor local, formação de talentos e um marco legal equilibrado",
+          "Da cópia fiel do modelo de São Francisco"
+        ],
+        "answerIndex": 2,
+        "answer": "Da capacidade do país de transformar sua adoção fulgurante em valor local, formação de talentos e um marco legal equilibrado",
+        "hint": "O Brasil adota a IA muito rápido: a questão é saber o que fará com ela.",
+        "explanation": "O Brasil está longe do capital de São Francisco, mas é um dos países mais rápidos na adoção cotidiana da IA. Visto de Brasília, a IA no Brasil não se resume a copiar São Francisco: o que está em jogo é a capacidade do país de transformar sua adoção fulgurante em valor local, formação de talentos e um marco legal equilibrado. As startups brasileiras também apostam em usos concretos: 94% do capital de IA brasileiro vai para empresas de aplicações.",
+        "source": "https://piegu.github.io/insiders/pt-br/episodios/6-vale-do-silicio-quer-nosso-bem/#ep-miroir-bresil",
+        "tags": [
+          "brasil",
+          "adoção",
+          "valor local",
+          "talentos",
+          "capex"
+        ]
+      },
+      {
+        "id": 25,
+        "episode": 2,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/2-bolha-da-ia/",
+        "topic": "Brasil, França e Europa: espelhos e soberania",
+        "question": "Segundo o Espelho França do INSIDERS #2, qual é a vantagem decisiva da França para os data centers?",
+        "options": [
+          "Sua eletricidade 95,2% de baixo carbono em 2025, sendo 68,1% nuclear",
+          "Um clima frio o ano inteiro que reduz a necessidade de refrigeração",
+          "Data centers que não consomem nenhuma eletricidade",
+          "A ausência total de impostos sobre empresas de software"
+        ],
+        "answerIndex": 0,
+        "answer": "Sua eletricidade 95,2% de baixo carbono em 2025, sendo 68,1% nuclear",
+        "hint": "Alimentar supercomputadores exige energia estável e sem emissão de CO2.",
+        "explanation": "Segundo o Espelho França do INSIDERS #2, a eletricidade francesa 95,2% de baixo carbono, sendo 68,1% nuclear em 2025 segundo o balanço da RTE, é uma vantagem decisiva para os data centers, ainda que os prazos de conexão à rede continuem sendo um desafio. Os hyperscalers americanos aplicam centenas de bilhões em CapEx e estão em busca de eletricidade. A Cúpula para Ação sobre IA de Paris (fevereiro de 2025) anunciou € 109 bilhões em compromissos privados plurianuais na França, em grande parte para data centers.",
+        "source": "https://piegu.github.io/insiders/pt-br/episodios/2-bolha-da-ia/#ep-miroir-france",
+        "tags": [
+          "eletricidade",
+          "baixo carbono",
+          "nuclear",
+          "data centers",
+          "rte",
+          "frança"
+        ]
+      },
+      {
+        "id": 26,
+        "episode": 3,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/3-tech-poder-trump-musk-thiel/",
+        "topic": "Brasil, França e Europa: espelhos e soberania",
+        "question": "Segundo o site, do que se compõe o catálogo Albert API do Estado francês desde 1º de dezembro de 2026?",
+        "options": [
+          "Apenas de modelos desenvolvidos por empresas francesas",
+          "De 10 modelos: 8 de pesos abertos (3 americanos, 3 chineses e 2 franceses) e 2 modelos da Mistral classificados como “Proprietário”",
+          "De um único modelo de fronteira americano usado por todos os ministérios",
+          "De modelos open source estrangeiros com uso proibido na administração"
+        ],
+        "answerIndex": 1,
+        "answer": "De 10 modelos: 8 de pesos abertos (3 americanos, 3 chineses e 2 franceses) e 2 modelos da Mistral classificados como “Proprietário”",
+        "hint": "Pense em uma base multimodelos que mistura modelos abertos de vários países.",
+        "explanation": "Desde 1º de dezembro de 2026, a base interministerial Albert API conta com 10 modelos: 8 de pesos abertos (3 americanos, da OpenAI e do Google; 3 chineses, da DeepSeek e da BAAI; 2 franceses, da Mistral AI e da LightOn) e 2 modelos da Mistral classificados como “Proprietário”, reservados às administrações parceiras. O site observa que nenhum modelo de fronteira está em produção na administração cotidiana, fora as áreas de defesa e ciber. Graças aos aliases técnicos da Albert API, a DINUM pode substituir um modelo sem reescrever os aplicativos ministeriais.",
+        "source": "https://piegu.github.io/insiders/pt-br/espelho-franca/#fr-sec-state",
+        "tags": [
+          "albert api",
+          "modelos abertos",
+          "dinum",
+          "mistral ai",
+          "estado francês",
+          "soberania"
+        ]
+      },
+      {
+        "id": 27,
+        "episode": 6,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/6-vale-do-silicio-quer-nosso-bem/",
+        "topic": "Trabalho, usos e sociedade",
+        "question": "Segundo o INSIDERS #6, o que é preciso preservar diante de máquinas cognitivas neutras guiadas por incentivos econômicos?",
+        "options": [
+          "A substituição de todos os juízes e ministros por algoritmos autônomos",
+          "A proibição de que agentes de IA se comuniquem entre si",
+          "A obrigação de que agentes de IA paguem contribuições previdenciárias",
+          "A decisão final humana, equilibrando as trocas diretas e os assistentes de IA"
+        ],
+        "answerIndex": 3,
+        "answer": "A decisão final humana, equilibrando as trocas diretas e os assistentes de IA",
+        "hint": "Pense no lugar da decisão humana diante de ferramentas neutras.",
+        "explanation": "O INSIDERS #6 inclui entre suas questões éticas o engajamento cívico e o controle humano das decisões: diante de máquinas cognitivas neutras guiadas por incentivos econômicos, é preciso manter a decisão final humana e equilibrar as trocas diretas e os assistentes de IA. Já no INSIDERS #1, o site levanta também a questão da responsabilidade jurídica em caso de erro de um agente. A conclusão da série atribui aos cidadãos e aos tomadores de decisão a responsabilidade de conduzir essa transição.",
+        "source": "https://piegu.github.io/insiders/pt-br/episodios/6-vale-do-silicio-quer-nosso-bem/#ep-video",
+        "tags": [
+          "decisão humana",
+          "máquina cognitiva",
+          "responsabilidade",
+          "agentes de ia",
+          "ética",
+          "INSIDERS #6"
+        ]
+      }
+    ]
+  }
+}

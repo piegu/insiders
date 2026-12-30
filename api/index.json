@@ -265,7 +265,8 @@
           "html": "https://piegu.github.io/insiders/explorer/",
           "markdown": "https://piegu.github.io/insiders/explorer/index.md",
           "alternates": {
-            "fr": "https://piegu.github.io/insiders/explorer/"
+            "fr": "https://piegu.github.io/insiders/explorer/",
+            "pt-BR": "https://piegu.github.io/insiders/pt-br/explorer/"
           }
         },
         {
@@ -471,6 +472,17 @@
           "alternates": {
             "fr": "https://piegu.github.io/insiders/fact-checking/",
             "pt-BR": "https://piegu.github.io/insiders/pt-br/fact-checking/"
+          }
+        },
+        {
+          "id": "explorer",
+          "title": "Explorer INSIDERS: infográfico, podcast, HQ, flashcards e quiz",
+          "description": "Conheça INSIDERS de outro jeito: infográfico, podcast em vídeo, apresentação, história em quadrinhos, flashcards e quiz sobre a série e a IA no Brasil e na França.",
+          "html": "https://piegu.github.io/insiders/pt-br/explorer/",
+          "markdown": "https://piegu.github.io/insiders/pt-br/explorer/index.md",
+          "alternates": {
+            "fr": "https://piegu.github.io/insiders/explorer/",
+            "pt-BR": "https://piegu.github.io/insiders/pt-br/explorer/"
           }
         },
         {
