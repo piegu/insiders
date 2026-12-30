@@ -8,20 +8,20 @@ json: https://piegu.github.io/insiders/api/fr/explorer.json
 alternates:
   fr: https://piegu.github.io/insiders/explorer/
 datePublished: 2026-12-24
-dateModified: 2026-12-29
-informationsAJourAu: 2026-12-29
+dateModified: 2026-12-30
+informationsAJourAu: 2026-12-30
 ---
 
 # Explorer INSIDERS : infographie, podcast, BD, fiches et quiz
 
-Créé le 24 décembre 2026 · Dernière mise à jour le 29 décembre 2026 · Informations exactes à cette date (informations à jour au 29/12/2026).
+Créé le 24 décembre 2026 · Dernière mise à jour le 30 décembre 2026 · Informations exactes à cette date (informations à jour au 30/12/2026).
 
 ## Téléchargements PDF
 
-Informations à jour au 29/12/2026.
+Informations à jour au 30/12/2026.
 
 - [Télécharger l’infographie (PDF)](https://piegu.github.io/insiders/assets/explorer/pdf/insiders-infographie.pdf) : 953 Ko, 1 page
-- [Télécharger la BD (PDF)](https://piegu.github.io/insiders/assets/explorer/pdf/insiders-bande-dessinee.pdf) : 9,4 Mo, 13 pages
+- [Télécharger la BD (PDF)](https://piegu.github.io/insiders/assets/explorer/pdf/insiders-bande-dessinee.pdf) : 5,1 Mo, 26 pages
 - [Télécharger les fiches (PDF)](https://piegu.github.io/insiders/assets/explorer/pdf/insiders-fiches.pdf) : 263 Ko, 6 pages
 - [Télécharger le quiz (PDF)](https://piegu.github.io/insiders/assets/explorer/pdf/insiders-quiz.pdf) : 422 Ko, 20 pages
 
@@ -33,7 +33,7 @@ La série INSIDERS autrement : une infographie, deux vidéos, une bande dessiné
 
 IA Les documents de cette page ont été générés par intelligence artificielle (studio Gemini) à partir des contenus du site INSIDERS, puis relus par l'équipe. En cas d'écart, les pages du site font foi.
 
-Site créé le 24 décembre 2026 · Dernière mise à jour le 29 décembre 2026 · Informations exactes à cette date
+Site créé le 24 décembre 2026 · Dernière mise à jour le 30 décembre 2026 · Informations exactes à cette date
 
 ## L’infographie
 
@@ -90,33 +90,59 @@ La vidéo est hébergée sur YouTube (lecture sans cookie de suivi avant le lanc
 
 ## La bande dessinée
 
-La série en bande dessinée, 12 planches. Tournez les pages avec les flèches, ou ouvrez le plein écran pour zoomer sur les bulles.
+La série en bande dessinée : la couverture, 23 planches et la quatrième de couverture. Tournez les pages avec les flèches, ou ouvrez le plein écran pour zoomer sur les bulles.
 
-[Télécharger la BD (PDF) 9,4 Mo](https://piegu.github.io/insiders/assets/explorer/pdf/insiders-bande-dessinee.pdf)
+[Télécharger la BD (PDF) 5,1 Mo](https://piegu.github.io/insiders/assets/explorer/pdf/insiders-bande-dessinee.pdf)
 
-Planche 1 / 12 Planche 1, « Trois pays, trois IA » : Sam, ingénieur de la Silicon Valley, Lucas, chercheur à Paris, et Mateus, entrepreneur à São Paulo, à une terrasse, décident de tester le même commerce dans trois pays.
+Planche 1 / 25 Couverture, « Trois pays, trois IA » : une boulangerie, trois façons d’inventer l’intelligence artificielle. Un même paysage réunit la Silicon Valley, Paris et São Paulo, avec Sam, Lucas et Mateus. Bande dessinée de Pierre Guillou, assisté par Gemini Notebook, décembre 2026, d’après la série INSIDERS de Carlos Diaz et Chloé Roumengas (Silicon Carne).
 
-Planche 2 / 12 Planche 2 : Sam présente les 285,9 milliards de dollars levés par les États-Unis en 2025 et un agent autonome qui passe commande seul ; Lucas demande qui est responsable si l’agent se trompe, devant un boulanger inquiet.
+Planche 2 / 25 Planche 1 : à une terrasse, Sam (ingénieur, Silicon Valley), Lucas (chercheur, Paris) et Mateus (entrepreneur, São Paulo) ; Sam propose de suivre la seule course à l’IA et à ses géants américains, Mateus répond que c’est à Paris et à São Paulo qu’on ne paie pas du tout avec les mêmes règles.
 
-Planche 3 / 12 Planche 3 : Sam compare une boulangerie robotisée et une salle de serveurs, puis montre le financement circulaire entre fonds, startups et géants du cloud, avec 2 500 milliards de dollars par an et moins de 2 % du calcul pour la sécurité.
+Planche 3 / 25 Planche 2 : les trois amis se demandent ce qu’ils commandent dans leurs trois pays pour voir la différence sur le terrain ; Sam lance la Direction San Francisco et promet de montrer sa meilleure vitesse, et tous acceptent.
 
-Planche 4 / 12 Planche 4 : à Washington, Sam montre des serveurs ChatGPT, Claude, Gemini et Grok reliés au gouvernement ; Lucas invite ses amis à Paris pour voir comment bâtir un coffre-fort souverain.
+Planche 4 / 25 Planche 3 : Sam annonce que les États-Unis ont attiré 285,9 milliards de dollars en capital-risque IA en 2025 ; sur un écran, un agent autonome commande un logiciel qui agit seul, et Sam demande à ses amis les textes simples que leur agent commande.
 
-Planche 5 / 12 Planche 5 : devant une centrale nucléaire, Lucas présente l’électricité française décarbonée à plus de 95 %, puis oppose un modèle de frontière fermé, enchaîné, à des poids ouverts sous cloche de verre.
+Planche 5 / 25 Planche 4 : Mateus, devant un robot livreur, dit que l’IA organise la tournée sans personne au volant ; Lucas, à la boulangerie, répond que si l’agent autonome se trompe, qui paie la facture et porte la responsabilité.
 
-Planche 6 / 12 Planche 6 : Lucas explique la doctrine de la multiprise en branchant une prise Albert API, puis compare l’adoption de l’IA en France : 58 % des grands groupes, 15 % des petites entreprises.
+Planche 6 / 25 Planche 5 : Sam oppose le côté physique, des modèles de langage qui touchent vite leurs limites face à un vrai croissant, au calcul : tout ce calcul coûte une fortune, et comment rentabiliser ces montagnes de puces ?
 
-Planche 7 / 12 Planche 7 : au bord de la Seine, Sam compare la part des modèles américains et français ; à São Paulo, Mateus annonce que 214,2 millions de Brésiliens adoptent l’IA par le téléphone.
+Planche 7 / 25 Planche 6 : schéma du financement circulaire entre fonds de capital-risque, startups et géants du cloud, 2 500 milliards de dollars par an, avec moins de 2 % du calcul pour la sécurité.
 
-Planche 8 / 12 Planche 8 : dans une rue de São Paulo, Mateus oppose le capital-risque américain, moins de 1 % investi au Brésil, à l’usage de WhatsApp et de Pix, puis présente Sabiá-4, hébergé 100 % au Brésil.
+Planche 8 / 25 Planche 7 : à Washington, l’État traite directement avec les géants de l’IA, serveurs ChatGPT, Claude, Gemini et Grok ; pas besoin d’héberger soi-même quand on branche directement les fleurons privés. Lucas demande à dîner : livrer nos données publiques à des serveurs privés étrangers, hors de question chez nous.
 
-Planche 9 / 12 Planche 9 : Mateus explique le retour sur investissement dès le premier jour et l’automatisation des tâches répétitives ; face à la peur de la fin du monde, il répond que cela remet les pieds sur terre.
+Planche 9 / 25 Planche 8 : Lucas invite Sam et Mateus à Paris pour leur montrer comment on bâtit un coffre-fort souverain.
 
-Planche 10 / 12 Planche 10, « Le pont à trois sens » : vitesse californienne, souveraineté bas carbone française et discipline mobile brésilienne, illustrées par une maquette que Sam, Lucas et Mateus assemblent.
+Planche 10 / 25 Planche 9 : devant une centrale nucléaire, Lucas explique qu’au pôle Paris-Saclay les mathématiques de pointe et l’électricité à 95,2 % bas carbone (dont 68,7 % nucléaire) sont des atouts, et qu’on est pour le calcul et une énergie standard si décarbonée, plus Mistral AI et l’héritage open source.
 
-Planche 11 / 12 Planche 11 : les trois amis marchent dans une rue et discutent de l’effet de l’IA sur les emplois, puis prennent un café servi par un robot en terrasse.
+Planche 11 / 25 Planche 10 : modèle de frontière fermé, ultra-puissant mais boîte noire sous clé d’un géant privé, face aux poids ouverts, des plans publics que chacun peut vérifier, adapter et héberger chez soi.
 
-Planche 12 / 12 Planche 12 : de retour à la terrasse, Sam, Lucas et Mateus trinquent avec un robot serveur et concluent : « À une intelligence vraiment au service de l’humain ! »
+Planche 12 / 25 Planche 11 : doctrine de la multiprise, garder les données en France et changer de modèle facilement en un clic grâce à Albert API ; révélation sous le capot de l’État, 6 des 8 modèles ouverts hébergés en France sont des modèles chinois, et aucun n’est un géant de frontière.
+
+Planche 13 / 25 Planche 12 : une multiprise relie DeepSeek, Gemma 4, Mistral AI, EEA et Llama à Albert API ; l’écart propre : chez les grands groupes, l’utilisation de l’IA générative dans les entreprises françaises atteint 58 %, contre 15 % dans les petites entreprises.
+
+Planche 14 / 25 Planche 13 : au bord de la Seine, Sam remarque que votre coffre protège bien les données, mais vous laissez encore filer le marché des usages, et que fait un pays sans rois de la vie ni vitrine nucléaire ; Mateus répond que quand on a moins de capital, on n’a pas le droit à l’erreur, chaque outil doit rapporter dès le premier jour.
+
+Planche 15 / 25 Planche 14 : à São Paulo, Mateus annonce que 214,2 millions de Brésiliens adoptent l’IA par le téléphone.
+
+Planche 16 / 25 Planche 15 : dans une avenue de São Paulo, Mateus compare moins de 1 % du capital-risque américain investi au Brésil, 3,37 milliards de dollars contre 214,2 milliards de dollars aux smartphones, et dit qu’ici ChatGPT est numéro un sur mobile et Claude domine en entreprise.
+
+Planche 17 / 25 Planche 16 : nos agents passent direct par WhatsApp pour préparer le paiement instantané Pix ; Sabiá-4, un modèle entraîné pour le portugais et le droit brésilien, hébergé 100 % au Brésil ; une nouvelle appli à installer, tout passe dans la conversation que tout le monde utilise déjà.
+
+Planche 18 / 25 Planche 17 : discipline du ROI, 94 % des capitaux IA brésiliens financent des outils rentables dès le premier jour ; avec des taux d’intérêt élevés, on vend des vraies économies, pas un avenir lointain ; et si l’IA automatise les tâches répétitives pour gagner du temps et réduire les coûts ; chez nous on ne débat pas de la fin du monde, mais d’emplois, de fraude et de pouvoir d’achat ; ça remet les pieds sur terre.
+
+Planche 19 / 25 Planche 18, « Le pont à trois sens » : vitesse californienne, souveraineté bas carbone française et discipline mobile brésilienne ; aucun pays n’a toutes les cartes seul, mais ensemble, chaque modèle montre les deux autres.
+
+Planche 20 / 25 Planche 19 : dans la boulangerie, Sam, Lucas et Mateus regardent leur vitesse, leur protection et leur efficacité sur le terrain, autour d’une maquette et d’un robot livreur.
+
+Planche 21 / 25 Planche 20 : les trois amis marchent dans la rue ; l’IA reste une machine cognitive neutre, son impact sur les emplois est progressif, car le jugement humain reste indispensable ; la technologie ne décide pas de notre société à notre place ; l’agent calcule vite, mais c’est toujours l’humain qui valide et assume la responsabilité.
+
+Planche 22 / 25 Planche 21 : plus d’outils intelligents, oui, mais surtout plus de temps pour vivre ensemble ; en terrasse, un robot serveur leur apporte le goûter, et Sam demande s’il laisse le robot servir.
+
+Planche 23 / 25 Planche 22 : Sam demande si on mettait les écrans en pause pour du vrai ; les trois trinquent et concluent : trois continents, trois façons d’inventer l’IA, et un seul but.
+
+Planche 24 / 25 Planche 23 : à la terrasse, Sam, Lucas et Mateus lèvent leur pain avec le robot serveur et concluent : « À une intelligence vraiment au service de l’humain ! » Quand la vitesse, la souveraineté et le sens pratique se complètent, l’IA nous libère pour plus d’humanité et d’amitié.
+
+Planche 25 / 25 Quatrième de couverture, « Et si l’IA ne se jouait pas qu’à un seul endroit ? » : Sam, Lucas et Mateus partagent un même défi, faire tourner une boulangerie grâce à l’IA ; de la Silicon Valley à Paris puis São Paulo, ils comparent capitaux, souveraineté et usages. Crédits de la série INSIDERS et du site, et QR code « Scannez pour explorer ».
 
 ## Les fiches
 

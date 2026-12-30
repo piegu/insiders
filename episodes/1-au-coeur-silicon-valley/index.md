@@ -9,13 +9,13 @@ alternates:
   fr: https://piegu.github.io/insiders/episodes/1-au-coeur-silicon-valley/
   pt-BR: https://piegu.github.io/insiders/pt-br/episodios/1-coracao-do-vale-do-silicio/
 datePublished: 2026-12-24
-dateModified: 2026-12-29
-informationsAJourAu: 2026-12-29
+dateModified: 2026-12-30
+informationsAJourAu: 2026-12-30
 ---
 
 # INSIDERS #1 : Au cœur de la Silicon Valley (2026)
 
-Créé le 24 décembre 2026 · Dernière mise à jour le 29 décembre 2026 · Informations exactes à cette date (informations à jour au 29/12/2026).
+Créé le 24 décembre 2026 · Dernière mise à jour le 30 décembre 2026 · Informations exactes à cette date (informations à jour au 30/12/2026).
 
 INSIDERS #1 · Durée 24:48 · 197K vues
 
@@ -25,7 +25,7 @@ Ce premier épisode immerge le spectateur au cœur de l'écosystème de San Fran
 
 ## En bref
 
-Site créé le 24 décembre 2026 · Mis à jour le 29 décembre 2026
+Site créé le 24 décembre 2026 · Mis à jour le 30 décembre 2026
 
 - INSIDERS #1 : On a enquêté au cœur de la Silicon Valley ! — 24:48, 197K vues.
 

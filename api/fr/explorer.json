@@ -6,11 +6,11 @@
   "html": "https://piegu.github.io/insiders/explorer/",
   "markdown": "https://piegu.github.io/insiders/explorer/index.md",
   "datePublished": "2026-12-24",
-  "dateModified": "2026-12-29",
+  "dateModified": "2026-12-30",
   "createdAt": "2026-12-24",
-  "updatedAt": "2026-12-29",
-  "informationsAJourAu": "2026-12-29",
-  "mentionDates": "Créé le 24 décembre 2026 · Dernière mise à jour le 29 décembre 2026 · Informations exactes à cette date (informations à jour au 29/12/2026).",
+  "updatedAt": "2026-12-30",
+  "informationsAJourAu": "2026-12-30",
+  "mentionDates": "Créé le 24 décembre 2026 · Dernière mise à jour le 30 décembre 2026 · Informations exactes à cette date (informations à jour au 30/12/2026).",
   "menu": {
     "apres": "factcheck",
     "avant": "directory",
@@ -22,36 +22,36 @@
       "label": "Télécharger l’infographie (PDF)",
       "url": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-infographie.pdf",
       "type": "application/pdf",
-      "octets": 953026,
+      "octets": 953008,
       "pages": 1,
-      "informationsAJourAu": "2026-12-29"
+      "informationsAJourAu": "2026-12-30"
     },
     {
       "format": "bd",
       "label": "Télécharger la BD (PDF)",
       "url": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-bande-dessinee.pdf",
       "type": "application/pdf",
-      "octets": 9446495,
-      "pages": 13,
-      "informationsAJourAu": "2026-12-29"
+      "octets": 5130756,
+      "pages": 26,
+      "informationsAJourAu": "2026-12-30"
     },
     {
       "format": "fiches",
       "label": "Télécharger les fiches (PDF)",
       "url": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-fiches.pdf",
       "type": "application/pdf",
-      "octets": 262788,
+      "octets": 262737,
       "pages": 6,
-      "informationsAJourAu": "2026-12-29"
+      "informationsAJourAu": "2026-12-30"
     },
     {
       "format": "quiz",
       "label": "Télécharger le quiz (PDF)",
       "url": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-quiz.pdf",
       "type": "application/pdf",
-      "octets": 422407,
+      "octets": 422453,
       "pages": 20,
-      "informationsAJourAu": "2026-12-29"
+      "informationsAJourAu": "2026-12-30"
     }
   ],
   "aiNotice": "Les documents de cette page ont été générés par intelligence artificielle (studio Gemini) à partir des contenus du site INSIDERS, puis relus par l'équipe. En cas d'écart, les pages du site font foi.",
@@ -70,7 +70,7 @@
       "imageZoom": "https://piegu.github.io/insiders/assets/explorer/infographie/infographie-zoom.webp",
       "pdf": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-infographie.pdf",
       "pdfLabel": "Télécharger l’infographie (PDF)",
-      "pdfOctets": 953026
+      "pdfOctets": 953008
     },
     {
       "id": "podcast",
@@ -97,74 +97,139 @@
       "label": "BD",
       "title": "La bande dessinée",
       "type": "gallery",
-      "explanation": "La série en bande dessinée, 12 planches. Tournez les pages avec les flèches, ou ouvrez le plein écran pour zoomer sur les bulles.",
+      "explanation": "La série en bande dessinée : la couverture, 23 planches et la quatrième de couverture. Tournez les pages avec les flèches, ou ouvrez le plein écran pour zoomer sur les bulles.",
       "anchor": "https://piegu.github.io/insiders/explorer/#bd",
       "status": "disponible",
       "images": [
         {
           "url": "https://piegu.github.io/insiders/assets/explorer/bd/planche-01-1100.webp",
-          "alt": "Planche 1, « Trois pays, trois IA » : Sam, ingénieur de la Silicon Valley, Lucas, chercheur à Paris, et Mateus, entrepreneur à São Paulo, à une terrasse, décident de tester le même commerce dans trois pays.",
+          "alt": "Couverture, « Trois pays, trois IA » : une boulangerie, trois façons d’inventer l’intelligence artificielle. Un même paysage réunit la Silicon Valley, Paris et São Paulo, avec Sam, Lucas et Mateus. Bande dessinée de Pierre Guillou, assisté par Gemini Notebook, décembre 2026, d’après la série INSIDERS de Carlos Diaz et Chloé Roumengas (Silicon Carne).",
           "caption": null
         },
         {
           "url": "https://piegu.github.io/insiders/assets/explorer/bd/planche-02-1100.webp",
-          "alt": "Planche 2 : Sam présente les 285,9 milliards de dollars levés par les États-Unis en 2025 et un agent autonome qui passe commande seul ; Lucas demande qui est responsable si l’agent se trompe, devant un boulanger inquiet.",
+          "alt": "Planche 1 : à une terrasse, Sam (ingénieur, Silicon Valley), Lucas (chercheur, Paris) et Mateus (entrepreneur, São Paulo) ; Sam propose de suivre la seule course à l’IA et à ses géants américains, Mateus répond que c’est à Paris et à São Paulo qu’on ne paie pas du tout avec les mêmes règles.",
           "caption": null
         },
         {
           "url": "https://piegu.github.io/insiders/assets/explorer/bd/planche-03-1100.webp",
-          "alt": "Planche 3 : Sam compare une boulangerie robotisée et une salle de serveurs, puis montre le financement circulaire entre fonds, startups et géants du cloud, avec 2 500 milliards de dollars par an et moins de 2 % du calcul pour la sécurité.",
+          "alt": "Planche 2 : les trois amis se demandent ce qu’ils commandent dans leurs trois pays pour voir la différence sur le terrain ; Sam lance la Direction San Francisco et promet de montrer sa meilleure vitesse, et tous acceptent.",
           "caption": null
         },
         {
           "url": "https://piegu.github.io/insiders/assets/explorer/bd/planche-04-1100.webp",
-          "alt": "Planche 4 : à Washington, Sam montre des serveurs ChatGPT, Claude, Gemini et Grok reliés au gouvernement ; Lucas invite ses amis à Paris pour voir comment bâtir un coffre-fort souverain.",
+          "alt": "Planche 3 : Sam annonce que les États-Unis ont attiré 285,9 milliards de dollars en capital-risque IA en 2025 ; sur un écran, un agent autonome commande un logiciel qui agit seul, et Sam demande à ses amis les textes simples que leur agent commande.",
           "caption": null
         },
         {
           "url": "https://piegu.github.io/insiders/assets/explorer/bd/planche-05-1100.webp",
-          "alt": "Planche 5 : devant une centrale nucléaire, Lucas présente l’électricité française décarbonée à plus de 95 %, puis oppose un modèle de frontière fermé, enchaîné, à des poids ouverts sous cloche de verre.",
+          "alt": "Planche 4 : Mateus, devant un robot livreur, dit que l’IA organise la tournée sans personne au volant ; Lucas, à la boulangerie, répond que si l’agent autonome se trompe, qui paie la facture et porte la responsabilité.",
           "caption": null
         },
         {
           "url": "https://piegu.github.io/insiders/assets/explorer/bd/planche-06-1100.webp",
-          "alt": "Planche 6 : Lucas explique la doctrine de la multiprise en branchant une prise Albert API, puis compare l’adoption de l’IA en France : 58 % des grands groupes, 15 % des petites entreprises.",
+          "alt": "Planche 5 : Sam oppose le côté physique, des modèles de langage qui touchent vite leurs limites face à un vrai croissant, au calcul : tout ce calcul coûte une fortune, et comment rentabiliser ces montagnes de puces ?",
           "caption": null
         },
         {
           "url": "https://piegu.github.io/insiders/assets/explorer/bd/planche-07-1100.webp",
-          "alt": "Planche 7 : au bord de la Seine, Sam compare la part des modèles américains et français ; à São Paulo, Mateus annonce que 214,2 millions de Brésiliens adoptent l’IA par le téléphone.",
+          "alt": "Planche 6 : schéma du financement circulaire entre fonds de capital-risque, startups et géants du cloud, 2 500 milliards de dollars par an, avec moins de 2 % du calcul pour la sécurité.",
           "caption": null
         },
         {
           "url": "https://piegu.github.io/insiders/assets/explorer/bd/planche-08-1100.webp",
-          "alt": "Planche 8 : dans une rue de São Paulo, Mateus oppose le capital-risque américain, moins de 1 % investi au Brésil, à l’usage de WhatsApp et de Pix, puis présente Sabiá-4, hébergé 100 % au Brésil.",
+          "alt": "Planche 7 : à Washington, l’État traite directement avec les géants de l’IA, serveurs ChatGPT, Claude, Gemini et Grok ; pas besoin d’héberger soi-même quand on branche directement les fleurons privés. Lucas demande à dîner : livrer nos données publiques à des serveurs privés étrangers, hors de question chez nous.",
           "caption": null
         },
         {
           "url": "https://piegu.github.io/insiders/assets/explorer/bd/planche-09-1100.webp",
-          "alt": "Planche 9 : Mateus explique le retour sur investissement dès le premier jour et l’automatisation des tâches répétitives ; face à la peur de la fin du monde, il répond que cela remet les pieds sur terre.",
+          "alt": "Planche 8 : Lucas invite Sam et Mateus à Paris pour leur montrer comment on bâtit un coffre-fort souverain.",
           "caption": null
         },
         {
           "url": "https://piegu.github.io/insiders/assets/explorer/bd/planche-10-1100.webp",
-          "alt": "Planche 10, « Le pont à trois sens » : vitesse californienne, souveraineté bas carbone française et discipline mobile brésilienne, illustrées par une maquette que Sam, Lucas et Mateus assemblent.",
+          "alt": "Planche 9 : devant une centrale nucléaire, Lucas explique qu’au pôle Paris-Saclay les mathématiques de pointe et l’électricité à 95,2 % bas carbone (dont 68,7 % nucléaire) sont des atouts, et qu’on est pour le calcul et une énergie standard si décarbonée, plus Mistral AI et l’héritage open source.",
           "caption": null
         },
         {
           "url": "https://piegu.github.io/insiders/assets/explorer/bd/planche-11-1100.webp",
-          "alt": "Planche 11 : les trois amis marchent dans une rue et discutent de l’effet de l’IA sur les emplois, puis prennent un café servi par un robot en terrasse.",
+          "alt": "Planche 10 : modèle de frontière fermé, ultra-puissant mais boîte noire sous clé d’un géant privé, face aux poids ouverts, des plans publics que chacun peut vérifier, adapter et héberger chez soi.",
           "caption": null
         },
         {
           "url": "https://piegu.github.io/insiders/assets/explorer/bd/planche-12-1100.webp",
-          "alt": "Planche 12 : de retour à la terrasse, Sam, Lucas et Mateus trinquent avec un robot serveur et concluent : « À une intelligence vraiment au service de l’humain ! »",
+          "alt": "Planche 11 : doctrine de la multiprise, garder les données en France et changer de modèle facilement en un clic grâce à Albert API ; révélation sous le capot de l’État, 6 des 8 modèles ouverts hébergés en France sont des modèles chinois, et aucun n’est un géant de frontière.",
+          "caption": null
+        },
+        {
+          "url": "https://piegu.github.io/insiders/assets/explorer/bd/planche-13-1100.webp",
+          "alt": "Planche 12 : une multiprise relie DeepSeek, Gemma 4, Mistral AI, EEA et Llama à Albert API ; l’écart propre : chez les grands groupes, l’utilisation de l’IA générative dans les entreprises françaises atteint 58 %, contre 15 % dans les petites entreprises.",
+          "caption": null
+        },
+        {
+          "url": "https://piegu.github.io/insiders/assets/explorer/bd/planche-14-1100.webp",
+          "alt": "Planche 13 : au bord de la Seine, Sam remarque que votre coffre protège bien les données, mais vous laissez encore filer le marché des usages, et que fait un pays sans rois de la vie ni vitrine nucléaire ; Mateus répond que quand on a moins de capital, on n’a pas le droit à l’erreur, chaque outil doit rapporter dès le premier jour.",
+          "caption": null
+        },
+        {
+          "url": "https://piegu.github.io/insiders/assets/explorer/bd/planche-15-1100.webp",
+          "alt": "Planche 14 : à São Paulo, Mateus annonce que 214,2 millions de Brésiliens adoptent l’IA par le téléphone.",
+          "caption": null
+        },
+        {
+          "url": "https://piegu.github.io/insiders/assets/explorer/bd/planche-16-1100.webp",
+          "alt": "Planche 15 : dans une avenue de São Paulo, Mateus compare moins de 1 % du capital-risque américain investi au Brésil, 3,37 milliards de dollars contre 214,2 milliards de dollars aux smartphones, et dit qu’ici ChatGPT est numéro un sur mobile et Claude domine en entreprise.",
+          "caption": null
+        },
+        {
+          "url": "https://piegu.github.io/insiders/assets/explorer/bd/planche-17-1100.webp",
+          "alt": "Planche 16 : nos agents passent direct par WhatsApp pour préparer le paiement instantané Pix ; Sabiá-4, un modèle entraîné pour le portugais et le droit brésilien, hébergé 100 % au Brésil ; une nouvelle appli à installer, tout passe dans la conversation que tout le monde utilise déjà.",
+          "caption": null
+        },
+        {
+          "url": "https://piegu.github.io/insiders/assets/explorer/bd/planche-18-1100.webp",
+          "alt": "Planche 17 : discipline du ROI, 94 % des capitaux IA brésiliens financent des outils rentables dès le premier jour ; avec des taux d’intérêt élevés, on vend des vraies économies, pas un avenir lointain ; et si l’IA automatise les tâches répétitives pour gagner du temps et réduire les coûts ; chez nous on ne débat pas de la fin du monde, mais d’emplois, de fraude et de pouvoir d’achat ; ça remet les pieds sur terre.",
+          "caption": null
+        },
+        {
+          "url": "https://piegu.github.io/insiders/assets/explorer/bd/planche-19-1100.webp",
+          "alt": "Planche 18, « Le pont à trois sens » : vitesse californienne, souveraineté bas carbone française et discipline mobile brésilienne ; aucun pays n’a toutes les cartes seul, mais ensemble, chaque modèle montre les deux autres.",
+          "caption": null
+        },
+        {
+          "url": "https://piegu.github.io/insiders/assets/explorer/bd/planche-20-1100.webp",
+          "alt": "Planche 19 : dans la boulangerie, Sam, Lucas et Mateus regardent leur vitesse, leur protection et leur efficacité sur le terrain, autour d’une maquette et d’un robot livreur.",
+          "caption": null
+        },
+        {
+          "url": "https://piegu.github.io/insiders/assets/explorer/bd/planche-21-1100.webp",
+          "alt": "Planche 20 : les trois amis marchent dans la rue ; l’IA reste une machine cognitive neutre, son impact sur les emplois est progressif, car le jugement humain reste indispensable ; la technologie ne décide pas de notre société à notre place ; l’agent calcule vite, mais c’est toujours l’humain qui valide et assume la responsabilité.",
+          "caption": null
+        },
+        {
+          "url": "https://piegu.github.io/insiders/assets/explorer/bd/planche-22-1100.webp",
+          "alt": "Planche 21 : plus d’outils intelligents, oui, mais surtout plus de temps pour vivre ensemble ; en terrasse, un robot serveur leur apporte le goûter, et Sam demande s’il laisse le robot servir.",
+          "caption": null
+        },
+        {
+          "url": "https://piegu.github.io/insiders/assets/explorer/bd/planche-23-1100.webp",
+          "alt": "Planche 22 : Sam demande si on mettait les écrans en pause pour du vrai ; les trois trinquent et concluent : trois continents, trois façons d’inventer l’IA, et un seul but.",
+          "caption": null
+        },
+        {
+          "url": "https://piegu.github.io/insiders/assets/explorer/bd/planche-24-1100.webp",
+          "alt": "Planche 23 : à la terrasse, Sam, Lucas et Mateus lèvent leur pain avec le robot serveur et concluent : « À une intelligence vraiment au service de l’humain ! » Quand la vitesse, la souveraineté et le sens pratique se complètent, l’IA nous libère pour plus d’humanité et d’amitié.",
+          "caption": null
+        },
+        {
+          "url": "https://piegu.github.io/insiders/assets/explorer/bd/planche-25-1100.webp",
+          "alt": "Quatrième de couverture, « Et si l’IA ne se jouait pas qu’à un seul endroit ? » : Sam, Lucas et Mateus partagent un même défi, faire tourner une boulangerie grâce à l’IA ; de la Silicon Valley à Paris puis São Paulo, ils comparent capitaux, souveraineté et usages. Crédits de la série INSIDERS et du site, et QR code « Scannez pour explorer ».",
           "caption": null
         }
       ],
       "pdf": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-bande-dessinee.pdf",
       "pdfLabel": "Télécharger la BD (PDF)",
-      "pdfOctets": 9446495
+      "pdfOctets": 5130756
     },
     {
       "id": "fiches",
@@ -176,7 +241,7 @@
       "status": "disponible",
       "pdf": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-fiches.pdf",
       "pdfLabel": "Télécharger les fiches (PDF)",
-      "pdfOctets": 262788,
+      "pdfOctets": 262737,
       "categories": [
         "Capital & Financement",
         "Choix Technologiques & Architecture",
@@ -384,7 +449,7 @@
       "status": "disponible",
       "pdf": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-quiz.pdf",
       "pdfLabel": "Télécharger le quiz (PDF)",
-      "pdfOctets": 422407,
+      "pdfOctets": 422453,
       "questionCount": 39
     }
   ],

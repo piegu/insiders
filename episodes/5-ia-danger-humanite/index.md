@@ -9,13 +9,13 @@ alternates:
   fr: https://piegu.github.io/insiders/episodes/5-ia-danger-humanite/
   pt-BR: https://piegu.github.io/insiders/pt-br/episodios/5-ia-perigo-para-humanidade/
 datePublished: 2026-12-24
-dateModified: 2026-12-29
-informationsAJourAu: 2026-12-29
+dateModified: 2026-12-30
+informationsAJourAu: 2026-12-30
 ---
 
 # INSIDERS #5 : L'IA est-elle un danger humain ?
 
-Créé le 24 décembre 2026 · Dernière mise à jour le 29 décembre 2026 · Informations exactes à cette date (informations à jour au 29/12/2026).
+Créé le 24 décembre 2026 · Dernière mise à jour le 30 décembre 2026 · Informations exactes à cette date (informations à jour au 30/12/2026).
 
 INSIDERS #5 · Durée 26:30 · 84K vues
 
@@ -25,7 +25,7 @@ Ce cinquième volet aborde la question centrale des risques majeurs et de la sé
 
 ## En bref
 
-Site créé le 24 décembre 2026 · Mis à jour le 29 décembre 2026
+Site créé le 24 décembre 2026 · Mis à jour le 30 décembre 2026
 
 - INSIDERS #5 : L'intelligence artificielle représente-t-elle un danger pour l'humanité ? — 26:30, 84K vues.
 

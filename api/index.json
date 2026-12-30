@@ -4,11 +4,11 @@
     "url": "https://piegu.github.io/insiders/",
     "description": "Exploration et fact-checking sourcé par Pierre Guillou sur la réalité de l'IA présentée dans les 6 épisodes d'INSIDERS (Silicon Carne, Nov./Déc. 2026) et Miroir Brésil-France: startups, pouvoir et enjeux.",
     "datePublished": "2026-12-24",
-    "dateModified": "2026-12-29",
+    "dateModified": "2026-12-30",
     "createdAt": "2026-12-24",
-    "updatedAt": "2026-12-29",
-    "informationsAJourAu": "2026-12-29",
-    "mentionDates": "Créé le 24 décembre 2026 · Dernière mise à jour le 29 décembre 2026 · Informations exactes à cette date (informations à jour au 29/12/2026)."
+    "updatedAt": "2026-12-30",
+    "informationsAJourAu": "2026-12-30",
+    "mentionDates": "Créé le 24 décembre 2026 · Dernière mise à jour le 30 décembre 2026 · Informations exactes à cette date (informations à jour au 30/12/2026)."
   },
   "author": {
     "name": "Pierre Guillou",
@@ -32,11 +32,11 @@
       "llmsFull": "https://piegu.github.io/insiders/llms-full.txt",
       "dates": {
         "datePublished": "2026-12-24",
-        "dateModified": "2026-12-29",
+        "dateModified": "2026-12-30",
         "createdAt": "2026-12-24",
-        "updatedAt": "2026-12-29",
-        "informationsAJourAu": "2026-12-29",
-        "mentionDates": "Créé le 24 décembre 2026 · Dernière mise à jour le 29 décembre 2026 · Informations exactes à cette date (informations à jour au 29/12/2026)."
+        "updatedAt": "2026-12-30",
+        "informationsAJourAu": "2026-12-30",
+        "mentionDates": "Créé le 24 décembre 2026 · Dernière mise à jour le 30 décembre 2026 · Informations exactes à cette date (informations à jour au 30/12/2026)."
       },
       "menu": [
         {
@@ -100,40 +100,40 @@
           "label": "Télécharger l’infographie (PDF)",
           "url": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-infographie.pdf",
           "type": "application/pdf",
-          "octets": 953026,
+          "octets": 953008,
           "taille": "953 Ko",
           "pages": 1,
-          "informationsAJourAu": "2026-12-29"
+          "informationsAJourAu": "2026-12-30"
         },
         {
           "format": "bd",
           "label": "Télécharger la BD (PDF)",
           "url": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-bande-dessinee.pdf",
           "type": "application/pdf",
-          "octets": 9446495,
-          "taille": "9,4 Mo",
-          "pages": 13,
-          "informationsAJourAu": "2026-12-29"
+          "octets": 5130756,
+          "taille": "5,1 Mo",
+          "pages": 26,
+          "informationsAJourAu": "2026-12-30"
         },
         {
           "format": "fiches",
           "label": "Télécharger les fiches (PDF)",
           "url": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-fiches.pdf",
           "type": "application/pdf",
-          "octets": 262788,
+          "octets": 262737,
           "taille": "263 Ko",
           "pages": 6,
-          "informationsAJourAu": "2026-12-29"
+          "informationsAJourAu": "2026-12-30"
         },
         {
           "format": "quiz",
           "label": "Télécharger le quiz (PDF)",
           "url": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-quiz.pdf",
           "type": "application/pdf",
-          "octets": 422407,
+          "octets": 422453,
           "taille": "422 Ko",
           "pages": 20,
-          "informationsAJourAu": "2026-12-29"
+          "informationsAJourAu": "2026-12-30"
         }
       ],
       "pages": [
