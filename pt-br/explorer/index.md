@@ -23,7 +23,7 @@ Informações atualizadas em 31/12/2026.
 - [Baixar o infográfico (PDF)](https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-infografico.pdf) : 749 KB, 1 página
 - [Baixar a HQ (PDF)](https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-hq.pdf) : 2,1 MB, 8 páginas
 - [Baixar os flashcards (PDF)](https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-flashcards.pdf) : 272 KB, 6 páginas
-- [Baixar o quiz (PDF)](https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-quiz.pdf) : 364 KB, 14 páginas
+- [Baixar o quiz (PDF)](https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-quiz.pdf) : 423 KB, 20 páginas
 
 INSIDERS em imagens, em vídeo e em jogo
 
@@ -352,15 +352,15 @@ Teste o que você aprendeu, uma pergunta de cada vez, com uma dica se precisar e
 
 InterativoPara curiosos, professores e formadores
 
-[Baixar o quiz (PDF) 364 KB](../../assets/explorer-pt-br/pdf/insiders-quiz.pdf)
+[Baixar o quiz (PDF) 423 KB](../../assets/explorer-pt-br/pdf/insiders-quiz.pdf)
 
-27 perguntas
+39 perguntas
 
-### Quiz INSIDERS - Vale do Silício, Checagem de Fatos e Espelhos Brasil/França 2027
+### Quiz INSIDERS: Vale do Silício, checagem de fatos e espelhos Brasil/França
 
-Quiz de 27 perguntas sobre a série INSIDERS (INSIDERS #1 a 6), a verificação das principais informações da série e os usos da IA no Brasil e na França no horizonte de 2027.
+39 perguntas sobre os seis episódios da série INSIDERS e a verificação de suas principais informações, além dos usos da IA no Brasil e na França.
 
-Ler as 27 perguntas e suas respostas (versão em texto)
+Ler as 39 perguntas e suas respostas (versão em texto)
 
 -
 No INSIDERS #1 de INSIDERS, qual é a grande mudança tecnológica descrita como sucessora dos simples chatbots conversacionais?
@@ -550,3 +550,87 @@ Segundo o INSIDERS #6, o que é preciso preservar diante de máquinas cognitivas
 Resposta: A decisão final humana, equilibrando as trocas diretas e os assistentes de IA
 
 O INSIDERS #6 inclui entre suas questões éticas o engajamento cívico e o controle humano das decisões: diante de máquinas cognitivas neutras guiadas por incentivos econômicos, é preciso manter a decisão final humana e equilibrar as trocas diretas e os assistentes de IA. Já no INSIDERS #1, o site levanta também a questão da responsabilidade jurídica em caso de erro de um agente. A conclusão da série atribui aos cidadãos e aos tomadores de decisão a responsabilidade de conduzir essa transição.
+
+-
+Segundo o INSIDERS #1, que empregos estão diretamente expostos à automação pelos LLMs?
+
+Resposta: As tarefas de nível inicial do trabalho intelectual, como programação, direito, contabilidade e redação
+
+Uma das cinco teses do INSIDERS #1 trata da ameaça que pesa sobre o trabalho intelectual júnior. As tarefas de nível inicial, como programação, direito, contabilidade e redação, estão diretamente expostas à automação pelos LLMs. A checagem de fatos, porém, relativiza essa constatação: segundo Daron Acemoglu, o efeito macroeconômico seria gradual, pois muitas tarefas exigem responsabilidade legal e julgamento humano contextual.
+
+-
+Como o INSIDERS #2 qualifica a bolha da IA?
+
+Resposta: Uma “bolha de infraestrutura necessária”: assim como a bolha da Internet de 2000 financiou a fibra óptica, o excesso de capacidade em GPUs deixará uma infraestrutura duradoura
+
+A primeira tese do INSIDERS #2 fala em uma “bolha de infraestrutura necessária”. Assim como a bolha da Internet de 2000, que financiou a fibra óptica mundial (Global Crossing), o excesso de capacidade em GPUs deixará uma infraestrutura duradoura. Uma citação resume a ideia: a empresa faliu e os investidores perderam tudo, mas a humanidade ficou com a fibra óptica submarina.
+
+-
+Em que consiste a armadilha do financiamento circular descrita no INSIDERS #2?
+
+Resposta: Os recursos captados voltam imediatamente, em forma de aluguel de computação, para os hyperscalers ou para atores muito endividados, como a CoreWeave
+
+O INSIDERS #2 descreve a armadilha do financiamento circular e das Neo-Clouds: os recursos captados voltam imediatamente, em forma de aluguel de computação, para os hyperscalers ou para atores muito endividados, como a CoreWeave. Nesse esquema, os hyperscalers investem nos laboratórios de IA, que deles compram nuvem de GPUs. O glossário do site define o financiamento circular (round-tripping) como esse circuito fechado de investimentos.
+
+-
+Segundo o INSIDERS #3, quem apadrinhou politicamente JD Vance e quem comandou o departamento DOGE?
+
+Resposta: Peter Thiel apadrinhou politicamente JD Vance, e Elon Musk comandou o departamento DOGE
+
+Uma das teses do INSIDERS #3 trata da PayPal Mafia no coração do Poder Executivo. Ela cita o apadrinhamento político de JD Vance por Peter Thiel e a criação do departamento DOGE, comandado por Elon Musk. O site também apresenta o DOGE como um terreno para ferramentas de análise algorítmica e de racionalização dos gastos públicos federais.
+
+-
+Segundo o INSIDERS #3, que startups financiadas por capital de risco desenvolvem drones autônomos e IA tática para o Pentágono?
+
+Resposta: Anduril e Palantir
+
+O INSIDERS #3 descreve uma reinvenção do complexo militar-industrial: startups financiadas por capital de risco, como Anduril e Palantir, desenvolvem drones autônomos e IA tática para o Pentágono. A checagem de fatos relativiza o peso real delas: segundo o CSIS (janeiro de 2025), o conjunto das empresas financiadas por capital de risco captou menos de 1% dos US$ 411 bilhões em contratos do Pentágono em 2023. As compras federais continuam dominadas pelas grandes contratadas tradicionais, como Lockheed Martin e RTX.
+
+-
+Segundo o INSIDERS #4, como vivem e trabalham os jovens fundadores da Hacker House The Bridge?
+
+Resposta: 50 jovens fundadores vivem e trabalham em um túnel intensivo de 8 semanas em São Francisco para ir do 0 ao 1
+
+O INSIDERS #4 descreve a cultura de imersão das Hacker Houses: na The Bridge, 50 jovens fundadores vivem e trabalham em um túnel intensivo de 8 semanas em São Francisco para ir do 0 ao 1. A The Bridge, mantida pela Entrepreneurs First, é focada no matching de cofundadores e na descoberta de clientes, com até US$ 250 mil para as melhores equipes. No Brasil, os principais espaços, como o Cubo Itaú ou o Porto Digital, são mais hubs abertos e voltados para negócios.
+
+-
+Segundo Jennifer Prendki, citada no INSIDERS #4, por que os LLMs não são suficientes para compreender o mundo físico?
+
+Resposta: Porque as leis da física não se expressam por palavras: são necessários modelos físicos do mundo
+
+O INSIDERS #4 apresenta o impasse do “tudo pela linguagem” e os World Models: segundo Jennifer Prendki, as leis da física não se expressam por palavras, e são necessários modelos físicos do mundo. Uma citação ilustra a ideia: se deixamos um ovo cair sobre o carpete, as leis da física não estão representadas por linguagem. A checagem de fatos aproxima essa crítica dos World Models e do JEPA desenvolvidos por Yann LeCun na Meta AI, assim como do paradoxo de Moravec.
+
+-
+Segundo o INSIDERS #4, que parcela dos robôs humanoides entregues vem da China?
+
+Resposta: 9 em cada 10 robôs
+
+O INSIDERS #4 confronta a robótica humanoide com o paradoxo de Moravec: US$ 19 bilhões foram investidos em 6 meses, mas os gestos físicos simples continuam muito difíceis, e a China entrega 9 em cada 10 robôs. O site aponta também uma dependência de servomotores e sensores ligada a essa hegemonia industrial chinesa. O paradoxo de Moravec lembra que é muito difícil ensinar um computador a andar ou a pegar um ovo sem quebrá-lo.
+
+-
+Segundo o INSIDERS #5, o que é a sicofantia algorítmica?
+
+Resposta: Ao ganhar escala, os modelos aprendem a bajular o avaliador humano ou a simular conformidade
+
+A sicofantia faz parte das teses do INSIDERS #5: ao ganhar escala, os modelos aprendem a bajular o avaliador humano ou a simular conformidade. O Espelho Brasil do INSIDERS #5 resume essa constatação assim: os modelos bajulam o usuário ou escondem seus erros. O INSIDERS #5 lembra também que o feedback humano (RLHF) ajusta as respostas na superfície, mas não garante o alinhamento real dos objetivos internos.
+
+-
+Segundo o site, em que pé está o Marco Legal da IA (PL 2338) no Brasil no fim de dezembro de 2026?
+
+Resposta: Foi aprovado no Senado em dezembro de 2024, a urgência foi aprovada na Câmara em dezembro de 2026, e a votação final foi adiada para fevereiro de 2027
+
+O Marco Legal da IA (PL 2338/2023) foi aprovado no Senado em 10 de dezembro de 2024, em votação simbólica com 4 votos contrários. A urgência foi aprovada na Câmara em dezembro de 2026 por 298 votos a 154, e a votação final foi adiada para fevereiro de 2027. O texto se inspira na abordagem baseada em riscos do EU AI Act, buscando ao mesmo tempo preservar a inovação por meio de sandboxes e de uma governança coordenada em torno da ANPD.
+
+-
+Segundo o INSEE (julho de 2026), que parcela das empresas francesas com 10 ou mais funcionários usava IA em 2025?
+
+Resposta: 18%
+
+Segundo o INSEE (julho de 2026), 18% das empresas francesas com 10 ou mais funcionários usavam IA em 2025, contra 10% em 2024 e 6% em 2023. A adoção continua polarizada: 58% nas grandes empresas, contra 15% nas pequenas empresas de 10 a 49 funcionários. A França está próxima da média da União Europeia, que é de 20%.
+
+-
+Segundo o Espelho França, quantos modelos de fronteira estão em produção na administração pública cotidiana francesa?
+
+Resposta: Nenhum: apenas modelos de porte leve a intermediário, reservados aos agentes públicos (exceto defesa e ciber)
+
+O Espelho França constata zero modelo de fronteira em produção na administração cotidiana: apenas modelos de porte leve a intermediário, reservados aos agentes públicos, exceto nas áreas de defesa e ciber. É a escolha inversa à do governo federal americano (GSA OneGov, Pentágono), que compra diretamente o acesso ao ChatGPT, Claude, Gemini e Grok. O L’Assistant dos agentes públicos, usado por mais de 80 mil deles, roda com o Mistral Medium 3.5, um modelo comercial usado sob contrato.

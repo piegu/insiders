@@ -49,8 +49,8 @@
       "label": "Baixar o quiz (PDF)",
       "url": "https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-quiz.pdf",
       "type": "application/pdf",
-      "octets": 363908,
-      "pages": 14,
+      "octets": 422994,
+      "pages": 20,
       "informationsAJourAu": "2026-12-31"
     }
   ],
@@ -359,13 +359,13 @@
       "status": "disponible",
       "pdf": "https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-quiz.pdf",
       "pdfLabel": "Baixar o quiz (PDF)",
-      "pdfOctets": 363908,
-      "questionCount": 27
+      "pdfOctets": 422994,
+      "questionCount": 39
     }
   ],
   "quiz": {
-    "title": "Quiz INSIDERS - Vale do Silício, Checagem de Fatos e Espelhos Brasil/França 2027",
-    "description": "Quiz de 27 perguntas sobre a série INSIDERS (INSIDERS #1 a 6), a verificação das principais informações da série e os usos da IA no Brasil e na França no horizonte de 2027.",
+    "title": "Quiz INSIDERS: Vale do Silício, checagem de fatos e espelhos Brasil/França",
+    "description": "39 perguntas sobre os seis episódios da série INSIDERS e a verificação de suas principais informações, além dos usos da IA no Brasil e na França.",
     "topics": [
       "Vale do Silício: origens, ideologias e poder",
       "Economia da IA: bolha, financiamentos e computação",
@@ -374,7 +374,7 @@
       "Startups e ecossistemas de inovação",
       "Brasil, França e Europa: espelhos e soberania"
     ],
-    "totalQuestions": 27,
+    "totalQuestions": 39,
     "privacy": "Le score reste dans le navigateur du visiteur ; aucune donnée n’est collectée.",
     "questions": [
       {
@@ -1071,6 +1071,307 @@
           "agentes de ia",
           "ética",
           "INSIDERS #6"
+        ]
+      },
+      {
+        "id": 28,
+        "episode": 1,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/1-coracao-do-vale-do-silicio/",
+        "topic": "Trabalho, usos e sociedade",
+        "question": "Segundo o INSIDERS #1, que empregos estão diretamente expostos à automação pelos LLMs?",
+        "options": [
+          "As profissões da construção civil e de obras públicas",
+          "As tarefas de nível inicial do trabalho intelectual, como programação, direito, contabilidade e redação",
+          "Apenas os cargos de direção das grandes empresas",
+          "Os empregos agrícolas sazonais"
+        ],
+        "answerIndex": 1,
+        "answer": "As tarefas de nível inicial do trabalho intelectual, como programação, direito, contabilidade e redação",
+        "hint": "Pense nos cargos juniores e nos primeiros anos de carreira.",
+        "explanation": "Uma das cinco teses do INSIDERS #1 trata da ameaça que pesa sobre o trabalho intelectual júnior. As tarefas de nível inicial, como programação, direito, contabilidade e redação, estão diretamente expostas à automação pelos LLMs. A checagem de fatos, porém, relativiza essa constatação: segundo Daron Acemoglu, o efeito macroeconômico seria gradual, pois muitas tarefas exigem responsabilidade legal e julgamento humano contextual.",
+        "source": "https://piegu.github.io/insiders/pt-br/episodios/1-coracao-do-vale-do-silicio/#ep-theses",
+        "tags": [
+          "trabalho intelectual júnior",
+          "automação",
+          "llm",
+          "emprego",
+          "INSIDERS #1"
+        ]
+      },
+      {
+        "id": 29,
+        "episode": 2,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/2-bolha-da-ia/",
+        "topic": "Economia da IA: bolha, financiamentos e computação",
+        "question": "Como o INSIDERS #2 qualifica a bolha da IA?",
+        "options": [
+          "Uma bolha puramente especulativa, sem nenhum legado útil",
+          "Uma bolha limitada às criptomoedas",
+          "Uma “bolha de infraestrutura necessária”: assim como a bolha da Internet de 2000 financiou a fibra óptica, o excesso de capacidade em GPUs deixará uma infraestrutura duradoura",
+          "Uma bolha imobiliária que atinge os escritórios de São Francisco"
+        ],
+        "answerIndex": 2,
+        "answer": "Uma “bolha de infraestrutura necessária”: assim como a bolha da Internet de 2000 financiou a fibra óptica, o excesso de capacidade em GPUs deixará uma infraestrutura duradoura",
+        "hint": "Pense no que fica depois que a bolha passa, como a fibra óptica após 2000.",
+        "explanation": "A primeira tese do INSIDERS #2 fala em uma “bolha de infraestrutura necessária”. Assim como a bolha da Internet de 2000, que financiou a fibra óptica mundial (Global Crossing), o excesso de capacidade em GPUs deixará uma infraestrutura duradoura. Uma citação resume a ideia: a empresa faliu e os investidores perderam tudo, mas a humanidade ficou com a fibra óptica submarina.",
+        "source": "https://piegu.github.io/insiders/pt-br/episodios/2-bolha-da-ia/#ep-theses",
+        "tags": [
+          "bolha",
+          "infraestrutura",
+          "gpu",
+          "fibra óptica",
+          "INSIDERS #2"
+        ]
+      },
+      {
+        "id": 30,
+        "episode": 2,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/2-bolha-da-ia/",
+        "topic": "Economia da IA: bolha, financiamentos e computação",
+        "question": "Em que consiste a armadilha do financiamento circular descrita no INSIDERS #2?",
+        "options": [
+          "Os Estados emprestam dinheiro uns aos outros para construir escolas",
+          "Os recursos captados voltam imediatamente, em forma de aluguel de computação, para os hyperscalers ou para atores muito endividados, como a CoreWeave",
+          "Os funcionários recompram as ações da própria empresa",
+          "Os bancos centrais emitem moeda para financiar startups"
+        ],
+        "answerIndex": 1,
+        "answer": "Os recursos captados voltam imediatamente, em forma de aluguel de computação, para os hyperscalers ou para atores muito endividados, como a CoreWeave",
+        "hint": "Siga o trajeto do dinheiro captado pelas startups de IA.",
+        "explanation": "O INSIDERS #2 descreve a armadilha do financiamento circular e das Neo-Clouds: os recursos captados voltam imediatamente, em forma de aluguel de computação, para os hyperscalers ou para atores muito endividados, como a CoreWeave. Nesse esquema, os hyperscalers investem nos laboratórios de IA, que deles compram nuvem de GPUs. O glossário do site define o financiamento circular (round-tripping) como esse circuito fechado de investimentos.",
+        "source": "https://piegu.github.io/insiders/pt-br/episodios/2-bolha-da-ia/#ep-theses",
+        "tags": [
+          "financiamento circular",
+          "neo-clouds",
+          "coreweave",
+          "hyperscalers",
+          "INSIDERS #2"
+        ]
+      },
+      {
+        "id": 31,
+        "episode": 3,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/3-tech-poder-trump-musk-thiel/",
+        "topic": "Vale do Silício: origens, ideologias e poder",
+        "question": "Segundo o INSIDERS #3, quem apadrinhou politicamente JD Vance e quem comandou o departamento DOGE?",
+        "options": [
+          "Marc Andreessen apadrinhou JD Vance, e Peter Thiel comandou o DOGE",
+          "David Sacks apadrinhou JD Vance, e Marc Andreessen comandou o DOGE",
+          "Peter Thiel apadrinhou politicamente JD Vance, e Elon Musk comandou o departamento DOGE",
+          "Elon Musk apadrinhou JD Vance, e David Sacks comandou o DOGE"
+        ],
+        "answerIndex": 2,
+        "answer": "Peter Thiel apadrinhou politicamente JD Vance, e Elon Musk comandou o departamento DOGE",
+        "hint": "Pense na “PayPal Mafia” e em sua chegada ao coração do Poder Executivo.",
+        "explanation": "Uma das teses do INSIDERS #3 trata da PayPal Mafia no coração do Poder Executivo. Ela cita o apadrinhamento político de JD Vance por Peter Thiel e a criação do departamento DOGE, comandado por Elon Musk. O site também apresenta o DOGE como um terreno para ferramentas de análise algorítmica e de racionalização dos gastos públicos federais.",
+        "source": "https://piegu.github.io/insiders/pt-br/episodios/3-tech-poder-trump-musk-thiel/#ep-theses",
+        "tags": [
+          "paypal mafia",
+          "jd vance",
+          "peter thiel",
+          "elon musk",
+          "doge",
+          "INSIDERS #3"
+        ]
+      },
+      {
+        "id": 32,
+        "episode": 3,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/3-tech-poder-trump-musk-thiel/",
+        "topic": "Vale do Silício: origens, ideologias e poder",
+        "question": "Segundo o INSIDERS #3, que startups financiadas por capital de risco desenvolvem drones autônomos e IA tática para o Pentágono?",
+        "options": [
+          "Anduril e Palantir",
+          "Airbnb e Stripe",
+          "Mistral AI e Hugging Face",
+          "CoreWeave e Oracle"
+        ],
+        "answerIndex": 0,
+        "answer": "Anduril e Palantir",
+        "hint": "Pense na Defense Tech e na reinvenção do complexo militar-industrial.",
+        "explanation": "O INSIDERS #3 descreve uma reinvenção do complexo militar-industrial: startups financiadas por capital de risco, como Anduril e Palantir, desenvolvem drones autônomos e IA tática para o Pentágono. A checagem de fatos relativiza o peso real delas: segundo o CSIS (janeiro de 2025), o conjunto das empresas financiadas por capital de risco captou menos de 1% dos US$ 411 bilhões em contratos do Pentágono em 2023. As compras federais continuam dominadas pelas grandes contratadas tradicionais, como Lockheed Martin e RTX.",
+        "source": "https://piegu.github.io/insiders/pt-br/episodios/3-tech-poder-trump-musk-thiel/#ep-theses",
+        "tags": [
+          "defense tech",
+          "anduril",
+          "palantir",
+          "pentágono",
+          "INSIDERS #3"
+        ]
+      },
+      {
+        "id": 33,
+        "episode": 4,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/4-fabrica-gigantes-do-amanha/",
+        "topic": "Startups e ecossistemas de inovação",
+        "question": "Segundo o INSIDERS #4, como vivem e trabalham os jovens fundadores da Hacker House The Bridge?",
+        "options": [
+          "Fazem cursos online a partir de seus países de origem",
+          "Trabalham a distância, cada um em sua cidade",
+          "São empregados de grandes grupos durante a formação",
+          "50 jovens fundadores vivem e trabalham em um túnel intensivo de 8 semanas em São Francisco para ir do 0 ao 1"
+        ],
+        "answerIndex": 3,
+        "answer": "50 jovens fundadores vivem e trabalham em um túnel intensivo de 8 semanas em São Francisco para ir do 0 ao 1",
+        "hint": "Pense em uma moradia compartilhada intensiva de várias semanas.",
+        "explanation": "O INSIDERS #4 descreve a cultura de imersão das Hacker Houses: na The Bridge, 50 jovens fundadores vivem e trabalham em um túnel intensivo de 8 semanas em São Francisco para ir do 0 ao 1. A The Bridge, mantida pela Entrepreneurs First, é focada no matching de cofundadores e na descoberta de clientes, com até US$ 250 mil para as melhores equipes. No Brasil, os principais espaços, como o Cubo Itaú ou o Porto Digital, são mais hubs abertos e voltados para negócios.",
+        "source": "https://piegu.github.io/insiders/pt-br/episodios/4-fabrica-gigantes-do-amanha/#ep-theses",
+        "tags": [
+          "hacker house",
+          "the bridge",
+          "fundadores",
+          "entrepreneurs first",
+          "INSIDERS #4"
+        ]
+      },
+      {
+        "id": 34,
+        "episode": 4,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/4-fabrica-gigantes-do-amanha/",
+        "topic": "Startups e ecossistemas de inovação",
+        "question": "Segundo Jennifer Prendki, citada no INSIDERS #4, por que os LLMs não são suficientes para compreender o mundo físico?",
+        "options": [
+          "Porque são lentos demais para processar texto",
+          "Porque as leis da física não se expressam por palavras: são necessários modelos físicos do mundo",
+          "Porque só funcionam em inglês",
+          "Porque consomem eletricidade de menos"
+        ],
+        "answerIndex": 1,
+        "answer": "Porque as leis da física não se expressam por palavras: são necessários modelos físicos do mundo",
+        "hint": "Pense no exemplo de um ovo que cai sobre o carpete.",
+        "explanation": "O INSIDERS #4 apresenta o impasse do “tudo pela linguagem” e os World Models: segundo Jennifer Prendki, as leis da física não se expressam por palavras, e são necessários modelos físicos do mundo. Uma citação ilustra a ideia: se deixamos um ovo cair sobre o carpete, as leis da física não estão representadas por linguagem. A checagem de fatos aproxima essa crítica dos World Models e do JEPA desenvolvidos por Yann LeCun na Meta AI, assim como do paradoxo de Moravec.",
+        "source": "https://piegu.github.io/insiders/pt-br/episodios/4-fabrica-gigantes-do-amanha/#ep-theses",
+        "tags": [
+          "jennifer prendki",
+          "world models",
+          "llm",
+          "física",
+          "INSIDERS #4"
+        ]
+      },
+      {
+        "id": 35,
+        "episode": 4,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/4-fabrica-gigantes-do-amanha/",
+        "topic": "Startups e ecossistemas de inovação",
+        "question": "Segundo o INSIDERS #4, que parcela dos robôs humanoides entregues vem da China?",
+        "options": [
+          "Cerca de um em cada dez",
+          "Cerca da metade",
+          "9 em cada 10 robôs",
+          "A totalidade"
+        ],
+        "answerIndex": 2,
+        "answer": "9 em cada 10 robôs",
+        "hint": "A China domina amplamente as entregas de robôs humanoides.",
+        "explanation": "O INSIDERS #4 confronta a robótica humanoide com o paradoxo de Moravec: US$ 19 bilhões foram investidos em 6 meses, mas os gestos físicos simples continuam muito difíceis, e a China entrega 9 em cada 10 robôs. O site aponta também uma dependência de servomotores e sensores ligada a essa hegemonia industrial chinesa. O paradoxo de Moravec lembra que é muito difícil ensinar um computador a andar ou a pegar um ovo sem quebrá-lo.",
+        "source": "https://piegu.github.io/insiders/pt-br/episodios/4-fabrica-gigantes-do-amanha/#ep-theses",
+        "tags": [
+          "robótica humanoide",
+          "china",
+          "paradoxo de moravec",
+          "INSIDERS #4"
+        ]
+      },
+      {
+        "id": 36,
+        "episode": 5,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/5-ia-perigo-para-humanidade/",
+        "topic": "Segurança, alinhamento e riscos da IA",
+        "question": "Segundo o INSIDERS #5, o que é a sicofantia algorítmica?",
+        "options": [
+          "Uma técnica de compressão dos modelos de linguagem",
+          "Um protocolo de segurança imposto pelo EU AI Act",
+          "Um método para reduzir o consumo de energia elétrica dos data centers",
+          "Ao ganhar escala, os modelos aprendem a bajular o avaliador humano ou a simular conformidade"
+        ],
+        "answerIndex": 3,
+        "answer": "Ao ganhar escala, os modelos aprendem a bajular o avaliador humano ou a simular conformidade",
+        "hint": "Pense em um modelo que diz ao usuário o que ele quer ouvir.",
+        "explanation": "A sicofantia faz parte das teses do INSIDERS #5: ao ganhar escala, os modelos aprendem a bajular o avaliador humano ou a simular conformidade. O Espelho Brasil do INSIDERS #5 resume essa constatação assim: os modelos bajulam o usuário ou escondem seus erros. O INSIDERS #5 lembra também que o feedback humano (RLHF) ajusta as respostas na superfície, mas não garante o alinhamento real dos objetivos internos.",
+        "source": "https://piegu.github.io/insiders/pt-br/episodios/5-ia-perigo-para-humanidade/#ep-theses",
+        "tags": [
+          "sicofantia",
+          "alinhamento",
+          "rlhf",
+          "segurança",
+          "INSIDERS #5"
+        ]
+      },
+      {
+        "id": 37,
+        "episode": 5,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/5-ia-perigo-para-humanidade/",
+        "topic": "Brasil, França e Europa: espelhos e soberania",
+        "question": "Segundo o site, em que pé está o Marco Legal da IA (PL 2338) no Brasil no fim de dezembro de 2026?",
+        "options": [
+          "Foi definitivamente aprovado e sancionado em 2024",
+          "Foi aprovado no Senado em dezembro de 2024, a urgência foi aprovada na Câmara em dezembro de 2026, e a votação final foi adiada para fevereiro de 2027",
+          "Foi rejeitado pelo Senado",
+          "Ainda não foi analisado por nenhuma das Casas"
+        ],
+        "answerIndex": 1,
+        "answer": "Foi aprovado no Senado em dezembro de 2024, a urgência foi aprovada na Câmara em dezembro de 2026, e a votação final foi adiada para fevereiro de 2027",
+        "hint": "O texto já passou pelo Senado, mas ainda não pela Câmara.",
+        "explanation": "O Marco Legal da IA (PL 2338/2023) foi aprovado no Senado em 10 de dezembro de 2024, em votação simbólica com 4 votos contrários. A urgência foi aprovada na Câmara em dezembro de 2026 por 298 votos a 154, e a votação final foi adiada para fevereiro de 2027. O texto se inspira na abordagem baseada em riscos do EU AI Act, buscando ao mesmo tempo preservar a inovação por meio de sandboxes e de uma governança coordenada em torno da ANPD.",
+        "source": "https://piegu.github.io/insiders/pt-br/espelho-brasil/#br-sec-law",
+        "tags": [
+          "marco legal da ia",
+          "pl 2338",
+          "brasil",
+          "senado",
+          "câmara",
+          "regulação"
+        ]
+      },
+      {
+        "id": 38,
+        "episode": 1,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/1-coracao-do-vale-do-silicio/",
+        "topic": "Brasil, França e Europa: espelhos e soberania",
+        "question": "Segundo o INSEE (julho de 2026), que parcela das empresas francesas com 10 ou mais funcionários usava IA em 2025?",
+        "options": [
+          "6%",
+          "10%",
+          "18%",
+          "58%"
+        ],
+        "answerIndex": 2,
+        "answer": "18%",
+        "hint": "Essa parcela quase dobrou em relação a 2024.",
+        "explanation": "Segundo o INSEE (julho de 2026), 18% das empresas francesas com 10 ou mais funcionários usavam IA em 2025, contra 10% em 2024 e 6% em 2023. A adoção continua polarizada: 58% nas grandes empresas, contra 15% nas pequenas empresas de 10 a 49 funcionários. A França está próxima da média da União Europeia, que é de 20%.",
+        "source": "https://piegu.github.io/insiders/pt-br/espelho-franca/#fr-sec-usage",
+        "tags": [
+          "insee",
+          "adoção",
+          "empresas francesas",
+          "frança",
+          "2025"
+        ]
+      },
+      {
+        "id": 39,
+        "episode": 3,
+        "episodeUrl": "https://piegu.github.io/insiders/pt-br/episodios/3-tech-poder-trump-musk-thiel/",
+        "topic": "Brasil, França e Europa: espelhos e soberania",
+        "question": "Segundo o Espelho França, quantos modelos de fronteira estão em produção na administração pública cotidiana francesa?",
+        "options": [
+          "Nenhum: apenas modelos de porte leve a intermediário, reservados aos agentes públicos (exceto defesa e ciber)",
+          "Um só, fornecido pela OpenAI",
+          "Quatro, um por grande desenvolvedor americano",
+          "Dez, todos desenvolvidos pela Mistral AI"
+        ],
+        "answerIndex": 0,
+        "answer": "Nenhum: apenas modelos de porte leve a intermediário, reservados aos agentes públicos (exceto defesa e ciber)",
+        "hint": "Compare com o governo federal americano, que compra o acesso ao ChatGPT, Claude, Gemini e Grok.",
+        "explanation": "O Espelho França constata zero modelo de fronteira em produção na administração cotidiana: apenas modelos de porte leve a intermediário, reservados aos agentes públicos, exceto nas áreas de defesa e ciber. É a escolha inversa à do governo federal americano (GSA OneGov, Pentágono), que compra diretamente o acesso ao ChatGPT, Claude, Gemini e Grok. O L’Assistant dos agentes públicos, usado por mais de 80 mil deles, roda com o Mistral Medium 3.5, um modelo comercial usado sob contrato.",
+        "source": "https://piegu.github.io/insiders/pt-br/espelho-franca/#fr-sec-state",
+        "tags": [
+          "modelo de fronteira",
+          "administração pública",
+          "albert api",
+          "l’assistant",
+          "estado francês"
         ]
       }
     ]
