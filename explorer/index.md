@@ -9,17 +9,19 @@ alternates:
   fr: https://piegu.github.io/insiders/explorer/
   pt-BR: https://piegu.github.io/insiders/pt-br/explorer/
 datePublished: 2026-12-24
-dateModified: 2026-12-30
-informationsAJourAu: 2026-12-30
+dateModified: 2026-12-31
+informationsAJourAu: 2026-12-31
 ---
 
 # Explorer INSIDERS : infographie, podcast, BD, fiches et quiz
 
-Créé le 24 décembre 2026 · Dernière mise à jour le 30 décembre 2026 · Informations exactes à cette date (informations à jour au 30/12/2026).
+Créé le 24 décembre 2026 · Dernière mise à jour le 31 décembre 2026 · Informations exactes à cette date (informations à jour au 31/12/2026).
+
+Mise à jour du 31 décembre 2026 : la page Explorer INSIDERS en portugais du Brésil propose désormais sa bande dessinée et un quiz de 39 questions. https://piegu.github.io/insiders/pt-br/explorer/
 
 ## Téléchargements PDF
 
-Informations à jour au 30/12/2026.
+Informations à jour au 31/12/2026.
 
 - [Télécharger l’infographie (PDF)](https://piegu.github.io/insiders/assets/explorer/pdf/insiders-infographie.pdf) : 953 Ko, 1 page
 - [Télécharger la BD (PDF)](https://piegu.github.io/insiders/assets/explorer/pdf/insiders-bande-dessinee.pdf) : 5,1 Mo, 26 pages
@@ -34,7 +36,7 @@ La série INSIDERS autrement : une infographie, deux vidéos, une bande dessiné
 
 IA Les documents de cette page ont été générés par intelligence artificielle (studio Gemini) à partir des contenus du site INSIDERS, puis relus par l'équipe. En cas d'écart, les pages du site font foi.
 
-Site créé le 24 décembre 2026 · Dernière mise à jour le 30 décembre 2026 · Informations exactes à cette date
+Site créé le 24 décembre 2026 · Dernière mise à jour le 31 décembre 2026 · Informations exactes à cette date
 
 ## L’infographie
 

@@ -4,7 +4,9 @@
 
 Les 15 pages sont pré-rendues en HTML statique. La version intégrale du contenu éditorial (y compris les miroirs Brésil et France de chaque épisode) est disponible dans llms-full.txt.
 
-Site créé le : 2026-12-24 (24 décembre 2026). Dernière mise à jour : 2026-12-30 (30 décembre 2026). Informations exactes à cette date (informations à jour au 30/12/2026).
+Site créé le : 2026-12-24 (24 décembre 2026). Dernière mise à jour : 2026-12-31 (31 décembre 2026). Informations exactes à cette date (informations à jour au 31/12/2026).
+
+Mise à jour du 31 décembre 2026 : la page Explorer INSIDERS en portugais du Brésil propose désormais sa bande dessinée et un quiz de 39 questions. https://piegu.github.io/insiders/pt-br/explorer/
 
 Ordre du menu de navigation principal : Vue d'ensemble, Épisodes, Miroir Brésil, Miroir France, Fact-Checking, Explorer INSIDERS, Annuaire, Glossaire IA, Démarche & Sources.
 
@@ -73,10 +75,10 @@ Langue principale : français (fr, à la racine https://piegu.github.io/insiders
 
 ### Téléchargements PDF d’Explorer INSIDERS
 
-- [Télécharger l’infographie (PDF)](https://piegu.github.io/insiders/assets/explorer/pdf/insiders-infographie.pdf): 953 Ko, 1 page, informations à jour au 30/12/2026.
-- [Télécharger la BD (PDF)](https://piegu.github.io/insiders/assets/explorer/pdf/insiders-bande-dessinee.pdf): 5,1 Mo, 26 pages, informations à jour au 30/12/2026.
-- [Télécharger les fiches (PDF)](https://piegu.github.io/insiders/assets/explorer/pdf/insiders-fiches.pdf): 263 Ko, 6 pages, informations à jour au 30/12/2026.
-- [Télécharger le quiz (PDF)](https://piegu.github.io/insiders/assets/explorer/pdf/insiders-quiz.pdf): 422 Ko, 20 pages, informations à jour au 30/12/2026.
+- [Télécharger l’infographie (PDF)](https://piegu.github.io/insiders/assets/explorer/pdf/insiders-infographie.pdf): 953 Ko, 1 page, informations à jour au 31/12/2026.
+- [Télécharger la BD (PDF)](https://piegu.github.io/insiders/assets/explorer/pdf/insiders-bande-dessinee.pdf): 5,1 Mo, 26 pages, informations à jour au 31/12/2026.
+- [Télécharger les fiches (PDF)](https://piegu.github.io/insiders/assets/explorer/pdf/insiders-fiches.pdf): 263 Ko, 6 pages, informations à jour au 31/12/2026.
+- [Télécharger le quiz (PDF)](https://piegu.github.io/insiders/assets/explorer/pdf/insiders-quiz.pdf): 422 Ko, 20 pages, informations à jour au 31/12/2026.
 
 ### Paramètres d’URL
 

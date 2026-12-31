@@ -9,13 +9,15 @@ alternates:
   fr: https://piegu.github.io/insiders/episodes/6-silicon-valley-bien/
   pt-BR: https://piegu.github.io/insiders/pt-br/episodios/6-vale-do-silicio-quer-nosso-bem/
 datePublished: 2026-12-24
-dateModified: 2026-12-30
-informationsAJourAu: 2026-12-30
+dateModified: 2026-12-31
+informationsAJourAu: 2026-12-31
 ---
 
 # INSIDERS #6 : Silicon Valley et l'intérêt commun
 
-Créé le 24 décembre 2026 · Dernière mise à jour le 30 décembre 2026 · Informations exactes à cette date (informations à jour au 30/12/2026).
+Créé le 24 décembre 2026 · Dernière mise à jour le 31 décembre 2026 · Informations exactes à cette date (informations à jour au 31/12/2026).
+
+Mise à jour du 31 décembre 2026 : la page Explorer INSIDERS en portugais du Brésil propose désormais sa bande dessinée et un quiz de 39 questions. https://piegu.github.io/insiders/pt-br/explorer/
 
 INSIDERS #6 · FINAL · Durée 23:45 · Épisode final
 
@@ -25,7 +27,7 @@ Ce sixième et dernier épisode de la série d'investigation INSIDERS conclut l'
 
 ## En bref
 
-Site créé le 24 décembre 2026 · Mis à jour le 30 décembre 2026
+Site créé le 24 décembre 2026 · Mis à jour le 31 décembre 2026
 
 - INSIDERS #6 : La Silicon Valley nous veut-elle vraiment du bien ? — 23:45, Épisode final.
 

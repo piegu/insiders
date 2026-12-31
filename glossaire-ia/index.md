@@ -9,13 +9,15 @@ alternates:
   fr: https://piegu.github.io/insiders/glossaire-ia/
   pt-BR: https://piegu.github.io/insiders/pt-br/glossario-ia/
 datePublished: 2026-12-24
-dateModified: 2026-12-30
-informationsAJourAu: 2026-12-30
+dateModified: 2026-12-31
+informationsAJourAu: 2026-12-31
 ---
 
 # Glossaire IA INSIDERS : 17 définitions clés expliquées
 
-Créé le 24 décembre 2026 · Dernière mise à jour le 30 décembre 2026 · Informations exactes à cette date (informations à jour au 30/12/2026).
+Créé le 24 décembre 2026 · Dernière mise à jour le 31 décembre 2026 · Informations exactes à cette date (informations à jour au 31/12/2026).
+
+Mise à jour du 31 décembre 2026 : la page Explorer INSIDERS en portugais du Brésil propose désormais sa bande dessinée et un quiz de 39 questions. https://piegu.github.io/insiders/pt-br/explorer/
 
 Pédagogie & vocabulaire IA · 17 définitions
 

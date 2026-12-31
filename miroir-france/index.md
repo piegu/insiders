@@ -9,13 +9,15 @@ alternates:
   fr: https://piegu.github.io/insiders/miroir-france/
   pt-BR: https://piegu.github.io/insiders/pt-br/espelho-franca/
 datePublished: 2026-12-24
-dateModified: 2026-12-30
-informationsAJourAu: 2026-12-30
+dateModified: 2026-12-31
+informationsAJourAu: 2026-12-31
 ---
 
 # Miroir France IA : usages, investissements, AI Act & Hub
 
-Créé le 24 décembre 2026 · Dernière mise à jour le 30 décembre 2026 · Informations exactes à cette date (informations à jour au 30/12/2026).
+Créé le 24 décembre 2026 · Dernière mise à jour le 31 décembre 2026 · Informations exactes à cette date (informations à jour au 31/12/2026).
+
+Mise à jour du 31 décembre 2026 : la page Explorer INSIDERS en portugais du Brésil propose désormais sa bande dessinée et un quiz de 39 questions. https://piegu.github.io/insiders/pt-br/explorer/
 
 Bonus éditorial · France  Regard d'un Français installé à Brasília
 
@@ -25,7 +27,7 @@ Parce que ce dossier est rédigé par un Français vivant à Brasília, impossib
 
 ## En bref
 
-Site créé le 24 décembre 2026 · Mis à jour le 30 décembre 2026
+Site créé le 24 décembre 2026 · Mis à jour le 31 décembre 2026
 
 - 109 Md € — Engagements IA annoncés : Sommet pour l'action sur l'IA de Paris (fév. 2025).
 

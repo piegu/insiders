@@ -9,13 +9,15 @@ alternates:
   fr: https://piegu.github.io/insiders/miroir-bresil/
   pt-BR: https://piegu.github.io/insiders/pt-br/espelho-brasil/
 datePublished: 2026-12-24
-dateModified: 2026-12-30
-informationsAJourAu: 2026-12-30
+dateModified: 2026-12-31
+informationsAJourAu: 2026-12-31
 ---
 
 # Miroir Brésil IA : 8 dossiers, usages, startups et lois
 
-Créé le 24 décembre 2026 · Dernière mise à jour le 30 décembre 2026 · Informations exactes à cette date (informations à jour au 30/12/2026).
+Créé le 24 décembre 2026 · Dernière mise à jour le 31 décembre 2026 · Informations exactes à cette date (informations à jour au 31/12/2026).
+
+Mise à jour du 31 décembre 2026 : la page Explorer INSIDERS en portugais du Brésil propose désormais sa bande dessinée et un quiz de 39 questions. https://piegu.github.io/insiders/pt-br/explorer/
 
 Miroir Brésil · Le regard d'un Français vivant à Brasília
 
@@ -25,7 +27,7 @@ Face à Carlos Diaz et Chloé Roumengas qui racontent depuis San Francisco comme
 
 ## En bref
 
-Site créé le 24 décembre 2026 · Mis à jour le 30 décembre 2026
+Site créé le 24 décembre 2026 · Mis à jour le 31 décembre 2026
 
 - 75,6 % — Adoption IA mobile : Utilisateurs smartphone IA (Mobile Time, juin 2026) · 50,2 M d'usagers (32 % internautes, TIC Domicílios 2025) · 77 % Bain (mars 2026).
 

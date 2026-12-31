@@ -2,7 +2,9 @@
 
 > Exploration et fact-checking sourcé par Pierre Guillou (Français vivant à Brasília) sur la réalité de l'IA présentée dans les 6 épisodes d'INSIDERS (Silicon Carne, Nov./Déc. 2026), avec miroirs Brésil et France.
 
-Auteur : Pierre Guillou. Site créé le : 2026-12-24 (24 décembre 2026). Dernière mise à jour : 2026-12-30 (30 décembre 2026). Informations exactes à cette date (informations à jour au 30/12/2026).
+Auteur : Pierre Guillou. Site créé le : 2026-12-24 (24 décembre 2026). Dernière mise à jour : 2026-12-31 (31 décembre 2026). Informations exactes à cette date (informations à jour au 31/12/2026).
+
+Mise à jour du 31 décembre 2026 : la page Explorer INSIDERS en portugais du Brésil propose désormais sa bande dessinée et un quiz de 39 questions. https://piegu.github.io/insiders/pt-br/explorer/
 
 Ordre du menu de navigation principal : Vue d'ensemble, Épisodes, Miroir Brésil, Miroir France, Fact-Checking, Explorer INSIDERS, Annuaire, Glossaire IA, Démarche & Sources.
 
@@ -1042,7 +1044,7 @@ Sources: [Emmanuel Candès — Quanta Magazine (nov. 2024)](https://www.quantama
 
 URL: https://piegu.github.io/insiders/explorer/
 
-Créé le 24 décembre 2026 · Dernière mise à jour le 30 décembre 2026 · Informations exactes à cette date (informations à jour au 30/12/2026).
+Créé le 24 décembre 2026 · Dernière mise à jour le 31 décembre 2026 · Informations exactes à cette date (informations à jour au 31/12/2026).
 
 Menu : Explorer INSIDERS suit Fact-Checking dans le menu de navigation principal.
 
@@ -1050,7 +1052,7 @@ Découvrez INSIDERS autrement : infographie, podcast vidéo, présentation, BD, 
 
 Les documents de cette page ont été générés par intelligence artificielle (studio Gemini) à partir des contenus du site INSIDERS, puis relus par l'équipe. En cas d'écart, les pages du site font foi.
 
-Téléchargements PDF (informations à jour au 30/12/2026) :
+Téléchargements PDF (informations à jour au 31/12/2026) :
 
 - Télécharger l’infographie (PDF) : https://piegu.github.io/insiders/assets/explorer/pdf/insiders-infographie.pdf (953 Ko)
 - Télécharger la BD (PDF) : https://piegu.github.io/insiders/assets/explorer/pdf/insiders-bande-dessinee.pdf (5,1 Mo)

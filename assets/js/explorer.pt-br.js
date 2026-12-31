@@ -682,7 +682,7 @@
     function renderStart() {
       box.innerHTML = '';
       var card = el('div', 'quiz-card quiz-start');
-      card.appendChild(el('p', 'quiz-kicker', questions.length + ' questions'));
+      card.appendChild(el('p', 'quiz-kicker', questions.length + ' perguntas'));
       card.appendChild(el('h3', 'quiz-question', data.title || 'Quiz INSIDERS'));
       if (data.description) card.appendChild(el('p', 'quiz-desc', data.description));
       var prev = store(key);

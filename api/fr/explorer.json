@@ -6,11 +6,13 @@
   "html": "https://piegu.github.io/insiders/explorer/",
   "markdown": "https://piegu.github.io/insiders/explorer/index.md",
   "datePublished": "2026-12-24",
-  "dateModified": "2026-12-30",
+  "dateModified": "2026-12-31",
   "createdAt": "2026-12-24",
-  "updatedAt": "2026-12-30",
-  "informationsAJourAu": "2026-12-30",
-  "mentionDates": "Créé le 24 décembre 2026 · Dernière mise à jour le 30 décembre 2026 · Informations exactes à cette date (informations à jour au 30/12/2026).",
+  "updatedAt": "2026-12-31",
+  "informationsAJourAu": "2026-12-31",
+  "mentionDates": "Créé le 24 décembre 2026 · Dernière mise à jour le 31 décembre 2026 · Informations exactes à cette date (informations à jour au 31/12/2026).",
+  "derniereMiseAJour": "Mise à jour du 31 décembre 2026 : la page Explorer INSIDERS en portugais du Brésil propose désormais sa bande dessinée et un quiz de 39 questions.",
+  "explorerPtBr": "https://piegu.github.io/insiders/pt-br/explorer/",
   "menu": {
     "apres": "factcheck",
     "avant": "directory",
@@ -22,36 +24,36 @@
       "label": "Télécharger l’infographie (PDF)",
       "url": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-infographie.pdf",
       "type": "application/pdf",
-      "octets": 953008,
+      "octets": 953006,
       "pages": 1,
-      "informationsAJourAu": "2026-12-30"
+      "informationsAJourAu": "2026-12-31"
     },
     {
       "format": "bd",
       "label": "Télécharger la BD (PDF)",
       "url": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-bande-dessinee.pdf",
       "type": "application/pdf",
-      "octets": 5130756,
+      "octets": 5131011,
       "pages": 26,
-      "informationsAJourAu": "2026-12-30"
+      "informationsAJourAu": "2026-12-31"
     },
     {
       "format": "fiches",
       "label": "Télécharger les fiches (PDF)",
       "url": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-fiches.pdf",
       "type": "application/pdf",
-      "octets": 262737,
+      "octets": 262942,
       "pages": 6,
-      "informationsAJourAu": "2026-12-30"
+      "informationsAJourAu": "2026-12-31"
     },
     {
       "format": "quiz",
       "label": "Télécharger le quiz (PDF)",
       "url": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-quiz.pdf",
       "type": "application/pdf",
-      "octets": 422453,
+      "octets": 422441,
       "pages": 20,
-      "informationsAJourAu": "2026-12-30"
+      "informationsAJourAu": "2026-12-31"
     }
   ],
   "aiNotice": "Les documents de cette page ont été générés par intelligence artificielle (studio Gemini) à partir des contenus du site INSIDERS, puis relus par l'équipe. En cas d'écart, les pages du site font foi.",
@@ -70,7 +72,7 @@
       "imageZoom": "https://piegu.github.io/insiders/assets/explorer/infographie/infographie-zoom.webp",
       "pdf": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-infographie.pdf",
       "pdfLabel": "Télécharger l’infographie (PDF)",
-      "pdfOctets": 953008
+      "pdfOctets": 953006
     },
     {
       "id": "podcast",
@@ -229,7 +231,7 @@
       ],
       "pdf": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-bande-dessinee.pdf",
       "pdfLabel": "Télécharger la BD (PDF)",
-      "pdfOctets": 5130756
+      "pdfOctets": 5131011
     },
     {
       "id": "fiches",
@@ -241,7 +243,7 @@
       "status": "disponible",
       "pdf": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-fiches.pdf",
       "pdfLabel": "Télécharger les fiches (PDF)",
-      "pdfOctets": 262737,
+      "pdfOctets": 262942,
       "categories": [
         "Capital & Financement",
         "Choix Technologiques & Architecture",
@@ -449,7 +451,7 @@
       "status": "disponible",
       "pdf": "https://piegu.github.io/insiders/assets/explorer/pdf/insiders-quiz.pdf",
       "pdfLabel": "Télécharger le quiz (PDF)",
-      "pdfOctets": 422453,
+      "pdfOctets": 422441,
       "questionCount": 39
     }
   ],
