@@ -9,12 +9,12 @@ alternates:
   fr: https://piegu.github.io/insiders/episodes/4-fabrique-geants-demain/
   pt-BR: https://piegu.github.io/insiders/pt-br/episodios/4-fabrica-gigantes-do-amanha/
 datePublished: 2026-12-24
-dateModified: 2026-12-30
+dateModified: 2026-12-31
 ---
 
 # INSIDERS #4: A fábrica dos gigantes do amanhã no Vale
 
-Site criado em 24 de dezembro de 2026 · Última atualização em 30 de dezembro de 2026.
+Site criado em 24 de dezembro de 2026 · Última atualização em 31 de dezembro de 2026.
 
 INSIDERS #4 · Duração 20:47 · 129 mil visualizações
 
@@ -24,7 +24,7 @@ Este quarto episódio entra nas incubadoras e laboratórios do Vale do Silício 
 
 ## Em resumo
 
-Site criado em 24 de dezembro de 2026 · Atualizado em 30 de dezembro de 2026
+Site criado em 24 de dezembro de 2026 · Atualizado em 31 de dezembro de 2026
 
 - INSIDERS #4: O Vale do Silício, a fábrica dos gigantes de amanhã! — 20:47, 129 mil visualizações.
 

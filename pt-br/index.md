@@ -9,12 +9,12 @@ alternates:
   fr: https://piegu.github.io/insiders/
   pt-BR: https://piegu.github.io/insiders/pt-br/
 datePublished: 2026-12-24
-dateModified: 2026-12-30
+dateModified: 2026-12-31
 ---
 
 # INSIDERS — A IA do Vale do Silício vista do Brasil e da França
 
-Site criado em 24 de dezembro de 2026 · Última atualização em 30 de dezembro de 2026.
+Site criado em 24 de dezembro de 2026 · Última atualização em 31 de dezembro de 2026.
 
 Dossiê de Investigação e Verificação Científica
 

@@ -9,12 +9,12 @@ alternates:
   fr: https://piegu.github.io/insiders/miroir-france/
   pt-BR: https://piegu.github.io/insiders/pt-br/espelho-franca/
 datePublished: 2026-12-24
-dateModified: 2026-12-30
+dateModified: 2026-12-31
 ---
 
 # Espelho França IA: usos, investimentos, AI Act e polos
 
-Site criado em 24 de dezembro de 2026 · Última atualização em 30 de dezembro de 2026.
+Site criado em 24 de dezembro de 2026 · Última atualização em 31 de dezembro de 2026.
 
 Bônus editorial · France  Olhar de um francês residente em Brasília
 
@@ -24,7 +24,7 @@ Como este dossiê é escrito por um francês que vive em Brasília, é impossív
 
 ## Em resumo
 
-Site criado em 24 de dezembro de 2026 · Atualizado em 30 de dezembro de 2026
+Site criado em 24 de dezembro de 2026 · Atualizado em 31 de dezembro de 2026
 
 - € 109 bi — Compromissos de IA anunciados : Cúpula de Ação sobre IA em Paris (fev. 2025).
 

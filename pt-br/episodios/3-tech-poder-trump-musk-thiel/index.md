@@ -9,12 +9,12 @@ alternates:
   fr: https://piegu.github.io/insiders/episodes/3-tech-pouvoir-trump-musk-thiel/
   pt-BR: https://piegu.github.io/insiders/pt-br/episodios/3-tech-poder-trump-musk-thiel/
 datePublished: 2026-12-24
-dateModified: 2026-12-30
+dateModified: 2026-12-31
 ---
 
 # INSIDERS #3: Trump, Musk, Thiel… a Tech toma o poder?
 
-Site criado em 24 de dezembro de 2026 · Última atualização em 30 de dezembro de 2026.
+Site criado em 24 de dezembro de 2026 · Última atualização em 31 de dezembro de 2026.
 
 INSIDERS #3 · Duração 20:46 · 134 mil visualizações
 
@@ -24,7 +24,7 @@ Este terceiro episódio explora a virada política histórica do Vale do Silíci
 
 ## Em resumo
 
-Site criado em 24 de dezembro de 2026 · Atualizado em 30 de dezembro de 2026
+Site criado em 24 de dezembro de 2026 · Atualizado em 31 de dezembro de 2026
 
 - INSIDERS #3: Trump, Musk, Thiel… a Tech está tomando o poder? — 20:46, 134 mil visualizações.
 

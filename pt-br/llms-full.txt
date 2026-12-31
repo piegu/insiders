@@ -2,7 +2,7 @@
 
 > Dossiê interativo de exploração, fact-checking e análise comparativa (Brasil e França) dos 6 episódios da série documental INSIDERS da Silicon Carne (Carlos Diaz e Chloé Roumengas), elaborado por Pierre Guillou, consultor francês em IA residente em Brasília.
 
-Autor: Pierre Guillou. Site criado em: 2026-12-24. Última atualização: 2026-12-30.
+Autor: Pierre Guillou. Site criado em: 2026-12-24. Última atualização: 2026-12-31.
 
 Fonte resumida: https://piegu.github.io/insiders/pt-br/llms.txt
 
@@ -1040,7 +1040,7 @@ Fontes: [Emmanuel Candès — Quanta Magazine (nov. 2024)](https://www.quantamag
 
 URL: https://piegu.github.io/insiders/pt-br/explorer/
 
-Site criado em 24 de dezembro de 2026 · Última atualização em 30 de dezembro de 2026 · Informações corretas nesta data (informações atualizadas em 30/12/2026).
+Site criado em 24 de dezembro de 2026 · Última atualização em 31 de dezembro de 2026 · Informações corretas nesta data (informações atualizadas em 31/12/2026).
 
 Menu: Explorer INSIDERS vem logo depois de Fact-Checking no menu de navegação principal.
 
@@ -1048,9 +1048,10 @@ Conheça INSIDERS de outro jeito: infográfico, podcast em vídeo, apresentaçã
 
 Os documentos desta página foram gerados por inteligência artificial (estúdio Gemini) a partir dos conteúdos do site INSIDERS e depois revisados pela equipe. Em caso de divergência, valem as páginas do site.
 
-Downloads em PDF (informações atualizadas em 30/12/2026) :
+Downloads em PDF (informações atualizadas em 31/12/2026) :
 
 - Baixar o infográfico (PDF) : https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-infografico.pdf (749 KB)
+- Baixar a HQ (PDF) : https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-hq.pdf (2,1 MB)
 - Baixar os flashcards (PDF) : https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-flashcards.pdf (272 KB)
 - Baixar o quiz (PDF) : https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-quiz.pdf (364 KB)
 
@@ -1109,9 +1110,23 @@ Vídeo: https://www.youtube.com/watch?v=0qwBr0logV0
 
 Endereço direto: https://piegu.github.io/insiders/pt-br/explorer/#bd
 
-A série em história em quadrinhos, em português do Brasil.
+Quando a tecnologia une três amigos: a capa, 5 pranchas e a contracapa. Vire as páginas com as setas ou abra a tela cheia para ampliar os balões.
 
-Status: em breve.
+PDF para baixar: https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-hq.pdf
+
+Imagem 1: https://piegu.github.io/insiders/assets/explorer-pt-br/bd/planche-01-1100.webp — Capa, «Quando a tecnologia une três amigos»: uma padaria ligada por pontes ao Vale do Silício, a Paris e a São Paulo; Liam, Henri e Rafael brindam à amizade sem fronteiras.
+
+Imagem 2: https://piegu.github.io/insiders/assets/explorer-pt-br/bd/planche-02-1100.webp — Prancha 1, São Francisco: Liam apresenta os carros autônomos, os agentes de IA e os robôs de entrega; o padeiro pergunta quem é responsável se o agente errar.
+
+Imagem 3: https://piegu.github.io/insiders/assets/explorer-pt-br/bd/planche-03-1100.webp — Prancha 2, de Washington a Paris: depois de conhecer os servidores privados usados pelo governo dos EUA, os amigos vão a Paris, onde Henri apresenta a nuvem soberana e os modelos abertos.
+
+Imagem 4: https://piegu.github.io/insiders/assets/explorer-pt-br/bd/planche-04-1100.webp — Prancha 3, São Paulo: Rafael mostra como a IA chega pelo WhatsApp e explica que, no Brasil, cada ferramenta precisa dar retorno rápido; os amigos discutem emprego, fraude e poder de compra.
+
+Imagem 5: https://piegu.github.io/insiders/assets/explorer-pt-br/bd/planche-05-1100.webp — Prancha 4, a ponte: nenhuma região tem tudo sozinha; os três amigos combinam a velocidade dos EUA, a proteção da França e a eficiência do Brasil.
+
+Imagem 6: https://piegu.github.io/insiders/assets/explorer-pt-br/bd/planche-06-1100.webp — Prancha 5, o brinde: os amigos concluem que a tecnologia precisa de direção humana e deve aproximar as pessoas; eles brindam à amizade sem fronteiras.
+
+Imagem 7: https://piegu.github.io/insiders/assets/explorer-pt-br/bd/planche-07-1100.webp — Contracapa: «E se a IA não fosse decidida em um só lugar?», com um resumo da história, os créditos e um código QR para o site INSIDERS em português.
 
 ### 5. Os flashcards
 

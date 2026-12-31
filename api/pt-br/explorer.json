@@ -6,11 +6,11 @@
   "html": "https://piegu.github.io/insiders/pt-br/explorer/",
   "markdown": "https://piegu.github.io/insiders/pt-br/explorer/index.md",
   "datePublished": "2026-12-24",
-  "dateModified": "2026-12-30",
+  "dateModified": "2026-12-31",
   "createdAt": "2026-12-24",
-  "updatedAt": "2026-12-30",
-  "informationsAJourAu": "2026-12-30",
-  "mentionDates": "Site criado em 24 de dezembro de 2026 · Última atualização em 30 de dezembro de 2026 · Informações corretas nesta data (informações atualizadas em 30/12/2026).",
+  "updatedAt": "2026-12-31",
+  "informationsAJourAu": "2026-12-31",
+  "mentionDates": "Site criado em 24 de dezembro de 2026 · Última atualização em 31 de dezembro de 2026 · Informações corretas nesta data (informações atualizadas em 31/12/2026).",
   "menu": {
     "apres": "factcheck",
     "avant": "directory",
@@ -22,27 +22,36 @@
       "label": "Baixar o infográfico (PDF)",
       "url": "https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-infografico.pdf",
       "type": "application/pdf",
-      "octets": 749315,
+      "octets": 749312,
       "pages": 1,
-      "informationsAJourAu": "2026-12-30"
+      "informationsAJourAu": "2026-12-31"
+    },
+    {
+      "format": "bd",
+      "label": "Baixar a HQ (PDF)",
+      "url": "https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-hq.pdf",
+      "type": "application/pdf",
+      "octets": 2116987,
+      "pages": 8,
+      "informationsAJourAu": "2026-12-31"
     },
     {
       "format": "fiches",
       "label": "Baixar os flashcards (PDF)",
       "url": "https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-flashcards.pdf",
       "type": "application/pdf",
-      "octets": 272249,
+      "octets": 272463,
       "pages": 6,
-      "informationsAJourAu": "2026-12-30"
+      "informationsAJourAu": "2026-12-31"
     },
     {
       "format": "quiz",
       "label": "Baixar o quiz (PDF)",
       "url": "https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-quiz.pdf",
       "type": "application/pdf",
-      "octets": 363917,
+      "octets": 363908,
       "pages": 14,
-      "informationsAJourAu": "2026-12-30"
+      "informationsAJourAu": "2026-12-31"
     }
   ],
   "aiNotice": "Os documentos desta página foram gerados por inteligência artificial (estúdio Gemini) a partir dos conteúdos do site INSIDERS e depois revisados pela equipe. Em caso de divergência, valem as páginas do site.",
@@ -61,7 +70,7 @@
       "imageZoom": "https://piegu.github.io/insiders/assets/explorer-pt-br/infographie/infographie-zoom.webp",
       "pdf": "https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-infografico.pdf",
       "pdfLabel": "Baixar o infográfico (PDF)",
-      "pdfOctets": 749315
+      "pdfOctets": 749312
     },
     {
       "id": "podcast",
@@ -88,10 +97,49 @@
       "label": "HQ",
       "title": "A história em quadrinhos",
       "type": "gallery",
-      "explanation": "A série em história em quadrinhos, em português do Brasil.",
+      "explanation": "Quando a tecnologia une três amigos: a capa, 5 pranchas e a contracapa. Vire as páginas com as setas ou abra a tela cheia para ampliar os balões.",
       "anchor": "https://piegu.github.io/insiders/pt-br/explorer/#bd",
-      "status": "bientot-disponible",
-      "images": []
+      "status": "disponible",
+      "images": [
+        {
+          "url": "https://piegu.github.io/insiders/assets/explorer-pt-br/bd/planche-01-1100.webp",
+          "alt": "Capa, «Quando a tecnologia une três amigos»: uma padaria ligada por pontes ao Vale do Silício, a Paris e a São Paulo; Liam, Henri e Rafael brindam à amizade sem fronteiras.",
+          "caption": null
+        },
+        {
+          "url": "https://piegu.github.io/insiders/assets/explorer-pt-br/bd/planche-02-1100.webp",
+          "alt": "Prancha 1, São Francisco: Liam apresenta os carros autônomos, os agentes de IA e os robôs de entrega; o padeiro pergunta quem é responsável se o agente errar.",
+          "caption": null
+        },
+        {
+          "url": "https://piegu.github.io/insiders/assets/explorer-pt-br/bd/planche-03-1100.webp",
+          "alt": "Prancha 2, de Washington a Paris: depois de conhecer os servidores privados usados pelo governo dos EUA, os amigos vão a Paris, onde Henri apresenta a nuvem soberana e os modelos abertos.",
+          "caption": null
+        },
+        {
+          "url": "https://piegu.github.io/insiders/assets/explorer-pt-br/bd/planche-04-1100.webp",
+          "alt": "Prancha 3, São Paulo: Rafael mostra como a IA chega pelo WhatsApp e explica que, no Brasil, cada ferramenta precisa dar retorno rápido; os amigos discutem emprego, fraude e poder de compra.",
+          "caption": null
+        },
+        {
+          "url": "https://piegu.github.io/insiders/assets/explorer-pt-br/bd/planche-05-1100.webp",
+          "alt": "Prancha 4, a ponte: nenhuma região tem tudo sozinha; os três amigos combinam a velocidade dos EUA, a proteção da França e a eficiência do Brasil.",
+          "caption": null
+        },
+        {
+          "url": "https://piegu.github.io/insiders/assets/explorer-pt-br/bd/planche-06-1100.webp",
+          "alt": "Prancha 5, o brinde: os amigos concluem que a tecnologia precisa de direção humana e deve aproximar as pessoas; eles brindam à amizade sem fronteiras.",
+          "caption": null
+        },
+        {
+          "url": "https://piegu.github.io/insiders/assets/explorer-pt-br/bd/planche-07-1100.webp",
+          "alt": "Contracapa: «E se a IA não fosse decidida em um só lugar?», com um resumo da história, os créditos e um código QR para o site INSIDERS em português.",
+          "caption": null
+        }
+      ],
+      "pdf": "https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-hq.pdf",
+      "pdfLabel": "Baixar a HQ (PDF)",
+      "pdfOctets": 2116987
     },
     {
       "id": "fiches",
@@ -103,7 +151,7 @@
       "status": "disponible",
       "pdf": "https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-flashcards.pdf",
       "pdfLabel": "Baixar os flashcards (PDF)",
-      "pdfOctets": 272249,
+      "pdfOctets": 272463,
       "categories": [
         "Capital e Financiamento",
         "Escolhas Tecnológicas e Arquitetura",
@@ -311,7 +359,7 @@
       "status": "disponible",
       "pdf": "https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-quiz.pdf",
       "pdfLabel": "Baixar o quiz (PDF)",
-      "pdfOctets": 363917,
+      "pdfOctets": 363908,
       "questionCount": 27
     }
   ],

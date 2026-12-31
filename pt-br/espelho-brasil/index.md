@@ -9,12 +9,12 @@ alternates:
   fr: https://piegu.github.io/insiders/miroir-bresil/
   pt-BR: https://piegu.github.io/insiders/pt-br/espelho-brasil/
 datePublished: 2026-12-24
-dateModified: 2026-12-30
+dateModified: 2026-12-31
 ---
 
 # Espelho Brasil IA: 8 dossiês, usos, startups e leis
 
-Site criado em 24 de dezembro de 2026 · Última atualização em 30 de dezembro de 2026.
+Site criado em 24 de dezembro de 2026 · Última atualização em 31 de dezembro de 2026.
 
 Espelho Brasil · O olhar de um francês residente em Brasília
 
@@ -24,7 +24,7 @@ Enquanto Carlos Diaz e Chloé Roumengas contam de São Francisco como os america
 
 ## Em resumo
 
-Site criado em 24 de dezembro de 2026 · Atualizado em 30 de dezembro de 2026
+Site criado em 24 de dezembro de 2026 · Atualizado em 31 de dezembro de 2026
 
 - 75,6% — Adoção de IA móvel : Usuários de IA em smartphone (Mobile Time, jun. 2026) · 50,2 mi de usuários (32% dos internautas, TIC Domicílios 2025) · 77% Bain (mar. 2026).
 

@@ -4,7 +4,7 @@
 
 Cada página é pré-renderizada em HTML estático e acompanhada de um espelho Markdown (index.md) e de uma API JSON estática (/api/pt-br/). A versão integral do conteúdo editorial em português do Brasil está disponível em llms-full.txt.
 
-Site criado em: 2026-12-24 (24 de dezembro de 2026). Última atualização: 2026-12-30 (30 de dezembro de 2026).
+Site criado em: 2026-12-24 (24 de dezembro de 2026). Última atualização: 2026-12-31 (31 de dezembro de 2026).
 
 ## Páginas (pt-BR)
 
@@ -70,9 +70,10 @@ Idiomas publicados: francês (fr, versão principal em https://piegu.github.io/i
 
 ### Downloads em PDF do Explorer INSIDERS
 
-- [Baixar o infográfico (PDF)](https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-infografico.pdf): 749 KB, 1 página, informações atualizadas em 30/12/2026.
-- [Baixar os flashcards (PDF)](https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-flashcards.pdf): 272 KB, 6 páginas, informações atualizadas em 30/12/2026.
-- [Baixar o quiz (PDF)](https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-quiz.pdf): 364 KB, 14 páginas, informações atualizadas em 30/12/2026.
+- [Baixar o infográfico (PDF)](https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-infografico.pdf): 749 KB, 1 página, informações atualizadas em 31/12/2026.
+- [Baixar a HQ (PDF)](https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-hq.pdf): 2,1 MB, 8 páginas, informações atualizadas em 31/12/2026.
+- [Baixar os flashcards (PDF)](https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-flashcards.pdf): 272 KB, 6 páginas, informações atualizadas em 31/12/2026.
+- [Baixar o quiz (PDF)](https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-quiz.pdf): 364 KB, 14 páginas, informações atualizadas em 31/12/2026.
 
 ### Parâmetros de URL
 

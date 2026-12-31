@@ -9,12 +9,12 @@ alternates:
   fr: https://piegu.github.io/insiders/episodes/2-bulle-ia/
   pt-BR: https://piegu.github.io/insiders/pt-br/episodios/2-bolha-da-ia/
 datePublished: 2026-12-24
-dateModified: 2026-12-30
+dateModified: 2026-12-31
 ---
 
 # INSIDERS #2: A bolha da IA vai estourar? CapEx e ROI
 
-Site criado em 24 de dezembro de 2026 · Última atualização em 30 de dezembro de 2026.
+Site criado em 24 de dezembro de 2026 · Última atualização em 31 de dezembro de 2026.
 
 INSIDERS #2 · Duração 25:13 · 156 mil visualizações
 
@@ -24,7 +24,7 @@ Este segundo episódio enfrenta a principal questão financeira do Vale do Silí
 
 ## Em resumo
 
-Site criado em 24 de dezembro de 2026 · Atualizado em 30 de dezembro de 2026
+Site criado em 24 de dezembro de 2026 · Atualizado em 31 de dezembro de 2026
 
 - INSIDERS #2: A bolha da IA vai estourar? — 25:13, 156 mil visualizações.
 

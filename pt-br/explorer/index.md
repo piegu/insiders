@@ -9,18 +9,19 @@ alternates:
   fr: https://piegu.github.io/insiders/explorer/
   pt-BR: https://piegu.github.io/insiders/pt-br/explorer/
 datePublished: 2026-12-24
-dateModified: 2026-12-30
+dateModified: 2026-12-31
 ---
 
 # Explorer INSIDERS: infográfico, podcast, HQ, flashcards e quiz
 
-Site criado em 24 de dezembro de 2026 · Última atualização em 30 de dezembro de 2026.
+Site criado em 24 de dezembro de 2026 · Última atualização em 31 de dezembro de 2026.
 
 ## Downloads em PDF
 
-Informações atualizadas em 30/12/2026.
+Informações atualizadas em 31/12/2026.
 
 - [Baixar o infográfico (PDF)](https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-infografico.pdf) : 749 KB, 1 página
+- [Baixar a HQ (PDF)](https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-hq.pdf) : 2,1 MB, 8 páginas
 - [Baixar os flashcards (PDF)](https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-flashcards.pdf) : 272 KB, 6 páginas
 - [Baixar o quiz (PDF)](https://piegu.github.io/insiders/assets/explorer-pt-br/pdf/insiders-quiz.pdf) : 364 KB, 14 páginas
 
@@ -32,7 +33,7 @@ A série INSIDERS de outro jeito: um infográfico, dois vídeos, uma história e
 
 IA Os documentos desta página foram gerados por inteligência artificial (estúdio Gemini) a partir dos conteúdos do site INSIDERS e depois revisados pela equipe. Em caso de divergência, valem as páginas do site.
 
-Site criado em 24 de dezembro de 2026 · Última atualização em 30 de dezembro de 2026 · Informações corretas nesta data
+Site criado em 24 de dezembro de 2026 · Última atualização em 31 de dezembro de 2026 · Informações corretas nesta data
 
 ## O infográfico
 
@@ -89,13 +90,23 @@ O vídeo está hospedado no YouTube (reprodução sem cookie de rastreamento ant
 
 ## A história em quadrinhos
 
-A série em história em quadrinhos, em português do Brasil.
+Quando a tecnologia une três amigos: a capa, 5 pranchas e a contracapa. Vire as páginas com as setas ou abra a tela cheia para ampliar os balões.
 
-Imagens
+[Baixar a HQ (PDF) 2,1 MB](../../assets/explorer-pt-br/pdf/insiders-hq.pdf)
 
-Em breve
+Página 1 / 7 Capa, «Quando a tecnologia une três amigos»: uma padaria ligada por pontes ao Vale do Silício, a Paris e a São Paulo; Liam, Henri e Rafael brindam à amizade sem fronteiras.
 
-A versão em português da história em quadrinhos será publicada aqui assim que estiver pronta.
+Página 2 / 7 Prancha 1, São Francisco: Liam apresenta os carros autônomos, os agentes de IA e os robôs de entrega; o padeiro pergunta quem é responsável se o agente errar.
+
+Página 3 / 7 Prancha 2, de Washington a Paris: depois de conhecer os servidores privados usados pelo governo dos EUA, os amigos vão a Paris, onde Henri apresenta a nuvem soberana e os modelos abertos.
+
+Página 4 / 7 Prancha 3, São Paulo: Rafael mostra como a IA chega pelo WhatsApp e explica que, no Brasil, cada ferramenta precisa dar retorno rápido; os amigos discutem emprego, fraude e poder de compra.
+
+Página 5 / 7 Prancha 4, a ponte: nenhuma região tem tudo sozinha; os três amigos combinam a velocidade dos EUA, a proteção da França e a eficiência do Brasil.
+
+Página 6 / 7 Prancha 5, o brinde: os amigos concluem que a tecnologia precisa de direção humana e deve aproximar as pessoas; eles brindam à amizade sem fronteiras.
+
+Página 7 / 7 Contracapa: «E se a IA não fosse decidida em um só lugar?», com um resumo da história, os créditos e um código QR para o site INSIDERS em português.
 
 ## Os flashcards
 
